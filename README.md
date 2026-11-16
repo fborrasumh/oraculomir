@@ -88,7 +88,8 @@ python3 tests/smoke_test.py        # app completa en Chromium con IA simulada
 
 ## Autoría
 
-Fernando Borrás Rocher (Universidad Miguel Hernández de Elche) · ORCID [0000-0002-5519-4573](https://orcid.org/0000-0002-5519-4573).
+- Fernando Borrás Rocher (Universidad Miguel Hernández de Elche) · ORCID [0000-0002-5519-4573](https://orcid.org/0000-0002-5519-4573)
+
 Basada en ConvocatorIA (Fernando Borrás Rocher), adaptada al examen MIR.
 
 Fuente de las preguntas oficiales: cuadernos de examen y plantillas definitivas de respuestas publicados por el Ministerio de Sanidad (portal de Formación Sanitaria Especializada).
