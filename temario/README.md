@@ -341,6 +341,15 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Tumores renales y uroteliales](uro/uro-05.md) · 19 preguntas · 1.1 previstas
 - [Testículo, pene y urología pediátrica](uro/uro-06.md) · 17 preguntas · 0.7 previstas
 
+## Oftalmología · 3.5 preguntas previstas en 2027
+
+- [Párpados, órbita, conjuntiva y córnea](oftalmo/oftalmo-01.md) · 12 preguntas · 0.6 previstas
+- [Refracción, cristalino y glaucoma](oftalmo/oftalmo-02.md) · 8 preguntas · 0.7 previstas
+- [Uveítis](oftalmo/oftalmo-03.md) · 12 preguntas · 0.5 previstas
+- [Mácula, vítreo y retina periférica](oftalmo/oftalmo-04.md) · 17 preguntas · 1.0 previstas
+- [Retina vascular](oftalmo/oftalmo-05.md) · 9 preguntas · 0.6 previstas
+- [Neurooftalmología](oftalmo/oftalmo-06.md) · 6 preguntas · 0.2 previstas
+
 ## Anatomía, Fisiología y Bioquímica · 3.5 preguntas previstas en 2027
 
 - [Embriología e histología](basicas/basicas-01.md) · 4 preguntas · 0.1 previstas
