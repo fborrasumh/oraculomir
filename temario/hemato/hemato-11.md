@@ -29,5 +29,61 @@ flowchart TD
   E --> F["Prednisona si plaquetas muy bajas"]
 ```
 
+## Desarrollo
+
+### Primer paso: el frotis
+
+- Ante trombopenia aislada asintomática, primero se mira el frotis.
+- El EDTA puede agregar plaquetas in vitro: es la seudotrombocitopenia.
+- Se confirma repitiendo el recuento con citrato o heparina.
+
+### Trombocitopenia inmune primaria
+
+- Los autoanticuerpos contra glucoproteínas plaquetarias acortan la vida de las plaquetas.
+- Es trombopenia aislada con plaquetas grandes y sin esplenomegalia.
+- Se diagnostica por exclusión. La médula tiene megacariocitos normales o aumentados.
+- La mutación JAK2 no es necesaria en su estudio.
+- En niños suele ser aguda tras una viriasis. En adultos tiende a cronificarse.
+
+### Tratamiento de la PTI
+
+- Con plaquetas muy bajas o sangrado se trata con prednisona o dexametasona.
+- Las inmunoglobulinas intravenosas suben las plaquetas con rapidez.
+- Segunda línea: agonistas del receptor de trombopoyetina, rituximab o esplenectomía.
+- Se transfunden plaquetas solo si hay hemorragia grave con repercusión hemodinámica.
+
+### Trombopenia inducida por heparina
+
+- La causan anticuerpos contra el complejo heparina-factor 4 plaquetario.
+- Aparece típicamente 5 a 10 días tras iniciar la heparina, a menudo tras cirugía.
+- Paradójicamente produce trombosis, no hemorragia.
+- Se suspende toda heparina y se pasa a un anticoagulante no heparínico.
+
+### Trombocitopatías congénitas
+
+- La GP IIb/IIIa une fibrinógeno y forma los enlaces cruzados de la agregación.
+- En la tromboastenia de Glanzmann falta la GP IIb/IIIa.
+- No agrega con ADP, colágeno ni epinefrina, pero sí con ristocetina.
+- En el Bernard-Soulier falta la GP Ib: plaquetas gigantes y fallo con ristocetina.
+
+## Novedades que aún no han caído
+
+- La FDA aprobó en 2025 rilzabrutinib, el primer inhibidor de BTK para la PTI persistente o crónica tras respuesta insuficiente a tratamientos previos. <sub>([FDA 2025 · Drug Trials Snapshots: Wayrilz (rilzabrutinib)](https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshots-wayrilz))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>Trombopenia aislada asintomática: ¿primer paso?</summary>Ver el frotis para descartar seudotrombocitopenia por EDTA.</details>
+
+<details><summary>¿Cómo está la médula en la PTI?</summary>Con megacariocitos normales o aumentados.</details>
+
+<details><summary>¿Cuándo se transfunden plaquetas en la PTI?</summary>Solo ante hemorragia grave con repercusión hemodinámica.</details>
+
+<details><summary>¿Cuándo aparece la trombopenia por heparina?</summary>Unos 5 a 10 días tras iniciarla, típicamente tras cirugía.</details>
+
+<details><summary>Sin agregación con ADP, colágeno ni epinefrina, pero sí con ristocetina.</summary>Tromboastenia de Glanzmann, por falta de GP IIb/IIIa.</details>
+
+<details><summary>¿Qué mecanismo tiene el rilzabrutinib aprobado para la PTI?</summary>Inhibe la BTK.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._
