@@ -6,347 +6,2900 @@
    "nombre": "Variables, estadística descriptiva y muestreo",
    "resumen": "Tipos de variables, medidas de forma y dispersión, y tipos de muestreo. El MIR pregunta sobre todo cómo clasificar una variable.",
    "hechos": [
-    {"texto": "Una variable de presencia o ausencia es cualitativa binaria, es decir, categórica.", "preguntas": ["2009-193", "2015-184"], "nota": ""},
-    {"texto": "La curtosis mide el apuntamiento de una distribución.", "preguntas": ["2013-177"], "nota": ""},
-    {"texto": "Para comparar la distribución de una variable entre grupos no basta la media. Hace falta también una medida de dispersión, como la desviación típica.", "preguntas": ["2014-190"], "nota": ""},
-    {"texto": "El muestreo de casos consecutivos incluye a cada sujeto que cumple los criterios en un intervalo de tiempo o hasta un número fijado.", "preguntas": ["2009-210"], "nota": ""},
-    {"texto": "Dividir la población en subgrupos, como barrios, y tomar una muestra aleatoria de cada uno es un muestreo aleatorio estratificado.", "preguntas": ["2017-130"], "nota": "Si los barrios se tratan como agrupaciones naturales, otros textos lo llamarían muestreo por conglomerados."}
+    {
+     "texto": "Una variable de presencia o ausencia es cualitativa binaria, es decir, categórica.",
+     "preguntas": [
+      "2009-193",
+      "2015-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La curtosis mide el apuntamiento de una distribución.",
+     "preguntas": [
+      "2013-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para comparar la distribución de una variable entre grupos no basta la media. Hace falta también una medida de dispersión, como la desviación típica.",
+     "preguntas": [
+      "2014-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El muestreo de casos consecutivos incluye a cada sujeto que cumple los criterios en un intervalo de tiempo o hasta un número fijado.",
+     "preguntas": [
+      "2009-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dividir la población en subgrupos, como barrios, y tomar una muestra aleatoria de cada uno es un muestreo aleatorio estratificado.",
+     "preguntas": [
+      "2017-130"
+     ],
+     "nota": "Si los barrios se tratan como agrupaciones naturales, otros textos lo llamarían muestreo por conglomerados."
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de variables",
+     "puntos": [
+      "Una variable cualitativa o categórica clasifica a los sujetos en categorías.",
+      "La cualitativa binaria o dicotómica solo tiene dos categorías, como presencia o ausencia de un rasgo.",
+      "La cualitativa ordinal tiene categorías con orden, como el estadio tumoral o el grado de dolor leve, moderado o grave.",
+      "La cuantitativa discreta toma valores enteros, como el número de hijos. La continua admite cualquier valor, como la glucemia.",
+      "Trampa MIR: una variable codificada con números (0 y 1) sigue siendo cualitativa."
+     ]
+    },
+    {
+     "titulo": "Medidas de tendencia central",
+     "puntos": [
+      "La media es sensible a los valores extremos.",
+      "La mediana deja la mitad de los valores por debajo y la mitad por encima. Resiste los valores extremos.",
+      "La moda es el valor más frecuente.",
+      "En una distribución simétrica, media, mediana y moda coinciden.",
+      "En una asimetría positiva, con cola a la derecha, la media queda por encima de la mediana."
+     ]
+    },
+    {
+     "titulo": "Dispersión y forma",
+     "puntos": [
+      "La desviación típica mide cuánto se alejan los valores de la media. Es la raíz cuadrada de la varianza.",
+      "El rango intercuartílico va del percentil 25 al 75. Acompaña a la mediana.",
+      "El coeficiente de variación divide la desviación típica por la media. Compara la dispersión de variables con distintas unidades.",
+      "La asimetría mide si una cola es más larga que la otra.",
+      "La curtosis mide el apuntamiento de la distribución respecto a la normal."
+     ]
+    },
+    {
+     "titulo": "Describir y comparar grupos",
+     "puntos": [
+      "La media sola no basta para comparar la distribución de una variable entre grupos.",
+      "Hace falta además una medida de dispersión, como la desviación típica.",
+      "Para variables asimétricas se describe con mediana y rango intercuartílico.",
+      "Las variables cualitativas se describen con frecuencias absolutas y porcentajes."
+     ]
+    },
+    {
+     "titulo": "Tipos de muestreo",
+     "puntos": [
+      "En el muestreo aleatorio simple, cada sujeto tiene la misma probabilidad de entrar en la muestra.",
+      "En el estratificado, la población se divide en subgrupos, como barrios, y se toma una muestra aleatoria de cada uno.",
+      "En el muestreo por conglomerados se eligen al azar grupos enteros, como colegios, y se estudia a todos sus miembros.",
+      "El sistemático elige un sujeto cada k de una lista ordenada.",
+      "El muestreo de casos consecutivos incluye a cada sujeto que cumple los criterios en un periodo o hasta un número fijado.",
+      "El consecutivo no es probabilístico, pero es el mejor de los no probabilísticos en clínica."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Presencia o ausencia de un síntoma: ¿qué tipo de variable es?",
+     "r": "Cualitativa binaria o dicotómica."
+    },
+    {
+     "p": "¿Qué mide la curtosis?",
+     "r": "El apuntamiento de la distribución."
+    },
+    {
+     "p": "Dividir la población en barrios y muestrear al azar en cada uno: ¿qué muestreo es?",
+     "r": "Aleatorio estratificado."
+    },
+    {
+     "p": "¿Qué medida de centralización resiste los valores extremos?",
+     "r": "La mediana."
+    },
+    {
+     "p": "¿Basta la media para comparar la distribución de una variable entre grupos?",
+     "r": "No. Hace falta una medida de dispersión, como la desviación típica."
+    },
+    {
+     "p": "Incluir a todos los pacientes que cumplen criterios durante un año: ¿qué muestreo es?",
+     "r": "Muestreo de casos consecutivos."
+    }
+   ]
   },
   {
    "id": "estadistica-02",
    "nombre": "Estimación e intervalos de confianza",
    "resumen": "Error estándar, distribución normal, intervalo de confianza y tamaño muestral para estimar. El MIR pregunta cómo cambia el error estándar y el intervalo con el tamaño muestral.",
    "hechos": [
-    {"texto": "El error estándar mide la imprecisión al estimar una media.", "preguntas": ["2012-172"], "nota": ""},
-    {"texto": "El error estándar depende de la raíz de n: si n se multiplica por 4, el error estándar se divide por 2.", "preguntas": ["2019-122"], "nota": ""},
-    {"texto": "El intervalo de confianza se estrecha al aumentar el tamaño muestral o al bajar el nivel de confianza.", "preguntas": ["2018-215"], "nota": ""},
-    {"texto": "Un mayor tamaño muestral aumenta la precisión del estudio, no su validez.", "preguntas": ["2024-045"], "nota": ""},
-    {"texto": "IC 95 % de la media: media ± 1,96 × s/√n. Con s 0,62 y n 85, el margen es 0,13.", "preguntas": ["2015-185"], "nota": ""},
-    {"texto": "En una distribución normal, cerca del 2,5 % de los valores supera la media más 2 desviaciones típicas.", "preguntas": ["2013-175"], "nota": ""},
-    {"texto": "Si se repite el estudio muchas veces, el IC 95 % contiene el valor poblacional en el 95 % de los estudios.", "preguntas": ["2019-123", "2011-174"], "nota": ""},
-    {"texto": "El IC de una odds ratio no tiene que estar centrado en la odds ratio.", "preguntas": ["2011-174"], "nota": ""},
-    {"texto": "Para calcular el tamaño muestral al estimar una media se necesita la varianza, la precisión y el nivel de confianza.", "preguntas": ["2014-191"], "nota": ""}
+    {
+     "texto": "El error estándar mide la imprecisión al estimar una media.",
+     "preguntas": [
+      "2012-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El error estándar depende de la raíz de n: si n se multiplica por 4, el error estándar se divide por 2.",
+     "preguntas": [
+      "2019-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El intervalo de confianza se estrecha al aumentar el tamaño muestral o al bajar el nivel de confianza.",
+     "preguntas": [
+      "2018-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un mayor tamaño muestral aumenta la precisión del estudio, no su validez.",
+     "preguntas": [
+      "2024-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "IC 95 % de la media: media ± 1,96 × s/√n. Con s 0,62 y n 85, el margen es 0,13.",
+     "preguntas": [
+      "2015-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una distribución normal, cerca del 2,5 % de los valores supera la media más 2 desviaciones típicas.",
+     "preguntas": [
+      "2013-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si se repite el estudio muchas veces, el IC 95 % contiene el valor poblacional en el 95 % de los estudios.",
+     "preguntas": [
+      "2019-123",
+      "2011-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El IC de una odds ratio no tiene que estar centrado en la odds ratio.",
+     "preguntas": [
+      "2011-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para calcular el tamaño muestral al estimar una media se necesita la varianza, la precisión y el nivel de confianza.",
+     "preguntas": [
+      "2014-191"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Error estándar",
+     "puntos": [
+      "La desviación típica describe la variabilidad de los individuos.",
+      "El error estándar de la media describe la variabilidad de la media entre muestras. Mide la imprecisión de la estimación.",
+      "Su fórmula es s/√n.",
+      "Si n se multiplica por 4, el error estándar se divide por 2.",
+      "Trampa MIR: aumentar n reduce el error estándar, pero no cambia la desviación típica poblacional."
+     ]
+    },
+    {
+     "titulo": "Distribución normal",
+     "puntos": [
+      "La distribución normal es simétrica y con forma de campana.",
+      "Entre la media ± 1 desviación típica queda cerca del 68 % de los valores.",
+      "Entre la media ± 1,96 desviaciones típicas queda el 95 %.",
+      "Fuera de la media ± 2 desviaciones típicas queda cerca del 5 %, la mitad en cada cola.",
+      "Por eso cerca del 2,5 % supera la media más 2 desviaciones típicas."
+     ]
+    },
+    {
+     "titulo": "Intervalo de confianza",
+     "puntos": [
+      "El IC 95 % de la media es media ± 1,96 × s/√n.",
+      "Ejemplo: con s de 0,62 y n de 85, el error estándar es 0,067. El margen es 0,13.",
+      "Si se repite el estudio muchas veces, el 95 % de los intervalos contiene el valor poblacional.",
+      "El intervalo se estrecha al aumentar n o al bajar el nivel de confianza.",
+      "Un IC 99 % es más ancho que un IC 95 % con los mismos datos."
+     ]
+    },
+    {
+     "titulo": "Intervalos asimétricos",
+     "puntos": [
+      "Las medidas de cociente, como la OR o el RR, se calculan en escala logarítmica.",
+      "Al volver a la escala original, el IC no queda centrado en la estimación.",
+      "Por eso el IC de una OR no tiene que estar centrado en la OR."
+     ]
+    },
+    {
+     "titulo": "Precisión frente a validez",
+     "puntos": [
+      "Un mayor tamaño muestral aumenta la precisión, es decir, reduce el error aleatorio.",
+      "No aumenta la validez, porque no corrige los sesgos.",
+      "Para calcular el tamaño muestral al estimar una media se necesita la varianza, la precisión deseada y el nivel de confianza.",
+      "Para estimar una proporción se necesita la proporción esperada en lugar de la varianza."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La Asociación Americana de Estadística recomienda describir siempre la incertidumbre. Los intervalos de confianza y los métodos bayesianos complementan al valor p.",
+     "fuente": "ASA 2021 · Statement of the President's Task Force on Statistical Significance and Replicability",
+     "url": "https://magazine.amstat.org/blog/2021/08/01/task-force-statement-p-value/",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Si n se multiplica por 4, ¿qué pasa con el error estándar?",
+     "r": "Se divide por 2."
+    },
+    {
+     "p": "¿Qué mide el error estándar de la media?",
+     "r": "La imprecisión al estimar la media."
+    },
+    {
+     "p": "¿Qué dos cambios estrechan un intervalo de confianza?",
+     "r": "Aumentar el tamaño muestral o bajar el nivel de confianza."
+    },
+    {
+     "p": "¿Aumentar el tamaño muestral mejora la validez?",
+     "r": "No. Mejora la precisión, no corrige sesgos."
+    },
+    {
+     "p": "En una normal, ¿qué porcentaje supera la media más 2 desviaciones típicas?",
+     "r": "Cerca del 2,5 %."
+    },
+    {
+     "p": "Según la ASA (2021), ¿qué complementa al valor p para expresar incertidumbre?",
+     "r": "Los intervalos de confianza y los métodos bayesianos, entre otros."
+    }
+   ]
   },
   {
    "id": "estadistica-03",
    "nombre": "Contraste de hipótesis, errores y potencia",
    "resumen": "Valor p, error tipo I y II, potencia y significación frente a relevancia clínica. El MIR pregunta sobre todo la definición del error tipo I.",
    "hechos": [
-    {"texto": "El error tipo I es rechazar la hipótesis nula cuando es cierta: concluir que hay diferencia cuando no la hay.", "preguntas": ["2009-195", "2011-172", "2012-173"], "nota": ""},
-    {"texto": "El valor p es la probabilidad de observar los resultados, u otros más alejados de la hipótesis nula, si la hipótesis nula es cierta.", "preguntas": ["2013-174"], "nota": ""},
-    {"texto": "La sensibilidad de una prueba diagnóstica es análoga a la potencia de un estudio.", "preguntas": ["2009-197"], "nota": ""},
-    {"texto": "Al diseñar un ensayo se tolera más el error tipo II que el error tipo I.", "preguntas": ["2019-115"], "nota": ""},
-    {"texto": "Una p de 0,03 indica diferencia estadísticamente significativa. No demuestra relevancia clínica.", "preguntas": ["2014-204"], "nota": ""}
+    {
+     "texto": "El error tipo I es rechazar la hipótesis nula cuando es cierta: concluir que hay diferencia cuando no la hay.",
+     "preguntas": [
+      "2009-195",
+      "2011-172",
+      "2012-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El valor p es la probabilidad de observar los resultados, u otros más alejados de la hipótesis nula, si la hipótesis nula es cierta.",
+     "preguntas": [
+      "2013-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sensibilidad de una prueba diagnóstica es análoga a la potencia de un estudio.",
+     "preguntas": [
+      "2009-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al diseñar un ensayo se tolera más el error tipo II que el error tipo I.",
+     "preguntas": [
+      "2019-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una p de 0,03 indica diferencia estadísticamente significativa. No demuestra relevancia clínica.",
+     "preguntas": [
+      "2014-204"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hipótesis nula y alternativa",
+     "puntos": [
+      "La hipótesis nula afirma que no hay diferencia o asociación.",
+      "La hipótesis alternativa afirma que sí la hay.",
+      "El contraste decide si los datos son compatibles con la hipótesis nula.",
+      "No rechazar la nula no demuestra que sea cierta. Puede faltar potencia."
+     ]
+    },
+    {
+     "titulo": "Valor p",
+     "puntos": [
+      "El valor p es la probabilidad de observar los resultados, u otros más extremos, si la hipótesis nula es cierta.",
+      "No es la probabilidad de que la hipótesis nula sea cierta.",
+      "Si p es menor que alfa, se rechaza la nula. Alfa suele ser 0,05.",
+      "Una p de 0,03 indica diferencia estadísticamente significativa.",
+      "La significación no demuestra relevancia clínica. Una diferencia mínima puede ser significativa con muestras grandes."
+     ]
+    },
+    {
+     "titulo": "Errores tipo I y tipo II",
+     "puntos": [
+      "El error tipo I es rechazar la nula cuando es cierta: es un falso positivo.",
+      "Su probabilidad máxima es alfa.",
+      "El error tipo II es no rechazar la nula cuando es falsa: es un falso negativo.",
+      "Su probabilidad es beta.",
+      "Al diseñar un ensayo se tolera más el error tipo II, con beta de 0,1 a 0,2, que el tipo I, con alfa de 0,05."
+     ]
+    },
+    {
+     "titulo": "Potencia",
+     "puntos": [
+      "La potencia es 1 − beta: la probabilidad de detectar una diferencia que existe.",
+      "La potencia sube con mayor tamaño muestral, mayor diferencia a detectar, menor variabilidad y mayor alfa.",
+      "Es análoga a la sensibilidad de una prueba diagnóstica.",
+      "El nivel de confianza, 1 − alfa, es análogo a la especificidad."
+     ]
+    },
+    {
+     "titulo": "Trampas típicas",
+     "puntos": [
+      "Hacer muchos contrastes aumenta la probabilidad de un falso positivo.",
+      "La corrección de Bonferroni divide alfa por el número de comparaciones.",
+      "Un IC 95 % que no incluye el valor nulo equivale a p menor de 0,05.",
+      "Un estudio negativo con poca potencia no es concluyente."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La ASA señala que la significación refleja la evidencia frente a la variación del muestreo. No mide por sí sola la importancia práctica del efecto.",
+     "fuente": "ASA 2021 · Statement of the President's Task Force on Statistical Significance and Replicability",
+     "url": "https://magazine.amstat.org/blog/2021/08/01/task-force-statement-p-value/",
+     "anio": 2021
+    },
+    {
+     "texto": "La misma declaración pide fijar cualquier umbral de significación según los objetivos del estudio y el coste de equivocarse.",
+     "fuente": "ASA 2021 · Statement of the President's Task Force on Statistical Significance and Replicability",
+     "url": "https://magazine.amstat.org/blog/2021/08/01/task-force-statement-p-value/",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué es el error tipo I?",
+     "r": "Rechazar la hipótesis nula cuando es cierta: concluir que hay diferencia cuando no la hay."
+    },
+    {
+     "p": "Defina el valor p.",
+     "r": "Probabilidad de obtener esos resultados, u otros más extremos, si la hipótesis nula es cierta."
+    },
+    {
+     "p": "¿A qué característica de una prueba diagnóstica equivale la potencia?",
+     "r": "A la sensibilidad."
+    },
+    {
+     "p": "¿Qué error se tolera más al diseñar un ensayo?",
+     "r": "El error tipo II."
+    },
+    {
+     "p": "p = 0,03: ¿demuestra relevancia clínica?",
+     "r": "No. Solo indica significación estadística."
+    },
+    {
+     "p": "Según la ASA (2021), ¿cómo se debe fijar un umbral de significación?",
+     "r": "Según los objetivos del estudio y las consecuencias de una decisión errónea."
+    }
+   ]
   },
   {
    "id": "estadistica-04",
    "nombre": "Pruebas estadísticas, correlación y regresión",
    "resumen": "Elección de la prueba según el tipo de variable, correlación y regresión. El MIR pregunta qué prueba usar en cada situación.",
    "hechos": [
-    {"texto": "La ji cuadrado estudia la asociación entre variables cualitativas.", "preguntas": ["2017-122"], "nota": ""},
-    {"texto": "Para comparar dos grupos con una variable sin distribución normal se usa la U de Mann-Whitney.", "preguntas": ["2017-123"], "nota": ""},
-    {"texto": "Para comparar una variable cuantitativa entre tres grupos se usa el ANOVA de una vía.", "preguntas": ["2017-124"], "nota": ""},
-    {"texto": "Los métodos paramétricos exigen que la variable dependiente tenga distribución normal.", "preguntas": ["2009-194"], "nota": ""},
-    {"texto": "La relación entre dos puntuaciones cuantitativas se estudia con un coeficiente de correlación.", "preguntas": ["2015-186"], "nota": ""},
-    {"texto": "La correlación de Pearson indica asociación cuando se acerca a -1 o a 1.", "preguntas": ["2014-192"], "nota": ""},
-    {"texto": "La regresión logística estima la probabilidad de un desenlace binario según varias variables.", "preguntas": ["2012-176"], "nota": ""},
-    {"texto": "La regresión múltiple establece qué variables independientes influyen en la variable dependiente.", "preguntas": ["2016-194"], "nota": ""}
+    {
+     "texto": "La ji cuadrado estudia la asociación entre variables cualitativas.",
+     "preguntas": [
+      "2017-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para comparar dos grupos con una variable sin distribución normal se usa la U de Mann-Whitney.",
+     "preguntas": [
+      "2017-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para comparar una variable cuantitativa entre tres grupos se usa el ANOVA de una vía.",
+     "preguntas": [
+      "2017-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los métodos paramétricos exigen que la variable dependiente tenga distribución normal.",
+     "preguntas": [
+      "2009-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La relación entre dos puntuaciones cuantitativas se estudia con un coeficiente de correlación.",
+     "preguntas": [
+      "2015-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La correlación de Pearson indica asociación cuando se acerca a -1 o a 1.",
+     "preguntas": [
+      "2014-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La regresión logística estima la probabilidad de un desenlace binario según varias variables.",
+     "preguntas": [
+      "2012-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La regresión múltiple establece qué variables independientes influyen en la variable dependiente.",
+     "preguntas": [
+      "2016-194"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Tipo de variable resultado\"] --> B[\"Cualitativa\"]\n  A --> C[\"Cuantitativa normal\"]\n  A --> D[\"Cuantitativa no normal\"]\n  B --> E[\"Ji cuadrado\"]\n  C --> F[\"Dos grupos: t de Student\"]\n  C --> G[\"Tres o más grupos: ANOVA\"]\n  D --> H[\"Dos grupos: Mann-Whitney\"]"
+   "diagrama": "flowchart TD\n  A[\"Tipo de variable resultado\"] --> B[\"Cualitativa\"]\n  A --> C[\"Cuantitativa normal\"]\n  A --> D[\"Cuantitativa no normal\"]\n  B --> E[\"Ji cuadrado\"]\n  C --> F[\"Dos grupos: t de Student\"]\n  C --> G[\"Tres o más grupos: ANOVA\"]\n  D --> H[\"Dos grupos: Mann-Whitney\"]",
+   "desarrollo": [
+    {
+     "titulo": "Cómo elegir la prueba",
+     "puntos": [
+      "Primero identifica el tipo de variable de resultado y de variable explicativa.",
+      "Después cuenta los grupos y mira si las muestras son independientes o apareadas.",
+      "Por último, comprueba si la variable cuantitativa sigue una distribución normal.",
+      "Los métodos paramétricos exigen normalidad de la variable dependiente."
+     ]
+    },
+    {
+     "titulo": "Variables cualitativas",
+     "puntos": [
+      "La ji cuadrado estudia la asociación entre dos variables cualitativas.",
+      "Con frecuencias esperadas pequeñas, menores de 5, se usa la prueba exacta de Fisher.",
+      "Con datos cualitativos apareados, como antes y después, se usa la prueba de McNemar."
+     ]
+    },
+    {
+     "titulo": "Cuantitativa frente a grupos",
+     "puntos": [
+      "Dos grupos independientes con normalidad: t de Student.",
+      "Dos grupos independientes sin normalidad: U de Mann-Whitney.",
+      "Dos medidas apareadas: t de Student para datos apareados o, sin normalidad, Wilcoxon.",
+      "Tres o más grupos con normalidad: ANOVA de una vía.",
+      "Tres o más grupos sin normalidad: Kruskal-Wallis."
+     ]
+    },
+    {
+     "titulo": "Correlación",
+     "puntos": [
+      "La correlación mide la fuerza de la asociación lineal entre dos variables cuantitativas.",
+      "El coeficiente de Pearson va de −1 a 1. Cerca de −1 o de 1 indica asociación fuerte.",
+      "Un valor cercano a 0 indica ausencia de relación lineal, no ausencia de relación.",
+      "Sin normalidad o con variables ordinales se usa la rho de Spearman.",
+      "Correlación no implica causalidad."
+     ]
+    },
+    {
+     "titulo": "Regresión",
+     "puntos": [
+      "La regresión lineal predice una variable cuantitativa a partir de otra.",
+      "La regresión múltiple establece qué variables independientes influyen en la dependiente, ajustando por las demás.",
+      "La regresión logística estima la probabilidad de un desenlace binario. Sus coeficientes dan odds ratios.",
+      "La regresión de Cox analiza el tiempo hasta un evento y da hazard ratios.",
+      "El análisis multivariante controla la confusión."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "TRIPOD+AI actualiza la guía para comunicar modelos de predicción clínica. Se aplica tanto a modelos de regresión como de aprendizaje automático.",
+     "fuente": "TRIPOD Group 2024 · TRIPOD+AI statement for clinical prediction models",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11025451/",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué prueba estudia la asociación entre dos variables cualitativas?",
+     "r": "La ji cuadrado."
+    },
+    {
+     "p": "Dos grupos independientes con variable cuantitativa no normal: ¿qué prueba?",
+     "r": "U de Mann-Whitney."
+    },
+    {
+     "p": "Variable cuantitativa normal en tres grupos: ¿qué prueba?",
+     "r": "ANOVA de una vía."
+    },
+    {
+     "p": "¿Qué técnica estima la probabilidad de un desenlace binario según varias variables?",
+     "r": "La regresión logística."
+    },
+    {
+     "p": "Un coeficiente de Pearson de −0,9: ¿qué indica?",
+     "r": "Asociación lineal inversa fuerte."
+    },
+    {
+     "p": "¿Qué guía de 2024 regula cómo publicar modelos de predicción con aprendizaje automático?",
+     "r": "TRIPOD+AI."
+    }
+   ]
   },
   {
    "id": "estadistica-05",
    "nombre": "Análisis de supervivencia",
    "resumen": "Kaplan-Meier, mediana de supervivencia, log-rank y hazard ratio. El MIR pregunta qué significa la mediana de supervivencia.",
    "hechos": [
-    {"texto": "El estimador de Kaplan-Meier es un método de análisis de supervivencia.", "preguntas": ["2012-174", "2018-214"], "nota": ""},
-    {"texto": "Una mediana de supervivencia de 6 años significa que la mitad de los pacientes vive más de 6 años.", "preguntas": ["2011-173"], "nota": ""},
-    {"texto": "En las curvas de Kaplan-Meier se lee la ganancia en mediana de tiempo hasta la progresión entre grupos.", "preguntas": ["2014-033"], "nota": ""},
-    {"texto": "Según el examen, el promedio de tiempo hasta la progresión es el mejor estimador del efecto y la diferencia debe indicarse.", "preguntas": ["2014-034"], "nota": "Respuesta oficial discutible: en supervivencia suele usarse la mediana y el hazard ratio."}
+    {
+     "texto": "El estimador de Kaplan-Meier es un método de análisis de supervivencia.",
+     "preguntas": [
+      "2012-174",
+      "2018-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una mediana de supervivencia de 6 años significa que la mitad de los pacientes vive más de 6 años.",
+     "preguntas": [
+      "2011-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las curvas de Kaplan-Meier se lee la ganancia en mediana de tiempo hasta la progresión entre grupos.",
+     "preguntas": [
+      "2014-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Según el examen, el promedio de tiempo hasta la progresión es el mejor estimador del efecto y la diferencia debe indicarse.",
+     "preguntas": [
+      "2014-034"
+     ],
+     "nota": "Respuesta oficial discutible: en supervivencia suele usarse la mediana y el hazard ratio."
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Datos de supervivencia",
+     "puntos": [
+      "El análisis de supervivencia estudia el tiempo hasta un evento, como la muerte o la progresión.",
+      "Su rasgo propio son las censuras: sujetos sin evento al final del seguimiento o perdidos.",
+      "Las censuras aportan información hasta el momento en que salen del estudio.",
+      "Se asume que la censura no se relaciona con el pronóstico."
+     ]
+    },
+    {
+     "titulo": "Kaplan-Meier",
+     "puntos": [
+      "El estimador de Kaplan-Meier calcula la probabilidad de supervivencia acumulada.",
+      "Recalcula la probabilidad en cada momento en que ocurre un evento.",
+      "La curva baja en escalones.",
+      "Los extremos derechos de la curva son poco fiables porque quedan pocos sujetos en riesgo."
+     ]
+    },
+    {
+     "titulo": "Mediana de supervivencia",
+     "puntos": [
+      "La mediana de supervivencia es el tiempo en que la curva cruza el 50 %.",
+      "Una mediana de 6 años significa que la mitad de los pacientes vive más de 6 años.",
+      "No significa que el paciente medio viva 6 años.",
+      "En las curvas se lee la ganancia en mediana de tiempo hasta la progresión entre grupos.",
+      "Si la curva no baja del 50 %, la mediana no se alcanza."
+     ]
+    },
+    {
+     "titulo": "Comparar curvas",
+     "puntos": [
+      "La prueba de log-rank compara dos o más curvas de supervivencia.",
+      "La regresión de Cox estima el hazard ratio ajustando por varias variables.",
+      "Un HR de 0,7 indica un riesgo instantáneo de evento un 30 % menor.",
+      "Cox asume riesgos proporcionales: el HR se mantiene constante en el tiempo.",
+      "Si las curvas se cruzan, ese supuesto falla."
+     ]
+    },
+    {
+     "titulo": "Trampa del examen",
+     "puntos": [
+      "Una pregunta dio como correcto que el promedio de tiempo hasta la progresión es el mejor estimador del efecto.",
+      "La misma respuesta exige indicar la diferencia entre grupos.",
+      "En la práctica, la mediana es la medida resumen más habitual en las curvas de Kaplan-Meier."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Un artículo de 2024 propone el tiempo medio de supervivencia restringido cuando falla el supuesto de riesgos proporcionales. Recomienda preespecificarlo en el protocolo.",
+     "fuente": "British Journal of Cancer 2024 · Averbuch et al., RMST en enfermedad oligometastásica (artículo, no guía)",
+     "url": "https://www.nature.com/articles/s41416-024-02700-z.pdf",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Mediana de supervivencia de 6 años: ¿qué significa?",
+     "r": "La mitad de los pacientes vive más de 6 años."
+    },
+    {
+     "p": "Nombre un método de análisis de supervivencia.",
+     "r": "El estimador de Kaplan-Meier."
+    },
+    {
+     "p": "¿Qué prueba compara dos curvas de supervivencia?",
+     "r": "Log-rank."
+    },
+    {
+     "p": "¿Qué supuesto exige la regresión de Cox?",
+     "r": "Riesgos proporcionales: HR constante en el tiempo."
+    },
+    {
+     "p": "¿Qué es una censura?",
+     "r": "Un sujeto sin evento al final del seguimiento o perdido antes."
+    },
+    {
+     "p": "¿Qué medida se propone si falla el supuesto de riesgos proporcionales?",
+     "r": "El tiempo medio de supervivencia restringido (RMST)."
+    }
+   ]
   },
   {
    "id": "estadistica-06",
    "nombre": "Medidas de frecuencia",
    "resumen": "Incidencia acumulada, densidad de incidencia, prevalencia y letalidad. El MIR pregunta cómo interpretar la densidad de incidencia.",
    "hechos": [
-    {"texto": "La densidad de incidencia es el número de casos nuevos por persona y por unidad de tiempo.", "preguntas": ["2014-196", "2020-037"], "nota": ""},
-    {"texto": "Una densidad de incidencia de 15 por mil pacientes-día equivale a 15 casos nuevos al día por cada 1.000 pacientes.", "preguntas": ["2020-037"], "nota": ""},
-    {"texto": "Los casos nuevos en un periodo, como los accidentes de un año, miden incidencia.", "preguntas": ["2020-031"], "nota": ""},
-    {"texto": "La incidencia acumulada estima el riesgo individual de enfermar.", "preguntas": ["2025-040"], "nota": ""},
-    {"texto": "La incidencia acumulada es buena aproximación cuando la tasa es baja o el periodo es corto. Depende de la duración del periodo.", "preguntas": ["2026-033"], "nota": ""},
-    {"texto": "La prevalencia aumenta cuando la enfermedad dura más.", "preguntas": ["2026-033"], "nota": ""},
-    {"texto": "La encefalopatía espongiforme bovina tiene mayor letalidad que el ictus, el IAM o la COVID-19.", "preguntas": ["2021-049"], "nota": ""}
+    {
+     "texto": "La densidad de incidencia es el número de casos nuevos por persona y por unidad de tiempo.",
+     "preguntas": [
+      "2014-196",
+      "2020-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una densidad de incidencia de 15 por mil pacientes-día equivale a 15 casos nuevos al día por cada 1.000 pacientes.",
+     "preguntas": [
+      "2020-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los casos nuevos en un periodo, como los accidentes de un año, miden incidencia.",
+     "preguntas": [
+      "2020-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La incidencia acumulada estima el riesgo individual de enfermar.",
+     "preguntas": [
+      "2025-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La incidencia acumulada es buena aproximación cuando la tasa es baja o el periodo es corto. Depende de la duración del periodo.",
+     "preguntas": [
+      "2026-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prevalencia aumenta cuando la enfermedad dura más.",
+     "preguntas": [
+      "2026-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La encefalopatía espongiforme bovina tiene mayor letalidad que el ictus, el IAM o la COVID-19.",
+     "preguntas": [
+      "2021-049"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Prevalencia",
+     "puntos": [
+      "La prevalencia es la proporción de individuos con la enfermedad en un momento dado.",
+      "Incluye casos nuevos y antiguos.",
+      "Prevalencia ≈ incidencia × duración media de la enfermedad, en situación estable.",
+      "Por eso la prevalencia aumenta cuando la enfermedad dura más.",
+      "Un tratamiento que alarga la vida sin curar aumenta la prevalencia."
+     ]
+    },
+    {
+     "titulo": "Incidencia acumulada",
+     "puntos": [
+      "La incidencia acumulada es la proporción de sujetos sanos que enferman en un periodo.",
+      "Estima el riesgo individual de enfermar.",
+      "Va de 0 a 1 y no tiene unidades. Siempre se indica el periodo.",
+      "Depende de la duración del periodo.",
+      "Es buena aproximación cuando la tasa es baja o el periodo es corto."
+     ]
+    },
+    {
+     "titulo": "Densidad de incidencia",
+     "puntos": [
+      "La densidad de incidencia es el número de casos nuevos por persona y por unidad de tiempo.",
+      "Su denominador es la suma de personas-tiempo en riesgo.",
+      "Va de 0 a infinito y tiene unidades de tiempo a la −1.",
+      "Una densidad de 15 por mil pacientes-día equivale a 15 casos nuevos al día por cada 1.000 pacientes.",
+      "Es la medida adecuada en cohortes dinámicas o con seguimiento desigual."
+     ]
+    },
+    {
+     "titulo": "Reconocer la medida",
+     "puntos": [
+      "Los casos nuevos en un periodo, como los accidentes de un año, miden incidencia.",
+      "Los casos existentes en un corte miden prevalencia.",
+      "El estudio transversal mide prevalencia. La cohorte mide incidencia."
+     ]
+    },
+    {
+     "titulo": "Letalidad y mortalidad",
+     "puntos": [
+      "La letalidad es la proporción de enfermos que mueren por la enfermedad.",
+      "Mide la gravedad de la enfermedad.",
+      "La tasa de mortalidad usa como denominador toda la población, no solo los enfermos.",
+      "La encefalopatía espongiforme bovina humana tiene letalidad cercana al 100 %. Supera al ictus, el IAM o la COVID-19."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es la densidad de incidencia?",
+     "r": "Casos nuevos por persona y por unidad de tiempo en riesgo."
+    },
+    {
+     "p": "15 por mil pacientes-día: ¿cómo se interpreta?",
+     "r": "15 casos nuevos al día por cada 1.000 pacientes."
+    },
+    {
+     "p": "¿Qué medida estima el riesgo individual de enfermar?",
+     "r": "La incidencia acumulada."
+    },
+    {
+     "p": "¿Qué le pasa a la prevalencia si la enfermedad dura más?",
+     "r": "Aumenta."
+    },
+    {
+     "p": "¿Qué mide la letalidad?",
+     "r": "La proporción de enfermos que mueren por la enfermedad."
+    },
+    {
+     "p": "Accidentes ocurridos en un año: ¿incidencia o prevalencia?",
+     "r": "Incidencia."
+    }
+   ]
   },
   {
    "id": "estadistica-07",
    "nombre": "Medidas de asociación e impacto",
    "resumen": "Riesgo relativo, odds ratio y riesgo atribuible con su intervalo de confianza. El MIR pregunta el cálculo y la interpretación del RR.",
    "hechos": [
-    {"texto": "Si el IC 95 % del RR incluye el 1, no hay diferencia estadísticamente significativa.", "preguntas": ["2014-205", "2012-175"], "nota": ""},
-    {"texto": "Un IC muy amplio indica precisión pobre.", "preguntas": ["2012-175"], "nota": ""},
-    {"texto": "Un RR mayor de 1 con IC que no incluye el 1 apoya que la exposición aumenta el riesgo.", "preguntas": ["2012-182"], "nota": ""},
-    {"texto": "El RR es el cociente de incidencias acumuladas. No tiene unidades y va de 0 a infinito.", "preguntas": ["2020-034"], "nota": ""},
-    {"texto": "El riesgo atribuible es la diferencia de incidencias entre expuestos y no expuestos.", "preguntas": ["2015-181", "2017-134"], "nota": ""},
-    {"texto": "Ejemplo: 30/1000 frente a 20/2000 da RR de 3 y riesgo atribuible de 20 por 1000.", "preguntas": ["2015-181"], "nota": ""},
-    {"texto": "La OR se calcula como (a × d)/(b × c) en la tabla de casos y controles.", "preguntas": ["2015-189"], "nota": ""},
-    {"texto": "El estudio de casos y controles no permite calcular el RR.", "preguntas": ["2024-044"], "nota": ""},
-    {"texto": "Un RR de 0,47 significa que la incidencia en no expuestos bajaría un 53 % si se expusieran al factor protector.", "preguntas": ["2025-045"], "nota": ""}
+    {
+     "texto": "Si el IC 95 % del RR incluye el 1, no hay diferencia estadísticamente significativa.",
+     "preguntas": [
+      "2014-205",
+      "2012-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un IC muy amplio indica precisión pobre.",
+     "preguntas": [
+      "2012-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un RR mayor de 1 con IC que no incluye el 1 apoya que la exposición aumenta el riesgo.",
+     "preguntas": [
+      "2012-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El RR es el cociente de incidencias acumuladas. No tiene unidades y va de 0 a infinito.",
+     "preguntas": [
+      "2020-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El riesgo atribuible es la diferencia de incidencias entre expuestos y no expuestos.",
+     "preguntas": [
+      "2015-181",
+      "2017-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ejemplo: 30/1000 frente a 20/2000 da RR de 3 y riesgo atribuible de 20 por 1000.",
+     "preguntas": [
+      "2015-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La OR se calcula como (a × d)/(b × c) en la tabla de casos y controles.",
+     "preguntas": [
+      "2015-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estudio de casos y controles no permite calcular el RR.",
+     "preguntas": [
+      "2024-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un RR de 0,47 significa que la incidencia en no expuestos bajaría un 53 % si se expusieran al factor protector.",
+     "preguntas": [
+      "2025-045"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Riesgo relativo",
+     "puntos": [
+      "El RR es el cociente entre la incidencia acumulada en expuestos y en no expuestos.",
+      "No tiene unidades y va de 0 a infinito.",
+      "RR igual a 1: no hay asociación. Mayor de 1: factor de riesgo. Menor de 1: factor protector.",
+      "Exige conocer incidencias, así que se calcula en cohortes y ensayos.",
+      "Un RR de 0,47 significa que la incidencia en no expuestos bajaría un 53 % si se expusieran al factor protector."
+     ]
+    },
+    {
+     "titulo": "Odds ratio",
+     "puntos": [
+      "La OR se calcula como (a × d)/(b × c) en la tabla 2 × 2.",
+      "Es la medida propia de los casos y controles.",
+      "El estudio de casos y controles no permite calcular el RR, porque no mide incidencias.",
+      "Si la enfermedad es rara, la OR se aproxima al RR."
+     ]
+    },
+    {
+     "titulo": "Medidas de impacto",
+     "puntos": [
+      "El riesgo atribuible es la diferencia de incidencias entre expuestos y no expuestos.",
+      "Indica cuántos casos en expuestos se deben a la exposición.",
+      "La fracción atribuible en expuestos es (RR − 1)/RR.",
+      "Ejemplo: 30/1000 frente a 20/2000 da incidencias de 30 y 10 por 1000.",
+      "El RR es 3 y el riesgo atribuible es 20 por 1000."
+     ]
+    },
+    {
+     "titulo": "Intervalo de confianza",
+     "puntos": [
+      "Si el IC 95 % del RR incluye el 1, no hay diferencia estadísticamente significativa.",
+      "Un RR mayor de 1 con IC que no incluye el 1 apoya que la exposición aumenta el riesgo.",
+      "Un IC muy amplio indica precisión pobre, por lo general por muestra pequeña.",
+      "El IC no informa sobre sesgos ni confusión."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es el riesgo relativo?",
+     "r": "El cociente de incidencias acumuladas entre expuestos y no expuestos."
+    },
+    {
+     "p": "IC 95 % del RR de 0,8 a 1,6: ¿es significativo?",
+     "r": "No, porque incluye el 1."
+    },
+    {
+     "p": "30/1000 en expuestos frente a 20/2000 en no expuestos: ¿RR y riesgo atribuible?",
+     "r": "RR de 3 y riesgo atribuible de 20 por 1000."
+    },
+    {
+     "p": "Fórmula de la OR en una tabla 2 × 2.",
+     "r": "(a × d)/(b × c)."
+    },
+    {
+     "p": "¿Se puede calcular el RR en un estudio de casos y controles?",
+     "r": "No. Se calcula la OR."
+    },
+    {
+     "p": "¿Qué indica un IC muy amplio?",
+     "r": "Precisión pobre."
+    }
+   ]
   },
   {
    "id": "estadistica-08",
    "nombre": "Validez, sesgos, confusión y causalidad",
    "resumen": "Validez interna y externa, sesgos de selección e información, confusión y criterios de causalidad. El MIR pregunta cómo se controla la confusión y qué es el sesgo de memoria.",
    "hechos": [
-    {"texto": "La confusión aparece cuando una tercera variable se asocia a la exposición y al desenlace.", "preguntas": ["2014-200", "2012-177"], "nota": ""},
-    {"texto": "La confusión se controla con emparejamiento, aleatorización y análisis multivariante. No hace falta conocer todas las variables de antemano.", "preguntas": ["2011-178", "2012-177"], "nota": ""},
-    {"texto": "El sesgo de memoria o amnésico es un sesgo de clasificación diferencial propio de los casos y controles.", "preguntas": ["2009-211", "2014-198"], "nota": ""},
-    {"texto": "Un error de clasificación no diferencial acerca la medida de asociación al valor nulo.", "preguntas": ["2017-121"], "nota": ""},
-    {"texto": "Un estudio tiene validez interna cuando controla razonablemente las fuentes de sesgo. La aleatorización aumenta la validez interna.", "preguntas": ["2012-181", "2014-197"], "nota": ""},
-    {"texto": "Aplicar resultados de pacientes hospitalarios a atención primaria es un problema de validez externa.", "preguntas": ["2011-177"], "nota": ""},
-    {"texto": "Los sesgos no se evitan aumentando el tamaño muestral.", "preguntas": ["2023-044"], "nota": ""},
-    {"texto": "El riesgo de sesgo valora pérdidas en el seguimiento y errores de medida. No valora el tamaño muestral ni la significación.", "preguntas": ["2022-045", "2023-049"], "nota": ""},
-    {"texto": "El sesgo de verificación ocurre cuando los positivos reciben más pruebas de referencia que los negativos.", "preguntas": ["2019-130"], "nota": ""},
-    {"texto": "La relación temporal es el único criterio de causalidad necesario.", "preguntas": ["2020-032"], "nota": ""},
-    {"texto": "El gradiente biológico o dosis-respuesta es un criterio de Bradford Hill.", "preguntas": ["2025-207"], "nota": ""}
+    {
+     "texto": "La confusión aparece cuando una tercera variable se asocia a la exposición y al desenlace.",
+     "preguntas": [
+      "2014-200",
+      "2012-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La confusión se controla con emparejamiento, aleatorización y análisis multivariante. No hace falta conocer todas las variables de antemano.",
+     "preguntas": [
+      "2011-178",
+      "2012-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sesgo de memoria o amnésico es un sesgo de clasificación diferencial propio de los casos y controles.",
+     "preguntas": [
+      "2009-211",
+      "2014-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un error de clasificación no diferencial acerca la medida de asociación al valor nulo.",
+     "preguntas": [
+      "2017-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un estudio tiene validez interna cuando controla razonablemente las fuentes de sesgo. La aleatorización aumenta la validez interna.",
+     "preguntas": [
+      "2012-181",
+      "2014-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aplicar resultados de pacientes hospitalarios a atención primaria es un problema de validez externa.",
+     "preguntas": [
+      "2011-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los sesgos no se evitan aumentando el tamaño muestral.",
+     "preguntas": [
+      "2023-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El riesgo de sesgo valora pérdidas en el seguimiento y errores de medida. No valora el tamaño muestral ni la significación.",
+     "preguntas": [
+      "2022-045",
+      "2023-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sesgo de verificación ocurre cuando los positivos reciben más pruebas de referencia que los negativos.",
+     "preguntas": [
+      "2019-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La relación temporal es el único criterio de causalidad necesario.",
+     "preguntas": [
+      "2020-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gradiente biológico o dosis-respuesta es un criterio de Bradford Hill.",
+     "preguntas": [
+      "2025-207"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Validez interna y externa",
+     "puntos": [
+      "La validez interna indica que el resultado es correcto en la población estudiada.",
+      "Un estudio la tiene cuando controla razonablemente las fuentes de sesgo. La aleatorización la aumenta.",
+      "La validez externa es la capacidad de generalizar los resultados a otras poblaciones.",
+      "Aplicar resultados de pacientes hospitalarios a atención primaria es un problema de validez externa.",
+      "Los sesgos no se evitan aumentando el tamaño muestral."
+     ]
+    },
+    {
+     "titulo": "Sesgos de selección",
+     "puntos": [
+      "El sesgo de selección aparece cuando los participantes no representan a la población diana o los grupos no son comparables.",
+      "Ejemplos: sesgo de Berkson en casos hospitalarios, del voluntario y pérdidas de seguimiento diferenciales.",
+      "El sesgo de verificación ocurre cuando los positivos reciben más pruebas de referencia que los negativos.",
+      "El riesgo de sesgo valora pérdidas y errores de medida. No valora el tamaño muestral ni la significación."
+     ]
+    },
+    {
+     "titulo": "Sesgos de información",
+     "puntos": [
+      "El error de clasificación diferencial afecta de forma distinta a los grupos. Puede alejar o acercar la medida al nulo.",
+      "El sesgo de memoria es diferencial y propio de los casos y controles. Los casos recuerdan mejor sus exposiciones.",
+      "El error de clasificación no diferencial afecta igual a ambos grupos.",
+      "El no diferencial acerca la medida de asociación al valor nulo."
+     ]
+    },
+    {
+     "titulo": "Confusión",
+     "puntos": [
+      "La confusión aparece cuando una tercera variable se asocia a la exposición y al desenlace.",
+      "Esa variable no puede ser un paso intermedio en la cadena causal.",
+      "En el diseño se controla con aleatorización, restricción y emparejamiento.",
+      "En el análisis se controla con estratificación y análisis multivariante.",
+      "La aleatorización controla también los confusores desconocidos. No hace falta conocerlos de antemano."
+     ]
+    },
+    {
+     "titulo": "Criterios de causalidad de Bradford Hill",
+     "puntos": [
+      "Incluyen fuerza de asociación, consistencia, especificidad, temporalidad y gradiente biológico.",
+      "También plausibilidad, coherencia, evidencia experimental y analogía.",
+      "La relación temporal es el único criterio necesario: la causa precede al efecto.",
+      "El gradiente biológico o dosis-respuesta es un criterio de Bradford Hill."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "ROBINS-E es una herramienta para valorar el riesgo de sesgo en estudios observacionales de exposiciones. Tiene siete dominios con preguntas guía y un juicio global.",
+     "fuente": "NIHR Bristol BRC 2024 · ROBINS-E, nueva herramienta de riesgo de sesgo",
+     "url": "https://www.bristolbrc.nihr.ac.uk/news/robins-e-a-new-tool-for-assessing-risk-of-bias-in-observational-studies/",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuándo aparece la confusión?",
+     "r": "Cuando una tercera variable se asocia a la exposición y al desenlace."
+    },
+    {
+     "p": "¿Qué tipo de sesgo es el sesgo de memoria?",
+     "r": "Clasificación diferencial, típico de casos y controles."
+    },
+    {
+     "p": "¿Hacia dónde lleva el error de clasificación no diferencial?",
+     "r": "Hacia el valor nulo."
+    },
+    {
+     "p": "¿Qué criterio de causalidad es imprescindible?",
+     "r": "La relación temporal."
+    },
+    {
+     "p": "Resultados hospitalarios aplicados a primaria: ¿qué validez falla?",
+     "r": "La validez externa."
+    },
+    {
+     "p": "¿Qué herramienta de 2024 valora el riesgo de sesgo en estudios observacionales de exposiciones?",
+     "r": "ROBINS-E."
+    }
+   ]
   },
   {
    "id": "estadistica-09",
    "nombre": "Estudios descriptivos, transversales y ecológicos",
    "resumen": "Estudios transversales o de prevalencia, ecológicos y series de casos. El MIR pregunta cómo reconocer un estudio ecológico.",
    "hechos": [
-    {"texto": "El estudio ecológico usa poblaciones, como ciudades o países, como unidad de análisis.", "preguntas": ["2011-181", "2013-183", "2016-192", "2022-041"], "nota": ""},
-    {"texto": "La falacia ecológica es asumir que una asociación poblacional existe a nivel individual.", "preguntas": ["2026-029"], "nota": ""},
-    {"texto": "El estudio transversal mide exposición y enfermedad a la vez en una muestra.", "preguntas": ["2013-178", "2016-193", "2017-131"], "nota": ""},
-    {"texto": "El estudio transversal no solo estima prevalencia. También puede analizar asociaciones.", "preguntas": ["2009-218"], "nota": ""},
-    {"texto": "Una serie de casos registrados sin grupo control es un estudio descriptivo.", "preguntas": ["2018-213"], "nota": ""},
-    {"texto": "Con un registro de vacunados y otro de altas hospitalarias solo se puede estimar la incidencia en vacunados de forma descriptiva.", "preguntas": ["2015-197"], "nota": ""}
+    {
+     "texto": "El estudio ecológico usa poblaciones, como ciudades o países, como unidad de análisis.",
+     "preguntas": [
+      "2011-181",
+      "2013-183",
+      "2016-192",
+      "2022-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La falacia ecológica es asumir que una asociación poblacional existe a nivel individual.",
+     "preguntas": [
+      "2026-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estudio transversal mide exposición y enfermedad a la vez en una muestra.",
+     "preguntas": [
+      "2013-178",
+      "2016-193",
+      "2017-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estudio transversal no solo estima prevalencia. También puede analizar asociaciones.",
+     "preguntas": [
+      "2009-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una serie de casos registrados sin grupo control es un estudio descriptivo.",
+     "preguntas": [
+      "2018-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con un registro de vacunados y otro de altas hospitalarias solo se puede estimar la incidencia en vacunados de forma descriptiva.",
+     "preguntas": [
+      "2015-197"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estudios descriptivos",
+     "puntos": [
+      "Los estudios descriptivos describen la frecuencia y distribución de una enfermedad.",
+      "No tienen grupo de comparación diseñado para contrastar hipótesis.",
+      "Una serie de casos sin grupo control es un estudio descriptivo.",
+      "Su utilidad es generar hipótesis."
+     ]
+    },
+    {
+     "titulo": "Estudio transversal",
+     "puntos": [
+      "El estudio transversal mide exposición y enfermedad a la vez en una muestra.",
+      "Es el diseño de los estudios de prevalencia.",
+      "No solo estima prevalencia. También puede analizar asociaciones, con la razón de prevalencias o la OR.",
+      "No establece la secuencia temporal entre exposición y enfermedad.",
+      "Tiende a captar casos de larga duración, lo que sesga hacia formas leves."
+     ]
+    },
+    {
+     "titulo": "Estudio ecológico",
+     "puntos": [
+      "El estudio ecológico usa poblaciones, como ciudades o países, como unidad de análisis.",
+      "Usa datos agregados, a menudo de registros ya existentes.",
+      "Es rápido y barato. Sirve para generar hipótesis.",
+      "La falacia ecológica es asumir que una asociación poblacional existe a nivel individual."
+     ]
+    },
+    {
+     "titulo": "Registros y diseños descriptivos",
+     "puntos": [
+      "Con un registro de vacunados y otro de altas solo se estima la incidencia en vacunados.",
+      "Sin datos de no vacunados no hay comparación. El estudio es descriptivo.",
+      "Si se enlazan expuestos y no expuestos con los diagnósticos, el diseño pasa a ser una cohorte."
+     ]
+    },
+    {
+     "titulo": "Lugar en la jerarquía",
+     "puntos": [
+      "Los estudios descriptivos y ecológicos ocupan un nivel bajo de evidencia causal.",
+      "El transversal sirve para planificar servicios, porque mide la carga de enfermedad.",
+      "Las encuestas de salud son estudios transversales repetidos.",
+      "Ninguno de estos diseños sigue a los sujetos en el tiempo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué unidad de análisis usa un estudio ecológico?",
+     "r": "Poblaciones, como ciudades o países."
+    },
+    {
+     "p": "¿Qué es la falacia ecológica?",
+     "r": "Asumir que una asociación poblacional existe a nivel individual."
+    },
+    {
+     "p": "¿Qué estudio mide exposición y enfermedad a la vez?",
+     "r": "El transversal."
+    },
+    {
+     "p": "¿El estudio transversal solo estima prevalencia?",
+     "r": "No. También analiza asociaciones."
+    },
+    {
+     "p": "Serie de casos sin grupo control: ¿qué tipo de estudio es?",
+     "r": "Descriptivo."
+    },
+    {
+     "p": "¿Qué limitación causal tiene el estudio transversal?",
+     "r": "No establece la secuencia temporal."
+    }
+   ]
   },
   {
    "id": "estadistica-10",
    "nombre": "Estudios de cohortes",
    "resumen": "Definición, tipos y ventajas de las cohortes. El MIR pregunta casi cada año reconocer una cohorte en un caso.",
    "hechos": [
-    {"texto": "Un estudio de cohortes sigue a sujetos clasificados según su exposición para identificar casos nuevos de enfermedad.", "preguntas": ["2011-179", "2013-179", "2015-182", "2019-121", "2020-030", "2021-045", "2022-048", "2023-043"], "nota": ""},
-    {"texto": "Las cohortes pueden ser retrospectivas o históricas, con datos de registros ya existentes.", "preguntas": ["2013-186", "2024-047", "2018-211"], "nota": ""},
-    {"texto": "Enlazar un registro de expuestos con un registro de diagnósticos y comparar incidencias es un estudio de cohortes.", "preguntas": ["2012-179", "2018-211"], "nota": ""},
-    {"texto": "En una cohorte, los expuestos son quienes tienen el factor de riesgo.", "preguntas": ["2018-212"], "nota": ""},
-    {"texto": "Las cohortes son útiles para estudiar exposiciones infrecuentes.", "preguntas": ["2009-206"], "nota": ""},
-    {"texto": "Para estudiar el efecto de una exposición en útero sobre el aprendizaje, el diseño adecuado es una cohorte que mide incidencia.", "preguntas": ["2009-214"], "nota": ""}
+    {
+     "texto": "Un estudio de cohortes sigue a sujetos clasificados según su exposición para identificar casos nuevos de enfermedad.",
+     "preguntas": [
+      "2011-179",
+      "2013-179",
+      "2015-182",
+      "2019-121",
+      "2020-030",
+      "2021-045",
+      "2022-048",
+      "2023-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cohortes pueden ser retrospectivas o históricas, con datos de registros ya existentes.",
+     "preguntas": [
+      "2013-186",
+      "2024-047",
+      "2018-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Enlazar un registro de expuestos con un registro de diagnósticos y comparar incidencias es un estudio de cohortes.",
+     "preguntas": [
+      "2012-179",
+      "2018-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una cohorte, los expuestos son quienes tienen el factor de riesgo.",
+     "preguntas": [
+      "2018-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cohortes son útiles para estudiar exposiciones infrecuentes.",
+     "preguntas": [
+      "2009-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para estudiar el efecto de una exposición en útero sobre el aprendizaje, el diseño adecuado es una cohorte que mide incidencia.",
+     "preguntas": [
+      "2009-214"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Definición",
+     "puntos": [
+      "Un estudio de cohortes clasifica a los sujetos según su exposición.",
+      "Después los sigue para identificar casos nuevos de enfermedad.",
+      "Parte de sujetos sin la enfermedad.",
+      "Los expuestos son quienes tienen el factor de riesgo.",
+      "Mide incidencia y permite calcular el RR y el riesgo atribuible."
+     ]
+    },
+    {
+     "titulo": "Tipos",
+     "puntos": [
+      "La cohorte prospectiva sigue a los sujetos desde el presente hacia el futuro.",
+      "La cohorte retrospectiva o histórica usa datos de registros ya existentes.",
+      "En ambas la secuencia va de la exposición al desenlace.",
+      "Enlazar un registro de expuestos con un registro de diagnósticos y comparar incidencias es una cohorte."
+     ]
+    },
+    {
+     "titulo": "Ventajas",
+     "puntos": [
+      "Establece la secuencia temporal entre exposición y enfermedad.",
+      "Es útil para exposiciones infrecuentes.",
+      "Permite estudiar varios desenlaces de una misma exposición.",
+      "Para el efecto de una exposición en útero sobre el aprendizaje, el diseño adecuado es una cohorte."
+     ]
+    },
+    {
+     "titulo": "Limitaciones",
+     "puntos": [
+      "Es caro y lento si la enfermedad es rara o de latencia larga.",
+      "Las pérdidas de seguimiento pueden causar sesgo de selección.",
+      "Como es observacional, puede tener confusión."
+     ]
+    },
+    {
+     "titulo": "Reconocerla en el MIR",
+     "puntos": [
+      "Pregunta clave: ¿se parte de la exposición o de la enfermedad?",
+      "Si se parte de la exposición y se buscan casos nuevos, es una cohorte.",
+      "Si el investigador asigna la exposición, es un ensayo, no una cohorte.",
+      "Si se parte de enfermos y sanos y se mira hacia atrás, es un caso y control.",
+      "La palabra retrospectivo no basta para descartar una cohorte."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía TARGET, publicada en JAMA en 2025, ordena cómo comunicar estudios observacionales que emulan un ensayo diana para estimar efectos causales.",
+     "fuente": "TARGET 2025 · Transparent Reporting of Observational Studies Emulating a Target Trial",
+     "url": "https://hsph.harvard.edu/causalab/news/target-2025-guidelines-published-in-jama",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿De qué parte un estudio de cohortes?",
+     "r": "De sujetos clasificados según su exposición, sin la enfermedad."
+    },
+    {
+     "p": "¿Puede una cohorte ser retrospectiva?",
+     "r": "Sí, con datos de registros ya existentes."
+    },
+    {
+     "p": "Exposición infrecuente: ¿qué diseño observacional es de elección?",
+     "r": "Cohortes."
+    },
+    {
+     "p": "Registro de expuestos enlazado con un registro de diagnósticos: ¿qué diseño es?",
+     "r": "Cohorte."
+    },
+    {
+     "p": "¿Qué medida de asociación da una cohorte?",
+     "r": "El riesgo relativo."
+    },
+    {
+     "p": "¿Qué guía de 2025 regula la emulación de un ensayo diana con datos observacionales?",
+     "r": "TARGET."
+    }
+   ]
   },
   {
    "id": "estadistica-11",
    "nombre": "Estudios de casos y controles",
    "resumen": "Diseño, ventajas, casos y controles anidado e indicaciones. El MIR pregunta cuándo elegirlo: enfermedades raras, latencia larga y reacciones adversas raras.",
    "hechos": [
-    {"texto": "Los casos y controles parten de enfermos y no enfermos y comparan la exposición previa.", "preguntas": ["2009-199", "2012-180", "2015-183", "2014-201"], "nota": ""},
-    {"texto": "Son de elección para enfermedades raras, latencia larga y agregaciones de casos.", "preguntas": ["2011-182", "2012-183", "2012-184"], "nota": ""},
-    {"texto": "Son de elección para estudiar una reacción adversa rara asociada a un fármaco frecuente.", "preguntas": ["2017-120", "2017-133"], "nota": ""},
-    {"texto": "En el caso y control anidado, los controles se muestrean de la cohorte que origina los casos.", "preguntas": ["2013-184", "2019-120", "2017-132", "2014-199"], "nota": ""},
-    {"texto": "El anidado permite estudiar una prueba cara en solo una parte de la cohorte.", "preguntas": ["2011-180"], "nota": ""},
-    {"texto": "Permiten estudiar varios factores etiológicos a la vez para una enfermedad.", "preguntas": ["2009-212", "2018-224"], "nota": ""},
-    {"texto": "En el diseño apareado se puede seleccionar más de un control por caso.", "preguntas": ["2009-213"], "nota": ""},
-    {"texto": "Una OR mayor de 1 con IC que no incluye el 1 indica asociación positiva.", "preguntas": ["2014-201"], "nota": ""}
+    {
+     "texto": "Los casos y controles parten de enfermos y no enfermos y comparan la exposición previa.",
+     "preguntas": [
+      "2009-199",
+      "2012-180",
+      "2015-183",
+      "2014-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Son de elección para enfermedades raras, latencia larga y agregaciones de casos.",
+     "preguntas": [
+      "2011-182",
+      "2012-183",
+      "2012-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Son de elección para estudiar una reacción adversa rara asociada a un fármaco frecuente.",
+     "preguntas": [
+      "2017-120",
+      "2017-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el caso y control anidado, los controles se muestrean de la cohorte que origina los casos.",
+     "preguntas": [
+      "2013-184",
+      "2019-120",
+      "2017-132",
+      "2014-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El anidado permite estudiar una prueba cara en solo una parte de la cohorte.",
+     "preguntas": [
+      "2011-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Permiten estudiar varios factores etiológicos a la vez para una enfermedad.",
+     "preguntas": [
+      "2009-212",
+      "2018-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el diseño apareado se puede seleccionar más de un control por caso.",
+     "preguntas": [
+      "2009-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una OR mayor de 1 con IC que no incluye el 1 indica asociación positiva.",
+     "preguntas": [
+      "2014-201"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Elección del diseño observacional\"] --> B[\"Enfermedad rara o latencia larga\"]\n  A --> C[\"Exposición rara\"]\n  B --> D[\"Casos y controles\"]\n  C --> E[\"Cohortes\"]\n  D --> F[\"Prueba cara en una cohorte: anidado\"]"
+   "diagrama": "flowchart TD\n  A[\"Elección del diseño observacional\"] --> B[\"Enfermedad rara o latencia larga\"]\n  A --> C[\"Exposición rara\"]\n  B --> D[\"Casos y controles\"]\n  C --> E[\"Cohortes\"]\n  D --> F[\"Prueba cara en una cohorte: anidado\"]",
+   "desarrollo": [
+    {
+     "titulo": "Diseño",
+     "puntos": [
+      "Los casos y controles parten de enfermos y no enfermos.",
+      "Después comparan la exposición previa en ambos grupos.",
+      "Los controles deben proceder de la misma población que originó los casos.",
+      "La medida de asociación es la OR.",
+      "Una OR mayor de 1 con IC que no incluye el 1 indica asociación positiva."
+     ]
+    },
+    {
+     "titulo": "Indicaciones",
+     "puntos": [
+      "Es de elección en enfermedades raras.",
+      "También en enfermedades de latencia larga y en agregaciones de casos o brotes.",
+      "Es de elección para una reacción adversa rara de un fármaco frecuente.",
+      "Permite estudiar varios factores etiológicos a la vez para una enfermedad."
+     ]
+    },
+    {
+     "titulo": "Caso y control anidado",
+     "puntos": [
+      "Los casos y los controles se muestrean de una cohorte ya definida.",
+      "Los controles se eligen entre los miembros sin enfermedad cuando aparece cada caso.",
+      "Permite estudiar una prueba cara en solo una parte de la cohorte.",
+      "La exposición se suele medir antes del desenlace, lo que reduce el sesgo de memoria."
+     ]
+    },
+    {
+     "titulo": "Emparejamiento",
+     "puntos": [
+      "El emparejamiento iguala casos y controles en posibles confusores, como la edad.",
+      "En el diseño apareado se puede seleccionar más de un control por caso.",
+      "Hasta 4 controles por caso mejoran la potencia. Más controles aportan poco.",
+      "No se puede estudiar el efecto de una variable usada para emparejar."
+     ]
+    },
+    {
+     "titulo": "Limitaciones",
+     "puntos": [
+      "No permite calcular incidencia ni RR.",
+      "Es sensible al sesgo de memoria y al de selección de controles.",
+      "No es adecuado para exposiciones raras."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿De qué parten los casos y controles?",
+     "r": "De enfermos y no enfermos, y comparan la exposición previa."
+    },
+    {
+     "p": "Reacción adversa rara de un fármaco frecuente: ¿qué diseño?",
+     "r": "Casos y controles."
+    },
+    {
+     "p": "¿De dónde salen los controles en un caso y control anidado?",
+     "r": "De la cohorte que origina los casos."
+    },
+    {
+     "p": "¿Se puede elegir más de un control por caso?",
+     "r": "Sí, en el diseño apareado."
+    },
+    {
+     "p": "OR de 2,5 con IC de 1,4 a 4,1: ¿qué indica?",
+     "r": "Asociación positiva significativa."
+    },
+    {
+     "p": "¿Qué ventaja tiene el anidado con una prueba cara?",
+     "r": "Solo se aplica a una parte de la cohorte."
+    }
+   ]
   },
   {
    "id": "estadistica-12",
    "nombre": "Ensayo clínico: diseño",
    "resumen": "Aleatorización, enmascaramiento, tipos de diseño, fases y ensayos pragmáticos. El MIR pregunta qué diseño elegir para evaluar un tratamiento.",
    "hechos": [
-    {"texto": "El ensayo clínico aleatorizado controlado es el mejor diseño para evaluar intervenciones. Es el único diseño experimental.", "preguntas": ["2009-198", "2012-178", "2013-180", "2014-193", "2015-196", "2023-052", "2012-232", "2012-185"], "nota": ""},
-    {"texto": "La aleatorización hace comparables los grupos. No corrige los cambios del tratamiento estándar en el tiempo.", "preguntas": ["2011-185", "2018-228"], "nota": ""},
-    {"texto": "La aleatorización estratificada asegura igual proporción de un factor, como el sexo, en cada grupo.", "preguntas": ["2012-186"], "nota": ""},
-    {"texto": "Doble ciego: pacientes e investigadores desconocen el tratamiento. Abierto significa no enmascarado.", "preguntas": ["2013-187", "2012-188"], "nota": ""},
-    {"texto": "La doble simulación da a cada paciente un fármaco activo y el placebo del otro.", "preguntas": ["2012-190"], "nota": ""},
-    {"texto": "Con enmascaramiento riguroso, los ensayos con placebo encuentran eficacias más modestas.", "preguntas": ["2019-116"], "nota": ""},
-    {"texto": "Con variables subjetivas, como la migraña, el ensayo debe ser doble ciego.", "preguntas": ["2013-189"], "nota": ""},
-    {"texto": "En el diseño cruzado todos los pacientes reciben todos los tratamientos.", "preguntas": ["2009-208"], "nota": ""},
-    {"texto": "El diseño factorial evalúa dos intervenciones a la vez.", "preguntas": ["2015-178"], "nota": ""},
-    {"texto": "Para un antibiótico en fase III se elige diseño paralelo, aleatorizado, doble ciego y con control activo.", "preguntas": ["2012-189"], "nota": ""},
-    {"texto": "Los ensayos de fase I no suelen ser aleatorizados.", "preguntas": ["2015-179"], "nota": ""},
-    {"texto": "Los ensayos pragmáticos miden efectividad e informan sobre pacientes de la práctica habitual.", "preguntas": ["2009-201", "2015-180"], "nota": ""}
+    {
+     "texto": "El ensayo clínico aleatorizado controlado es el mejor diseño para evaluar intervenciones. Es el único diseño experimental.",
+     "preguntas": [
+      "2009-198",
+      "2012-178",
+      "2013-180",
+      "2014-193",
+      "2015-196",
+      "2023-052",
+      "2012-232",
+      "2012-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aleatorización hace comparables los grupos. No corrige los cambios del tratamiento estándar en el tiempo.",
+     "preguntas": [
+      "2011-185",
+      "2018-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aleatorización estratificada asegura igual proporción de un factor, como el sexo, en cada grupo.",
+     "preguntas": [
+      "2012-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Doble ciego: pacientes e investigadores desconocen el tratamiento. Abierto significa no enmascarado.",
+     "preguntas": [
+      "2013-187",
+      "2012-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La doble simulación da a cada paciente un fármaco activo y el placebo del otro.",
+     "preguntas": [
+      "2012-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con enmascaramiento riguroso, los ensayos con placebo encuentran eficacias más modestas.",
+     "preguntas": [
+      "2019-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con variables subjetivas, como la migraña, el ensayo debe ser doble ciego.",
+     "preguntas": [
+      "2013-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el diseño cruzado todos los pacientes reciben todos los tratamientos.",
+     "preguntas": [
+      "2009-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diseño factorial evalúa dos intervenciones a la vez.",
+     "preguntas": [
+      "2015-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para un antibiótico en fase III se elige diseño paralelo, aleatorizado, doble ciego y con control activo.",
+     "preguntas": [
+      "2012-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ensayos de fase I no suelen ser aleatorizados.",
+     "preguntas": [
+      "2015-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ensayos pragmáticos miden efectividad e informan sobre pacientes de la práctica habitual.",
+     "preguntas": [
+      "2009-201",
+      "2015-180"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ensayo clínico aleatorizado",
+     "puntos": [
+      "El ensayo aleatorizado controlado es el mejor diseño para evaluar intervenciones.",
+      "Es el único diseño experimental: el investigador asigna la intervención.",
+      "La aleatorización hace comparables los grupos en factores conocidos y desconocidos.",
+      "No corrige los cambios del tratamiento estándar a lo largo del tiempo.",
+      "La aleatorización estratificada asegura igual proporción de un factor, como el sexo, en cada grupo."
+     ]
+    },
+    {
+     "titulo": "Enmascaramiento",
+     "puntos": [
+      "En el doble ciego, pacientes e investigadores desconocen el tratamiento.",
+      "Abierto significa no enmascarado.",
+      "La doble simulación da a cada paciente un fármaco activo y el placebo del otro.",
+      "Con variables subjetivas, como la migraña, el ensayo debe ser doble ciego.",
+      "Con enmascaramiento riguroso, los ensayos con placebo encuentran eficacias más modestas."
+     ]
+    },
+    {
+     "titulo": "Tipos de diseño",
+     "puntos": [
+      "En el diseño paralelo, cada grupo recibe un solo tratamiento.",
+      "En el cruzado, todos los pacientes reciben todos los tratamientos en secuencia.",
+      "El cruzado exige enfermedad crónica estable y periodo de lavado.",
+      "El diseño factorial evalúa dos intervenciones a la vez.",
+      "Para un antibiótico en fase III: paralelo, aleatorizado, doble ciego y con control activo."
+     ]
+    },
+    {
+     "titulo": "Fases",
+     "puntos": [
+      "Fase I: seguridad y farmacocinética, a menudo en voluntarios sanos. No suele ser aleatorizada.",
+      "Fase II: dosis y primera eficacia en pocos pacientes.",
+      "Fase III: eficacia comparada en muchos pacientes antes de la autorización.",
+      "Fase IV: tras la comercialización, con vigilancia de efectos adversos raros."
+     ]
+    },
+    {
+     "titulo": "Explicativos y pragmáticos",
+     "puntos": [
+      "Los ensayos explicativos miden eficacia en condiciones ideales.",
+      "Los pragmáticos miden efectividad en condiciones de práctica habitual.",
+      "Incluyen pacientes parecidos a los de la consulta. Mejoran la validez externa."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "SPIRIT 2025 sustituye a SPIRIT 2013 para redactar protocolos de ensayos. Tiene 34 ítems y añade la participación de pacientes y una sección de ciencia abierta.",
+     "fuente": "SPIRIT Group 2025 · SPIRIT 2025 statement: updated guideline for protocols of randomised trials",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12035670/",
+     "anio": 2025
+    },
+    {
+     "texto": "La guía ICH E6(R3) de buena práctica clínica se aplica en la UE desde julio de 2025. Promueve un enfoque basado en el riesgo y proporcional.",
+     "fuente": "EMA 2025 · ICH E6(R3) Good clinical practice",
+     "url": "https://www.ema.europa.eu/es/scientific-guidelines/ich-e6-good-clinical-practice",
+     "anio": 2025
+    },
+    {
+     "texto": "Desde el 31 de enero de 2025, todos los ensayos en curso en la UE deben gestionarse en el sistema CTIS del Reglamento de ensayos clínicos.",
+     "fuente": "EMA 2024 · Clinical trials: transition to new EU system",
+     "url": "https://www.ema.europa.eu/en/news/clinical-trials-transition-new-eu-system-one-year-left",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el único diseño experimental?",
+     "r": "El ensayo clínico aleatorizado controlado."
+    },
+    {
+     "p": "¿Qué asegura la aleatorización estratificada?",
+     "r": "Igual proporción de un factor, como el sexo, en cada grupo."
+    },
+    {
+     "p": "¿Qué es la doble simulación?",
+     "r": "Cada paciente recibe un fármaco activo y el placebo del otro."
+    },
+    {
+     "p": "Diseño en que todos los pacientes reciben todos los tratamientos.",
+     "r": "El cruzado."
+    },
+    {
+     "p": "¿Qué miden los ensayos pragmáticos?",
+     "r": "Efectividad en la práctica habitual."
+    },
+    {
+     "p": "¿Qué guía de 2025 sustituye a SPIRIT 2013 para protocolos de ensayos?",
+     "r": "SPIRIT 2025, con 34 ítems."
+    }
+   ]
   },
   {
    "id": "estadistica-13",
    "nombre": "Ensayo clínico: análisis e interpretación",
    "resumen": "RAR, RRR, NNT, intención de tratar, subgrupos y análisis intermedios. El MIR pregunta casi siempre el cálculo del NNT.",
    "hechos": [
-    {"texto": "El NNT es el inverso de la reducción absoluta del riesgo.", "preguntas": ["2017-118", "2011-184", "2013-182", "2016-191", "2019-119", "2021-054", "2025-041"], "nota": ""},
-    {"texto": "La RAR es el riesgo del grupo control menos el riesgo del grupo intervención.", "preguntas": ["2014-195", "2011-186"], "nota": ""},
-    {"texto": "Ejemplo: 25/500 frente a 50/500 da RR de 0,5, RAR de 5 % y NNT de 20.", "preguntas": ["2011-186", "2013-181", "2013-182"], "nota": ""},
-    {"texto": "Con igual RRR, el beneficio absoluto es mayor y el NNT menor en los pacientes de mayor riesgo basal.", "preguntas": ["2009-205", "2022-046"], "nota": ""},
-    {"texto": "El NNH indica cuántos pacientes hay que tratar para causar un efecto adverso atribuible.", "preguntas": ["2015-198"], "nota": ""},
-    {"texto": "El análisis por intención de tratar analiza a cada paciente en el grupo asignado, reciba o no el tratamiento.", "preguntas": ["2013-188", "2009-203"], "nota": ""},
-    {"texto": "Para la validez de un ensayo no importa incluir el mismo número de sujetos en cada centro.", "preguntas": ["2009-203"], "nota": ""},
-    {"texto": "Un hallazgo en un subgrupo solo genera hipótesis para nuevos ensayos.", "preguntas": ["2018-209"], "nota": ""},
-    {"texto": "Interrumpir pronto un ensayo suele sobrestimar el efecto.", "preguntas": ["2015-193"], "nota": ""},
-    {"texto": "Si la mortalidad total sube, una menor incidencia del evento de interés no basta para concluir a favor del fármaco.", "preguntas": ["2009-204"], "nota": ""},
-    {"texto": "El efecto observado suma el efecto placebo, el inespecífico y la regresión a la media. El efecto Bradford-Hill no existe.", "preguntas": ["2019-117"], "nota": ""},
-    {"texto": "En el ensayo de terapia puente con heparina, el examen dio como cierta una menor frecuencia de tromboembolismo arterial con la heparina.", "preguntas": ["2016-029"], "nota": "Respuesta oficial discutible: el ensayo BRIDGE mostró no inferioridad de no hacer terapia puente."}
+    {
+     "texto": "El NNT es el inverso de la reducción absoluta del riesgo.",
+     "preguntas": [
+      "2017-118",
+      "2011-184",
+      "2013-182",
+      "2016-191",
+      "2019-119",
+      "2021-054",
+      "2025-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La RAR es el riesgo del grupo control menos el riesgo del grupo intervención.",
+     "preguntas": [
+      "2014-195",
+      "2011-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ejemplo: 25/500 frente a 50/500 da RR de 0,5, RAR de 5 % y NNT de 20.",
+     "preguntas": [
+      "2011-186",
+      "2013-181",
+      "2013-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con igual RRR, el beneficio absoluto es mayor y el NNT menor en los pacientes de mayor riesgo basal.",
+     "preguntas": [
+      "2009-205",
+      "2022-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El NNH indica cuántos pacientes hay que tratar para causar un efecto adverso atribuible.",
+     "preguntas": [
+      "2015-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El análisis por intención de tratar analiza a cada paciente en el grupo asignado, reciba o no el tratamiento.",
+     "preguntas": [
+      "2013-188",
+      "2009-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para la validez de un ensayo no importa incluir el mismo número de sujetos en cada centro.",
+     "preguntas": [
+      "2009-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un hallazgo en un subgrupo solo genera hipótesis para nuevos ensayos.",
+     "preguntas": [
+      "2018-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Interrumpir pronto un ensayo suele sobrestimar el efecto.",
+     "preguntas": [
+      "2015-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la mortalidad total sube, una menor incidencia del evento de interés no basta para concluir a favor del fármaco.",
+     "preguntas": [
+      "2009-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto observado suma el efecto placebo, el inespecífico y la regresión a la media. El efecto Bradford-Hill no existe.",
+     "preguntas": [
+      "2019-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el ensayo de terapia puente con heparina, el examen dio como cierta una menor frecuencia de tromboembolismo arterial con la heparina.",
+     "preguntas": [
+      "2016-029"
+     ],
+     "nota": "Respuesta oficial discutible: el ensayo BRIDGE mostró no inferioridad de no hacer terapia puente."
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Medidas de efecto",
+     "puntos": [
+      "La RAR es el riesgo del grupo control menos el del grupo intervención.",
+      "La RRR es la RAR dividida por el riesgo del grupo control. También es 1 − RR.",
+      "El NNT es el inverso de la RAR.",
+      "Ejemplo: 25/500 frente a 50/500 da riesgos de 5 % y 10 %.",
+      "El RR es 0,5, la RAR es 5 % y el NNT es 20."
+     ]
+    },
+    {
+     "titulo": "Riesgo basal",
+     "puntos": [
+      "La RRR suele ser constante entre pacientes con distinto riesgo.",
+      "Con igual RRR, el beneficio absoluto es mayor en los pacientes de alto riesgo basal.",
+      "Por eso su NNT es menor.",
+      "El NNH es el inverso del aumento absoluto del riesgo de un efecto adverso.",
+      "Indica cuántos pacientes hay que tratar para causar un efecto adverso atribuible."
+     ]
+    },
+    {
+     "titulo": "Análisis por intención de tratar",
+     "puntos": [
+      "Analiza a cada paciente en el grupo asignado, reciba o no el tratamiento.",
+      "Mantiene los beneficios de la aleatorización.",
+      "El análisis por protocolo solo incluye a quienes cumplieron. Puede introducir sesgo.",
+      "En no inferioridad se recomienda presentar ambos análisis."
+     ]
+    },
+    {
+     "titulo": "Interpretación crítica",
+     "puntos": [
+      "Un hallazgo en un subgrupo solo genera hipótesis para nuevos ensayos.",
+      "Interrumpir pronto un ensayo por beneficio suele sobrestimar el efecto.",
+      "Si la mortalidad total sube, una menor incidencia del evento de interés no basta para favorecer al fármaco.",
+      "Para la validez no importa incluir el mismo número de sujetos en cada centro."
+     ]
+    },
+    {
+     "titulo": "Efecto observado",
+     "puntos": [
+      "El efecto observado suma el efecto específico, el placebo, el inespecífico y la regresión a la media.",
+      "La regresión a la media hace que valores extremos tiendan a acercarse a la media al repetir la medida.",
+      "El efecto Bradford-Hill no existe. Es un distractor clásico.",
+      "En la pregunta del ensayo de terapia puente con heparina, el examen dio por cierta una menor frecuencia de tromboembolismo arterial con heparina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "CONSORT 2025 sustituye a CONSORT 2010. Tiene 30 ítems e incluye una sección de ciencia abierta con registro, protocolo, plan de análisis y datos.",
+     "fuente": "CONSORT Group 2025 · CONSORT 2025 statement: updated guideline for reporting randomised trials",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11995449/",
+     "anio": 2025
+    },
+    {
+     "texto": "CONSORT 2025 añade ítems sobre participación de pacientes y sobre cómo se evaluaron los efectos adversos.",
+     "fuente": "CONSORT Group 2025 · CONSORT 2025 statement: updated guideline for reporting randomised trials",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11995449/",
+     "anio": 2025
+    },
+    {
+     "texto": "La FDA publicó en 2021 la versión final del addendum ICH E9(R1). Pide definir con claridad qué efecto del tratamiento quiere estimar el ensayo.",
+     "fuente": "FDA 2021 · E9(R1) Addendum: estimands and sensitivity analysis in clinical trials",
+     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e9r1-statistical-principles-clinical-trials-addendum-estimands-and-sensitivity-analysis-clinical",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se calcula el NNT?",
+     "r": "Es el inverso de la reducción absoluta del riesgo."
+    },
+    {
+     "p": "25/500 frente a 50/500: ¿RR, RAR y NNT?",
+     "r": "RR de 0,5, RAR de 5 % y NNT de 20."
+    },
+    {
+     "p": "¿Qué es el análisis por intención de tratar?",
+     "r": "Analizar a cada paciente en el grupo asignado, reciba o no el tratamiento."
+    },
+    {
+     "p": "Con igual RRR, ¿en quién es menor el NNT?",
+     "r": "En los pacientes de mayor riesgo basal."
+    },
+    {
+     "p": "¿Qué efecto tiene interrumpir pronto un ensayo por beneficio?",
+     "r": "Suele sobrestimar el efecto."
+    },
+    {
+     "p": "¿Qué guía sustituye a CONSORT 2010 y cuántos ítems tiene?",
+     "r": "CONSORT 2025, con 30 ítems."
+    }
+   ]
   },
   {
    "id": "estadistica-14",
    "nombre": "No inferioridad y bioequivalencia",
    "resumen": "Interpretación del IC frente al límite de no inferioridad y criterios de bioequivalencia. El MIR pregunta si el ensayo demuestra no inferioridad.",
    "hechos": [
-    {"texto": "Hay no inferioridad si todo el IC queda por encima del límite de no inferioridad prefijado.", "preguntas": ["2016-190", "2018-025", "2011-187"], "nota": ""},
-    {"texto": "Si el IC cruza el límite de no inferioridad, el estudio no es concluyente.", "preguntas": ["2015-190"], "nota": ""},
-    {"texto": "Demostrar no inferioridad no equivale a demostrar equivalencia.", "preguntas": ["2011-187"], "nota": ""},
-    {"texto": "Bioequivalencia: el IC 90 % del cociente de medias de AUC y Cmax debe estar entre 80 y 125 %.", "preguntas": ["2012-200"], "nota": ""}
+    {
+     "texto": "Hay no inferioridad si todo el IC queda por encima del límite de no inferioridad prefijado.",
+     "preguntas": [
+      "2016-190",
+      "2018-025",
+      "2011-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el IC cruza el límite de no inferioridad, el estudio no es concluyente.",
+     "preguntas": [
+      "2015-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Demostrar no inferioridad no equivale a demostrar equivalencia.",
+     "preguntas": [
+      "2011-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bioequivalencia: el IC 90 % del cociente de medias de AUC y Cmax debe estar entre 80 y 125 %.",
+     "preguntas": [
+      "2012-200"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Objetivo de la no inferioridad",
+     "puntos": [
+      "Un ensayo de no inferioridad busca mostrar que un tratamiento nuevo no es peor que el estándar más allá de un margen.",
+      "Se usa cuando el nuevo aporta otras ventajas, como menos toxicidad, menor coste o mayor comodidad.",
+      "El margen de no inferioridad se fija antes de empezar.",
+      "El margen debe ser menor que el efecto del estándar frente a placebo."
+     ]
+    },
+    {
+     "titulo": "Lectura del intervalo de confianza",
+     "puntos": [
+      "Hay no inferioridad si todo el IC queda en el lado favorable del límite prefijado.",
+      "Si el IC cruza el límite, el estudio no es concluyente.",
+      "Si todo el IC queda en el lado desfavorable, se demuestra inferioridad.",
+      "Si además el IC excluye el valor nulo a favor del nuevo, se puede afirmar superioridad."
+     ]
+    },
+    {
+     "titulo": "Trampas",
+     "puntos": [
+      "Demostrar no inferioridad no equivale a demostrar equivalencia.",
+      "La equivalencia exige que el IC quede entre dos márgenes, uno superior y otro inferior.",
+      "En no inferioridad, el análisis por intención de tratar puede favorecer la falsa no inferioridad.",
+      "Por eso se recomienda presentar también el análisis por protocolo."
+     ]
+    },
+    {
+     "titulo": "Bioequivalencia",
+     "puntos": [
+      "Dos formulaciones son bioequivalentes si su biodisponibilidad es similar.",
+      "Se comparan el AUC, que mide la cantidad absorbida, y la Cmax, que refleja la velocidad.",
+      "El IC 90 % del cociente de medias geométricas debe estar entre 80 y 125 %.",
+      "Es el criterio para autorizar medicamentos genéricos.",
+      "Se suele usar un diseño cruzado en voluntarios sanos."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ICH M13A armoniza los estudios de bioequivalencia de formas orales sólidas de liberación inmediata. Se aplica en la UE desde el 25 de enero de 2025.",
+     "fuente": "EMA 2025 · ICH Guideline M13A on bioequivalence for immediate-release solid oral dosage forms",
+     "url": "https://www.ema.europa.eu/en/ich-guideline-m13a-bioequivalence-immediate-release-solid-oral-dosage-forms-scientific-guideline",
+     "anio": 2025
+    },
+    {
+     "texto": "M13A es la primera de tres guías ICH de bioequivalencia. M13B tratará otras dosis y M13C los fármacos muy variables.",
+     "fuente": "RAPS 2024 · ICH adopts M13A guideline on bioequivalence testing",
+     "url": "https://www.raps.org/resource/ich-adopts-m13a-guideline-on-bioequivalence-testin.html",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuándo hay no inferioridad?",
+     "r": "Cuando todo el IC queda por encima del límite de no inferioridad prefijado."
+    },
+    {
+     "p": "IC que cruza el límite de no inferioridad: ¿qué se concluye?",
+     "r": "El estudio no es concluyente."
+    },
+    {
+     "p": "¿No inferioridad equivale a equivalencia?",
+     "r": "No."
+    },
+    {
+     "p": "Criterio de bioequivalencia.",
+     "r": "IC 90 % del cociente de AUC y Cmax entre 80 y 125 %."
+    },
+    {
+     "p": "¿Cuándo se fija el margen de no inferioridad?",
+     "r": "Antes de empezar el ensayo."
+    },
+    {
+     "p": "¿Qué guía ICH armoniza la bioequivalencia de formas orales de liberación inmediata?",
+     "r": "ICH M13A, aplicable en la UE desde enero de 2025."
+    }
+   ]
   },
   {
    "id": "estadistica-15",
    "nombre": "Sensibilidad, especificidad y punto de corte",
    "resumen": "Definición de sensibilidad y especificidad y efecto del punto de corte. El MIR pregunta sus definiciones y qué prueba elegir.",
    "hechos": [
-    {"texto": "La sensibilidad es la proporción de enfermos con resultado positivo.", "preguntas": ["2012-194", "2011-189"], "nota": ""},
-    {"texto": "La especificidad es la proporción de sanos con resultado negativo.", "preguntas": ["2009-209", "2022-044"], "nota": ""},
-    {"texto": "Una sensibilidad del 95 % implica como máximo un 5 % de falsos negativos.", "preguntas": ["2013-198"], "nota": ""},
-    {"texto": "Un punto de corte más exigente aumenta la especificidad y los verdaderos negativos.", "preguntas": ["2012-193", "2014-206"], "nota": ""},
-    {"texto": "Si el tratamiento es caro y tóxico, se elige la prueba más específica.", "preguntas": ["2014-207"], "nota": ""},
-    {"texto": "La sensibilidad y la especificidad, es decir, la validez interna, no cambian con la población.", "preguntas": ["2016-206"], "nota": ""}
+    {
+     "texto": "La sensibilidad es la proporción de enfermos con resultado positivo.",
+     "preguntas": [
+      "2012-194",
+      "2011-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La especificidad es la proporción de sanos con resultado negativo.",
+     "preguntas": [
+      "2009-209",
+      "2022-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una sensibilidad del 95 % implica como máximo un 5 % de falsos negativos.",
+     "preguntas": [
+      "2013-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un punto de corte más exigente aumenta la especificidad y los verdaderos negativos.",
+     "preguntas": [
+      "2012-193",
+      "2014-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el tratamiento es caro y tóxico, se elige la prueba más específica.",
+     "preguntas": [
+      "2014-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sensibilidad y la especificidad, es decir, la validez interna, no cambian con la población.",
+     "preguntas": [
+      "2016-206"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tabla 2 × 2",
+     "puntos": [
+      "Las filas son el resultado de la prueba. Las columnas son la enfermedad según la prueba de referencia.",
+      "Verdaderos positivos y falsos negativos son enfermos.",
+      "Falsos positivos y verdaderos negativos son sanos.",
+      "La prueba de referencia o patrón oro define quién está enfermo."
+     ]
+    },
+    {
+     "titulo": "Sensibilidad",
+     "puntos": [
+      "La sensibilidad es la proporción de enfermos con resultado positivo.",
+      "Su complemento es la proporción de falsos negativos.",
+      "Una sensibilidad del 95 % implica como máximo un 5 % de falsos negativos.",
+      "Una prueba muy sensible negativa descarta la enfermedad.",
+      "Se elige para cribado y cuando no tratar es grave."
+     ]
+    },
+    {
+     "titulo": "Especificidad",
+     "puntos": [
+      "La especificidad es la proporción de sanos con resultado negativo.",
+      "Su complemento es la proporción de falsos positivos.",
+      "Una prueba muy específica positiva confirma la enfermedad.",
+      "Si el tratamiento es caro y tóxico, se elige la prueba más específica."
+     ]
+    },
+    {
+     "titulo": "Punto de corte",
+     "puntos": [
+      "Mover el punto de corte cambia la sensibilidad y la especificidad en sentido opuesto.",
+      "Un punto de corte más exigente aumenta la especificidad y los verdaderos negativos.",
+      "A la vez baja la sensibilidad y aumentan los falsos negativos.",
+      "La curva ROC ayuda a elegir el punto de corte."
+     ]
+    },
+    {
+     "titulo": "Estabilidad",
+     "puntos": [
+      "La sensibilidad y la especificidad no cambian con la prevalencia.",
+      "Por eso se llaman validez interna de la prueba.",
+      "Sí pueden cambiar con el espectro de gravedad de los pacientes."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "QUADAS-3 sustituye a QUADAS-2 para valorar estudios de exactitud diagnóstica. Evalúa el sesgo por estimación y añade la idea de ensayo ideal de exactitud.",
+     "fuente": "Universidad de Bristol 2026 · QUADAS-3",
+     "url": "https://www.bristol.ac.uk/population-health-sciences/projects/quadas/quadas-3/",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Defina sensibilidad.",
+     "r": "Proporción de enfermos con resultado positivo."
+    },
+    {
+     "p": "Defina especificidad.",
+     "r": "Proporción de sanos con resultado negativo."
+    },
+    {
+     "p": "Sensibilidad del 95 %: ¿máximo de falsos negativos?",
+     "r": "Un 5 % de los enfermos."
+    },
+    {
+     "p": "Tratamiento caro y tóxico: ¿qué prueba se elige?",
+     "r": "La más específica."
+    },
+    {
+     "p": "Punto de corte más exigente: ¿qué aumenta?",
+     "r": "La especificidad y los verdaderos negativos."
+    },
+    {
+     "p": "¿Qué herramienta sustituye a QUADAS-2?",
+     "r": "QUADAS-3."
+    }
+   ]
   },
   {
    "id": "estadistica-16",
    "nombre": "Valores predictivos, cocientes de probabilidad y concordancia",
    "resumen": "Valores predictivos y su dependencia de la prevalencia, cocientes de probabilidad, curva ROC y concordancia. El MIR pregunta cómo cambia el VPP con la prevalencia.",
    "hechos": [
-    {"texto": "Los valores predictivos dependen de la prevalencia o probabilidad preprueba. Más prevalencia sube el VPP.", "preguntas": ["2011-191", "2012-191", "2021-050", "2013-195"], "nota": ""},
-    {"texto": "Con menor prevalencia, el VPN es más alto.", "preguntas": ["2013-195"], "nota": ""},
-    {"texto": "VPP = verdaderos positivos / todos los positivos.", "preguntas": ["2012-192", "2015-195", "2019-129", "2019-131"], "nota": ""},
-    {"texto": "La probabilidad de no estar enfermo con prueba positiva es 1 menos el VPP.", "preguntas": ["2011-190"], "nota": ""},
-    {"texto": "Un VPN del 92 % significa que 92 de cada 100 negativos están sanos.", "preguntas": ["2023-045"], "nota": ""},
-    {"texto": "La probabilidad preprueba se estima mejor con la frecuencia de la enfermedad en el entorno.", "preguntas": ["2015-131"], "nota": ""},
-    {"texto": "Un signo patognomónico tiene VPP del 100 %.", "preguntas": ["2017-129"], "nota": ""},
-    {"texto": "El CP+ indica cuántas veces es más probable un positivo en enfermos que en sanos.", "preguntas": ["2013-196", "2021-052"], "nota": ""},
-    {"texto": "Un CP+ de 5 a 10 aumenta de forma moderada la probabilidad de enfermedad.", "preguntas": ["2020-177"], "nota": ""},
-    {"texto": "La curva ROC resume la relación entre sensibilidad y especificidad.", "preguntas": ["2024-046"], "nota": ""},
-    {"texto": "La concordancia entre observadores en una variable cuantitativa se mide con el coeficiente de correlación intraclase.", "preguntas": ["2011-175"], "nota": ""},
-    {"texto": "El índice kappa tiende a bajar cuando aumenta el número de categorías.", "preguntas": ["2013-176"], "nota": ""}
+    {
+     "texto": "Los valores predictivos dependen de la prevalencia o probabilidad preprueba. Más prevalencia sube el VPP.",
+     "preguntas": [
+      "2011-191",
+      "2012-191",
+      "2021-050",
+      "2013-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con menor prevalencia, el VPN es más alto.",
+     "preguntas": [
+      "2013-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "VPP = verdaderos positivos / todos los positivos.",
+     "preguntas": [
+      "2012-192",
+      "2015-195",
+      "2019-129",
+      "2019-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La probabilidad de no estar enfermo con prueba positiva es 1 menos el VPP.",
+     "preguntas": [
+      "2011-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un VPN del 92 % significa que 92 de cada 100 negativos están sanos.",
+     "preguntas": [
+      "2023-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La probabilidad preprueba se estima mejor con la frecuencia de la enfermedad en el entorno.",
+     "preguntas": [
+      "2015-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un signo patognomónico tiene VPP del 100 %.",
+     "preguntas": [
+      "2017-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El CP+ indica cuántas veces es más probable un positivo en enfermos que en sanos.",
+     "preguntas": [
+      "2013-196",
+      "2021-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un CP+ de 5 a 10 aumenta de forma moderada la probabilidad de enfermedad.",
+     "preguntas": [
+      "2020-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La curva ROC resume la relación entre sensibilidad y especificidad.",
+     "preguntas": [
+      "2024-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La concordancia entre observadores en una variable cuantitativa se mide con el coeficiente de correlación intraclase.",
+     "preguntas": [
+      "2011-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El índice kappa tiende a bajar cuando aumenta el número de categorías.",
+     "preguntas": [
+      "2013-176"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Valores predictivos",
+     "puntos": [
+      "VPP = verdaderos positivos / todos los positivos.",
+      "VPN = verdaderos negativos / todos los negativos.",
+      "Un VPN del 92 % significa que 92 de cada 100 negativos están sanos.",
+      "La probabilidad de no estar enfermo con prueba positiva es 1 − VPP.",
+      "Un signo patognomónico tiene VPP del 100 %."
+     ]
+    },
+    {
+     "titulo": "Dependencia de la prevalencia",
+     "puntos": [
+      "Los valores predictivos dependen de la prevalencia o probabilidad preprueba.",
+      "Más prevalencia sube el VPP y baja el VPN.",
+      "Menos prevalencia sube el VPN y baja el VPP.",
+      "La probabilidad preprueba se estima mejor con la frecuencia de la enfermedad en el entorno.",
+      "Trampa MIR: una prueba excelente en hospital da muchos falsos positivos en cribado poblacional."
+     ]
+    },
+    {
+     "titulo": "Cocientes de probabilidad",
+     "puntos": [
+      "CP+ = sensibilidad / (1 − especificidad).",
+      "Indica cuántas veces es más probable un positivo en enfermos que en sanos.",
+      "CP− = (1 − sensibilidad) / especificidad.",
+      "Un CP+ mayor de 10 o un CP− menor de 0,1 cambian mucho la probabilidad.",
+      "Un CP+ de 5 a 10 aumenta de forma moderada la probabilidad de enfermedad.",
+      "No dependen de la prevalencia y permiten aplicar el teorema de Bayes."
+     ]
+    },
+    {
+     "titulo": "Curva ROC",
+     "puntos": [
+      "La curva ROC representa la sensibilidad frente a 1 − especificidad para cada punto de corte.",
+      "Resume la relación entre sensibilidad y especificidad.",
+      "El área bajo la curva mide la capacidad discriminante. 0,5 equivale al azar y 1 es perfecta."
+     ]
+    },
+    {
+     "titulo": "Concordancia",
+     "puntos": [
+      "El índice kappa mide la concordancia en variables cualitativas corregida por el azar.",
+      "Kappa tiende a bajar cuando aumenta el número de categorías.",
+      "La concordancia en una variable cuantitativa se mide con el coeficiente de correlación intraclase.",
+      "El gráfico de Bland-Altman compara dos métodos de medida cuantitativa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué pasa con el VPP si aumenta la prevalencia?",
+     "r": "Aumenta."
+    },
+    {
+     "p": "Fórmula del VPP.",
+     "r": "Verdaderos positivos / todos los positivos."
+    },
+    {
+     "p": "VPN del 92 %: ¿qué significa?",
+     "r": "92 de cada 100 negativos están sanos."
+    },
+    {
+     "p": "¿Qué VPP tiene un signo patognomónico?",
+     "r": "100 %."
+    },
+    {
+     "p": "Concordancia entre observadores en una variable cuantitativa: ¿qué índice?",
+     "r": "Coeficiente de correlación intraclase."
+    },
+    {
+     "p": "¿Qué le pasa a kappa si aumentan las categorías?",
+     "r": "Tiende a bajar."
+    }
+   ]
   },
   {
    "id": "estadistica-17",
    "nombre": "Medicina basada en la evidencia y metaanálisis",
    "resumen": "Revisión sistemática, metaanálisis, forest plot, sesgo de publicación, jerarquía de la evidencia y PICO. El MIR pregunta el modelo de efectos fijos frente a aleatorios.",
    "hechos": [
-    {"texto": "El metaanálisis combina de forma sistemática y cuantitativa los resultados de varios estudios.", "preguntas": ["2009-196", "2014-194"], "nota": ""},
-    {"texto": "El estimador combinado es una media ponderada de los resultados.", "preguntas": ["2022-043"], "nota": ""},
-    {"texto": "Con estudios homogéneos se usa efectos fijos. Con heterogeneidad significativa no es el modelo apropiado.", "preguntas": ["2011-195", "2016-028"], "nota": ""},
-    {"texto": "El modelo de efectos aleatorios da demasiado peso a los estudios pequeños.", "preguntas": ["2013-194"], "nota": ""},
-    {"texto": "El forest plot representa los resultados de un metaanálisis. El cuadrado de cada estudio es su estimador.", "preguntas": ["2021-046", "2023-048"], "nota": ""},
-    {"texto": "El gráfico en embudo evalúa el sesgo de publicación.", "preguntas": ["2017-018"], "nota": ""},
-    {"texto": "Un RR combinado con IC que no incluye el 1 indica diferencia significativa. Si incluye el 1, no se descarta el efecto.", "preguntas": ["2015-199", "2019-118"], "nota": ""},
-    {"texto": "La revisión sistemática es una búsqueda estructurada con pregunta delimitada y protocolo explícito.", "preguntas": ["2018-219"], "nota": ""},
-    {"texto": "Las revisiones sistemáticas dan la evidencia de mayor calidad. Un ECA pequeño supera a cohortes, casos y controles y opinión de expertos.", "preguntas": ["2017-234", "2011-176"], "nota": ""},
-    {"texto": "CONSORT sirve para leer ensayos clínicos aleatorizados.", "preguntas": ["2011-183"], "nota": ""},
-    {"texto": "La pregunta PICO incluye paciente, intervención, comparación y resultado. No incluye el tipo de estudio.", "preguntas": ["2020-150"], "nota": ""},
-    {"texto": "Al elaborar un protocolo, primero se justifica el problema.", "preguntas": ["2018-225"], "nota": ""}
+    {
+     "texto": "El metaanálisis combina de forma sistemática y cuantitativa los resultados de varios estudios.",
+     "preguntas": [
+      "2009-196",
+      "2014-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estimador combinado es una media ponderada de los resultados.",
+     "preguntas": [
+      "2022-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con estudios homogéneos se usa efectos fijos. Con heterogeneidad significativa no es el modelo apropiado.",
+     "preguntas": [
+      "2011-195",
+      "2016-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo de efectos aleatorios da demasiado peso a los estudios pequeños.",
+     "preguntas": [
+      "2013-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El forest plot representa los resultados de un metaanálisis. El cuadrado de cada estudio es su estimador.",
+     "preguntas": [
+      "2021-046",
+      "2023-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gráfico en embudo evalúa el sesgo de publicación.",
+     "preguntas": [
+      "2017-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un RR combinado con IC que no incluye el 1 indica diferencia significativa. Si incluye el 1, no se descarta el efecto.",
+     "preguntas": [
+      "2015-199",
+      "2019-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La revisión sistemática es una búsqueda estructurada con pregunta delimitada y protocolo explícito.",
+     "preguntas": [
+      "2018-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las revisiones sistemáticas dan la evidencia de mayor calidad. Un ECA pequeño supera a cohortes, casos y controles y opinión de expertos.",
+     "preguntas": [
+      "2017-234",
+      "2011-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CONSORT sirve para leer ensayos clínicos aleatorizados.",
+     "preguntas": [
+      "2011-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pregunta PICO incluye paciente, intervención, comparación y resultado. No incluye el tipo de estudio.",
+     "preguntas": [
+      "2020-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al elaborar un protocolo, primero se justifica el problema.",
+     "preguntas": [
+      "2018-225"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Revisión sistemática",
+     "puntos": [
+      "Es una búsqueda estructurada con pregunta delimitada y protocolo explícito.",
+      "Busca todos los estudios relevantes, publicados y no publicados.",
+      "Valora la calidad de cada estudio con criterios fijados de antemano.",
+      "La guía PRISMA ordena cómo publicarla.",
+      "La pregunta PICO incluye paciente, intervención, comparación y resultado. No incluye el tipo de estudio."
+     ]
+    },
+    {
+     "titulo": "Metaanálisis",
+     "puntos": [
+      "El metaanálisis combina de forma sistemática y cuantitativa los resultados de varios estudios.",
+      "El estimador combinado es una media ponderada de los resultados.",
+      "Los estudios con más precisión, en general los grandes, pesan más.",
+      "La heterogeneidad se evalúa con la Q de Cochran y el estadístico I²."
+     ]
+    },
+    {
+     "titulo": "Efectos fijos y aleatorios",
+     "puntos": [
+      "El modelo de efectos fijos asume un único efecto verdadero común.",
+      "Se usa con estudios homogéneos. No es apropiado con heterogeneidad significativa.",
+      "El modelo de efectos aleatorios asume que el efecto varía entre estudios.",
+      "Da un IC más ancho y demasiado peso a los estudios pequeños."
+     ]
+    },
+    {
+     "titulo": "Gráficos",
+     "puntos": [
+      "El forest plot representa los resultados de un metaanálisis.",
+      "El cuadrado de cada estudio es su estimador. Su tamaño refleja el peso.",
+      "El rombo es el estimador combinado.",
+      "Un RR combinado con IC que no incluye el 1 indica diferencia significativa. Si incluye el 1, no se descarta el efecto.",
+      "El gráfico en embudo evalúa el sesgo de publicación. La asimetría sugiere sesgo."
+     ]
+    },
+    {
+     "titulo": "Jerarquía y lectura crítica",
+     "puntos": [
+      "Las revisiones sistemáticas de ensayos dan la evidencia de mayor calidad.",
+      "Un ECA pequeño supera a cohortes, casos y controles y opinión de expertos.",
+      "CONSORT sirve para leer y publicar ensayos aleatorizados.",
+      "Al elaborar un protocolo, primero se justifica el problema."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "PRISMA 2020 sustituye a PRISMA 2009. Tiene 27 ítems, un nuevo diagrama de flujo y pide valorar la certeza de la evidencia de cada resultado.",
+     "fuente": "PRISMA Group 2021 · The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/8005924",
+     "anio": 2021
+    },
+    {
+     "texto": "GRADE considera los ensayos con bajo riesgo de sesgo la fuente más fiable. Los estudios no aleatorizados pueden complementarlos o sustituirlos en algunos casos.",
+     "fuente": "GRADE Working Group 2022 · GRADE guidance 24: integrating randomized and non-randomized studies",
+     "url": "https://research.lstmed.ac.uk/en/publications/grade-guidance-24-optimizing-the-integration-of-randomized-and-no-6/",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué es un metaanálisis?",
+     "r": "La combinación sistemática y cuantitativa de los resultados de varios estudios."
+    },
+    {
+     "p": "Heterogeneidad significativa: ¿es apropiado el modelo de efectos fijos?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué gráfico evalúa el sesgo de publicación?",
+     "r": "El gráfico en embudo."
+    },
+    {
+     "p": "¿Qué representa el cuadrado de cada estudio en un forest plot?",
+     "r": "Su estimador; el tamaño refleja su peso."
+    },
+    {
+     "p": "¿Qué elementos incluye la pregunta PICO?",
+     "r": "Paciente, intervención, comparación y resultado."
+    },
+    {
+     "p": "¿Cuántos ítems tiene PRISMA 2020?",
+     "r": "27."
+    }
+   ]
   },
   {
    "id": "estadistica-18",
    "nombre": "Evaluación económica",
    "resumen": "Tipos de evaluación económica y clasificación de costes. El MIR pregunta el análisis coste-beneficio.",
    "hechos": [
-    {"texto": "El análisis coste-beneficio mide costes y resultados en unidades monetarias.", "preguntas": ["2013-192"], "nota": ""},
-    {"texto": "Los análisis y pruebas para tratar al paciente son costes directos sanitarios.", "preguntas": ["2013-193"], "nota": ""},
-    {"texto": "La nube de puntos de coste-utilidad incremental corresponde a un análisis de sensibilidad probabilístico.", "preguntas": ["2019-020"], "nota": ""},
-    {"texto": "El coste-utilidad es un tipo de evaluación económica que se somete a análisis de sensibilidad.", "preguntas": ["2019-020"], "nota": ""}
+    {
+     "texto": "El análisis coste-beneficio mide costes y resultados en unidades monetarias.",
+     "preguntas": [
+      "2013-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los análisis y pruebas para tratar al paciente son costes directos sanitarios.",
+     "preguntas": [
+      "2013-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La nube de puntos de coste-utilidad incremental corresponde a un análisis de sensibilidad probabilístico.",
+     "preguntas": [
+      "2019-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coste-utilidad es un tipo de evaluación económica que se somete a análisis de sensibilidad.",
+     "preguntas": [
+      "2019-020"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de evaluación económica",
+     "puntos": [
+      "Todas comparan costes y resultados de al menos dos alternativas.",
+      "Minimización de costes: los resultados son iguales y solo se comparan costes.",
+      "Coste-efectividad: resultados en unidades clínicas, como años de vida ganados.",
+      "Coste-utilidad: resultados en AVAC, que combinan cantidad y calidad de vida.",
+      "Coste-beneficio: costes y resultados en unidades monetarias."
+     ]
+    },
+    {
+     "titulo": "Coste-beneficio",
+     "puntos": [
+      "Es la única que expresa los resultados en dinero.",
+      "Permite comparar intervenciones de áreas muy distintas.",
+      "Su dificultad es poner precio a la salud.",
+      "Trampa MIR: la coste-utilidad usa AVAC, no dinero, para los resultados."
+     ]
+    },
+    {
+     "titulo": "Clasificación de costes",
+     "puntos": [
+      "Costes directos sanitarios: análisis, pruebas, fármacos y estancias para tratar al paciente.",
+      "Costes directos no sanitarios: transporte o cuidados informales.",
+      "Costes indirectos: pérdida de productividad por enfermedad o muerte.",
+      "Costes intangibles: dolor o sufrimiento, difíciles de cuantificar."
+     ]
+    },
+    {
+     "titulo": "Razón incremental",
+     "puntos": [
+      "La razón coste-efectividad incremental es la diferencia de costes dividida por la diferencia de resultados.",
+      "Se compara con un umbral de disposición a pagar.",
+      "Una alternativa más barata y más eficaz es dominante.",
+      "Una alternativa más cara y menos eficaz es dominada y se descarta.",
+      "El AVAC vale 1 para un año en salud perfecta y 0 para la muerte."
+     ]
+    },
+    {
+     "titulo": "Análisis de sensibilidad",
+     "puntos": [
+      "Comprueba si las conclusiones cambian al variar los supuestos.",
+      "El coste-utilidad, como otras evaluaciones, se somete a análisis de sensibilidad.",
+      "El probabilístico varía todos los parámetros a la vez con simulaciones.",
+      "Su resultado es una nube de puntos en el plano de coste-utilidad incremental."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "CHEERS 2022 sustituye a CHEERS 2013 para publicar evaluaciones económicas. Tiene 28 ítems y sirve para todos los tipos, incluido el coste-beneficio.",
+     "fuente": "ISPOR 2022 · CHEERS 2022 statement: updated reporting guidance for health economic evaluations",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8755935/",
+     "anio": 2022
+    },
+    {
+     "texto": "El Reglamento europeo de evaluación de tecnologías sanitarias se aplica desde enero de 2025. Sus evaluaciones clínicas conjuntas empiezan por fármacos oncológicos y terapias avanzadas.",
+     "fuente": "EMA 2025 · New EU rules for health technology assessments become effective",
+     "url": "https://www.ema.europa.eu/es/news/new-eu-rules-health-technology-assessments-become-effective",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué evaluación mide costes y resultados en unidades monetarias?",
+     "r": "El análisis coste-beneficio."
+    },
+    {
+     "p": "Análisis y pruebas para tratar al paciente: ¿qué tipo de coste son?",
+     "r": "Costes directos sanitarios."
+    },
+    {
+     "p": "Nube de puntos en el plano coste-utilidad incremental: ¿qué análisis es?",
+     "r": "Análisis de sensibilidad probabilístico."
+    },
+    {
+     "p": "¿En qué unidad mide los resultados el coste-utilidad?",
+     "r": "En AVAC."
+    },
+    {
+     "p": "Resultados iguales entre alternativas: ¿qué evaluación se hace?",
+     "r": "Minimización de costes."
+    },
+    {
+     "p": "¿Qué guía de 2022 ordena cómo publicar evaluaciones económicas?",
+     "r": "CHEERS 2022."
+    }
+   ]
   }
  ],
  "asignacion": {
-  "2009-193": "estadistica-01", "2009-194": "estadistica-04", "2009-195": "estadistica-03", "2009-196": "estadistica-17",
-  "2009-197": "estadistica-03", "2009-198": "estadistica-12", "2009-199": "estadistica-11", "2009-201": "estadistica-12",
-  "2009-203": "estadistica-13", "2009-204": "estadistica-13", "2009-205": "estadistica-13", "2009-206": "estadistica-10",
-  "2009-208": "estadistica-12", "2009-209": "estadistica-15", "2009-210": "estadistica-01", "2009-211": "estadistica-08",
-  "2009-212": "estadistica-11", "2009-213": "estadistica-11", "2009-214": "estadistica-10", "2009-218": "estadistica-09",
-  "2010-131": "estadistica-17", "2010-176": "estadistica-03", "2010-177": "estadistica-04", "2010-178": "estadistica-01",
-  "2010-179": "estadistica-03", "2010-180": "estadistica-10", "2010-181": "estadistica-12", "2010-182": "estadistica-09",
-  "2010-183": "estadistica-11", "2010-184": "estadistica-12", "2010-185": "estadistica-10", "2010-186": "estadistica-08",
-  "2010-188": "estadistica-14", "2010-189": "estadistica-12", "2010-190": "estadistica-03", "2010-193": "estadistica-12",
-  "2010-194": "estadistica-06", "2010-195": "estadistica-15", "2010-196": "estadistica-15",
-  "2011-172": "estadistica-03", "2011-173": "estadistica-05", "2011-174": "estadistica-02", "2011-175": "estadistica-16",
-  "2011-176": "estadistica-17", "2011-177": "estadistica-08", "2011-178": "estadistica-08", "2011-179": "estadistica-10",
-  "2011-180": "estadistica-11", "2011-181": "estadistica-09", "2011-182": "estadistica-11", "2011-183": "estadistica-17",
-  "2011-184": "estadistica-13", "2011-185": "estadistica-12", "2011-186": "estadistica-13", "2011-187": "estadistica-14",
-  "2011-189": "estadistica-15", "2011-190": "estadistica-16", "2011-191": "estadistica-16", "2011-195": "estadistica-17",
-  "2012-172": "estadistica-02", "2012-173": "estadistica-03", "2012-174": "estadistica-05", "2012-175": "estadistica-07",
-  "2012-176": "estadistica-04", "2012-177": "estadistica-08", "2012-178": "estadistica-12", "2012-179": "estadistica-10",
-  "2012-180": "estadistica-11", "2012-181": "estadistica-08", "2012-182": "estadistica-07", "2012-183": "estadistica-11",
-  "2012-184": "estadistica-11", "2012-185": "estadistica-12", "2012-186": "estadistica-12", "2012-188": "estadistica-12",
-  "2012-189": "estadistica-12", "2012-190": "estadistica-12", "2012-191": "estadistica-16", "2012-192": "estadistica-16",
-  "2012-193": "estadistica-15", "2012-194": "estadistica-15", "2012-200": "estadistica-14", "2012-232": "estadistica-12",
-  "2013-174": "estadistica-03", "2013-175": "estadistica-02", "2013-176": "estadistica-16", "2013-177": "estadistica-01",
-  "2013-178": "estadistica-09", "2013-179": "estadistica-10", "2013-180": "estadistica-12", "2013-181": "estadistica-13",
-  "2013-182": "estadistica-13", "2013-183": "estadistica-09", "2013-184": "estadistica-11", "2013-186": "estadistica-10",
-  "2013-187": "estadistica-12", "2013-188": "estadistica-13", "2013-189": "estadistica-12", "2013-192": "estadistica-18",
-  "2013-193": "estadistica-18", "2013-194": "estadistica-17", "2013-195": "estadistica-16", "2013-196": "estadistica-16",
+  "2009-193": "estadistica-01",
+  "2009-194": "estadistica-04",
+  "2009-195": "estadistica-03",
+  "2009-196": "estadistica-17",
+  "2009-197": "estadistica-03",
+  "2009-198": "estadistica-12",
+  "2009-199": "estadistica-11",
+  "2009-201": "estadistica-12",
+  "2009-203": "estadistica-13",
+  "2009-204": "estadistica-13",
+  "2009-205": "estadistica-13",
+  "2009-206": "estadistica-10",
+  "2009-208": "estadistica-12",
+  "2009-209": "estadistica-15",
+  "2009-210": "estadistica-01",
+  "2009-211": "estadistica-08",
+  "2009-212": "estadistica-11",
+  "2009-213": "estadistica-11",
+  "2009-214": "estadistica-10",
+  "2009-218": "estadistica-09",
+  "2010-131": "estadistica-17",
+  "2010-176": "estadistica-03",
+  "2010-177": "estadistica-04",
+  "2010-178": "estadistica-01",
+  "2010-179": "estadistica-03",
+  "2010-180": "estadistica-10",
+  "2010-181": "estadistica-12",
+  "2010-182": "estadistica-09",
+  "2010-183": "estadistica-11",
+  "2010-184": "estadistica-12",
+  "2010-185": "estadistica-10",
+  "2010-186": "estadistica-08",
+  "2010-188": "estadistica-14",
+  "2010-189": "estadistica-12",
+  "2010-190": "estadistica-03",
+  "2010-193": "estadistica-12",
+  "2010-194": "estadistica-06",
+  "2010-195": "estadistica-15",
+  "2010-196": "estadistica-15",
+  "2011-172": "estadistica-03",
+  "2011-173": "estadistica-05",
+  "2011-174": "estadistica-02",
+  "2011-175": "estadistica-16",
+  "2011-176": "estadistica-17",
+  "2011-177": "estadistica-08",
+  "2011-178": "estadistica-08",
+  "2011-179": "estadistica-10",
+  "2011-180": "estadistica-11",
+  "2011-181": "estadistica-09",
+  "2011-182": "estadistica-11",
+  "2011-183": "estadistica-17",
+  "2011-184": "estadistica-13",
+  "2011-185": "estadistica-12",
+  "2011-186": "estadistica-13",
+  "2011-187": "estadistica-14",
+  "2011-189": "estadistica-15",
+  "2011-190": "estadistica-16",
+  "2011-191": "estadistica-16",
+  "2011-195": "estadistica-17",
+  "2012-172": "estadistica-02",
+  "2012-173": "estadistica-03",
+  "2012-174": "estadistica-05",
+  "2012-175": "estadistica-07",
+  "2012-176": "estadistica-04",
+  "2012-177": "estadistica-08",
+  "2012-178": "estadistica-12",
+  "2012-179": "estadistica-10",
+  "2012-180": "estadistica-11",
+  "2012-181": "estadistica-08",
+  "2012-182": "estadistica-07",
+  "2012-183": "estadistica-11",
+  "2012-184": "estadistica-11",
+  "2012-185": "estadistica-12",
+  "2012-186": "estadistica-12",
+  "2012-188": "estadistica-12",
+  "2012-189": "estadistica-12",
+  "2012-190": "estadistica-12",
+  "2012-191": "estadistica-16",
+  "2012-192": "estadistica-16",
+  "2012-193": "estadistica-15",
+  "2012-194": "estadistica-15",
+  "2012-200": "estadistica-14",
+  "2012-232": "estadistica-12",
+  "2013-174": "estadistica-03",
+  "2013-175": "estadistica-02",
+  "2013-176": "estadistica-16",
+  "2013-177": "estadistica-01",
+  "2013-178": "estadistica-09",
+  "2013-179": "estadistica-10",
+  "2013-180": "estadistica-12",
+  "2013-181": "estadistica-13",
+  "2013-182": "estadistica-13",
+  "2013-183": "estadistica-09",
+  "2013-184": "estadistica-11",
+  "2013-186": "estadistica-10",
+  "2013-187": "estadistica-12",
+  "2013-188": "estadistica-13",
+  "2013-189": "estadistica-12",
+  "2013-192": "estadistica-18",
+  "2013-193": "estadistica-18",
+  "2013-194": "estadistica-17",
+  "2013-195": "estadistica-16",
+  "2013-196": "estadistica-16",
   "2013-198": "estadistica-15",
-  "2014-033": "estadistica-05", "2014-034": "estadistica-05", "2014-190": "estadistica-01", "2014-191": "estadistica-02",
-  "2014-192": "estadistica-04", "2014-193": "estadistica-12", "2014-194": "estadistica-17", "2014-195": "estadistica-13",
-  "2014-196": "estadistica-06", "2014-197": "estadistica-08", "2014-198": "estadistica-08", "2014-199": "estadistica-11",
-  "2014-200": "estadistica-08", "2014-201": "estadistica-11", "2014-204": "estadistica-03", "2014-205": "estadistica-07",
-  "2014-206": "estadistica-15", "2014-207": "estadistica-15",
-  "2015-131": "estadistica-16", "2015-178": "estadistica-12", "2015-179": "estadistica-12", "2015-180": "estadistica-12",
-  "2015-181": "estadistica-07", "2015-182": "estadistica-10", "2015-183": "estadistica-11", "2015-184": "estadistica-01",
-  "2015-185": "estadistica-02", "2015-186": "estadistica-04", "2015-189": "estadistica-07", "2015-190": "estadistica-14",
-  "2015-193": "estadistica-13", "2015-195": "estadistica-16", "2015-196": "estadistica-12", "2015-197": "estadistica-09",
-  "2015-198": "estadistica-13", "2015-199": "estadistica-17",
-  "2016-028": "estadistica-17", "2016-029": "estadistica-13", "2016-190": "estadistica-14", "2016-191": "estadistica-13",
-  "2016-192": "estadistica-09", "2016-193": "estadistica-09", "2016-194": "estadistica-04", "2016-206": "estadistica-15",
-  "2017-018": "estadistica-17", "2017-118": "estadistica-13", "2017-120": "estadistica-11", "2017-121": "estadistica-08",
-  "2017-122": "estadistica-04", "2017-123": "estadistica-04", "2017-124": "estadistica-04", "2017-129": "estadistica-16",
-  "2017-130": "estadistica-01", "2017-131": "estadistica-09", "2017-132": "estadistica-11", "2017-133": "estadistica-11",
-  "2017-134": "estadistica-07", "2017-234": "estadistica-17",
-  "2018-025": "estadistica-14", "2018-209": "estadistica-13", "2018-211": "estadistica-10", "2018-212": "estadistica-10",
-  "2018-213": "estadistica-09", "2018-214": "estadistica-05", "2018-215": "estadistica-02", "2018-219": "estadistica-17",
-  "2018-224": "estadistica-11", "2018-225": "estadistica-17", "2018-228": "estadistica-12",
-  "2019-020": "estadistica-18", "2019-115": "estadistica-03", "2019-116": "estadistica-12", "2019-117": "estadistica-13",
-  "2019-118": "estadistica-17", "2019-119": "estadistica-13", "2019-120": "estadistica-11", "2019-121": "estadistica-10",
-  "2019-122": "estadistica-02", "2019-123": "estadistica-02", "2019-129": "estadistica-16", "2019-130": "estadistica-08",
+  "2014-033": "estadistica-05",
+  "2014-034": "estadistica-05",
+  "2014-190": "estadistica-01",
+  "2014-191": "estadistica-02",
+  "2014-192": "estadistica-04",
+  "2014-193": "estadistica-12",
+  "2014-194": "estadistica-17",
+  "2014-195": "estadistica-13",
+  "2014-196": "estadistica-06",
+  "2014-197": "estadistica-08",
+  "2014-198": "estadistica-08",
+  "2014-199": "estadistica-11",
+  "2014-200": "estadistica-08",
+  "2014-201": "estadistica-11",
+  "2014-204": "estadistica-03",
+  "2014-205": "estadistica-07",
+  "2014-206": "estadistica-15",
+  "2014-207": "estadistica-15",
+  "2015-131": "estadistica-16",
+  "2015-178": "estadistica-12",
+  "2015-179": "estadistica-12",
+  "2015-180": "estadistica-12",
+  "2015-181": "estadistica-07",
+  "2015-182": "estadistica-10",
+  "2015-183": "estadistica-11",
+  "2015-184": "estadistica-01",
+  "2015-185": "estadistica-02",
+  "2015-186": "estadistica-04",
+  "2015-189": "estadistica-07",
+  "2015-190": "estadistica-14",
+  "2015-193": "estadistica-13",
+  "2015-195": "estadistica-16",
+  "2015-196": "estadistica-12",
+  "2015-197": "estadistica-09",
+  "2015-198": "estadistica-13",
+  "2015-199": "estadistica-17",
+  "2016-028": "estadistica-17",
+  "2016-029": "estadistica-13",
+  "2016-190": "estadistica-14",
+  "2016-191": "estadistica-13",
+  "2016-192": "estadistica-09",
+  "2016-193": "estadistica-09",
+  "2016-194": "estadistica-04",
+  "2016-206": "estadistica-15",
+  "2017-018": "estadistica-17",
+  "2017-118": "estadistica-13",
+  "2017-120": "estadistica-11",
+  "2017-121": "estadistica-08",
+  "2017-122": "estadistica-04",
+  "2017-123": "estadistica-04",
+  "2017-124": "estadistica-04",
+  "2017-129": "estadistica-16",
+  "2017-130": "estadistica-01",
+  "2017-131": "estadistica-09",
+  "2017-132": "estadistica-11",
+  "2017-133": "estadistica-11",
+  "2017-134": "estadistica-07",
+  "2017-234": "estadistica-17",
+  "2018-025": "estadistica-14",
+  "2018-209": "estadistica-13",
+  "2018-211": "estadistica-10",
+  "2018-212": "estadistica-10",
+  "2018-213": "estadistica-09",
+  "2018-214": "estadistica-05",
+  "2018-215": "estadistica-02",
+  "2018-219": "estadistica-17",
+  "2018-224": "estadistica-11",
+  "2018-225": "estadistica-17",
+  "2018-228": "estadistica-12",
+  "2019-020": "estadistica-18",
+  "2019-115": "estadistica-03",
+  "2019-116": "estadistica-12",
+  "2019-117": "estadistica-13",
+  "2019-118": "estadistica-17",
+  "2019-119": "estadistica-13",
+  "2019-120": "estadistica-11",
+  "2019-121": "estadistica-10",
+  "2019-122": "estadistica-02",
+  "2019-123": "estadistica-02",
+  "2019-129": "estadistica-16",
+  "2019-130": "estadistica-08",
   "2019-131": "estadistica-16",
-  "2020-030": "estadistica-10", "2020-031": "estadistica-06", "2020-032": "estadistica-08", "2020-034": "estadistica-07",
-  "2020-037": "estadistica-06", "2020-150": "estadistica-17", "2020-177": "estadistica-16",
-  "2021-045": "estadistica-10", "2021-046": "estadistica-17", "2021-049": "estadistica-06", "2021-050": "estadistica-16",
-  "2021-052": "estadistica-16", "2021-054": "estadistica-13",
-  "2022-041": "estadistica-09", "2022-043": "estadistica-17", "2022-044": "estadistica-15", "2022-045": "estadistica-08",
-  "2022-046": "estadistica-13", "2022-048": "estadistica-10",
-  "2023-043": "estadistica-10", "2023-044": "estadistica-08", "2023-045": "estadistica-16", "2023-048": "estadistica-17",
-  "2023-049": "estadistica-08", "2023-052": "estadistica-12",
-  "2024-044": "estadistica-07", "2024-045": "estadistica-02", "2024-046": "estadistica-16", "2024-047": "estadistica-10",
-  "2025-040": "estadistica-06", "2025-041": "estadistica-13", "2025-045": "estadistica-07", "2025-207": "estadistica-08",
-  "2026-029": "estadistica-09", "2026-033": "estadistica-06"
+  "2020-030": "estadistica-10",
+  "2020-031": "estadistica-06",
+  "2020-032": "estadistica-08",
+  "2020-034": "estadistica-07",
+  "2020-037": "estadistica-06",
+  "2020-150": "estadistica-17",
+  "2020-177": "estadistica-16",
+  "2021-045": "estadistica-10",
+  "2021-046": "estadistica-17",
+  "2021-049": "estadistica-06",
+  "2021-050": "estadistica-16",
+  "2021-052": "estadistica-16",
+  "2021-054": "estadistica-13",
+  "2022-041": "estadistica-09",
+  "2022-043": "estadistica-17",
+  "2022-044": "estadistica-15",
+  "2022-045": "estadistica-08",
+  "2022-046": "estadistica-13",
+  "2022-048": "estadistica-10",
+  "2023-043": "estadistica-10",
+  "2023-044": "estadistica-08",
+  "2023-045": "estadistica-16",
+  "2023-048": "estadistica-17",
+  "2023-049": "estadistica-08",
+  "2023-052": "estadistica-12",
+  "2024-044": "estadistica-07",
+  "2024-045": "estadistica-02",
+  "2024-046": "estadistica-16",
+  "2024-047": "estadistica-10",
+  "2025-040": "estadistica-06",
+  "2025-041": "estadistica-13",
+  "2025-045": "estadistica-07",
+  "2025-207": "estadistica-08",
+  "2026-029": "estadistica-09",
+  "2026-033": "estadistica-06"
  }
 }

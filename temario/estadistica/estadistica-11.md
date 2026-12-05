@@ -28,5 +28,57 @@ flowchart TD
   D --> F["Prueba cara en una cohorte: anidado"]
 ```
 
+## Desarrollo
+
+### Diseño
+
+- Los casos y controles parten de enfermos y no enfermos.
+- Después comparan la exposición previa en ambos grupos.
+- Los controles deben proceder de la misma población que originó los casos.
+- La medida de asociación es la OR.
+- Una OR mayor de 1 con IC que no incluye el 1 indica asociación positiva.
+
+### Indicaciones
+
+- Es de elección en enfermedades raras.
+- También en enfermedades de latencia larga y en agregaciones de casos o brotes.
+- Es de elección para una reacción adversa rara de un fármaco frecuente.
+- Permite estudiar varios factores etiológicos a la vez para una enfermedad.
+
+### Caso y control anidado
+
+- Los casos y los controles se muestrean de una cohorte ya definida.
+- Los controles se eligen entre los miembros sin enfermedad cuando aparece cada caso.
+- Permite estudiar una prueba cara en solo una parte de la cohorte.
+- La exposición se suele medir antes del desenlace, lo que reduce el sesgo de memoria.
+
+### Emparejamiento
+
+- El emparejamiento iguala casos y controles en posibles confusores, como la edad.
+- En el diseño apareado se puede seleccionar más de un control por caso.
+- Hasta 4 controles por caso mejoran la potencia. Más controles aportan poco.
+- No se puede estudiar el efecto de una variable usada para emparejar.
+
+### Limitaciones
+
+- No permite calcular incidencia ni RR.
+- Es sensible al sesgo de memoria y al de selección de controles.
+- No es adecuado para exposiciones raras.
+
+## Tarjetas de repaso
+
+<details><summary>¿De qué parten los casos y controles?</summary>De enfermos y no enfermos, y comparan la exposición previa.</details>
+
+<details><summary>Reacción adversa rara de un fármaco frecuente: ¿qué diseño?</summary>Casos y controles.</details>
+
+<details><summary>¿De dónde salen los controles en un caso y control anidado?</summary>De la cohorte que origina los casos.</details>
+
+<details><summary>¿Se puede elegir más de un control por caso?</summary>Sí, en el diseño apareado.</details>
+
+<details><summary>OR de 2,5 con IC de 1,4 a 4,1: ¿qué indica?</summary>Asociación positiva significativa.</details>
+
+<details><summary>¿Qué ventaja tiene el anidado con una prueba cara?</summary>Solo se aplica a una parte de la cohorte.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._
