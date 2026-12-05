@@ -6,96 +6,922 @@
    "nombre": "Bases moleculares y conceptos genéticos",
    "resumen": "Estructura del gen, expresión génica, mutaciones, variabilidad e impronta. El MIR pregunta el intrón, el splicing y la heterogeneidad alélica.",
    "hechos": [
-    {"texto": "El intrón es la región del gen que no está presente en el ARN maduro.", "preguntas": ["2023-042"], "nota": ""},
-    {"texto": "Una mutación en el primer nucleótido de un intrón puede alterar el splicing y cambiar la proteína.", "preguntas": ["2021-032"], "nota": ""},
-    {"texto": "Un gen no controla una única proteína. La expresión génica se regula a varios niveles entre ADN, ARN y proteína.", "preguntas": ["2009-247"], "nota": ""},
-    {"texto": "La recombinación de exones puede crear genes que codifican nuevas proteínas.", "preguntas": ["2009-246"], "nota": ""},
-    {"texto": "Heterogeneidad alélica: mutaciones diferentes de un mismo gen causan el mismo cuadro clínico.", "preguntas": ["2021-033"], "nota": ""},
-    {"texto": "Los estudios del genoma humano usan con frecuencia el análisis de SNP.", "preguntas": ["2011-225"], "nota": ""},
-    {"texto": "El síndrome de Beckwith-Wiedemann se explica por ganancia de metilación en IC1, H19/IGF2, del alelo materno.", "preguntas": ["2026-172"], "nota": ""},
-    {"texto": "El gen AIRE se expresa en el epitelio de la médula tímica y participa en la selección negativa.", "preguntas": ["2022-035"], "nota": ""}
+    {
+     "texto": "El intrón es la región del gen que no está presente en el ARN maduro.",
+     "preguntas": [
+      "2023-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una mutación en el primer nucleótido de un intrón puede alterar el splicing y cambiar la proteína.",
+     "preguntas": [
+      "2021-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un gen no controla una única proteína. La expresión génica se regula a varios niveles entre ADN, ARN y proteína.",
+     "preguntas": [
+      "2009-247"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La recombinación de exones puede crear genes que codifican nuevas proteínas.",
+     "preguntas": [
+      "2009-246"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Heterogeneidad alélica: mutaciones diferentes de un mismo gen causan el mismo cuadro clínico.",
+     "preguntas": [
+      "2021-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estudios del genoma humano usan con frecuencia el análisis de SNP.",
+     "preguntas": [
+      "2011-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Beckwith-Wiedemann se explica por ganancia de metilación en IC1, H19/IGF2, del alelo materno.",
+     "preguntas": [
+      "2026-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gen AIRE se expresa en el epitelio de la médula tímica y participa en la selección negativa.",
+     "preguntas": [
+      "2022-035"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estructura del gen y splicing",
+     "puntos": [
+      "Un gen tiene promotor, exones e intrones.",
+      "El intrón se transcribe, pero el splicing lo elimina. Por eso no está en el ARN maduro.",
+      "Los exones se unen y forman el ARNm que se traduce.",
+      "El intrón empieza casi siempre por GT y acaba por AG. Son los sitios donador y aceptor.",
+      "Una mutación en el primer nucleótido del intrón destruye el sitio donador. Puede saltar un exón o retener el intrón."
+     ]
+    },
+    {
+     "titulo": "Regulación de la expresión génica",
+     "puntos": [
+      "La expresión se regula en la transcripción, el splicing, la traducción y la modificación postraduccional.",
+      "El splicing alternativo permite que un gen codifique varias proteínas.",
+      "Por eso un gen no controla una única proteína.",
+      "La recombinación o barajado de exones crea genes nuevos con proteínas nuevas durante la evolución.",
+      "La metilación del ADN y las histonas regulan la expresión sin cambiar la secuencia. Es la epigenética."
+     ]
+    },
+    {
+     "titulo": "Mutaciones y variabilidad",
+     "puntos": [
+      "Una mutación de sentido erróneo cambia un aminoácido. Una mutación sin sentido crea un codón de parada.",
+      "Una inserción o deleción no múltiplo de tres altera la pauta de lectura.",
+      "El SNP es la variante más frecuente del genoma. Los estudios de asociación del genoma (GWAS) lo usan como marcador.",
+      "Heterogeneidad alélica: mutaciones distintas del mismo gen dan el mismo cuadro.",
+      "Heterogeneidad de locus: mutaciones en genes distintos dan el mismo cuadro. El MIR confunde ambos términos."
+     ]
+    },
+    {
+     "titulo": "Impronta genómica",
+     "puntos": [
+      "En la impronta solo se expresa el alelo de un progenitor. La metilación silencia el otro.",
+      "Prader-Willi: falta la región 15q11-q13 paterna. Angelman: falta la materna o falla UBE3A.",
+      "Beckwith-Wiedemann afecta la región 11p15. La ganancia de metilación de IC1 materno silencia H19 y duplica la expresión de IGF2.",
+      "El exceso de IGF2 causa sobrecrecimiento, macroglosia, onfalocele, hemihipertrofia e hipoglucemia neonatal.",
+      "Beckwith-Wiedemann aumenta el riesgo de tumor de Wilms y hepatoblastoma."
+     ]
+    },
+    {
+     "titulo": "Gen AIRE y tolerancia central",
+     "puntos": [
+      "AIRE es un factor de transcripción del epitelio de la médula tímica.",
+      "Permite expresar en el timo antígenos propios de otros tejidos.",
+      "Así elimina los linfocitos T autorreactivos por selección negativa.",
+      "Su mutación causa APECED: candidiasis mucocutánea, hipoparatiroidismo e insuficiencia suprarrenal."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "En 2023 se publicó el primer borrador de pangenoma humano de referencia, con genomas de 47 personas de ancestros diversos. Completa las regiones que faltaban en la referencia de 2003.",
+     "fuente": "NHGRI 2023 · New human pangenome reference",
+     "url": "https://genome.gov/about-genomics/new-human-pangenome-reference",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué región del gen no está en el ARN maduro?",
+     "r": "El intrón."
+    },
+    {
+     "p": "¿Qué produce una mutación en el primer nucleótido de un intrón?",
+     "r": "Altera el sitio donador de splicing y cambia la proteína."
+    },
+    {
+     "p": "Mutaciones distintas de un mismo gen causan el mismo cuadro: ¿cómo se llama?",
+     "r": "Heterogeneidad alélica."
+    },
+    {
+     "p": "¿Qué alteración explica Beckwith-Wiedemann en la ficha?",
+     "r": "Ganancia de metilación de IC1 (H19/IGF2) en el alelo materno."
+    },
+    {
+     "p": "¿Dónde se expresa AIRE y qué función tiene?",
+     "r": "En el epitelio de la médula tímica. Participa en la selección negativa."
+    },
+    {
+     "p": "¿Cuántas personas incluyó el borrador de pangenoma humano de 2023?",
+     "r": "47 personas de ancestros diversos."
+    }
+   ]
   },
   {
    "id": "genetica-02",
    "nombre": "Patrones de herencia y consejo genético",
    "resumen": "Herencia autosómica, ligada al X y mitocondrial, con cálculo de riesgos. El MIR pregunta sobre todo los riesgos de recurrencia y la herencia mitocondrial.",
    "hechos": [
-    {"texto": "La herencia mitocondrial es materna. Un varón afecto no transmite la enfermedad a su descendencia.", "preguntas": ["2014-051", "2019-050", "2018-051"], "nota": ""},
-    {"texto": "Herencia autosómica recesiva con ambos padres portadores: riesgo del 25 % en cada embarazo, sin importar el sexo.", "preguntas": ["2016-045", "2018-052", "2023-041"], "nota": ""},
-    {"texto": "Herencia autosómica dominante: riesgo del 50 % en cada embarazo, sin importar el sexo.", "preguntas": ["2022-078", "2011-224"], "nota": ""},
-    {"texto": "En la herencia recesiva ligada al X, el varón afecto no transmite la enfermedad a sus hijos. Todas sus hijas son portadoras.", "preguntas": ["2012-220"], "nota": ""},
-    {"texto": "La distrofia muscular de Duchenne es recesiva ligada al X. La madre transmite la enfermedad.", "preguntas": ["2013-209", "2020-181"], "nota": ""},
-    {"texto": "La hija sana de una posible portadora de Duchenne tiene un riesgo de ser portadora menor de 1/4.", "preguntas": ["2018-054"], "nota": ""},
-    {"texto": "Riesgo de fibrosis quística en hijo de portadora con pareja caucásica no estudiada: 1/120.", "preguntas": ["2019-049"], "nota": ""},
-    {"texto": "Herencia dominante ligada al X: aparece en todas las generaciones y los varones no la transmiten a sus hijos varones.", "preguntas": ["2024-034"], "nota": ""},
-    {"texto": "Un salto de generación en una herencia autosómica dominante indica penetrancia incompleta.", "preguntas": ["2022-024"], "nota": ""},
-    {"texto": "La recurrencia de una enfermedad dominante con padres sanos se explica por mosaicismo germinal.", "preguntas": ["2025-034"], "nota": ""},
-    {"texto": "El diagnóstico genético preimplantacional exige detectar antes la mutación causante en el caso índice.", "preguntas": ["2012-221"], "nota": ""},
-    {"texto": "La hemofilia A sigue un patrón recesivo ligado al X en el árbol genealógico.", "preguntas": ["2026-006"], "nota": ""}
+    {
+     "texto": "La herencia mitocondrial es materna. Un varón afecto no transmite la enfermedad a su descendencia.",
+     "preguntas": [
+      "2014-051",
+      "2019-050",
+      "2018-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Herencia autosómica recesiva con ambos padres portadores: riesgo del 25 % en cada embarazo, sin importar el sexo.",
+     "preguntas": [
+      "2016-045",
+      "2018-052",
+      "2023-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Herencia autosómica dominante: riesgo del 50 % en cada embarazo, sin importar el sexo.",
+     "preguntas": [
+      "2022-078",
+      "2011-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la herencia recesiva ligada al X, el varón afecto no transmite la enfermedad a sus hijos. Todas sus hijas son portadoras.",
+     "preguntas": [
+      "2012-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distrofia muscular de Duchenne es recesiva ligada al X. La madre transmite la enfermedad.",
+     "preguntas": [
+      "2013-209",
+      "2020-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hija sana de una posible portadora de Duchenne tiene un riesgo de ser portadora menor de 1/4.",
+     "preguntas": [
+      "2018-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Riesgo de fibrosis quística en hijo de portadora con pareja caucásica no estudiada: 1/120.",
+     "preguntas": [
+      "2019-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Herencia dominante ligada al X: aparece en todas las generaciones y los varones no la transmiten a sus hijos varones.",
+     "preguntas": [
+      "2024-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un salto de generación en una herencia autosómica dominante indica penetrancia incompleta.",
+     "preguntas": [
+      "2022-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La recurrencia de una enfermedad dominante con padres sanos se explica por mosaicismo germinal.",
+     "preguntas": [
+      "2025-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diagnóstico genético preimplantacional exige detectar antes la mutación causante en el caso índice.",
+     "preguntas": [
+      "2012-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemofilia A sigue un patrón recesivo ligado al X en el árbol genealógico.",
+     "preguntas": [
+      "2026-006"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Patrón de herencia\"] --> B[\"Autosómica dominante: 50 %\"]\n  A --> C[\"Autosómica recesiva: 25 %\"]\n  A --> D[\"Recesiva ligada al X: varón afecto, hijas portadoras\"]\n  A --> E[\"Dominante ligada al X: sin paso de varón a varón\"]\n  A --> F[\"Mitocondrial: solo transmite la madre\"]"
+   "diagrama": "flowchart TD\n  A[\"Patrón de herencia\"] --> B[\"Autosómica dominante: 50 %\"]\n  A --> C[\"Autosómica recesiva: 25 %\"]\n  A --> D[\"Recesiva ligada al X: varón afecto, hijas portadoras\"]\n  A --> E[\"Dominante ligada al X: sin paso de varón a varón\"]\n  A --> F[\"Mitocondrial: solo transmite la madre\"]",
+   "desarrollo": [
+    {
+     "titulo": "Herencia autosómica dominante",
+     "puntos": [
+      "Un progenitor afecto heterocigoto transmite la enfermedad al 50 % de sus hijos, sin importar el sexo.",
+      "Aparece en todas las generaciones y existe transmisión de varón a varón.",
+      "Un salto de generación indica penetrancia incompleta.",
+      "La expresividad variable explica distinta gravedad dentro de una familia.",
+      "Si dos hijos de padres sanos están afectos, sospecha mosaicismo germinal."
+     ]
+    },
+    {
+     "titulo": "Herencia autosómica recesiva",
+     "puntos": [
+      "Con ambos padres portadores, el riesgo es del 25 % en cada embarazo, sin importar el sexo.",
+      "El 50 % de los hijos son portadores. Un hermano sano tiene 2/3 de probabilidad de ser portador.",
+      "La consanguinidad aumenta el riesgo.",
+      "En fibrosis quística, la pareja caucásica no estudiada tiene un riesgo de portador de 1/30.",
+      "Riesgo de hijo afecto de una portadora: 1 × 1/30 × 1/4 = 1/120."
+     ]
+    },
+    {
+     "titulo": "Herencia recesiva ligada al X",
+     "puntos": [
+      "Afecta casi solo a varones. La madre portadora transmite la enfermedad al 50 % de sus hijos varones.",
+      "El 50 % de sus hijas son portadoras.",
+      "El varón afecto no transmite la enfermedad a sus hijos. Todas sus hijas son portadoras.",
+      "Ejemplos típicos: distrofia de Duchenne, hemofilia A y B y daltonismo.",
+      "Si la madre es solo posible portadora, el riesgo de su hija sana baja de 1/4."
+     ]
+    },
+    {
+     "titulo": "Herencia dominante ligada al X",
+     "puntos": [
+      "Aparece en todas las generaciones. Hay más mujeres afectas que varones.",
+      "El varón afecto transmite la enfermedad a todas sus hijas y a ningún hijo varón.",
+      "Ejemplos: raquitismo hipofosfatémico, síndrome de Rett e incontinentia pigmenti."
+     ]
+    },
+    {
+     "titulo": "Herencia mitocondrial",
+     "puntos": [
+      "El ADN mitocondrial procede del óvulo. Por eso la herencia es materna.",
+      "Una mujer afecta puede transmitirla a todos sus hijos, varones y mujeres.",
+      "Un varón afecto no transmite la enfermedad.",
+      "La heteroplasmia explica la expresividad variable. Ejemplos: MELAS, MERRF y neuropatía óptica de Leber."
+     ]
+    },
+    {
+     "titulo": "Consejo genético y diagnóstico preimplantacional",
+     "puntos": [
+      "El consejo empieza por un árbol genealógico de tres generaciones.",
+      "El diagnóstico preimplantacional exige conocer antes la mutación del caso índice.",
+      "Se hace con fecundación in vitro y biopsia del embrión."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ACMG recomienda en 2021 ofrecer cribado de portadores ampliado de nivel 3 a toda embarazada o persona que planea un embarazo. Incluye 97 genes recesivos y 16 ligados al X.",
+     "fuente": "ACMG 2021 · Practice resource on carrier screening for autosomal recessive and X-linked conditions",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8488021",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Ambos padres portadores de una enfermedad AR: ¿riesgo en cada embarazo?",
+     "r": "25 %, sin importar el sexo."
+    },
+    {
+     "p": "¿Transmite un varón una enfermedad mitocondrial a sus hijos?",
+     "r": "No. La herencia mitocondrial es materna."
+    },
+    {
+     "p": "Varón con enfermedad recesiva ligada al X: ¿qué pasa con su descendencia?",
+     "r": "Ningún hijo afecto. Todas sus hijas son portadoras."
+    },
+    {
+     "p": "Enfermedad dominante que salta una generación: ¿qué indica?",
+     "r": "Penetrancia incompleta."
+    },
+    {
+     "p": "Dos hijos afectos de una enfermedad dominante con padres sanos: ¿mecanismo?",
+     "r": "Mosaicismo germinal."
+    },
+    {
+     "p": "¿Qué nivel de cribado de portadores recomienda el ACMG 2021 a toda embarazada?",
+     "r": "Nivel 3 (97 genes recesivos y 16 ligados al X)."
+    }
+   ]
   },
   {
    "id": "genetica-03",
    "nombre": "Enfermedades por expansión de tripletes",
    "resumen": "Anticipación genética, X frágil, Steinert y ataxias SCA. El MIR pregunta qué enfermedades tienen expansión de tripletes y anticipación.",
    "hechos": [
-    {"texto": "La anticipación genética es un inicio más precoz y más grave en generaciones sucesivas. Se debe a expansión de tripletes.", "preguntas": ["2020-044", "2023-033", "2022-084", "2020-068"], "nota": ""},
-    {"texto": "La distrofia miotónica de Steinert se debe a la expansión de un trinucleótido en el gen DMPK y presenta anticipación.", "preguntas": ["2018-053", "2022-084"], "nota": ""},
-    {"texto": "El X frágil se produce por hipermetilación de una expansión CGG en el promotor del gen FMR1.", "preguntas": ["2024-033"], "nota": ""},
-    {"texto": "Retraso psicomotor con tío materno con retraso mental y abuela con fallo ovárico precoz: estudiar expansión de FMR1.", "preguntas": ["2017-048"], "nota": ""},
-    {"texto": "Una portadora de premutación FMR1 puede tener descendencia más grave por anticipación.", "preguntas": ["2020-068"], "nota": ""},
-    {"texto": "La enfermedad de Wilson no es una enfermedad por expansión de tripletes. Huntington, Steinert y el temblor-ataxia por X frágil sí lo son.", "preguntas": ["2019-053"], "nota": ""},
-    {"texto": "El diagnóstico de una enfermedad por expansión se hace con estudio genético de expansión de tripletes.", "preguntas": ["2012-016"], "nota": ""},
-    {"texto": "En la ataxia SCA3, el diagnóstico prenatal está indicado solo si la consultante es heterocigota.", "preguntas": ["2011-223"], "nota": ""}
+    {
+     "texto": "La anticipación genética es un inicio más precoz y más grave en generaciones sucesivas. Se debe a expansión de tripletes.",
+     "preguntas": [
+      "2020-044",
+      "2023-033",
+      "2022-084",
+      "2020-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distrofia miotónica de Steinert se debe a la expansión de un trinucleótido en el gen DMPK y presenta anticipación.",
+     "preguntas": [
+      "2018-053",
+      "2022-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El X frágil se produce por hipermetilación de una expansión CGG en el promotor del gen FMR1.",
+     "preguntas": [
+      "2024-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Retraso psicomotor con tío materno con retraso mental y abuela con fallo ovárico precoz: estudiar expansión de FMR1.",
+     "preguntas": [
+      "2017-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una portadora de premutación FMR1 puede tener descendencia más grave por anticipación.",
+     "preguntas": [
+      "2020-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Wilson no es una enfermedad por expansión de tripletes. Huntington, Steinert y el temblor-ataxia por X frágil sí lo son.",
+     "preguntas": [
+      "2019-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diagnóstico de una enfermedad por expansión se hace con estudio genético de expansión de tripletes.",
+     "preguntas": [
+      "2012-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la ataxia SCA3, el diagnóstico prenatal está indicado solo si la consultante es heterocigota.",
+     "preguntas": [
+      "2011-223"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Concepto y anticipación",
+     "puntos": [
+      "Algunas repeticiones de tres nucleótidos son inestables y crecen al pasar de una generación a otra.",
+      "A más repeticiones, inicio más precoz y cuadro más grave. Esto es la anticipación genética.",
+      "La premutación tiene un número intermedio de repeticiones y tiende a expandirse en la meiosis.",
+      "En Huntington la expansión crece más por vía paterna. En Steinert congénito y X frágil, por vía materna."
+     ]
+    },
+    {
+     "titulo": "Enfermedades por expansión de CAG",
+     "puntos": [
+      "Huntington: expansión CAG en el gen HTT, herencia autosómica dominante.",
+      "Cursa con corea, deterioro cognitivo y trastornos psiquiátricos. La neuroimagen muestra atrofia del caudado.",
+      "Las ataxias SCA1, SCA2 y SCA3 también son expansiones CAG dominantes. SCA3 es la enfermedad de Machado-Joseph.",
+      "En SCA3 el diagnóstico prenatal solo está indicado si la consultante es heterocigota para la expansión."
+     ]
+    },
+    {
+     "titulo": "Síndrome X frágil",
+     "puntos": [
+      "Se debe a una expansión CGG en la región promotora de FMR1.",
+      "Con más de 200 repeticiones, la hipermetilación silencia el gen y falta la proteína FMRP.",
+      "Es la causa hereditaria más frecuente de discapacidad intelectual. Da macroorquidia, cara alargada, orejas grandes y rasgos autistas.",
+      "La premutación causa insuficiencia ovárica precoz en mujeres y temblor-ataxia en varones mayores.",
+      "Una portadora de premutación puede tener hijos con mutación completa por anticipación.",
+      "Pista típica: tío materno con retraso mental y abuela con fallo ovárico precoz."
+     ]
+    },
+    {
+     "titulo": "Distrofia miotónica de Steinert",
+     "puntos": [
+      "Se debe a una expansión CTG en el gen DMPK, con herencia dominante y anticipación.",
+      "Cursa con miotonía, debilidad distal y facial, cataratas y calvicie frontal.",
+      "Asocia trastornos de conducción cardiaca, hipogonadismo y resistencia a la insulina.",
+      "La forma congénita grave se hereda casi siempre de la madre."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico y trampas",
+     "puntos": [
+      "El diagnóstico exige un estudio específico de expansión de tripletes, por PCR o Southern blot.",
+      "El exoma y el array-CGH no detectan bien estas expansiones.",
+      "La ataxia de Friedreich es una expansión GAA con herencia recesiva y no presenta anticipación clásica.",
+      "La enfermedad de Wilson no es una expansión de tripletes. Se debe a mutaciones de ATP7B."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "En 2021 Roche detuvo la administración de tominersen en el ensayo de fase III GENERATION HD1 en Huntington manifiesto. Es un antisentido que reduce la huntingtina; fue un ensayo sin guía asociada.",
+     "fuente": "Roche 2021 · Update on tominersen programme in manifest Huntington's disease",
+     "url": "https://www.roche.com/media/releases/med-cor-2021-03-22b.htm",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué es la anticipación genética?",
+     "r": "Inicio más precoz y más grave en generaciones sucesivas por expansión de tripletes."
+    },
+    {
+     "p": "¿Qué gen y qué triplete causan el X frágil?",
+     "r": "Expansión CGG hipermetilada en el promotor de FMR1."
+    },
+    {
+     "p": "¿Qué gen se expande en la distrofia de Steinert?",
+     "r": "DMPK, con expansión CTG."
+    },
+    {
+     "p": "¿Es Wilson una enfermedad por expansión de tripletes?",
+     "r": "No. Huntington, Steinert y el temblor-ataxia por X frágil sí lo son."
+    },
+    {
+     "p": "¿Qué clínica da la premutación FMR1?",
+     "r": "Insuficiencia ovárica precoz en mujeres y temblor-ataxia en varones mayores."
+    },
+    {
+     "p": "¿Por qué se detuvo en 2021 el ensayo GENERATION HD1?",
+     "r": "Un comité independiente aconsejó parar tominersen por su balance beneficio-riesgo."
+    }
+   ]
   },
   {
    "id": "genetica-04",
    "nombre": "Cromosomopatías y pruebas genéticas",
    "resumen": "Aneuploidías, translocaciones, microdeleciones y elección de la prueba genética. El MIR pregunta el cariotipo de cada síndrome y la prueba adecuada.",
    "hechos": [
-    {"texto": "El síndrome de Turner tiene cariotipo 45,X.", "preguntas": ["2017-046"], "nota": ""},
-    {"texto": "Talla baja y retraso de la menarquia sin discapacidad intelectual se estudian con cariotipo.", "preguntas": ["2020-045"], "nota": ""},
-    {"texto": "El cariotipo 47,XXY corresponde al síndrome de Klinefelter.", "preguntas": ["2019-030"], "nota": ""},
-    {"texto": "Una madre con translocación 21/21 tiene el 100 % de fetos viables con síndrome de Down.", "preguntas": ["2017-047"], "nota": ""},
-    {"texto": "Tetralogía de Fallot, hipocalcemia y disfunción tímica indican estudio de deleción 22q11, síndrome de DiGeorge.", "preguntas": ["2016-044"], "nota": ""},
-    {"texto": "Discapacidad intelectual con array-CGH y X frágil normales: reevaluar y considerar exoma clínico.", "preguntas": ["2026-105"], "nota": ""}
+    {
+     "texto": "El síndrome de Turner tiene cariotipo 45,X.",
+     "preguntas": [
+      "2017-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Talla baja y retraso de la menarquia sin discapacidad intelectual se estudian con cariotipo.",
+     "preguntas": [
+      "2020-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cariotipo 47,XXY corresponde al síndrome de Klinefelter.",
+     "preguntas": [
+      "2019-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una madre con translocación 21/21 tiene el 100 % de fetos viables con síndrome de Down.",
+     "preguntas": [
+      "2017-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tetralogía de Fallot, hipocalcemia y disfunción tímica indican estudio de deleción 22q11, síndrome de DiGeorge.",
+     "preguntas": [
+      "2016-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Discapacidad intelectual con array-CGH y X frágil normales: reevaluar y considerar exoma clínico.",
+     "preguntas": [
+      "2026-105"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Aneuploidías autosómicas",
+     "puntos": [
+      "La causa principal es la no disyunción en la meiosis materna. Aumenta con la edad materna.",
+      "Down es trisomía 21 libre en la mayoría de casos.",
+      "Unos pocos casos se deben a translocación robertsoniana. Entonces hay que estudiar el cariotipo de los padres.",
+      "Un progenitor con translocación 21/21 solo produce fetos viables con síndrome de Down.",
+      "Edwards es trisomía 18 y Patau es trisomía 13."
+     ]
+    },
+    {
+     "titulo": "Síndrome de Turner",
+     "puntos": [
+      "El cariotipo típico es 45,X. También hay mosaicos y alteraciones estructurales del X.",
+      "Cursa con talla baja, disgenesia gonadal y amenorrea primaria. La inteligencia suele ser normal.",
+      "Asocia coartación de aorta, válvula aórtica bicúspide, riñón en herradura y linfedema neonatal.",
+      "Una niña con talla baja y menarquia retrasada sin discapacidad intelectual necesita cariotipo.",
+      "Si hay material del cromosoma Y, se indica gonadectomía por riesgo de gonadoblastoma."
+     ]
+    },
+    {
+     "titulo": "Síndrome de Klinefelter",
+     "puntos": [
+      "El cariotipo es 47,XXY.",
+      "Cursa con testículos pequeños, azoospermia, ginecomastia y talla alta.",
+      "Produce hipogonadismo hipergonadotropo: testosterona baja con FSH y LH altas."
+     ]
+    },
+    {
+     "titulo": "Microdeleciones",
+     "puntos": [
+      "La deleción 22q11.2 causa el síndrome de DiGeorge.",
+      "Asocia cardiopatía conotruncal como la tetralogía de Fallot, hipocalcemia por hipoparatiroidismo y aplasia tímica.",
+      "Puede asociar fisura palatina, rasgos faciales típicos y trastornos psiquiátricos.",
+      "El síndrome de Williams es una deleción 7q11.23. Asocia estenosis aórtica supravalvular e hipercalcemia."
+     ]
+    },
+    {
+     "titulo": "Elección de la prueba genética",
+     "puntos": [
+      "El cariotipo detecta aneuploidías y reordenamientos equilibrados.",
+      "El FISH confirma una microdeleción concreta que ya sospechas.",
+      "El array-CGH detecta ganancias y pérdidas pequeñas. No ve reordenamientos equilibrados ni mutaciones puntuales.",
+      "El X frágil necesita un estudio específico de FMR1, porque el array no lo detecta.",
+      "Con array-CGH y X frágil normales, reevalúa al paciente y considera el exoma clínico."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía del ACMG de 2021 recomienda considerar el exoma o el genoma como prueba de primera o segunda línea. Se aplica a niños con anomalías congénitas, retraso del desarrollo o discapacidad intelectual.",
+     "fuente": "ACMG 2021 · Exome and genome sequencing for pediatric patients with congenital anomalies or intellectual disability",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34211152/",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué cariotipo tiene el síndrome de Turner?",
+     "r": "45,X."
+    },
+    {
+     "p": "¿Qué cariotipo tiene el síndrome de Klinefelter?",
+     "r": "47,XXY."
+    },
+    {
+     "p": "Madre con translocación robertsoniana 21/21: ¿riesgo de Down en fetos viables?",
+     "r": "100 %."
+    },
+    {
+     "p": "Tetralogía de Fallot, hipocalcemia y disfunción tímica: ¿qué estudias?",
+     "r": "Deleción 22q11.2 (DiGeorge)."
+    },
+    {
+     "p": "¿Qué no detecta el array-CGH?",
+     "r": "Reordenamientos equilibrados, mutaciones puntuales y expansiones como el X frágil."
+    },
+    {
+     "p": "¿En qué línea sitúa el ACMG 2021 el exoma en niños con discapacidad intelectual?",
+     "r": "Como prueba de primera o segunda línea."
+    }
+   ]
   },
   {
    "id": "genetica-05",
    "nombre": "Cáncer hereditario",
    "resumen": "Oncogenes, síndrome de Lynch y poliposis adenomatosa familiar. El MIR pregunta sobre todo los genes reparadores del síndrome de Lynch.",
    "hechos": [
-    {"texto": "El síndrome de Lynch se debe a mutaciones en genes reparadores como MSH2 y MLH1.", "preguntas": ["2009-141", "2012-212", "2024-129"], "nota": ""},
-    {"texto": "Cáncer colorrectal con pocos pólipos y familiares afectos en varias generaciones sugiere síndrome de Lynch.", "preguntas": ["2009-141", "2012-212", "2024-129"], "nota": ""},
-    {"texto": "El cáncer de endometrio con antecedentes familiares compatibles sugiere síndrome de Lynch.", "preguntas": ["2025-001", "2012-212"], "nota": ""},
-    {"texto": "Un adenocarcinoma mucinoso de colon en un joven exige análisis de inestabilidad de microsatélites.", "preguntas": ["2015-214"], "nota": ""},
-    {"texto": "Poliposis con hipertrofia congénita de retina y osteomas indica estudio del gen APC.", "preguntas": ["2025-209"], "nota": ""},
-    {"texto": "Un oncogén es un gen activado por mutación de un protooncogén. Favorece el crecimiento o la invasión tumoral.", "preguntas": ["2013-210"], "nota": ""}
+    {
+     "texto": "El síndrome de Lynch se debe a mutaciones en genes reparadores como MSH2 y MLH1.",
+     "preguntas": [
+      "2009-141",
+      "2012-212",
+      "2024-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cáncer colorrectal con pocos pólipos y familiares afectos en varias generaciones sugiere síndrome de Lynch.",
+     "preguntas": [
+      "2009-141",
+      "2012-212",
+      "2024-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cáncer de endometrio con antecedentes familiares compatibles sugiere síndrome de Lynch.",
+     "preguntas": [
+      "2025-001",
+      "2012-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un adenocarcinoma mucinoso de colon en un joven exige análisis de inestabilidad de microsatélites.",
+     "preguntas": [
+      "2015-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Poliposis con hipertrofia congénita de retina y osteomas indica estudio del gen APC.",
+     "preguntas": [
+      "2025-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un oncogén es un gen activado por mutación de un protooncogén. Favorece el crecimiento o la invasión tumoral.",
+     "preguntas": [
+      "2013-210"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Oncogenes y genes supresores",
+     "puntos": [
+      "Un oncogén nace de un protooncogén activado por mutación. Favorece el crecimiento o la invasión tumoral.",
+      "Basta un alelo activado. Ejemplos: RAS, MYC, HER2 y RET.",
+      "Los genes supresores necesitan perder los dos alelos. Es la hipótesis de los dos golpes de Knudson.",
+      "Ejemplos de supresores: RB1, TP53, APC y BRCA1/2.",
+      "Los genes reparadores corrigen los errores de replicación del ADN."
+     ]
+    },
+    {
+     "titulo": "Síndrome de Lynch: genética y clínica",
+     "puntos": [
+      "Se debe a mutaciones germinales en genes reparadores: MLH1, MSH2, MSH6, PMS2 o EPCAM.",
+      "La herencia es autosómica dominante.",
+      "Da cáncer colorrectal precoz, proximal, con pocos pólipos y a menudo mucinoso.",
+      "El endometrio es el cáncer extracolónico más frecuente. También aparecen ovario, estómago, intestino delgado y vía urinaria alta.",
+      "Piensa en Lynch con familiares afectos en varias generaciones y cáncer de colon o endometrio."
+     ]
+    },
+    {
+     "titulo": "Síndrome de Lynch: diagnóstico",
+     "puntos": [
+      "El tumor se estudia con inmunohistoquímica de proteínas reparadoras o inestabilidad de microsatélites.",
+      "Un adenocarcinoma mucinoso de colon en un joven exige estudiar la inestabilidad de microsatélites.",
+      "Si falta MLH1, busca BRAF V600E o hipermetilación del promotor de MLH1. Ambas sugieren un tumor esporádico.",
+      "Después se confirma la mutación germinal en sangre."
+     ]
+    },
+    {
+     "titulo": "Síndrome de Lynch: seguimiento",
+     "puntos": [
+      "Los portadores necesitan colonoscopias periódicas desde edades jóvenes.",
+      "Se ofrece histerectomía con salpingooforectomía al completar el deseo genésico.",
+      "Los familiares en riesgo hacen estudio dirigido a la mutación conocida."
+     ]
+    },
+    {
+     "titulo": "Poliposis adenomatosa familiar",
+     "puntos": [
+      "Se debe a mutaciones del gen APC, con herencia autosómica dominante.",
+      "Produce cientos de adenomas. Sin colectomía, el cáncer colorrectal es casi seguro.",
+      "La hipertrofia congénita del epitelio pigmentario de la retina es un marcador típico.",
+      "Gardner asocia osteomas, quistes epidermoides y tumores desmoides.",
+      "La poliposis asociada a MUTYH tiene herencia recesiva."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía europea EHTG-ESCP de 2021 recomienda estudiar todos los cánceres colorrectales con inmunohistoquímica o inestabilidad. Considera insuficientes los criterios de Amsterdam y Bethesda.",
+     "fuente": "EHTG y ESCP 2021 · European guidelines for Lynch syndrome (3.ª edición de Mallorca), BJS",
+     "url": "https://academic.oup.com/bjs/article/108/5/484/6287132",
+     "anio": 2021
+    },
+    {
+     "texto": "La misma guía ajusta la colonoscopia al gen: desde los 25 años en MLH1 y MSH2 y desde los 35 en MSH6 y PMS2. Aconseja aspirina diaria a los portadores.",
+     "fuente": "EHTG y ESCP 2021 · European guidelines for Lynch syndrome (3.ª edición de Mallorca), BJS",
+     "url": "https://academic.oup.com/bjs/article/108/5/484/6287132",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué genes causan el síndrome de Lynch?",
+     "r": "Genes reparadores: MLH1, MSH2, MSH6, PMS2 y EPCAM."
+    },
+    {
+     "p": "¿Qué estudio exige un adenocarcinoma mucinoso de colon en un joven?",
+     "r": "Inestabilidad de microsatélites."
+    },
+    {
+     "p": "Poliposis, hipertrofia congénita de retina y osteomas: ¿qué gen estudias?",
+     "r": "APC."
+    },
+    {
+     "p": "¿Qué es un oncogén?",
+     "r": "Un protooncogén activado por mutación que favorece el crecimiento o la invasión tumoral."
+    },
+    {
+     "p": "¿Cuál es el cáncer extracolónico más frecuente en Lynch?",
+     "r": "El de endometrio."
+    },
+    {
+     "p": "Según la guía EHTG-ESCP 2021, ¿qué tumores colorrectales se estudian para Lynch?",
+     "r": "Todos, con inmunohistoquímica o inestabilidad de microsatélites."
+    }
+   ]
   },
   {
    "id": "genetica-06",
    "nombre": "Enfermedades metabólicas y otras monogénicas",
    "resumen": "Lisosomales, ciclo de la urea, hemocromatosis, osteogénesis imperfecta y telangiectasia hemorrágica. El MIR pregunta sobre todo la enfermedad de Fabry.",
    "hechos": [
-    {"texto": "La enfermedad de Fabry es una enfermedad por depósito lisosomal.", "preguntas": ["2017-092", "2018-093"], "nota": ""},
-    {"texto": "Fabry: neuropatía dolorosa, hipohidrosis y angioqueratomas.", "preguntas": ["2018-093"], "nota": ""},
-    {"texto": "Déficit de glucocerebrosidasa con hepatoesplenomegalia indica enfermedad de Gaucher.", "preguntas": ["2015-215"], "nota": ""},
-    {"texto": "Sospecha de defecto del ciclo de la urea: suspender proteínas, dar glucosa, medir amonio y preparar benzoato sódico.", "preguntas": ["2020-162"], "nota": ""},
-    {"texto": "El estudio del gen HFE no es la prueba de elección para el cribado de la hemocromatosis.", "preguntas": ["2019-051"], "nota": ""},
-    {"texto": "Fracturas repetidas con traumatismo leve y metabolismo fosfocálcico normal sugieren osteogénesis imperfecta.", "preguntas": ["2011-077"], "nota": ""},
-    {"texto": "La telangiectasia hemorrágica hereditaria puede dar poliglobulia hipoxémica por fístulas pulmonares.", "preguntas": ["2011-020"], "nota": ""},
-    {"texto": "Las telangiectasias mucocutáneas deben diferenciarse de las arañas vasculares de la cirrosis.", "preguntas": ["2011-019"], "nota": ""}
+    {
+     "texto": "La enfermedad de Fabry es una enfermedad por depósito lisosomal.",
+     "preguntas": [
+      "2017-092",
+      "2018-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fabry: neuropatía dolorosa, hipohidrosis y angioqueratomas.",
+     "preguntas": [
+      "2018-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Déficit de glucocerebrosidasa con hepatoesplenomegalia indica enfermedad de Gaucher.",
+     "preguntas": [
+      "2015-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sospecha de defecto del ciclo de la urea: suspender proteínas, dar glucosa, medir amonio y preparar benzoato sódico.",
+     "preguntas": [
+      "2020-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estudio del gen HFE no es la prueba de elección para el cribado de la hemocromatosis.",
+     "preguntas": [
+      "2019-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fracturas repetidas con traumatismo leve y metabolismo fosfocálcico normal sugieren osteogénesis imperfecta.",
+     "preguntas": [
+      "2011-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La telangiectasia hemorrágica hereditaria puede dar poliglobulia hipoxémica por fístulas pulmonares.",
+     "preguntas": [
+      "2011-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las telangiectasias mucocutáneas deben diferenciarse de las arañas vasculares de la cirrosis.",
+     "preguntas": [
+      "2011-019"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Enfermedades lisosomales: Fabry",
+     "puntos": [
+      "Las lisosomales se deben a un déficit enzimático que acumula sustrato en el lisosoma.",
+      "Fabry es un déficit de alfa-galactosidasa A con herencia ligada al X.",
+      "Cursa con dolor neuropático en extremidades, hipohidrosis, angioqueratomas y córnea verticilada.",
+      "Afecta el riñón, el corazón y el cerebro: proteinuria, miocardiopatía hipertrófica e ictus.",
+      "Las mujeres heterocigotas pueden tener clínica. Se tratan con enzima sustitutiva o migalastat si la mutación responde."
+     ]
+    },
+    {
+     "titulo": "Gaucher y otras lisosomales",
+     "puntos": [
+      "Gaucher es un déficit de glucocerebrosidasa, con herencia autosómica recesiva.",
+      "Da hepatoesplenomegalia, citopenias y lesiones óseas. El tipo 1 no afecta al sistema nervioso.",
+      "Se trata con enzima sustitutiva o con reducción de sustrato.",
+      "Tay-Sachs da mancha rojo cereza sin visceromegalia."
+     ]
+    },
+    {
+     "titulo": "Defectos del ciclo de la urea",
+     "puntos": [
+      "Causan hiperamoniemia con vómitos, letargia y coma, a menudo en el recién nacido.",
+      "El déficit de OTC es el más frecuente y está ligado al X.",
+      "Ante la sospecha, suspende las proteínas, administra glucosa y mide el amonio.",
+      "Prepara quelantes de amonio como el benzoato sódico. Con amonio muy alto, indica hemodiálisis."
+     ]
+    },
+    {
+     "titulo": "Hemocromatosis hereditaria",
+     "puntos": [
+      "La forma clásica se debe a homocigosis C282Y del gen HFE.",
+      "El cribado se hace con saturación de transferrina y ferritina, no con el gen HFE.",
+      "El estudio genético confirma el diagnóstico tras demostrar sobrecarga de hierro.",
+      "El tratamiento es la flebotomía periódica."
+     ]
+    },
+    {
+     "titulo": "Osteogénesis imperfecta",
+     "puntos": [
+      "Se debe sobre todo a mutaciones de COL1A1 o COL1A2, que codifican el colágeno tipo I.",
+      "Da fracturas con traumatismos leves, escleras azules, dentinogénesis imperfecta e hipoacusia.",
+      "El calcio, el fósforo y la fosfatasa alcalina son normales.",
+      "En niños con fracturas repetidas, el diagnóstico diferencial principal es el maltrato."
+     ]
+    },
+    {
+     "titulo": "Telangiectasia hemorrágica hereditaria",
+     "puntos": [
+      "Es la enfermedad de Rendu-Osler-Weber, con herencia autosómica dominante. Los genes principales son ENG y ACVRL1.",
+      "Cursa con epistaxis de repetición y telangiectasias mucocutáneas.",
+      "Las fístulas arteriovenosas pulmonares causan hipoxemia y poliglobulia. También producen embolias paradójicas y abscesos cerebrales.",
+      "Diferencia las telangiectasias de las arañas vasculares de la cirrosis, que tienen una arteriola central."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EMA autorizó en mayo de 2023 la pegunigalsidasa alfa (Elfabrio). Es una nueva enzima sustitutiva a largo plazo para adultos con Fabry confirmado.",
+     "fuente": "EMA 2023 · EPAR de Elfabrio (pegunigalsidasa alfa)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elfabrio",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué tipo de enfermedad es Fabry?",
+     "r": "Una enfermedad por depósito lisosomal (déficit de alfa-galactosidasa A)."
+    },
+    {
+     "p": "Cita tres signos típicos de Fabry.",
+     "r": "Neuropatía dolorosa, hipohidrosis y angioqueratomas."
+    },
+    {
+     "p": "Déficit de glucocerebrosidasa con hepatoesplenomegalia: ¿diagnóstico?",
+     "r": "Enfermedad de Gaucher."
+    },
+    {
+     "p": "¿Es el gen HFE la prueba de cribado de la hemocromatosis?",
+     "r": "No. Se criba con saturación de transferrina y ferritina."
+    },
+    {
+     "p": "¿Por qué la telangiectasia hemorrágica hereditaria da poliglobulia?",
+     "r": "Por hipoxemia debida a fístulas arteriovenosas pulmonares."
+    },
+    {
+     "p": "¿Qué enzima sustitutiva nueva autorizó la EMA en 2023 para Fabry?",
+     "r": "La pegunigalsidasa alfa (Elfabrio)."
+    }
+   ]
   }
  ],
  "asignacion": {
