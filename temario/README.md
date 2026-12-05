@@ -151,6 +151,24 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Trasplante renal](nefro/nefro-13.md) · 7 preguntas · 0.2 previstas
 - [Nefropatías hereditarias y pediátricas](nefro/nefro-14.md) · 5 preguntas · 0.2 previstas
 
+## Hematología · 6.2 preguntas previstas en 2027
+
+- [Anemia ferropénica y metabolismo del hierro](hemato/hemato-01.md) · 10 preguntas · 0.6 previstas
+- [Anemias megaloblásticas](hemato/hemato-02.md) · 5 preguntas · 0.1 previstas
+- [Anemias hemolíticas congénitas](hemato/hemato-03.md) · 10 preguntas · 0.3 previstas
+- [Anemias hemolíticas adquiridas](hemato/hemato-04.md) · 10 preguntas · 0.6 previstas
+- [Insuficiencia medular y neutropenias](hemato/hemato-05.md) · 8 preguntas · 0.3 previstas
+- [Síndromes mielodisplásicos y leucemias agudas](hemato/hemato-06.md) · 11 preguntas · 0.4 previstas
+- [Neoplasias mieloproliferativas crónicas](hemato/hemato-07.md) · 13 preguntas · 0.5 previstas
+- [Leucemia linfática crónica y otros síndromes linfoproliferativos B](hemato/hemato-08.md) · 10 preguntas · 0.3 previstas
+- [Linfomas y síndromes histiocíticos](hemato/hemato-09.md) · 18 preguntas · 0.6 previstas
+- [Gammapatías monoclonales y amiloidosis](hemato/hemato-10.md) · 12 preguntas · 0.3 previstas
+- [Trombopenias y trombocitopatías](hemato/hemato-11.md) · 12 preguntas · 0.4 previstas
+- [Microangiopatías trombóticas](hemato/hemato-12.md) · 8 preguntas · 0.3 previstas
+- [Trastornos hemorrágicos de la coagulación](hemato/hemato-13.md) · 13 preguntas · 0.8 previstas
+- [Trombofilia y anticoagulación](hemato/hemato-14.md) · 9 preguntas · 0.2 previstas
+- [Transfusión y trasplante de progenitores hematopoyéticos](hemato/hemato-15.md) · 11 preguntas · 0.5 previstas
+
 ## Estadística y Epidemiología · 4.2 preguntas previstas en 2027
 
 - [Variables, estadística descriptiva y muestreo](estadistica/estadistica-01.md) · 7 preguntas · 0.1 previstas

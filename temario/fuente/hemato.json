@@ -1,0 +1,267 @@
+{
+ "asig": "hemato",
+ "temas": [
+  {
+   "id": "hemato-01",
+   "nombre": "Anemia ferropénica y metabolismo del hierro",
+   "resumen": "Hepcidina, diagnóstico de la ferropenia, búsqueda de la causa y anemia de trastornos crónicos. El MIR pregunta sobre todo qué estudio pedir según la causa probable del sangrado.",
+   "hechos": [
+    {"texto": "La anemia ferropénica es microcítica, hipocroma, arregenerativa y con ADE elevado. Puede asociar trombocitosis.", "preguntas": ["2012-093", "2023-200", "2026-178"], "nota": ""},
+    {"texto": "La ferritina sérica confirma la ferropenia.", "preguntas": ["2016-015", "2026-178"], "nota": ""},
+    {"texto": "En el varón o la mujer posmenopáusica con ferropenia se estudia el tubo digestivo: tacto rectal, colonoscopia y gastroscopia.", "preguntas": ["2009-108", "2023-200", "2026-178"], "nota": ""},
+    {"texto": "En la mujer joven con ferropenia la primera exploración es la ginecológica.", "preguntas": ["2014-104"], "nota": ""},
+    {"texto": "El hierro oral se mantiene hasta 6 meses tras corregir la anemia. Se suspende 10 días antes de la colonoscopia.", "preguntas": ["2009-108"], "nota": ""},
+    {"texto": "La inflamación y el aumento de hierro sérico estimulan la síntesis hepática de hepcidina. La hepcidina inhibe la ferroportina.", "preguntas": ["2024-026"], "nota": ""},
+    {"texto": "La ausencia de hepcidina causa sobrecarga de hierro.", "preguntas": ["2018-050"], "nota": ""},
+    {"texto": "En la ferropenia por sangrado menstrual la transferrina sérica está aumentada.", "preguntas": ["2024-155"], "nota": ""},
+    {"texto": "Hierro bajo con ferritina alta sugiere anemia de trastornos crónicos, por ejemplo en la polimialgia reumática.", "preguntas": ["2016-091"], "nota": ""}
+   ],
+   "diagrama": "flowchart TD\n  A[\"Anemia microcítica\"] --> B[\"Ferritina\"]\n  B --> C[\"Baja: ferropenia\"]\n  B --> D[\"Alta con hierro bajo: trastornos crónicos\"]\n  C --> E[\"Mujer joven: exploración ginecológica\"]\n  C --> F[\"Varón o mujer mayor: estudio digestivo\"]"
+  },
+  {
+   "id": "hemato-02",
+   "nombre": "Anemias megaloblásticas",
+   "resumen": "Déficit de vitamina B12 y de ácido fólico y causas de macrocitosis. El MIR pregunta la clínica neurológica del déficit de B12.",
+   "hechos": [
+    {"texto": "Anemia macrocítica grave con reticulocitos bajos, LDH muy alta y bilirrubina indirecta alta sugiere déficit de vitamina B12.", "preguntas": ["2011-080", "2017-016"], "nota": ""},
+    {"texto": "La neuropatía periférica aparece en el déficit de B12, no en el de ácido fólico.", "preguntas": ["2013-092"], "nota": ""},
+    {"texto": "Macrocitosis, megaloblastosis, hipersegmentación de neutrófilos y LDH alta son comunes a ambos déficits.", "preguntas": ["2013-092"], "nota": ""},
+    {"texto": "Anemia macrocítica con clínica neurológica y Coombs negativo se trata con vitamina B12 parenteral.", "preguntas": ["2017-016"], "nota": ""},
+    {"texto": "La gastritis atrófica tipo A con hipergastrinemia en una paciente con autoinmunidad causa anemia por malabsorción.", "preguntas": ["2018-106"], "nota": ""},
+    {"texto": "Alcoholismo, SMD y déficit de B12 causan macrocitosis. La intoxicación por plomo no.", "preguntas": ["2019-095"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "hemato-03",
+   "nombre": "Anemias hemolíticas congénitas",
+   "resumen": "Datos generales de hemólisis, esferocitosis hereditaria y drepanocitosis. El MIR pregunta sobre todo la esferocitosis.",
+   "hechos": [
+    {"texto": "Anemia hemolítica crónica con Coombs negativo, esplenomegalia y colelitiasis familiar precoz sugiere esferocitosis hereditaria.", "preguntas": ["2013-093", "2019-096", "2021-172"], "nota": ""},
+    {"texto": "La esferocitosis hereditaria cursa con CHCM elevada y reticulocitosis.", "preguntas": ["2019-096"], "nota": ""},
+    {"texto": "La esplenectomía es el tratamiento de elección de la esferocitosis sintomática.", "preguntas": ["2015-077"], "nota": ""},
+    {"texto": "La drepanocitosis da crisis vasooclusivas dolorosas, úlceras en piernas y artralgias en pacientes de origen africano.", "preguntas": ["2017-017", "2023-010"], "nota": ""},
+    {"texto": "La drepanocitosis se sospecha con el estudio morfológico de sangre periférica.", "preguntas": ["2009-109"], "nota": ""},
+    {"texto": "Las adenopatías no son propias del síndrome hemolítico.", "preguntas": ["2012-092"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "hemato-04",
+   "nombre": "Anemias hemolíticas adquiridas",
+   "resumen": "Anemia hemolítica autoinmune, HPN, hemoglobinuria a frigore y enfermedad hemolítica del recién nacido. El MIR pregunta casi siempre el test de Coombs como primera prueba.",
+   "hechos": [
+    {"texto": "Ante anemia hemolítica, sobre todo en una paciente con lupus, la primera prueba es el test de Coombs directo.", "preguntas": ["2012-071", "2015-078", "2020-157", "2022-180", "2021-173"], "nota": ""},
+    {"texto": "El Coombs directo detecta IgG o C3 sobre la membrana del hematíe.", "preguntas": ["2021-173"], "nota": ""},
+    {"texto": "La anemia hemolítica autoinmune asociada a infección respiratoria, con esferocitos y panaglutinina, se trata con corticoides.", "preguntas": ["2012-094"], "nota": ""},
+    {"texto": "Orina rojiza recidivante, dolor abdominal y trombosis mesentérica sugieren hemoglobinuria paroxística nocturna.", "preguntas": ["2026-143"], "nota": ""},
+    {"texto": "El eculizumab es eficaz en la hemoglobinuria paroxística nocturna.", "preguntas": ["2017-229"], "nota": ""},
+    {"texto": "Hemólisis intravascular tras exposición al frío con anticuerpo anti-P indica hemoglobinuria paroxística a frigore.", "preguntas": ["2025-021"], "nota": ""},
+    {"texto": "Los anticuerpos IgG causan la enfermedad hemolítica del recién nacido porque atraviesan la placenta.", "preguntas": ["2016-046"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "hemato-05",
+   "nombre": "Insuficiencia medular y neutropenias",
+   "resumen": "Aplasia medular adquirida, anemia de Fanconi, aplasia pura de células rojas y neutropenia. El MIR pregunta el tratamiento de la aplasia según la edad.",
+   "hechos": [
+    {"texto": "La aplasia medular grave en el paciente joven se trata con trasplante alogénico de un hermano HLA idéntico.", "preguntas": ["2009-110", "2013-232"], "nota": ""},
+    {"texto": "La aplasia medular grave en el paciente mayor se trata con ciclosporina y globulina antitimocítica.", "preguntas": ["2014-103"], "nota": ""},
+    {"texto": "La aplasia medular cursa con pancitopenia, sin blastos y con médula acelular rica en adipocitos.", "preguntas": ["2009-110"], "nota": ""},
+    {"texto": "La anemia de Fanconi da malformaciones esqueléticas, renales, pigmentarias y talla baja.", "preguntas": ["2021-081", "2025-033"], "nota": ""},
+    {"texto": "En la anemia de Fanconi la aplasia no suele aparecer en los primeros meses de vida. El TPH cura la aplasia pero no elimina el riesgo de cáncer.", "preguntas": ["2021-081"], "nota": ""},
+    {"texto": "Anemia grave con reticulocitos 0 %, LDH normal y Coombs negativo en una LLC indica aplasia pura de células rojas.", "preguntas": ["2011-081"], "nota": ""},
+    {"texto": "La causa más frecuente de neutropenia grave es la iatrogénica por fármacos.", "preguntas": ["2021-171"], "nota": ""},
+    {"texto": "La LMC es la causa menos probable de pancitopenia. Aplasia, SMD, LAM y mielofibrosis sí la producen.", "preguntas": ["2011-085"], "nota": ""}
+   ],
+   "diagrama": "flowchart TD\n  A[\"Aplasia medular grave\"] --> B[\"Paciente joven con hermano HLA idéntico\"]\n  A --> C[\"Paciente mayor\"]\n  B --> D[\"Trasplante alogénico\"]\n  C --> E[\"Ciclosporina y globulina antitimocítica\"]"
+  },
+  {
+   "id": "hemato-06",
+   "nombre": "Síndromes mielodisplásicos y leucemias agudas",
+   "resumen": "SMD, leucemia aguda mieloide y promielocítica y lisis tumoral. El MIR pregunta el SMD 5q- y el tratamiento de la leucemia promielocítica.",
+   "hechos": [
+    {"texto": "El SMD con deleción 5q es de buen pronóstico y se trata con lenalidomida.", "preguntas": ["2016-094"], "nota": ""},
+    {"texto": "La azacitidina es útil en el SMD.", "preguntas": ["2012-095"], "nota": ""},
+    {"texto": "En el SMD la médula suele ser normo o hipercelular, con eritropoyesis ineficaz.", "preguntas": ["2009-107"], "nota": ""},
+    {"texto": "El IPSS usa blastos medulares, cariotipo y citopenias. No incluye la dependencia transfusional.", "preguntas": ["2017-097"], "nota": ""},
+    {"texto": "Un 15 % de blastos mieloides con citogenética normal se clasifica como SMD con exceso de blastos.", "preguntas": ["2024-154"], "nota": "Clasificaciones recientes, OMS 2022 e ICC, han cambiado los umbrales de blastos."},
+    {"texto": "La leucemia promielocítica da CID, pancitopenia y blastos con bastones de Auer en astillas.", "preguntas": ["2012-097"], "nota": ""},
+    {"texto": "La leucemia promielocítica con t(15;17) se trata con trióxido de arsénico, ATRA y soporte.", "preguntas": ["2020-106"], "nota": ""},
+    {"texto": "Los bastones de Auer son típicos de la leucemia aguda mieloide.", "preguntas": ["2021-005"], "nota": ""},
+    {"texto": "La lisis tumoral produce hiperuricemia, hiperfosfatemia y uremia. No produce hipercalcemia.", "preguntas": ["2023-204"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "hemato-07",
+   "nombre": "Neoplasias mieloproliferativas crónicas",
+   "resumen": "Policitemia vera, trombocitemia esencial, mielofibrosis, LMC y mastocitosis. El MIR pregunta JAK2 y la eritropoyetina baja en la policitemia vera.",
+   "hechos": [
+    {"texto": "La policitemia vera tiene eritropoyetina baja. La eritropoyetina elevada va contra el diagnóstico.", "preguntas": ["2009-111", "2013-096"], "nota": ""},
+    {"texto": "La mutación JAK2 V617F es criterio mayor de policitemia vera.", "preguntas": ["2012-096", "2013-096"], "nota": ""},
+    {"texto": "La policitemia vera cursa con leucocitosis, trombocitosis, esplenomegalia, B12 alta, prurito acuágeno y eritromelalgia.", "preguntas": ["2009-111", "2013-096", "2015-084"], "nota": ""},
+    {"texto": "La eritromelalgia con trombocitosis apoya una neoplasia mieloproliferativa y se estudia con JAK2.", "preguntas": ["2014-031", "2014-032"], "nota": ""},
+    {"texto": "La mielofibrosis da esplenomegalia grande, reacción leucoeritroblástica y dacriocitos.", "preguntas": ["2011-084", "2024-016", "2026-024"], "nota": ""},
+    {"texto": "Trombocitosis antigua seguida de anemia, leucoeritroblastosis, aspirado seco y JAK2 indica mielofibrosis post trombocitemia esencial.", "preguntas": ["2026-024"], "nota": ""},
+    {"texto": "El reordenamiento bcr/abl diagnostica LMC aunque predomine la trombocitosis.", "preguntas": ["2019-101"], "nota": ""},
+    {"texto": "El imatinib es el tratamiento clave de la LMC.", "preguntas": ["2017-096"], "nota": ""},
+    {"texto": "El mieloma múltiple no es un síndrome mieloproliferativo crónico.", "preguntas": ["2009-233"], "nota": ""},
+    {"texto": "El criterio mayor de mastocitosis sistémica son los infiltrados densos multifocales de más de 15 mastocitos en tejido extracutáneo.", "preguntas": ["2021-039"], "nota": ""},
+    {"texto": "El prurito es típico de Hodgkin, policitemia vera, micosis fungoide y mastocitosis. No de la LAM.", "preguntas": ["2015-084"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "hemato-08",
+   "nombre": "Leucemia linfática crónica y otros síndromes linfoproliferativos B",
+   "resumen": "LLC, tricoleucemia y linfoma del manto. El MIR pregunta el manejo expectante de la LLC precoz y sus complicaciones.",
+   "hechos": [
+    {"texto": "Linfocitosis asintomática sin adenopatías ni citopenias en un anciano sugiere LLC.", "preguntas": ["2014-019", "2020-105"], "nota": ""},
+    {"texto": "La LLC precoz asintomática no se trata: control clínico y analítico periódico.", "preguntas": ["2014-020", "2020-105"], "nota": ""},
+    {"texto": "La LLC se complica con hipogammaglobulinemia, anemia hemolítica autoinmune y segundas neoplasias. No con trombosis venosas.", "preguntas": ["2011-083", "2017-098"], "nota": ""},
+    {"texto": "La tricoleucemia cursa con pancitopenia, esplenomegalia, fibrosis medular y linfocitos peludos. No con masa mediastínica.", "preguntas": ["2009-256", "2016-095"], "nota": ""},
+    {"texto": "La t(11;14) con ciclina D1 es característica del linfoma del manto. Es CD5 y CD20 positivo y afecta al tubo digestivo.", "preguntas": ["2009-114", "2022-161"], "nota": ""},
+    {"texto": "En la LLC las hipermutaciones de IgVH son de buen pronóstico. ZAP70, CD38 y TP53 son de mal pronóstico.", "preguntas": ["2019-099"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "hemato-09",
+   "nombre": "Linfomas y síndromes histiocíticos",
+   "resumen": "Hodgkin, linfoma difuso de células grandes B, folicular, Burkitt, MALT, CAR-T y hemofagocitosis. El MIR pregunta el linfoma folicular y el Burkitt.",
+   "hechos": [
+    {"texto": "El linfoma folicular es indolente, el segundo más frecuente en Occidente y puede transformarse en linfoma B difuso de célula grande.", "preguntas": ["2020-108", "2019-100"], "nota": ""},
+    {"texto": "El linfoma folicular asintomático y de baja carga se observa sin tratar.", "preguntas": ["2016-176", "2019-100", "2020-108"], "nota": ""},
+    {"texto": "La célula del linfoma folicular deriva del centro germinal del ganglio, no de la médula ósea.", "preguntas": ["2020-108"], "nota": ""},
+    {"texto": "El linfoma de Burkitt tiene t(8;14) con activación de c-MYC.", "preguntas": ["2012-099"], "nota": ""},
+    {"texto": "Masa abdominal grande con LDH y úrico muy altos sugiere Burkitt. Se trata con quimioterapia intensiva con rituximab y profilaxis del SNC.", "preguntas": ["2015-021", "2015-022"], "nota": ""},
+    {"texto": "El linfoma difuso de células grandes B es el linfoma más frecuente en nuestro medio.", "preguntas": ["2012-098"], "nota": ""},
+    {"texto": "Hodgkin con adenopatías a ambos lados del diafragma, sin médula afectada y con síntomas B es estadio III-B.", "preguntas": ["2009-112"], "nota": ""},
+    {"texto": "El Hodgkin clásico estadio IIA se trata con 2 a 4 ciclos de ABVD y radioterapia en campo afecto.", "preguntas": ["2014-109"], "nota": ""},
+    {"texto": "Algunos linfomas MALT gástricos se curan con tratamiento antibiótico.", "preguntas": ["2013-097"], "nota": ""},
+    {"texto": "El VHH-8 produce el linfoma primario de cavidades.", "preguntas": ["2025-147"], "nota": ""},
+    {"texto": "El síndrome de liberación de citocinas tras CAR-T se debe a un aumento de IL-6 e IL-1.", "preguntas": ["2026-175"], "nota": ""},
+    {"texto": "Ante sospecha de síndrome hemofagocítico se hace estudio de médula ósea y, si se confirma, tratamiento inmunosupresor. En la forma genética se busca donante para TPH.", "preguntas": ["2014-120", "2015-219"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "hemato-10",
+   "nombre": "Gammapatías monoclonales y amiloidosis",
+   "resumen": "Mieloma múltiple, macroglobulinemia de Waldenström y amiloidosis AL. El MIR pregunta el diagnóstico inicial del mieloma y su tratamiento según la edad.",
+   "hechos": [
+    {"texto": "El mieloma se sospecha por dolor óseo, anemia, insuficiencia renal, VSG alta o hipercalcemia.", "preguntas": ["2018-011", "2023-139", "2017-101"], "nota": ""},
+    {"texto": "El mieloma se confirma con electroforesis sérica y urinaria y aspirado de médula ósea.", "preguntas": ["2014-107", "2018-011"], "nota": ""},
+    {"texto": "En el paciente joven con mieloma, la quimioterapia a dosis altas con autotrasplante alarga la supervivencia libre de progresión.", "preguntas": ["2009-115", "2015-082"], "nota": ""},
+    {"texto": "En el paciente mayor no candidato a trasplante la inducción usa tres fármacos, por ejemplo bortezomib, melfalán y prednisona.", "preguntas": ["2017-101"], "nota": ""},
+    {"texto": "En el mieloma la radioterapia trata las complicaciones. La citogenética, la albúmina y la beta2-microglobulina dan el pronóstico.", "preguntas": ["2015-082"], "nota": ""},
+    {"texto": "Hipogammaglobulinemia sérica con cadenas ligeras en orina e insuficiencia renal sugiere mieloma de cadenas ligeras.", "preguntas": ["2014-105"], "nota": ""},
+    {"texto": "La amiloidosis AL se confirma con aspirado o biopsia de grasa abdominal.", "preguntas": ["2018-110"], "nota": ""},
+    {"texto": "La macroglosia sugiere amiloidosis.", "preguntas": ["2011-133"], "nota": ""},
+    {"texto": "La macroglobulinemia de Waldenström da IgM monoclonal, hiperviscosidad, adenopatías y esplenomegalia. No da lesiones osteolíticas.", "preguntas": ["2013-099"], "nota": ""},
+    {"texto": "El mieloma múltiple no suele dar esplenomegalia palpable.", "preguntas": ["2014-231"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "hemato-11",
+   "nombre": "Trombopenias y trombocitopatías",
+   "resumen": "PTI, seudotrombocitopenia, trombopenia por heparina y trombocitopatías congénitas. El MIR pregunta descartar la seudotrombocitopenia con el frotis.",
+   "hechos": [
+    {"texto": "Ante trombopenia aislada asintomática, primero se mira el frotis para descartar seudotrombocitopenia por EDTA.", "preguntas": ["2015-083", "2018-112", "2023-147"], "nota": ""},
+    {"texto": "La PTI es trombopenia aislada con plaquetas grandes, sin esplenomegalia. Se diagnostica por exclusión.", "preguntas": ["2013-098", "2020-107", "2014-108"], "nota": ""},
+    {"texto": "En la PTI la médula tiene megacariocitos normales o aumentados.", "preguntas": ["2013-098"], "nota": ""},
+    {"texto": "La PTI con plaquetas muy bajas se trata con prednisona.", "preguntas": ["2014-108"], "nota": ""},
+    {"texto": "En la PTI se transfunden plaquetas solo si hay hemorragia grave con repercusión hemodinámica.", "preguntas": ["2011-082"], "nota": ""},
+    {"texto": "La mutación JAK2 no es necesaria en el estudio de una PTI.", "preguntas": ["2016-096"], "nota": ""},
+    {"texto": "La heparina puede causar trombopenia, típicamente unos días después de la cirugía.", "preguntas": ["2012-100", "2025-146"], "nota": ""},
+    {"texto": "La GP IIb/IIIa forma los enlaces cruzados de la agregación plaquetaria.", "preguntas": ["2009-249"], "nota": ""},
+    {"texto": "La tromboastenia de Glanzmann no agrega con ADP, colágeno ni epinefrina, pero sí con ristocetina. Falta la GP IIb/IIIa.", "preguntas": ["2018-111"], "nota": ""}
+   ],
+   "diagrama": "flowchart TD\n  A[\"Trombopenia aislada\"] --> B[\"Frotis\"]\n  B --> C[\"Agregados: seudotrombocitopenia por EDTA\"]\n  B --> D[\"Plaquetas grandes sin agregados\"]\n  D --> E[\"PTI por exclusión\"]\n  E --> F[\"Prednisona si plaquetas muy bajas\"]"
+  },
+  {
+   "id": "hemato-12",
+   "nombre": "Microangiopatías trombóticas",
+   "resumen": "Púrpura trombótica trombocitopénica y anemia hemolítica microangiopática. El MIR pregunta el cuadro clínico y la plasmaféresis urgente.",
+   "hechos": [
+    {"texto": "Anemia hemolítica con Coombs negativo, esquistocitos, trombopenia, coagulación normal y clínica neurológica sugiere PTT.", "preguntas": ["2014-106", "2015-079", "2022-160", "2012-229"], "nota": ""},
+    {"texto": "La PTT se trata con plasmaféresis urgente.", "preguntas": ["2012-229", "2015-079"], "nota": ""},
+    {"texto": "Ante sospecha de PTT se hace un frotis de sangre periférica. No se espera al resultado de ADAMTS13 para tratar.", "preguntas": ["2017-099"], "nota": ""},
+    {"texto": "La ticlopidina puede desencadenar una PTT.", "preguntas": ["2014-106"], "nota": ""},
+    {"texto": "Los esquistocitos en el frotis indican anemia hemolítica microangiopática.", "preguntas": ["2018-010"], "nota": ""},
+    {"texto": "En el caso de microangiopatía con trombopenia grave de 2024-145, el examen dio como correcta la transfusión de plaquetas.", "preguntas": ["2024-145"], "nota": "En la PTT las guías desaconsejan transfundir plaquetas salvo sangrado grave. El enunciado está truncado."}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "hemato-13",
+   "nombre": "Trastornos hemorrágicos de la coagulación",
+   "resumen": "Enfermedad de von Willebrand, hemofilias, déficit de factor VII y CID. El MIR pregunta cómo interpretar TP, TTPa y agregación con ristocetina.",
+   "hechos": [
+    {"texto": "Sangrado mucoso familiar con tiempo de hemorragia y TTPa alargados y TP normal sugiere enfermedad de von Willebrand.", "preguntas": ["2009-116", "2011-087", "2015-081", "2026-138"], "nota": ""},
+    {"texto": "En la enfermedad de von Willebrand baja el factor VIII y falla la agregación con ristocetina. Se confirma midiendo el factor vW.", "preguntas": ["2009-116", "2015-081", "2026-138"], "nota": ""},
+    {"texto": "El déficit de factor VII alarga solo el TP y se corrige con plasma normal.", "preguntas": ["2016-092", "2022-026", "2026-176"], "nota": ""},
+    {"texto": "Hemartros en un niño varón con TTPa alargado que corrige con mezcla sugiere hemofilia A, hemofilia B o von Willebrand tipo 3.", "preguntas": ["2013-094", "2026-176"], "nota": ""},
+    {"texto": "La CID cursa con trombopenia, fibrinógeno bajo, TP y TTPa alargados, dímero D alto y esquistocitos.", "preguntas": ["2019-102", "2023-150"], "nota": ""},
+    {"texto": "En la CID la antitrombina y la proteína C están bajas por consumo.", "preguntas": ["2023-150"], "nota": ""},
+    {"texto": "La hemofilia con inhibidor de alto título y sangrado agudo se trata con factor VII activado recombinante.", "preguntas": ["2025-145"], "nota": ""},
+    {"texto": "El trasplante hepático cura la hemofilia A porque el hígado sintetiza el factor VIII.", "preguntas": ["2023-148"], "nota": ""}
+   ],
+   "diagrama": "flowchart TD\n  A[\"Estudio de coagulación\"] --> B[\"TP alargado, TTPa normal\"]\n  A --> C[\"TTPa alargado, TP normal\"]\n  A --> D[\"TP y TTPa alargados, fibrinógeno bajo\"]\n  B --> E[\"Déficit de factor VII\"]\n  C --> F[\"Hemofilia A o B, von Willebrand\"]\n  D --> G[\"CID\"]"
+  },
+  {
+   "id": "hemato-14",
+   "nombre": "Trombofilia y anticoagulación",
+   "resumen": "Trombofilias hereditarias y adquiridas, anticoagulación en el embarazo y reversión de anticoagulantes. El MIR pregunta el síndrome antifosfolípido y el factor V Leiden.",
+   "hechos": [
+    {"texto": "Trombosis con abortos y TTPa alargado sugiere síndrome antifosfolípido. Se pide anticoagulante lúpico.", "preguntas": ["2015-085"], "nota": ""},
+    {"texto": "El factor V Leiden y la mutación de la protrombina son las trombofilias genéticas más frecuentes.", "preguntas": ["2017-094"], "nota": ""},
+    {"texto": "La portadora heterocigota de factor V Leiden sin trombosis previa recibe HBPM profiláctica en el puerperio. En el embarazo es opcional.", "preguntas": ["2012-101"], "nota": ""},
+    {"texto": "La TVP en el embarazo se trata solo con HBPM. Tras el parto se puede pasar a dicumarínicos.", "preguntas": ["2011-086"], "nota": ""},
+    {"texto": "La resistencia a la heparina sódica sugiere déficit de antitrombina.", "preguntas": ["2019-097"], "nota": ""},
+    {"texto": "La necrosis cutánea al iniciar acenocumarol sugiere déficit de proteína C.", "preguntas": ["2016-093"], "nota": ""},
+    {"texto": "El idarucizumab revierte el dabigatrán.", "preguntas": ["2019-098"], "nota": ""},
+    {"texto": "La trombofilia da trombosis precoces y recidivantes y puede exigir tratamientos más largos. No obliga a usar heparina no fraccionada.", "preguntas": ["2009-117"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "hemato-15",
+   "nombre": "Transfusión y trasplante de progenitores hematopoyéticos",
+   "resumen": "Compatibilidad, reacciones transfusionales, EICH y complicaciones del TPH. El MIR pregunta la EICH y el efecto injerto contra leucemia.",
+   "hechos": [
+    {"texto": "La EICH es propia del trasplante alogénico. La causan los linfocitos T del donante.", "preguntas": ["2009-118", "2016-099"], "nota": ""},
+    {"texto": "Quitar los linfocitos del donante no mejora el implante. La profilaxis de EICH es ciclosporina y metotrexato.", "preguntas": ["2016-099"], "nota": ""},
+    {"texto": "La EICH aguda con exantema palmoplantar y diarrea se trata con esteroides a dosis altas.", "preguntas": ["2018-109"], "nota": ""},
+    {"texto": "El efecto injerto contra leucemia es mayor en el trasplante alogénico que en el autólogo.", "preguntas": ["2018-113"], "nota": ""},
+    {"texto": "Sin donante HLA idéntico se puede usar sangre de cordón o un donante haploidéntico.", "preguntas": ["2018-113"], "nota": ""},
+    {"texto": "Aumento de peso, hepatomegalia dolorosa, ascitis e ictericia en las primeras semanas sugieren síndrome de obstrucción sinusoidal. Se trata con defibrotide.", "preguntas": ["2019-104"], "nota": ""},
+    {"texto": "Con quimerismo completo el receptor adquiere el grupo sanguíneo y el cariotipo del donante.", "preguntas": ["2024-156", "2025-148"], "nota": ""},
+    {"texto": "Fiebre, escalofríos, hipotensión y dolor lumbar a los pocos minutos de transfundir indican reacción hemolítica aguda.", "preguntas": ["2016-097"], "nota": ""},
+    {"texto": "La irradiación de hematíes y plaquetas previene la EICH asociada a transfusión.", "preguntas": ["2019-103"], "nota": ""},
+    {"texto": "Sin hematíes A+, un receptor A+ puede recibir hematíes 0+ y plasma AB.", "preguntas": ["2016-098"], "nota": ""}
+   ],
+   "diagrama": ""
+  }
+ ],
+ "asignacion": {
+  "2009-108": "hemato-01", "2012-093": "hemato-01", "2014-104": "hemato-01", "2016-015": "hemato-01", "2016-091": "hemato-01", "2018-050": "hemato-01", "2023-200": "hemato-01", "2024-026": "hemato-01", "2024-155": "hemato-01", "2026-178": "hemato-01",
+  "2011-080": "hemato-02", "2013-092": "hemato-02", "2017-016": "hemato-02", "2018-106": "hemato-02", "2019-095": "hemato-02",
+  "2009-109": "hemato-03", "2010-104": "hemato-03", "2013-093": "hemato-03", "2015-077": "hemato-03", "2017-017": "hemato-03", "2019-096": "hemato-03", "2021-172": "hemato-03", "2023-010": "hemato-03", "2010-103": "hemato-03", "2012-092": "hemato-03",
+  "2012-071": "hemato-04", "2012-094": "hemato-04", "2015-078": "hemato-04", "2020-157": "hemato-04", "2021-173": "hemato-04", "2022-180": "hemato-04", "2017-229": "hemato-04", "2025-021": "hemato-04", "2026-143": "hemato-04", "2016-046": "hemato-04",
+  "2009-110": "hemato-05", "2013-232": "hemato-05", "2014-103": "hemato-05", "2021-081": "hemato-05", "2025-033": "hemato-05", "2021-171": "hemato-05", "2011-081": "hemato-05", "2011-085": "hemato-05",
+  "2009-107": "hemato-06", "2010-109": "hemato-06", "2012-095": "hemato-06", "2016-094": "hemato-06", "2017-097": "hemato-06", "2024-154": "hemato-06", "2010-108": "hemato-06", "2012-097": "hemato-06", "2020-106": "hemato-06", "2021-005": "hemato-06", "2023-204": "hemato-06",
+  "2009-111": "hemato-07", "2009-233": "hemato-07", "2011-084": "hemato-07", "2012-096": "hemato-07", "2013-096": "hemato-07", "2014-031": "hemato-07", "2014-032": "hemato-07", "2017-096": "hemato-07", "2019-101": "hemato-07", "2024-016": "hemato-07", "2026-024": "hemato-07", "2021-039": "hemato-07", "2015-084": "hemato-07",
+  "2009-114": "hemato-08", "2009-256": "hemato-08", "2011-083": "hemato-08", "2014-019": "hemato-08", "2014-020": "hemato-08", "2016-095": "hemato-08", "2017-098": "hemato-08", "2019-099": "hemato-08", "2020-105": "hemato-08", "2022-161": "hemato-08",
+  "2009-112": "hemato-09", "2010-110": "hemato-09", "2010-231": "hemato-09", "2012-098": "hemato-09", "2012-099": "hemato-09", "2013-097": "hemato-09", "2014-109": "hemato-09", "2015-021": "hemato-09", "2015-022": "hemato-09", "2016-176": "hemato-09", "2018-035": "hemato-09", "2019-100": "hemato-09", "2020-008": "hemato-09", "2020-108": "hemato-09", "2025-147": "hemato-09", "2026-175": "hemato-09", "2014-120": "hemato-09", "2015-219": "hemato-09",
+  "2009-115": "hemato-10", "2010-229": "hemato-10", "2011-133": "hemato-10", "2013-099": "hemato-10", "2014-105": "hemato-10", "2014-107": "hemato-10", "2014-231": "hemato-10", "2015-082": "hemato-10", "2017-101": "hemato-10", "2018-011": "hemato-10", "2018-110": "hemato-10", "2023-139": "hemato-10",
+  "2009-249": "hemato-11", "2011-082": "hemato-11", "2013-098": "hemato-11", "2014-108": "hemato-11", "2015-083": "hemato-11", "2016-096": "hemato-11", "2018-111": "hemato-11", "2018-112": "hemato-11", "2020-107": "hemato-11", "2023-147": "hemato-11", "2012-100": "hemato-11", "2025-146": "hemato-11",
+  "2010-105": "hemato-12", "2012-229": "hemato-12", "2014-106": "hemato-12", "2015-079": "hemato-12", "2017-099": "hemato-12", "2018-010": "hemato-12", "2022-160": "hemato-12", "2024-145": "hemato-12",
+  "2009-116": "hemato-13", "2010-106": "hemato-13", "2011-087": "hemato-13", "2013-094": "hemato-13", "2015-081": "hemato-13", "2016-092": "hemato-13", "2022-026": "hemato-13", "2023-148": "hemato-13", "2025-145": "hemato-13", "2026-138": "hemato-13", "2026-176": "hemato-13", "2019-102": "hemato-13", "2023-150": "hemato-13",
+  "2009-117": "hemato-14", "2010-111": "hemato-14", "2011-086": "hemato-14", "2012-101": "hemato-14", "2015-085": "hemato-14", "2016-093": "hemato-14", "2017-094": "hemato-14", "2019-097": "hemato-14", "2019-098": "hemato-14",
+  "2009-118": "hemato-15", "2010-107": "hemato-15", "2016-097": "hemato-15", "2016-098": "hemato-15", "2016-099": "hemato-15", "2018-109": "hemato-15", "2018-113": "hemato-15", "2019-103": "hemato-15", "2019-104": "hemato-15", "2024-156": "hemato-15", "2025-148": "hemato-15"
+ }
+}
