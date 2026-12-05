@@ -164,6 +164,19 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Vasculitis de pequeño y mediano vaso y Behçet](reuma/reuma-11.md) · 13 preguntas · 1.0 previstas
 - [Autoinflamatorias, IgG4 y otras](reuma/reuma-12.md) · 8 preguntas · 0.6 previstas
 
+## Oncología y Cuidados paliativos · 8.2 preguntas previstas en 2027
+
+- [Biología molecular del cáncer](onco/onco-01.md) · 6 preguntas · 0.2 previstas
+- [Diagnóstico, origen desconocido y otros tumores](onco/onco-02.md) · 17 preguntas · 0.8 previstas
+- [Tratamiento oncológico: dianas, inmunoterapia y radioterapia](onco/onco-03.md) · 19 preguntas · 1.4 previstas
+- [Urgencias oncológicas](onco/onco-04.md) · 12 preguntas · 1.0 previstas
+- [Cáncer de pulmón](onco/onco-05.md) · 14 preguntas · 0.7 previstas
+- [Cáncer de mama](onco/onco-06.md) · 20 preguntas · 1.2 previstas
+- [Cáncer colorrectal](onco/onco-07.md) · 8 preguntas · 0.6 previstas
+- [Cáncer de cabeza y cuello](onco/onco-08.md) · 5 preguntas · 0.4 previstas
+- [Dolor oncológico](onco/onco-09.md) · 13 preguntas · 0.9 previstas
+- [Control de síntomas y final de vida](onco/onco-10.md) · 20 preguntas · 1.0 previstas
+
 ## Pediatría · 8.1 preguntas previstas en 2027
 
 - [Crecimiento, desarrollo y pubertad](pedia/pedia-01.md) · 10 preguntas · 0.2 previstas

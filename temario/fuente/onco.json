@@ -1,0 +1,192 @@
+{
+ "asig": "onco",
+ "temas": [
+  {
+   "id": "onco-01",
+   "nombre": "Biología molecular del cáncer",
+   "resumen": "Oncogenes, genes supresores, cáncer hereditario y ensayos clínicos en oncología. El MIR pregunta el comportamiento dominante de los oncogenes y los genes más mutados.",
+   "hechos": [
+    {"texto": "Los oncogenes se comportan de forma dominante.", "preguntas": ["2018-055"], "nota": ""},
+    {"texto": "HER2/neu es un oncogén que codifica un receptor de membrana con actividad tirosina quinasa.", "preguntas": ["2015-216"], "nota": ""},
+    {"texto": "p53 es el gen con mutaciones adquiridas más frecuentes en el cáncer de mama.", "preguntas": ["2015-167"], "nota": ""},
+    {"texto": "BRAF es el gen mutado con más frecuencia en el melanoma.", "preguntas": ["2012-219"], "nota": ""},
+    {"texto": "El cáncer colorrectal hereditario no polipósico se hereda de forma autosómica dominante, con mutaciones germinales en genes reparadores.", "preguntas": ["2019-052"], "nota": ""},
+    {"texto": "Las mutaciones germinales de APC causan la poliposis hereditaria.", "preguntas": ["2019-052"], "nota": ""},
+    {"texto": "En un ensayo fase III se estratifica la aleatorización por los factores pronósticos conocidos.", "preguntas": ["2018-210"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "onco-02",
+   "nombre": "Diagnóstico, origen desconocido y otros tumores",
+   "resumen": "Tumor de origen desconocido, marcadores, síndromes paraneoplásicos y tumores sólidos poco frecuentes. El MIR pregunta qué primario sugiere cada presentación.",
+   "hechos": [
+    {"texto": "Ante metástasis de primario desconocido, la primera prueba es una PAAF de la lesión.", "preguntas": ["2011-118"], "nota": ""},
+    {"texto": "Las metástasis cerebrales múltiples en un exfumador sugieren cáncer de pulmón.", "preguntas": ["2012-124"], "nota": ""},
+    {"texto": "El cáncer de próstata es un origen improbable de metástasis hepáticas.", "preguntas": ["2009-139"], "nota": ""},
+    {"texto": "Masa mediastínica con LDH, beta-hCG y alfafetoproteína altas sugiere tumor germinal no seminomatoso extragonadal.", "preguntas": ["2020-071"], "nota": ""},
+    {"texto": "La adenopatía supraclavicular tiene el mayor riesgo de malignidad.", "preguntas": ["2023-191"], "nota": ""},
+    {"texto": "La encefalitis por anticuerpos anti-NMDA en una mujer joven se asocia a teratoma ovárico.", "preguntas": ["2024-152"], "nota": ""},
+    {"texto": "El mesotelioma pleural se asocia a acropaquias y puede aparecer años después en la radiografía de control.", "preguntas": ["2015-137", "2019-024"], "nota": ""},
+    {"texto": "La gammagrafía con octreótido localiza el tumor primario en el síndrome carcinoide.", "preguntas": ["2017-212"], "nota": ""},
+    {"texto": "La PET-TC con FDG no es útil en los linfomas no Hodgkin de bajo grado.", "preguntas": ["2024-149"], "nota": ""},
+    {"texto": "El osteosarcoma se trata con quimioterapia neoadyuvante, cirugía y quimioterapia adyuvante.", "preguntas": ["2018-177"], "nota": ""},
+    {"texto": "El índice de Breslow es el factor pronóstico más importante del melanoma estadio I.", "preguntas": ["2014-217"], "nota": ""},
+    {"texto": "Una masa pélvica compleja posmenopáusica exige exploración quirúrgica. La diabetes de reciente inicio aparece en un tercio de los cánceres de páncreas avanzados.", "preguntas": ["2017-169", "2019-085"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "onco-03",
+   "nombre": "Tratamiento oncológico: dianas, inmunoterapia y radioterapia",
+   "resumen": "Mecanismo y toxicidad de terapias dirigidas, inmunoterapia y radioterapia. El MIR pregunta el mecanismo anti-PD-1 y la toxicidad típica de cada fármaco.",
+   "hechos": [
+    {"texto": "Los anti-PD-1 bloquean un regulador negativo de los linfocitos T y potencian los linfocitos T CD8+ antitumorales.", "preguntas": ["2020-185", "2022-034"], "nota": ""},
+    {"texto": "Pembrolizumab se une a PD-1. La expresión de PD-L1 se determina por inmunohistoquímica.", "preguntas": ["2025-141", "2026-131"], "nota": ""},
+    {"texto": "La hepatitis inmunomediada por nivolumab se trata con prednisona 1 mg/kg.", "preguntas": ["2025-119"], "nota": ""},
+    {"texto": "En melanoma BRAF V600E con miastenia gravis se prefiere dabrafenib-trametinib a la inmunoterapia.", "preguntas": ["2026-133"], "nota": ""},
+    {"texto": "Trastuzumab exige ecocardiograma antes de empezar.", "preguntas": ["2025-047"], "nota": ""},
+    {"texto": "Cetuximab produce rash acneiforme proporcional a su eficacia.", "preguntas": ["2012-123"], "nota": ""},
+    {"texto": "Bevacizumab puede causar síndrome de leucoencefalopatía posterior reversible con HTA grave.", "preguntas": ["2019-214"], "nota": ""},
+    {"texto": "Denosumab puede causar osteonecrosis mandibular.", "preguntas": ["2018-123"], "nota": ""},
+    {"texto": "Imatinib, sunitinib y temozolomida: GIST, renal de células claras metastásico y glioblastoma con MGMT metilado.", "preguntas": ["2013-004", "2015-109", "2023-145"], "nota": ""},
+    {"texto": "Nivolumab no es eficaz en el cáncer de próstata resistente a castración.", "preguntas": ["2018-188"], "nota": ""},
+    {"texto": "La radioterapia no está contraindicada en tumores pediátricos. Calma el dolor de las metástasis óseas.", "preguntas": ["2023-144"], "nota": ""},
+    {"texto": "La braquiterapia no es eficaz en el glioblastoma.", "preguntas": ["2022-158"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "onco-04",
+   "nombre": "Urgencias oncológicas",
+   "resumen": "Compresión medular, lisis tumoral, hipercalcemia, vena cava superior, meningitis carcinomatosa y neutropenia febril. El MIR pregunta la compresión medular y la lisis tumoral.",
+   "hechos": [
+    {"texto": "Ante sospecha de compresión medular se da dexametasona de inmediato.", "preguntas": ["2026-132", "2022-156"], "nota": ""},
+    {"texto": "La metástasis vertebral con fractura patológica comprime la médula. La RM es la prueba de elección.", "preguntas": ["2016-025", "2022-156"], "nota": ""},
+    {"texto": "El síndrome de lisis tumoral cursa con hiperpotasemia, hiperuricemia, hiperfosfatemia, hipocalcemia y FRA tras la quimioterapia.", "preguntas": ["2024-196", "2025-140"], "nota": ""},
+    {"texto": "La meningitis carcinomatosa da LCR con glucosa muy baja, proteínas altas y células mononucleares.", "preguntas": ["2009-056", "2020-170"], "nota": ""},
+    {"texto": "La hipercalcemia es la complicación metabólica más frecuente en el cáncer.", "preguntas": ["2022-155"], "nota": ""},
+    {"texto": "El cáncer de pulmón es la causa más frecuente de síndrome de vena cava superior.", "preguntas": ["2023-201"], "nota": ""},
+    {"texto": "Neutropenia febril: fiebre de 38,5 °C o más con menos de 500 neutrófilos/mm3.", "preguntas": ["2025-142"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "onco-05",
+   "nombre": "Cáncer de pulmón",
+   "resumen": "Estadificación, tratamiento por estadio, microcítico y biomarcadores. El MIR pregunta qué estadio se opera y el tratamiento del microcítico.",
+   "hechos": [
+    {"texto": "El microcítico se trata con quimiorradioterapia, con radioterapia torácica simultánea a los dos primeros ciclos.", "preguntas": ["2020-072", "2021-142"], "nota": ""},
+    {"texto": "El microcítico se trata con carboplatino y etopósido.", "preguntas": ["2012-010"], "nota": ""},
+    {"texto": "El microcítico causa SIADH y síndrome de vena cava superior.", "preguntas": ["2009-043", "2026-012"], "nota": ""},
+    {"texto": "No microcítico con afectación hiliar ipsilateral: cirugía y quimioterapia adyuvante.", "preguntas": ["2017-211", "2018-147"], "nota": ""},
+    {"texto": "Adenopatías mediastínicas en la TC exigen PET-TC o mediastinoscopia antes de operar.", "preguntas": ["2009-048"], "nota": ""},
+    {"texto": "Adenopatías mediastínicas contralaterales positivas: quimioterapia y radioterapia, sin cirugía.", "preguntas": ["2015-066"], "nota": ""},
+    {"texto": "Tumor de 4 cm con ganglios parahiliares es estadio IIA. Nódulo de 1 cm sin captación ganglionar es T1N0M0.", "preguntas": ["2014-167", "2023-018"], "nota": "La clasificación TNM actual puede dar otro estadio."},
+    {"texto": "En el adenocarcinoma estadio IV es obligado estudiar mutaciones de EGFR.", "preguntas": ["2014-168"], "nota": ""},
+    {"texto": "Las mutaciones de EGFR son más frecuentes en asiáticos, mujeres, no fumadores y adenocarcinomas.", "preguntas": ["2018-187"], "nota": ""},
+    {"texto": "KRAS es la alteración más frecuente en el no microcítico metastásico.", "preguntas": ["2024-151"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "onco-06",
+   "nombre": "Cáncer de mama",
+   "resumen": "Subtipos moleculares, ganglio centinela, cirugía, radioterapia y tratamiento adyuvante. El MIR pregunta el adyuvante según subtipo y el ganglio centinela.",
+   "hechos": [
+    {"texto": "La biopsia del ganglio centinela no se hace con ganglios palpables. Si es negativa, no se amplía la cirugía axilar.", "preguntas": ["2011-168", "2023-143", "2017-171"], "nota": ""},
+    {"texto": "Triple negativo: quimioterapia con antraciclinas y taxanos y radioterapia, sin hormonoterapia.", "preguntas": ["2020-064"], "nota": ""},
+    {"texto": "Luminal con ganglios positivos: quimioterapia con antraciclinas y taxanos seguida de hormonoterapia.", "preguntas": ["2018-102", "2015-166"], "nota": ""},
+    {"texto": "El triple negativo es el subtipo más agresivo. El basal-like no expresa receptores hormonales ni HER2.", "preguntas": ["2025-139", "2018-101"], "nota": ""},
+    {"texto": "Todo carcinoma infiltrante requiere estudio de receptores hormonales y HER2.", "preguntas": ["2016-033"], "nota": ""},
+    {"texto": "Los inhibidores de aromatasa no sirven con función ovárica activa. El tamoxifeno sirve en pre y posmenopáusicas.", "preguntas": ["2019-213", "2016-169"], "nota": ""},
+    {"texto": "La radioterapia previa contraindica la cirugía conservadora. Las adenopatías axilares no contraindican la cirugía.", "preguntas": ["2014-187", "2015-166"], "nota": ""},
+    {"texto": "La radioterapia no está indicada en el estadio I tras mastectomía. En el localmente avanzado incluye las regiones ganglionares.", "preguntas": ["2020-073", "2023-146"], "nota": ""},
+    {"texto": "La irradiación parcial no se usa en tumores multifocales o multicéntricos.", "preguntas": ["2024-150"], "nota": ""},
+    {"texto": "El cáncer de mama hereditario es autosómico dominante. BRCA2 aumenta el riesgo de cáncer de mama y ovario.", "preguntas": ["2017-172", "2019-171"], "nota": ""},
+    {"texto": "La calcificación en cáscara de huevo no es forma de presentación del cáncer de mama.", "preguntas": ["2011-167"], "nota": ""},
+    {"texto": "El objetivo del adyuvante es aumentar la supervivencia global.", "preguntas": ["2022-144"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "onco-07",
+   "nombre": "Cáncer colorrectal",
+   "resumen": "Adyuvancia, biomarcadores y tratamiento de la enfermedad metastásica. El MIR pregunta el estudio RAS antes de un anti-EGFR.",
+   "hechos": [
+    {"texto": "Los anti-EGFR solo se usan en el estadio IV sin mutaciones de KRAS ni NRAS.", "preguntas": ["2019-215", "2017-214"], "nota": ""},
+    {"texto": "Antes del tratamiento sistémico del metastásico se determinan NRAS, KRAS, BRAF y proteínas reparadoras.", "preguntas": ["2024-203"], "nota": ""},
+    {"texto": "El estadio III resecado recibe fluorouracilo y oxaliplatino.", "preguntas": ["2018-186"], "nota": ""},
+    {"texto": "El metastásico con MSI-H recibe inmunoterapia en primera línea.", "preguntas": ["2025-143"], "nota": ""},
+    {"texto": "Una metástasis hepática única se valora para resección quirúrgica.", "preguntas": ["2016-177"], "nota": ""},
+    {"texto": "La perforación o adhesión a órganos vecinos es de mal pronóstico tras la resección.", "preguntas": ["2018-078"], "nota": ""},
+    {"texto": "Antes del fluorouracilo se valoran DPD, aclaramiento de creatinina y cardiopatía isquémica.", "preguntas": ["2024-153"], "nota": ""}
+   ],
+   "diagrama": "flowchart TD\n  A[\"CCR metastásico\"] --> B[\"Estudio RAS, BRAF y reparadoras\"]\n  B --> C[\"MSI-H\"]\n  C --> D[\"Inmunoterapia\"]\n  B --> E[\"RAS nativo\"]\n  E --> F[\"Quimioterapia con anti-EGFR\"]\n  B --> G[\"RAS mutado\"]\n  G --> H[\"Quimioterapia sin anti-EGFR\"]"
+  },
+  {
+   "id": "onco-08",
+   "nombre": "Cáncer de cabeza y cuello",
+   "resumen": "Carcinoma epidermoide, VPH y tumores de glándulas salivales. El MIR pregunta el papel del VPH y la cirugía con radioterapia.",
+   "hechos": [
+    {"texto": "El VPH se asocia al carcinoma de orofaringe, también en no fumadores.", "preguntas": ["2014-210", "2019-111"], "nota": ""},
+    {"texto": "En tumores avanzados la radioquimioterapia simultánea tras la cirugía es más eficaz.", "preguntas": ["2019-111"], "nota": ""},
+    {"texto": "El cáncer de lengua es epidermoide y su cirugía asocia disección ganglionar cervical.", "preguntas": ["2024-056"], "nota": ""},
+    {"texto": "El adenoide quístico de paladar se trata con cirugía y radioterapia adyuvante.", "preguntas": ["2022-157"], "nota": ""},
+    {"texto": "Úlcera gingival con hipoestesia mentoniana sugiere carcinoma que infiltra el canal mandibular.", "preguntas": ["2021-058"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "onco-09",
+   "nombre": "Dolor oncológico",
+   "resumen": "Escalera de la OMS, opioides, dolor irruptivo, coadyuvantes y neurotoxicidad. El MIR pregunta qué fármacos se combinan y cómo manejar la toxicidad por opioides.",
+   "hechos": [
+    {"texto": "AINE y paracetamol están en el mismo escalón. No se combinan opioides menores con mayores.", "preguntas": ["2011-120", "2009-134"], "nota": ""},
+    {"texto": "Dolor intenso con opioide menor: cambiar a opioide mayor, mantener el AINE y tratar el irruptivo con fentanilo transmucoso.", "preguntas": ["2018-190"], "nota": ""},
+    {"texto": "El rescate puede ser con otro opioide mayor distinto del de base.", "preguntas": ["2024-183"], "nota": ""},
+    {"texto": "Dolor neuropático: amitriptilina o gabapentina, dexametasona y subir la morfina.", "preguntas": ["2016-178", "2022-187"], "nota": ""},
+    {"texto": "La combinación gabapentina y nortriptilina es más eficaz que la gabapentina sola.", "preguntas": ["2022-187"], "nota": ""},
+    {"texto": "Neurotoxicidad por opioides con insuficiencia renal: reducir la dosis o rotar a fentanilo con un 30-50 % menos de dosis.", "preguntas": ["2025-189", "2026-129"], "nota": ""},
+    {"texto": "La metadona se excreta poco por riñón y sirve con insuficiencia renal.", "preguntas": ["2025-179"], "nota": ""},
+    {"texto": "La cefalea por metástasis cerebrales se trata añadiendo corticoides.", "preguntas": ["2012-235"], "nota": ""},
+    {"texto": "Los ensayos no muestran diferencias de eficacia entre opioides mayores.", "preguntas": ["2021-042"], "nota": ""},
+    {"texto": "La vida media de la morfina no es de 4 horas.", "preguntas": ["2020-057"], "nota": ""},
+    {"texto": "Los agonistas dopaminérgicos no son analgésicos ni coadyuvantes.", "preguntas": ["2017-215"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "onco-10",
+   "nombre": "Control de síntomas y final de vida",
+   "resumen": "Estreñimiento, obstrucción intestinal, disnea, delirium, agonía y sedación. El MIR pregunta el tratamiento de la agonía y el estreñimiento por opioides.",
+   "hechos": [
+    {"texto": "Con opioides la fibra está contraindicada. Se usan laxantes y tacto rectal para descartar impactación.", "preguntas": ["2013-130", "2023-185", "2017-216"], "nota": ""},
+    {"texto": "Los estertores premortem se tratan con escopolamina u otro anticolinérgico.", "preguntas": ["2014-170", "2018-189"], "nota": ""},
+    {"texto": "La agitación terminal se trata con haloperidol. El midazolam es el fármaco de sedación.", "preguntas": ["2009-135", "2018-189", "2026-128"], "nota": ""},
+    {"texto": "La morfina no es el fármaco de sedación. El delirium es la causa más frecuente de sedación.", "preguntas": ["2019-218"], "nota": ""},
+    {"texto": "La obstrucción intestinal terminal se trata por vía subcutánea con morfina, haloperidol, butilescopolamina y octreótido o dexametasona.", "preguntas": ["2012-127", "2013-129"], "nota": ""},
+    {"texto": "La morfina alivia la disnea y no está contraindicada en ella.", "preguntas": ["2014-163", "2018-189", "2024-184"], "nota": ""},
+    {"texto": "La dexametasona trata la anorexia del paciente terminal.", "preguntas": ["2020-058", "2024-184"], "nota": ""},
+    {"texto": "El delirium no se trata con diazepam. Se buscan causas con analítica y exploración.", "preguntas": ["2019-217"], "nota": ""},
+    {"texto": "En las últimas horas no se hacen cambios posturales para evitar úlceras.", "preguntas": ["2019-216"], "nota": ""},
+    {"texto": "Los neurolépticos a dosis bajas controlan las náuseas al empezar opioides.", "preguntas": ["2012-126"], "nota": ""},
+    {"texto": "Los síntomas de la enfermedad avanzada son múltiples, intensos, multifactoriales y cambiantes. Se definen objetivos y se respetan las preferencias.", "preguntas": ["2022-188", "2015-139"], "nota": ""},
+    {"texto": "Se evitan los tricíclicos como antidepresivos salvo como coadyuvantes del dolor.", "preguntas": ["2023-184"], "nota": ""}
+   ],
+   "diagrama": ""
+  }
+ ],
+ "asignacion": {
+  "2015-167": "onco-01", "2015-216": "onco-01", "2018-055": "onco-01", "2019-052": "onco-01", "2012-219": "onco-01", "2018-210": "onco-01",
+  "2009-139": "onco-02", "2010-125": "onco-02", "2011-118": "onco-02", "2012-124": "onco-02", "2015-137": "onco-02", "2020-071": "onco-02", "2023-191": "onco-02", "2024-152": "onco-02", "2017-212": "onco-02", "2024-149": "onco-02", "2016-120": "onco-02", "2018-177": "onco-02", "2009-234": "onco-02", "2019-085": "onco-02", "2019-024": "onco-02", "2017-169": "onco-02", "2014-217": "onco-02",
+  "2010-126": "onco-03", "2010-127": "onco-03", "2010-128": "onco-03", "2012-123": "onco-03", "2013-004": "onco-03", "2015-109": "onco-03", "2018-123": "onco-03", "2018-188": "onco-03", "2019-214": "onco-03", "2020-185": "onco-03", "2022-034": "onco-03", "2022-158": "onco-03", "2023-144": "onco-03", "2023-145": "onco-03", "2025-047": "onco-03", "2025-119": "onco-03", "2025-141": "onco-03", "2026-131": "onco-03", "2026-133": "onco-03",
+  "2009-056": "onco-04", "2010-057": "onco-04", "2010-070": "onco-04", "2016-025": "onco-04", "2020-170": "onco-04", "2022-155": "onco-04", "2022-156": "onco-04", "2023-201": "onco-04", "2024-196": "onco-04", "2025-140": "onco-04", "2025-142": "onco-04", "2026-132": "onco-04",
+  "2009-043": "onco-05", "2009-048": "onco-05", "2012-010": "onco-05", "2014-167": "onco-05", "2014-168": "onco-05", "2015-066": "onco-05", "2017-211": "onco-05", "2018-147": "onco-05", "2018-187": "onco-05", "2020-072": "onco-05", "2021-142": "onco-05", "2023-018": "onco-05", "2024-151": "onco-05", "2026-012": "onco-05",
+  "2011-167": "onco-06", "2011-168": "onco-06", "2014-187": "onco-06", "2015-166": "onco-06", "2016-033": "onco-06", "2016-169": "onco-06", "2017-171": "onco-06", "2017-172": "onco-06", "2018-101": "onco-06", "2018-102": "onco-06", "2019-171": "onco-06", "2019-213": "onco-06", "2020-064": "onco-06", "2020-073": "onco-06", "2022-144": "onco-06", "2023-143": "onco-06", "2023-146": "onco-06", "2024-005": "onco-06", "2024-150": "onco-06", "2025-139": "onco-06",
+  "2016-177": "onco-07", "2017-214": "onco-07", "2018-078": "onco-07", "2018-186": "onco-07", "2019-215": "onco-07", "2024-153": "onco-07", "2024-203": "onco-07", "2025-143": "onco-07",
+  "2014-210": "onco-08", "2019-111": "onco-08", "2021-058": "onco-08", "2022-157": "onco-08", "2024-056": "onco-08",
+  "2009-134": "onco-09", "2011-120": "onco-09", "2012-235": "onco-09", "2016-178": "onco-09", "2017-215": "onco-09", "2018-190": "onco-09", "2020-057": "onco-09", "2021-042": "onco-09", "2022-187": "onco-09", "2024-183": "onco-09", "2025-179": "onco-09", "2025-189": "onco-09", "2026-129": "onco-09",
+  "2009-135": "onco-10", "2010-129": "onco-10", "2012-126": "onco-10", "2012-127": "onco-10", "2013-129": "onco-10", "2013-130": "onco-10", "2014-163": "onco-10", "2014-170": "onco-10", "2015-139": "onco-10", "2017-216": "onco-10", "2018-189": "onco-10", "2019-216": "onco-10", "2019-217": "onco-10", "2019-218": "onco-10", "2020-058": "onco-10", "2022-188": "onco-10", "2023-184": "onco-10", "2023-185": "onco-10", "2024-184": "onco-10", "2026-128": "onco-10"
+ }
+}
