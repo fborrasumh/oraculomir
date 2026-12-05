@@ -6,70 +6,574 @@
    "nombre": "Patología general, inflamación y técnicas",
    "resumen": "Necrosis, calcificación, granulomas, amiloide, manejo de muestras y patrones de lesión en músculo, piel, cerebro y riñón. El MIR pregunta sobre todo la inflamación granulomatosa.",
    "hechos": [
-    {"texto": "La inflamación granulomatosa orienta a tuberculosis en ganglio y pleura.", "preguntas": ["2016-005", "2022-001"], "nota": ""},
-    {"texto": "Un granuloma es un agregado de histiocitos. No es tejido de granulación.", "preguntas": ["2019-039"], "nota": ""},
-    {"texto": "Los granulomas no caseificantes con macrófagos activados en adenopatía mediastínica sugieren sarcoidosis.", "preguntas": ["2012-214"], "nota": ""},
-    {"texto": "El infarto agudo de miocardio produce necrosis coagulativa.", "preguntas": ["2018-038"], "nota": ""},
-    {"texto": "La necrosis celular causa calcificación distrófica, no metastásica. La PTH alta, el Paget y las metástasis óseas causan calcificación metastásica.", "preguntas": ["2020-050"], "nota": ""},
-    {"texto": "El amiloide se demuestra con la tinción rojo Congo.", "preguntas": ["2019-005"], "nota": ""},
-    {"texto": "La muestra para estudio intraoperatorio se envía en fresco.", "preguntas": ["2013-204"], "nota": ""},
-    {"texto": "La glomeruloesclerosis y la fibrosis intersticial indican progresión crónica de una enfermedad glomerular.", "preguntas": ["2013-205"], "nota": ""},
-    {"texto": "La miositis con cuerpos de inclusión muestra infiltrado endomisial y vacuolas ribeteadas.", "preguntas": ["2020-003"], "nota": ""},
-    {"texto": "La enfermedad de Creutzfeldt-Jakob produce vacuolización del neuropilo.", "preguntas": ["2016-034"], "nota": ""},
-    {"texto": "Úlceras perianales con inmunofluorescencia directa negativa pueden corresponder a infección por virus del herpes simple.", "preguntas": ["2021-004"], "nota": ""}
+    {
+     "texto": "La inflamación granulomatosa orienta a tuberculosis en ganglio y pleura.",
+     "preguntas": [
+      "2016-005",
+      "2022-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un granuloma es un agregado de histiocitos. No es tejido de granulación.",
+     "preguntas": [
+      "2019-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los granulomas no caseificantes con macrófagos activados en adenopatía mediastínica sugieren sarcoidosis.",
+     "preguntas": [
+      "2012-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El infarto agudo de miocardio produce necrosis coagulativa.",
+     "preguntas": [
+      "2018-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La necrosis celular causa calcificación distrófica, no metastásica. La PTH alta, el Paget y las metástasis óseas causan calcificación metastásica.",
+     "preguntas": [
+      "2020-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El amiloide se demuestra con la tinción rojo Congo.",
+     "preguntas": [
+      "2019-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La muestra para estudio intraoperatorio se envía en fresco.",
+     "preguntas": [
+      "2013-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glomeruloesclerosis y la fibrosis intersticial indican progresión crónica de una enfermedad glomerular.",
+     "preguntas": [
+      "2013-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La miositis con cuerpos de inclusión muestra infiltrado endomisial y vacuolas ribeteadas.",
+     "preguntas": [
+      "2020-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Creutzfeldt-Jakob produce vacuolización del neuropilo.",
+     "preguntas": [
+      "2016-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Úlceras perianales con inmunofluorescencia directa negativa pueden corresponder a infección por virus del herpes simple.",
+     "preguntas": [
+      "2021-004"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Granulomas: concepto y causas",
+     "puntos": [
+      "Un granuloma es un agregado de histiocitos epitelioides, a menudo con células gigantes multinucleadas.",
+      "No es tejido de granulación. El tejido de granulación es tejido de reparación con capilares neoformados y fibroblastos.",
+      "La inflamación granulomatosa es una respuesta inmune celular mediada por linfocitos Th1, IFN-γ y macrófagos activados.",
+      "En ganglio o pleura, un granuloma con necrosis caseosa orienta a tuberculosis. Pide Ziehl-Neelsen y cultivo.",
+      "Los granulomas no caseificantes en adenopatías mediastínicas sugieren sarcoidosis. Es un diagnóstico de exclusión.",
+      "Otras causas de granulomas son hongos, cuerpo extraño, Crohn, beriliosis y vasculitis granulomatosas."
+     ]
+    },
+    {
+     "titulo": "Necrosis y calcificación",
+     "puntos": [
+      "La necrosis coagulativa conserva la arquitectura del tejido. Es típica del infarto en órganos sólidos, como el miocardio.",
+      "La necrosis licuefactiva aparece en el infarto cerebral y en los abscesos.",
+      "La necrosis caseosa es propia de la tuberculosis. La necrosis grasa aparece en la pancreatitis y en la mama.",
+      "La calcificación distrófica ocurre en tejido necrótico con calcio sérico normal.",
+      "La calcificación metastásica ocurre en tejido sano por hipercalcemia: PTH alta, Paget, metástasis óseas o intoxicación por vitamina D."
+     ]
+    },
+    {
+     "titulo": "Amiloide",
+     "puntos": [
+      "El amiloide es una proteína mal plegada que forma fibrillas en lámina beta.",
+      "Se demuestra con rojo Congo. Con luz polarizada muestra birrefringencia verde manzana.",
+      "La biopsia de grasa abdominal es una forma sencilla de buscar amiloidosis sistémica.",
+      "El rojo Congo confirma amiloide, pero no identifica la proteína. Para el tipo se usan inmunohistoquímica o espectrometría de masas."
+     ]
+    },
+    {
+     "titulo": "Manejo de muestras",
+     "puntos": [
+      "La muestra para biopsia intraoperatoria se envía en fresco, sin fijar. Se congela y se corta en criostato.",
+      "La fijación estándar es formol tamponado al 10 %. Luego se incluye en parafina.",
+      "La inmunofluorescencia directa necesita tejido en fresco o en medio específico, no formol.",
+      "La microscopía electrónica requiere glutaraldehído."
+     ]
+    },
+    {
+     "titulo": "Patrones de lesión por órganos",
+     "puntos": [
+      "En el riñón, la glomeruloesclerosis y la fibrosis intersticial indican cronicidad e irreversibilidad.",
+      "La miositis por cuerpos de inclusión muestra infiltrado endomisial y vacuolas ribeteadas.",
+      "La enfermedad de Creutzfeldt-Jakob causa cambio espongiforme: vacuolas en el neuropilo sin inflamación.",
+      "En úlceras perianales con inmunofluorescencia directa negativa, piensa en herpes simple. Busca células multinucleadas con inclusiones."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El CAP publica en 2025 recomendaciones sobre el estudio de la amiloidosis. Mantiene el rojo Congo como tinción de referencia.",
+     "fuente": "CAP 2025 · Laboratory Workup of Amyloidosis (Arch Pathol Lab Med)",
+     "url": "https://documents.cap.org/documents/amyloidosis_summary_recommendations.pdf",
+     "anio": 2025
+    },
+    {
+     "texto": "La misma guía CAP 2025 recomienda tipar el amiloide con espectrometría de masas si el paciente va a recibir tratamiento.",
+     "fuente": "CAP 2025 · Laboratory Workup of Amyloidosis (Arch Pathol Lab Med)",
+     "url": "https://documents.cap.org/documents/amyloidosis_summary_recommendations.pdf",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué es un granuloma?",
+     "r": "Un agregado de histiocitos epitelioides. No es tejido de granulación."
+    },
+    {
+     "p": "Granuloma caseificante en ganglio o pleura: ¿qué sospechas?",
+     "r": "Tuberculosis."
+    },
+    {
+     "p": "¿Qué tipo de necrosis produce el infarto de miocardio?",
+     "r": "Necrosis coagulativa."
+    },
+    {
+     "p": "Calcificación en tejido necrótico con calcio normal: ¿cómo se llama?",
+     "r": "Calcificación distrófica."
+    },
+    {
+     "p": "¿Cómo se envía la muestra para biopsia intraoperatoria?",
+     "r": "En fresco, sin fijar."
+    },
+    {
+     "p": "Según el CAP 2025, ¿con qué técnica se tipa el amiloide antes de tratar?",
+     "r": "Con espectrometría de masas."
+    }
+   ]
   },
   {
    "id": "patologia-02",
    "nombre": "Patología digestiva, hepática y pancreática",
    "resumen": "Biopsias de intestino, hígado y páncreas. El MIR pregunta sobre todo la enfermedad hepática grasa y su progresión.",
    "hechos": [
-    {"texto": "La biopsia hepática en la obesidad muestra esteatosis. La fibrosis en puentes indica progresión de la enfermedad.", "preguntas": ["2020-001", "2022-004"], "nota": ""},
-    {"texto": "Los hepatocitos en vidrio esmerilado son característicos de la hepatitis crónica por VHB.", "preguntas": ["2014-039"], "nota": ""},
-    {"texto": "Los glóbulos PAS positivos en hepatocitos corresponden a alfa-1-antitripsina.", "preguntas": ["2026-014"], "nota": ""},
-    {"texto": "El hígado puede mostrar infiltración por amiloide.", "preguntas": ["2021-006"], "nota": ""},
-    {"texto": "El colangiocarcinoma puede aparecer sobre hígado cirrótico.", "preguntas": ["2020-004"], "nota": ""},
-    {"texto": "La celiaquía muestra atrofia de vellosidades, aumento del infiltrado inflamatorio y linfocitosis intraepitelial.", "preguntas": ["2015-033"], "nota": ""},
-    {"texto": "La colitis colágena tiene una banda subepitelial engrosada, visible con tricrómico de Masson, y más linfocitos intraepiteliales.", "preguntas": ["2016-032"], "nota": ""},
-    {"texto": "Fibrosis, flebitis obliterante y más de 50 células plasmáticas IgG4+ por campo indican pancreatitis autoinmune.", "preguntas": ["2018-039"], "nota": ""},
-    {"texto": "Un tumor sólido de cabeza de páncreas con citoqueratina 7 positiva es un adenocarcinoma ductal.", "preguntas": ["2022-003"], "nota": ""},
-    {"texto": "El GIST es positivo para c-KIT y DOG1, y negativo para citoqueratinas, actina, desmina y S100.", "preguntas": ["2021-003"], "nota": ""}
+    {
+     "texto": "La biopsia hepática en la obesidad muestra esteatosis. La fibrosis en puentes indica progresión de la enfermedad.",
+     "preguntas": [
+      "2020-001",
+      "2022-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los hepatocitos en vidrio esmerilado son característicos de la hepatitis crónica por VHB.",
+     "preguntas": [
+      "2014-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los glóbulos PAS positivos en hepatocitos corresponden a alfa-1-antitripsina.",
+     "preguntas": [
+      "2026-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hígado puede mostrar infiltración por amiloide.",
+     "preguntas": [
+      "2021-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El colangiocarcinoma puede aparecer sobre hígado cirrótico.",
+     "preguntas": [
+      "2020-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La celiaquía muestra atrofia de vellosidades, aumento del infiltrado inflamatorio y linfocitosis intraepitelial.",
+     "preguntas": [
+      "2015-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La colitis colágena tiene una banda subepitelial engrosada, visible con tricrómico de Masson, y más linfocitos intraepiteliales.",
+     "preguntas": [
+      "2016-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fibrosis, flebitis obliterante y más de 50 células plasmáticas IgG4+ por campo indican pancreatitis autoinmune.",
+     "preguntas": [
+      "2018-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un tumor sólido de cabeza de páncreas con citoqueratina 7 positiva es un adenocarcinoma ductal.",
+     "preguntas": [
+      "2022-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El GIST es positivo para c-KIT y DOG1, y negativo para citoqueratinas, actina, desmina y S100.",
+     "preguntas": [
+      "2021-003"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hígado graso y su progresión",
+     "puntos": [
+      "En la obesidad, la biopsia hepática muestra esteatosis macrovesicular.",
+      "La esteatohepatitis añade inflamación lobulillar y balonización de hepatocitos. Puede haber cuerpos de Mallory-Denk.",
+      "La fibrosis empieza perisinusoidal en la zona 3. La fibrosis en puentes indica progresión hacia cirrosis.",
+      "El estadio de fibrosis es el principal factor pronóstico de la enfermedad."
+     ]
+    },
+    {
+     "titulo": "Otras biopsias hepáticas",
+     "puntos": [
+      "Los hepatocitos en vidrio esmerilado contienen HBsAg. Son típicos de la hepatitis crónica por VHB.",
+      "Los glóbulos PAS positivos resistentes a diastasa corresponden a alfa-1-antitripsina retenida. Se localizan en la zona periportal.",
+      "El amiloide puede infiltrar el hígado en el espacio de Disse. Causa hepatomegalia.",
+      "El colangiocarcinoma puede aparecer sobre hígado cirrótico, como el hepatocarcinoma."
+     ]
+    },
+    {
+     "titulo": "Intestino delgado y colon",
+     "puntos": [
+      "La celiaquía muestra atrofia de vellosidades e hiperplasia de criptas.",
+      "También muestra linfocitosis intraepitelial y más infiltrado inflamatorio en la lámina propia.",
+      "La colitis microscópica produce diarrea acuosa con colonoscopia normal. El diagnóstico exige biopsia.",
+      "La colitis colágena tiene una banda de colágeno subepitelial engrosada, visible con tricrómico de Masson.",
+      "La colitis linfocítica tiene linfocitosis intraepitelial sin banda de colágeno engrosada."
+     ]
+    },
+    {
+     "titulo": "Páncreas",
+     "puntos": [
+      "La pancreatitis autoinmune tipo 1 forma parte de la enfermedad relacionada con IgG4.",
+      "Su histología muestra fibrosis estoriforme, flebitis obliterante e infiltrado linfoplasmocitario.",
+      "Más de 50 células plasmáticas IgG4+ por campo de gran aumento apoyan el diagnóstico. Responde a corticoides.",
+      "Un tumor sólido de cabeza de páncreas con citoqueratina 7 positiva es un adenocarcinoma ductal."
+     ]
+    },
+    {
+     "titulo": "GIST e inmunohistoquímica",
+     "puntos": [
+      "El GIST deriva de las células intersticiales de Cajal.",
+      "Es positivo para c-KIT (CD117) y DOG1.",
+      "Es negativo para citoqueratinas, actina, desmina y S100. Esto lo separa de carcinoma, leiomioma y schwannoma.",
+      "Las mutaciones de KIT o PDGFRA explican la respuesta a imatinib."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Un consenso Delphi multisociedad de 2023 sustituye NAFLD por MASLD, dentro del término general enfermedad hepática esteatósica.",
+     "fuente": "Consenso Delphi multisociedad 2023 · nueva nomenclatura del hígado graso (J Hepatol)",
+     "url": "https://escholarship.org/uc/item/2cw3s59k",
+     "anio": 2023
+    },
+    {
+     "texto": "El MASLD exige esteatosis y al menos 1 de 5 factores de riesgo cardiometabólico. MetALD agrupa a quienes además beben más alcohol.",
+     "fuente": "Consenso Delphi multisociedad 2023 · nueva nomenclatura del hígado graso (J Hepatol)",
+     "url": "https://escholarship.org/uc/item/2cw3s59k",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Biopsia hepática en obesidad: ¿qué dato indica progresión?",
+     "r": "La fibrosis en puentes."
+    },
+    {
+     "p": "¿Qué indican los hepatocitos en vidrio esmerilado?",
+     "r": "Hepatitis crónica por VHB (acúmulo de HBsAg)."
+    },
+    {
+     "p": "Glóbulos PAS positivos resistentes a diastasa en hepatocitos: ¿qué son?",
+     "r": "Alfa-1-antitripsina retenida."
+    },
+    {
+     "p": "¿Qué tinción muestra la banda subepitelial de la colitis colágena?",
+     "r": "El tricrómico de Masson."
+    },
+    {
+     "p": "Perfil inmunohistoquímico del GIST.",
+     "r": "c-KIT y DOG1 positivos. Citoqueratinas, actina, desmina y S100 negativos."
+    },
+    {
+     "p": "¿Qué término sustituye a NAFLD desde el consenso de 2023?",
+     "r": "MASLD: enfermedad hepática esteatósica asociada a disfunción metabólica."
+    }
+   ]
   },
   {
    "id": "patologia-03",
    "nombre": "Tumores, linfomas y patología tiroidea",
    "resumen": "Diagnóstico histológico de tumores sólidos, tiroides y adenopatías. El MIR pregunta sobre todo el carcinoma medular de tiroides y el linfoma de Hodgkin.",
    "hechos": [
-    {"texto": "El carcinoma medular de tiroides tiene patrón sólido con amiloide. En el MEN-2A con mutación RET suele ser multifocal.", "preguntas": ["2021-179", "2024-001"], "nota": ""},
-    {"texto": "La PAAF tiroidea identifica las características nucleares del carcinoma papilar.", "preguntas": ["2011-204"], "nota": ""},
-    {"texto": "La tiroiditis de Hashimoto muestra infiltrado linfoplasmocitario con centros germinales y células de Hürthle.", "preguntas": ["2012-213"], "nota": ""},
-    {"texto": "En el linfoma de Hodgkin las células grandes expresan CD15 y CD30, pero no CD45.", "preguntas": ["2017-005"], "nota": ""},
-    {"texto": "La enfermedad de Kikuchi-Fujimoto tiene necrosis con cariorrexis, histiocitos en semiluna y ausencia de neutrófilos. Es policlonal.", "preguntas": ["2019-038"], "nota": ""},
-    {"texto": "Una adenopatía con células atípicas difusas puede ser un linfoma B difuso de célula grande aunque haya antecedente de carcinoma.", "preguntas": ["2025-144"], "nota": ""},
-    {"texto": "El carcinoma inflamatorio de mama invade los linfáticos dérmicos.", "preguntas": ["2013-202"], "nota": ""},
-    {"texto": "El sarcoma de Ewing tiene células redondas pequeñas con citoplasma claro por glucógeno, en la diáfisis de niños.", "preguntas": ["2013-203"], "nota": ""},
-    {"texto": "En tumor óseo maligno tratado con neoadyuvancia, la tasa de necrosis es el principal dato pronóstico.", "preguntas": ["2025-194"], "nota": ""},
-    {"texto": "El astrocitoma pilocítico es cerebeloso, sólido-quístico, con fibras de Rosenthal.", "preguntas": ["2014-041"], "nota": ""},
-    {"texto": "El teratoma inmaduro contiene elementos neuroectodérmicos embrionarios.", "preguntas": ["2016-031"], "nota": ""},
-    {"texto": "Una masa mediastínica con citoqueratinas positivas orienta a timoma.", "preguntas": ["2021-007"], "nota": ""}
+    {
+     "texto": "El carcinoma medular de tiroides tiene patrón sólido con amiloide. En el MEN-2A con mutación RET suele ser multifocal.",
+     "preguntas": [
+      "2021-179",
+      "2024-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La PAAF tiroidea identifica las características nucleares del carcinoma papilar.",
+     "preguntas": [
+      "2011-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tiroiditis de Hashimoto muestra infiltrado linfoplasmocitario con centros germinales y células de Hürthle.",
+     "preguntas": [
+      "2012-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el linfoma de Hodgkin las células grandes expresan CD15 y CD30, pero no CD45.",
+     "preguntas": [
+      "2017-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Kikuchi-Fujimoto tiene necrosis con cariorrexis, histiocitos en semiluna y ausencia de neutrófilos. Es policlonal.",
+     "preguntas": [
+      "2019-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una adenopatía con células atípicas difusas puede ser un linfoma B difuso de célula grande aunque haya antecedente de carcinoma.",
+     "preguntas": [
+      "2025-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carcinoma inflamatorio de mama invade los linfáticos dérmicos.",
+     "preguntas": [
+      "2013-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sarcoma de Ewing tiene células redondas pequeñas con citoplasma claro por glucógeno, en la diáfisis de niños.",
+     "preguntas": [
+      "2013-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En tumor óseo maligno tratado con neoadyuvancia, la tasa de necrosis es el principal dato pronóstico.",
+     "preguntas": [
+      "2025-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El astrocitoma pilocítico es cerebeloso, sólido-quístico, con fibras de Rosenthal.",
+     "preguntas": [
+      "2014-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El teratoma inmaduro contiene elementos neuroectodérmicos embrionarios.",
+     "preguntas": [
+      "2016-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una masa mediastínica con citoqueratinas positivas orienta a timoma.",
+     "preguntas": [
+      "2021-007"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tiroides",
+     "puntos": [
+      "El carcinoma medular deriva de las células C. Produce calcitonina y CEA.",
+      "Su histología muestra patrón sólido con estroma amiloide derivado de calcitonina.",
+      "En el MEN-2A con mutación RET suele ser bilateral y multifocal, sobre hiperplasia de células C.",
+      "El carcinoma papilar se diagnostica por sus rasgos nucleares en la PAAF: núcleos en vidrio esmerilado, hendiduras y pseudoinclusiones.",
+      "La tiroiditis de Hashimoto muestra infiltrado linfoplasmocitario con centros germinales y células de Hürthle (oncocíticas)."
+     ]
+    },
+    {
+     "titulo": "Adenopatías y linfomas",
+     "puntos": [
+      "En el linfoma de Hodgkin clásico, la célula de Reed-Sternberg es CD15+ y CD30+. Es CD45 negativa.",
+      "La célula tumoral es una minoría en un fondo inflamatorio reactivo.",
+      "La enfermedad de Kikuchi-Fujimoto muestra necrosis con cariorrexis e histiocitos en semiluna, sin neutrófilos. Es policlonal y benigna.",
+      "Una adenopatía con células grandes atípicas difusas puede ser un linfoma B difuso de célula grande.",
+      "Un antecedente de carcinoma no excluye un linfoma. La inmunohistoquímica decide el diagnóstico."
+     ]
+    },
+    {
+     "titulo": "Mama, hueso y SNC",
+     "puntos": [
+      "El carcinoma inflamatorio de mama invade los linfáticos dérmicos. Causa piel de naranja y eritema.",
+      "El sarcoma de Ewing tiene células redondas pequeñas con glucógeno (PAS+). Aparece en la diáfisis de niños.",
+      "En el tumor óseo maligno tratado con neoadyuvancia, el grado de necrosis tumoral es el principal factor pronóstico.",
+      "El astrocitoma pilocítico es cerebeloso, sólido-quístico y con nódulo mural. Tiene fibras de Rosenthal."
+     ]
+    },
+    {
+     "titulo": "Teratoma y mediastino",
+     "puntos": [
+      "El teratoma inmaduro contiene tejido embrionario, sobre todo neuroectodérmico.",
+      "La cantidad de neuroepitelio inmaduro define su grado.",
+      "En el mediastino anterior, una masa con citoqueratinas positivas orienta a timoma.",
+      "El linfoma del mediastino es negativo para citoqueratinas y positivo para marcadores linfoides."
+     ]
+    },
+    {
+     "titulo": "Claves inmunohistoquímicas",
+     "puntos": [
+      "Las citoqueratinas marcan estirpe epitelial. CD45 marca estirpe linfoide.",
+      "S100 marca melanoma y tumores neurales. Desmina y actina marcan músculo.",
+      "Combina siempre morfología, clínica e inmunohistoquímica antes de diagnosticar."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS 2022 de tumores tiroideos gradúa el carcinoma medular. Es de alto grado con necrosis, ≥5 mitosis/2 mm² o Ki67 ≥5 %.",
+     "fuente": "OMS 2022 · clasificación de neoplasias tiroideas (revisión en PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/9633223",
+     "anio": 2022
+    },
+    {
+     "texto": "La misma clasificación renombra el carcinoma de células de Hürthle como carcinoma oncocítico.",
+     "fuente": "OMS 2022 · clasificación de neoplasias tiroideas (revisión en PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/9633223",
+     "anio": 2022
+    },
+    {
+     "texto": "La OMS 2021 de tumores del SNC integra histología y alteraciones moleculares. Usa grados en números arábigos dentro de cada tipo.",
+     "fuente": "OMS 2021 · clasificación de tumores del SNC, 5.ª edición (revisión en PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/8328013",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué estroma caracteriza al carcinoma medular de tiroides?",
+     "r": "Amiloide derivado de calcitonina."
+    },
+    {
+     "p": "Inmunofenotipo de la célula de Reed-Sternberg clásica.",
+     "r": "CD15+, CD30+ y CD45 negativa."
+    },
+    {
+     "p": "Necrosis con cariorrexis e histiocitos en semiluna sin neutrófilos: ¿diagnóstico?",
+     "r": "Enfermedad de Kikuchi-Fujimoto."
+    },
+    {
+     "p": "¿Qué estructura invade el carcinoma inflamatorio de mama?",
+     "r": "Los linfáticos dérmicos."
+    },
+    {
+     "p": "Tumor cerebeloso sólido-quístico con fibras de Rosenthal en un niño.",
+     "r": "Astrocitoma pilocítico."
+    },
+    {
+     "p": "¿Qué criterios definen alto grado en el carcinoma medular según la OMS 2022?",
+     "r": "Necrosis, ≥5 mitosis/2 mm² o Ki67 ≥5 % (basta uno)."
+    }
+   ]
   }
  ],
  "asignacion": {
-  "2010-210": "patologia-01", "2010-211": "patologia-01", "2010-213": "patologia-01", "2013-204": "patologia-01",
-  "2018-038": "patologia-01", "2019-039": "patologia-01", "2020-050": "patologia-01", "2019-005": "patologia-01",
-  "2012-214": "patologia-01", "2016-005": "patologia-01", "2022-001": "patologia-01", "2013-205": "patologia-01",
-  "2016-034": "patologia-01", "2020-003": "patologia-01", "2021-004": "patologia-01",
-  "2014-039": "patologia-02", "2015-033": "patologia-02", "2016-032": "patologia-02", "2018-039": "patologia-02",
-  "2019-004": "patologia-02", "2020-001": "patologia-02", "2020-004": "patologia-02", "2021-003": "patologia-02",
-  "2021-006": "patologia-02", "2022-003": "patologia-02", "2022-004": "patologia-02", "2026-014": "patologia-02",
-  "2010-212": "patologia-03", "2011-204": "patologia-03", "2012-213": "patologia-03", "2013-202": "patologia-03",
-  "2013-203": "patologia-03", "2014-041": "patologia-03", "2016-031": "patologia-03", "2017-004": "patologia-03",
-  "2017-005": "patologia-03", "2019-038": "patologia-03", "2021-007": "patologia-03", "2021-179": "patologia-03",
-  "2024-001": "patologia-03", "2025-144": "patologia-03", "2025-194": "patologia-03"
+  "2010-210": "patologia-01",
+  "2010-211": "patologia-01",
+  "2010-213": "patologia-01",
+  "2013-204": "patologia-01",
+  "2018-038": "patologia-01",
+  "2019-039": "patologia-01",
+  "2020-050": "patologia-01",
+  "2019-005": "patologia-01",
+  "2012-214": "patologia-01",
+  "2016-005": "patologia-01",
+  "2022-001": "patologia-01",
+  "2013-205": "patologia-01",
+  "2016-034": "patologia-01",
+  "2020-003": "patologia-01",
+  "2021-004": "patologia-01",
+  "2014-039": "patologia-02",
+  "2015-033": "patologia-02",
+  "2016-032": "patologia-02",
+  "2018-039": "patologia-02",
+  "2019-004": "patologia-02",
+  "2020-001": "patologia-02",
+  "2020-004": "patologia-02",
+  "2021-003": "patologia-02",
+  "2021-006": "patologia-02",
+  "2022-003": "patologia-02",
+  "2022-004": "patologia-02",
+  "2026-014": "patologia-02",
+  "2010-212": "patologia-03",
+  "2011-204": "patologia-03",
+  "2012-213": "patologia-03",
+  "2013-202": "patologia-03",
+  "2013-203": "patologia-03",
+  "2014-041": "patologia-03",
+  "2016-031": "patologia-03",
+  "2017-004": "patologia-03",
+  "2017-005": "patologia-03",
+  "2019-038": "patologia-03",
+  "2021-007": "patologia-03",
+  "2021-179": "patologia-03",
+  "2024-001": "patologia-03",
+  "2025-144": "patologia-03",
+  "2025-194": "patologia-03"
  }
 }
