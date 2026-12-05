@@ -53,6 +53,21 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Traumatismo craneoencefálico](neuro/neuro-16.md) · 8 preguntas · 0.4 previstas
 - [Sueño y dolor neuropático](neuro/neuro-17.md) · 8 preguntas · 0.6 previstas
 
+## Traumatología y Cirugía ortopédica · 11.0 preguntas previstas en 2027
+
+- [Generalidades: politrauma y complicaciones de las fracturas](trauma/trauma-01.md) · 11 preguntas · 0.6 previstas
+- [Fracturas y luxaciones del miembro superior](trauma/trauma-02.md) · 20 preguntas · 0.9 previstas
+- [Patología del hombro, codo y mano](trauma/trauma-03.md) · 14 preguntas · 1.4 previstas
+- [Fracturas y luxaciones de cadera y miembro inferior](trauma/trauma-04.md) · 17 preguntas · 1.1 previstas
+- [Necrosis avascular, artrosis e infección protésica](trauma/trauma-05.md) · 11 preguntas · 0.6 previstas
+- [Rodilla, tobillo y lesiones deportivas](trauma/trauma-06.md) · 15 preguntas · 1.1 previstas
+- [Ortopedia y traumatología infantil](trauma/trauma-07.md) · 16 preguntas · 0.8 previstas
+- [Columna: deformidades y fracturas vertebrales](trauma/trauma-08.md) · 10 preguntas · 0.7 previstas
+- [Lumbalgia, hernia discal y estenosis de canal](trauma/trauma-09.md) · 16 preguntas · 1.2 previstas
+- [Tumores óseos y de partes blandas](trauma/trauma-10.md) · 13 preguntas · 1.2 previstas
+- [Cirugía plástica y quemaduras](trauma/trauma-11.md) · 9 preguntas · 0.9 previstas
+- [Traumatología maxilofacial](trauma/trauma-12.md) · 6 preguntas · 0.6 previstas
+
 ## Enfermedades infecciosas y Microbiología · 10.0 preguntas previstas en 2027
 
 - [Antimicrobianos y resistencias](infecciosas/infecciosas-01.md) · 12 preguntas · 0.4 previstas

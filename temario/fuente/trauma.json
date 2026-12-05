@@ -1,0 +1,232 @@
+{
+ "asig": "trauma",
+ "temas": [
+  {
+   "id": "trauma-01",
+   "nombre": "Generalidades: politrauma y complicaciones de las fracturas",
+   "resumen": "Valoración inicial del politraumatizado, síndrome compartimental, fracturas abiertas y otras complicaciones generales. El MIR pregunta sobre todo el síndrome compartimental bajo un yeso.",
+   "hechos": [
+    {"texto": "Dolor intenso que no cede, dedos hinchados y dolor a la movilización pasiva tras un yeso indican síndrome compartimental. Se trata de inmediato.", "preguntas": ["2024-103", "2009-090"], "nota": ""},
+    {"texto": "El síndrome compartimental es una emergencia: se abre el yeso, se mide la presión compartimental y puede requerir fasciotomía. El pulso conservado no lo descarta y la arteriografía no está indicada.", "preguntas": ["2009-090"], "nota": ""},
+    {"texto": "En el politraumatizado en coma son imprescindibles la radiografía lateral de columna cervical y la AP de pelvis.", "preguntas": ["2017-199"], "nota": ""},
+    {"texto": "En el politraumatizado inestable con fractura de pelvis, el primer paso es la ecografía abdominal en el box.", "preguntas": ["2015-029"], "nota": ""},
+    {"texto": "Tras una caída de pie desde altura con talón tumefacto, se palpa el abdomen y se rueda en bloque para explorar la columna toracolumbar.", "preguntas": ["2011-098"], "nota": ""},
+    {"texto": "En la fractura abierta, la medida más eficaz contra la infección es el desbridamiento y lavado exhaustivo en quirófano.", "preguntas": ["2018-173"], "nota": ""},
+    {"texto": "Pseudoartrosis infectada sobre clavo: retirar el clavo, desbridar, colocar fijador externo y dar antibióticos según cultivo.", "preguntas": ["2020-142"], "nota": ""},
+    {"texto": "En el síndrome de dolor regional complejo se usan tramadol, amitriptilina y alendronato. El celecoxib no se recomienda.", "preguntas": ["2018-176"], "nota": ""},
+    {"texto": "Una herida paraesternal derecha en el tercer espacio intercostal con hemotórax sugiere lesión de la arteria torácica interna.", "preguntas": ["2014-134"], "nota": ""},
+    {"texto": "En la marcha con ayudas son prioritarios el tríceps braquial, los extensores de muñeca y los flexores de dedos. El pronador redondo no lo es.", "preguntas": ["2026-146"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "trauma-02",
+   "nombre": "Fracturas y luxaciones del miembro superior",
+   "resumen": "Hombro, diáfisis humeral, codo, radio distal, escafoides y mano en el adulto. El MIR pregunta sobre todo la lesión del nervio radial en la fractura de diáfisis humeral.",
+   "hechos": [
+    {"texto": "La fractura de diáfisis humeral lesiona sobre todo el nervio radial: impide la flexión dorsal de muñeca y dedos.", "preguntas": ["2009-088", "2013-025", "2014-159", "2020-140"], "nota": ""},
+    {"texto": "La fractura de radio distal estable se trata con reducción cerrada y yeso antebraquial. La mayoría responde al tratamiento conservador.", "preguntas": ["2009-086", "2023-110"], "nota": ""},
+    {"texto": "La inmovilización de la fractura de Colles dura un máximo de 6 semanas, con control radiológico a los 10-15 días.", "preguntas": ["2011-094", "2019-034"], "nota": ""},
+    {"texto": "Tras una luxación de hombro, la hipoestesia lateral del hombro y la abducción limitada indican lesión del nervio axilar o circunflejo.", "preguntas": ["2017-033", "2021-106"], "nota": ""},
+    {"texto": "Hombro en charretera y rotación interna tras caída: luxación anterior glenohumeral. Si hay fractura de troquíter, se reduce y se fija si sigue desplazado.", "preguntas": ["2012-013", "2012-014"], "nota": ""},
+    {"texto": "La fractura de diáfisis humeral con angulación de 10 grados no necesita cirugía. Politrauma, fractura patológica, lesión arterial y codo flotante sí la indican.", "preguntas": ["2013-026"], "nota": ""},
+    {"texto": "La fractura-luxación compleja de húmero proximal en la anciana se trata con artroplastia glenohumeral.", "preguntas": ["2023-003"], "nota": ""},
+    {"texto": "La fractura de Monteggia es una fractura de cúbito proximal con luxación de la cabeza del radio.", "preguntas": ["2026-092"], "nota": ""},
+    {"texto": "En la pseudoartrosis de escafoides la necrosis afecta al fragmento proximal, no al distal. Lleva a artrosis radiocarpiana.", "preguntas": ["2023-112"], "nota": ""},
+    {"texto": "El antecedente de fractura de clavícula contralateral no indica cirugía. La fractura abierta, el hombro flotante y la lesión neurovascular persistente sí.", "preguntas": ["2017-200"], "nota": ""},
+    {"texto": "La complicación más frecuente del cerclaje en la fractura de olécranon son las molestias por el material.", "preguntas": ["2016-146"], "nota": ""},
+    {"texto": "Herida palmar con déficit de flexión de IFP e IFD y sangrado continuo: lesión de ambos flexores y arcada venosa.", "preguntas": ["2009-087"], "nota": "Respuesta oficial discutible: el sangrado activo de la palma suele atribuirse a la arcada arterial."}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "trauma-03",
+   "nombre": "Patología del hombro, codo y mano",
+   "resumen": "Manguito rotador, tendinitis cálcica, capsulitis adhesiva, epicondilopatías y neuropatías por atrapamiento. El MIR pregunta sobre todo el manejo conservador del síndrome subacromial.",
+   "hechos": [
+    {"texto": "El síndrome subacromial se trata primero con AINE, ejercicios o rehabilitación. La prueba de imagen se pide si no mejora. No se deriva de entrada a artroscopia ni a prótesis.", "preguntas": ["2025-088", "2024-100", "2009-085"], "nota": ""},
+    {"texto": "Dolor nocturno con movilidad pasiva completa y calcificación en la radiografía sugiere tendinitis cálcica del supraespinoso.", "preguntas": ["2019-198", "2020-017"], "nota": ""},
+    {"texto": "La capsulitis adhesiva limita la movilidad activa y pasiva en todos los arcos. Es típica en diabéticos.", "preguntas": ["2018-174"], "nota": ""},
+    {"texto": "Rotura masiva del manguito con ascenso de la cabeza humeral en un anciano activo: prótesis invertida de hombro.", "preguntas": ["2024-104"], "nota": ""},
+    {"texto": "Los tendones del manguito rotador refuerzan la cápsula de la articulación escapulohumeral.", "preguntas": ["2024-029"], "nota": ""},
+    {"texto": "Dolor brusco con chasquido en el hombro y deformidad del brazo indica rotura de la porción larga del bíceps.", "preguntas": ["2025-009"], "nota": ""},
+    {"texto": "El túnel carpiano da parestesias en los dedos 2.º y 3.º que empeoran por la noche.", "preguntas": ["2022-111", "2024-102"], "nota": ""},
+    {"texto": "Parestesias en el 5.º dedo y cara interna del antebrazo sugieren compresión cubital en el codo.", "preguntas": ["2023-111"], "nota": ""},
+    {"texto": "Dolor en la epitróclea al resistir la flexión de muñeca y dedos indica epicondilopatía medial.", "preguntas": ["2025-202"], "nota": ""},
+    {"texto": "El Dupuytren afecta sobre todo a anular y meñique. No es más frecuente en trabajadores manuales.", "preguntas": ["2021-107"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "trauma-04",
+   "nombre": "Fracturas y luxaciones de cadera y miembro inferior",
+   "resumen": "Fracturas de cadera, luxación de cadera y fracturas de fémur, tibia, rótula y astrágalo. El MIR pregunta el tratamiento según edad y tipo de fractura de cadera y la urgencia de la luxación posterior.",
+   "hechos": [
+    {"texto": "La luxación traumática posterior de cadera es la lesión que necesita tratamiento más precoz.", "preguntas": ["2015-116", "2026-091", "2021-108"], "nota": ""},
+    {"texto": "La luxación posterior de cadera deja el miembro en flexión, aducción y rotación interna, con acortamiento.", "preguntas": ["2013-109", "2021-108", "2024-021"], "nota": ""},
+    {"texto": "La luxación posterior se reduce de urgencia bajo anestesia, con tracción al cénit y la pelvis estabilizada. Puede causar necrosis de la cabeza femoral.", "preguntas": ["2017-198", "2021-108"], "nota": ""},
+    {"texto": "La fractura intracapsular desplazada en el joven se trata con reducción y osteosíntesis precoz, en 24-36 horas.", "preguntas": ["2009-089", "2011-025", "2021-180"], "nota": ""},
+    {"texto": "La fractura intracapsular del cuello femoral tiene como complicación característica la necrosis avascular de la cabeza.", "preguntas": ["2011-026"], "nota": ""},
+    {"texto": "En la fractura subcapital desplazada del anciano se coloca una hemiartroplastia.", "preguntas": ["2022-116"], "nota": ""},
+    {"texto": "La fractura extracapsular del anciano se trata con clavo trocantérico, antes de 48 horas y con manejo ortogeriátrico.", "preguntas": ["2021-020", "2020-137"], "nota": ""},
+    {"texto": "La fractura diafisaria de tibia cerrada se trata con clavo intramedular acerrojado.", "preguntas": ["2020-023"], "nota": ""},
+    {"texto": "La complicación más frecuente de la fractura del cuello del astrágalo es la osteonecrosis.", "preguntas": ["2015-117"], "nota": ""},
+    {"texto": "La fractura periprotésica de fémur distal sobre prótesis de rodilla se trata con placa condílea bloqueada.", "preguntas": ["2024-022"], "nota": ""},
+    {"texto": "Tras un traumatismo de rodilla, una línea de fractura en la rótula indica fractura de rótula y no rótula bipartita.", "preguntas": ["2018-023"], "nota": ""}
+   ],
+   "diagrama": "flowchart TD\n  A[\"Fractura de cadera\"] --> B[\"Intracapsular\"]\n  A --> C[\"Extracapsular\"]\n  B --> D[\"Joven: osteosíntesis urgente\"]\n  B --> E[\"Anciano desplazada: hemiartroplastia\"]\n  C --> F[\"Clavo trocantérico antes de 48 horas\"]"
+  },
+  {
+   "id": "trauma-05",
+   "nombre": "Necrosis avascular, artrosis e infección protésica",
+   "resumen": "Osteonecrosis de cabeza femoral, gonartrosis e infección crónica de prótesis. El MIR pregunta el diagnóstico con RM y la descompresión en la necrosis sin colapso.",
+   "hechos": [
+    {"texto": "Dolor inguinal en paciente con corticoides o diabetes y radiografía normal o con radiolucencia subcondral sugiere necrosis avascular. Se confirma con RM de ambas caderas.", "preguntas": ["2017-201", "2018-022", "2011-096"], "nota": ""},
+    {"texto": "La necrosis avascular sin colapso se trata con descompresión central o forage, con o sin terapia celular.", "preguntas": ["2011-095", "2019-199"], "nota": ""},
+    {"texto": "La osteonecrosis se produce por factores genéticos, émbolos o compresión grasa extravascular. La dehiscencia de la íntima no es un mecanismo.", "preguntas": ["2025-092"], "nota": ""},
+    {"texto": "La gonartrosis se trata primero con pérdida de peso y ejercicio supervisado del cuádriceps.", "preguntas": ["2025-093"], "nota": ""},
+    {"texto": "El brote doloroso de gonartrosis se maneja con explicación, reposo relativo y analgésicos.", "preguntas": ["2020-138"], "nota": ""},
+    {"texto": "La gonartrosis avanzada e incapacitante del anciano se trata con artroplastia de rodilla.", "preguntas": ["2012-075"], "nota": ""},
+    {"texto": "La infección crónica de una prótesis de cadera se trata con recambio en dos tiempos con espaciador y antibióticos.", "preguntas": ["2016-230"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "trauma-06",
+   "nombre": "Rodilla, tobillo y lesiones deportivas",
+   "resumen": "Ligamentos y meniscos de rodilla, inestabilidad rotuliana, tobillo, pie y síndromes por sobrecarga. El MIR pregunta sobre todo la rotura del LCA.",
+   "hechos": [
+    {"texto": "La rotura del LCA da chasquido, hemartros sin grasa y Lachman positivo tras un giro con el pie fijo.", "preguntas": ["2015-119"], "nota": ""},
+    {"texto": "La fisioterapia de cuádriceps e isquiotibiales puede evitar la cirugía en la rotura del LCA.", "preguntas": ["2022-114"], "nota": ""},
+    {"texto": "La tríada desgraciada afecta al ligamento colateral tibial, al LCA y al menisco medial.", "preguntas": ["2015-201"], "nota": ""},
+    {"texto": "El LCP impide el desplazamiento anterior del fémur sobre la tibia con la rodilla flexionada.", "preguntas": ["2013-108"], "nota": ""},
+    {"texto": "El test de Thessaly positivo indica lesión meniscal.", "preguntas": ["2022-118"], "nota": ""},
+    {"texto": "La osteocondritis disecante del joven no se trata con prótesis unicompartimental.", "preguntas": ["2019-201"], "nota": ""},
+    {"texto": "Corticoides crónicos, déficit de extensión de rodilla y rótula baja indican rotura del tendón cuadricipital.", "preguntas": ["2017-203"], "nota": ""},
+    {"texto": "Anteversión femoral, genu valgo y rótula alta favorecen la inestabilidad femoropatelar. La torsión tibial interna no.", "preguntas": ["2025-091"], "nota": ""},
+    {"texto": "En el esguince de tobillo por supinación se lesiona sobre todo el ligamento colateral lateral.", "preguntas": ["2011-220"], "nota": ""},
+    {"texto": "Talón valgo que corrige de puntillas y dolor medial tras una torsión sugieren lesión del tibial posterior.", "preguntas": ["2024-101"], "nota": ""},
+    {"texto": "El síndrome compartimental crónico de esfuerzo se diagnostica midiendo la presión compartimental tras la actividad.", "preguntas": ["2022-115"], "nota": ""},
+    {"texto": "Dolor lateral de rodilla en corredor sobre el epicóndilo externo: cintilla iliotibial. Dolor glúteo en sedestación con rotación externa resistida: síndrome piramidal. Pie caído tras UCI: ciático poplíteo externo, con férula antiequino.", "preguntas": ["2026-089", "2021-111", "2025-090"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "trauma-07",
+   "nombre": "Ortopedia y traumatología infantil",
+   "resumen": "Perthes, epifisiólisis femoral, fracturas del niño y deformidades del pie. El MIR pregunta sobre todo diferenciar Perthes de epifisiólisis por la edad y el perfil.",
+   "hechos": [
+    {"texto": "El Perthes da cojera insidiosa con limitación de abducción y rotación interna en niños de unos 4 a 8 años.", "preguntas": ["2016-026", "2021-019", "2011-157"], "nota": ""},
+    {"texto": "En el Perthes el pronóstico es mejor cuanto menor es la edad de comienzo.", "preguntas": ["2011-157"], "nota": ""},
+    {"texto": "Adolescente obeso con dolor de muslo o rodilla, rotación externa y pérdida de rotación interna: epifisiólisis femoral proximal.", "preguntas": ["2012-143", "2014-158"], "nota": ""},
+    {"texto": "Caída con codo deformado en un niño de 6 años: fractura supracondílea. Sin pulso pero mano perfundida, se reduce y fija en quirófano y se observa.", "preguntas": ["2009-191", "2024-105"], "nota": ""},
+    {"texto": "La deformidad en dorso de tenedor en un niño indica epifisiólisis distal del radio.", "preguntas": ["2020-139"], "nota": ""},
+    {"texto": "La deformidad del antebrazo tras caída en un niño suele ser fractura en tallo verde de radio y cúbito.", "preguntas": ["2018-165"], "nota": ""},
+    {"texto": "La fractura de epitróclea en niños se da por valgo forzado y se asocia a luxación de codo. No es típica de los 4 a 6 años.", "preguntas": ["2022-117"], "nota": ""},
+    {"texto": "La deformidad futura tras epifisiólisis depende de edad, sexo, Salter-Harris y trazo intraarticular. La actividad deportiva no influye.", "preguntas": ["2021-109"], "nota": ""},
+    {"texto": "El pie cavo con retropié varo obliga a una exploración neurológica y raquídea detallada.", "preguntas": ["2009-192"], "nota": ""},
+    {"texto": "Talla baja y dolor precoz en caderas y hombros sugieren displasia epifisaria múltiple.", "preguntas": ["2025-010"], "nota": ""}
+   ],
+   "diagrama": "flowchart TD\n  A[\"Cojera infantil de cadera\"] --> B[\"4 a 8 años, insidiosa\"]\n  A --> C[\"Adolescente obeso\"]\n  B --> D[\"Perthes\"]\n  C --> E[\"Epifisiólisis femoral proximal\"]"
+  },
+  {
+   "id": "trauma-08",
+   "nombre": "Columna: deformidades y fracturas vertebrales",
+   "resumen": "Escoliosis idiopática, Scheuermann, inestabilidad cervical y fracturas vertebrales. El MIR pregunta sobre todo cuándo indicar corsé en la escoliosis.",
+   "hechos": [
+    {"texto": "Escoliosis idiopática de 25 a 40 grados de Cobb en paciente inmaduro: corsé ortopédico.", "preguntas": ["2020-091", "2022-119"], "nota": ""},
+    {"texto": "Ante un test de Adams positivo se pide un escoliograma en bipedestación y se decide según el Cobb.", "preguntas": ["2024-099"], "nota": ""},
+    {"texto": "La escoliosis leve en paciente maduro se observa con ejercicios y revisión.", "preguntas": ["2025-008"], "nota": ""},
+    {"texto": "La fractura osteoporótica más frecuente es la vertebral.", "preguntas": ["2009-091"], "nota": ""},
+    {"texto": "La fractura estallido toracolumbar no es indicación de vertebroplastia.", "preguntas": ["2017-202"], "nota": ""},
+    {"texto": "Paresia de cuádriceps parcial y nula por debajo de L4 bilateral orienta a fractura estallido de L2 con afectación neurológica.", "preguntas": ["2024-098"], "nota": ""},
+    {"texto": "La fractura del istmo del axis por extensión consolida bien con tratamiento conservador. No suele requerir cirugía.", "preguntas": ["2013-107"], "nota": ""},
+    {"texto": "En el síndrome de Down con nucalgia hay que descartar inestabilidad atloaxoidea antes de intubar.", "preguntas": ["2015-118"], "nota": ""},
+    {"texto": "Dolor dorsal mecánico en un adolescente de 13 años sugiere enfermedad de Scheuermann.", "preguntas": ["2016-147"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "trauma-09",
+   "nombre": "Lumbalgia, hernia discal y estenosis de canal",
+   "resumen": "Manejo de la lumbalgia, niveles de hernia discal e indicaciones quirúrgicas, y estenosis de canal lumbar. El MIR pregunta el nivel radicular y la claudicación neurógena.",
+   "hechos": [
+    {"texto": "La estenosis de canal lumbar da dolor a nalgas y piernas en bipedestación y marcha, que cede al sentarse o flexionar el tronco.", "preguntas": ["2013-079", "2014-160", "2020-141", "2023-113"], "nota": ""},
+    {"texto": "La hernia L5-S1 afecta a S1: dolor en borde externo del pie, aquíleo abolido y debilidad en flexión plantar.", "preguntas": ["2018-175", "2022-208"], "nota": ""},
+    {"texto": "La lumbalgia sin signos de alarma ni déficit no necesita pruebas de imagen.", "preguntas": ["2019-200", "2021-110"], "nota": ""},
+    {"texto": "La lumbociática o cervicobraquialgia sin déficit se trata con AINE, calor local, evitar el reposo en cama y revisión.", "preguntas": ["2024-107", "2022-113"], "nota": ""},
+    {"texto": "Dolor anterolateral del muslo y rodilla con rotuliano disminuido indica afectación de L4: hernia L4-L5, incluida la foraminal con Lasègue invertido.", "preguntas": ["2023-108", "2025-089"], "nota": "En 2023-108 la respuesta oficial es hernia L4-L5 con clínica de L4; la clásica posterolateral L4-L5 afecta a L5."},
+    {"texto": "El fracaso del tratamiento conservador durante solo 2 semanas no indica cirugía de hernia discal. Cola de caballo y déficit progresivo sí.", "preguntas": ["2011-097"], "nota": ""},
+    {"texto": "El antecedente de neoplasia es una red flag en la lumbalgia.", "preguntas": ["2026-090"], "nota": ""},
+    {"texto": "El dolor irradiado que aparece al elevar la pierna extendida y cede al flexionar la rodilla orienta a lumbociatalgia.", "preguntas": ["2022-112"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "trauma-10",
+   "nombre": "Tumores óseos y de partes blandas",
+   "resumen": "Osteosarcoma, Ewing, tumor de células gigantes, lesiones benignas y metástasis. El MIR pregunta sobre todo el osteosarcoma de rodilla.",
+   "hechos": [
+    {"texto": "El osteosarcoma afecta sobre todo a huesos cercanos a la rodilla en adolescentes.", "preguntas": ["2022-110", "2015-017", "2026-001"], "nota": ""},
+    {"texto": "El osteosarcoma muestra patrón mixto lítico-esclerótico con triángulo de Codman.", "preguntas": ["2026-002"], "nota": ""},
+    {"texto": "Ante sospecha de tumor óseo maligno se hace RM y después biopsia.", "preguntas": ["2015-018"], "nota": ""},
+    {"texto": "La metástasis lítica con alto riesgo de fractura y supervivencia aceptable se trata con clavo endomedular profiláctico.", "preguntas": ["2019-202", "2023-114"], "nota": ""},
+    {"texto": "El sarcoma de Ewing tiene la translocación t(11;22) en más del 90 % de los casos.", "preguntas": ["2016-148"], "nota": ""},
+    {"texto": "Lesión lítica, excéntrica y epifisaria que insufla la cortical en un adulto joven: tumor de células gigantes.", "preguntas": ["2014-161"], "nota": ""},
+    {"texto": "La rotura de la cortical es un criterio radiológico de malignidad.", "preguntas": ["2025-200"], "nota": ""},
+    {"texto": "Tumoración dolorosa en cara interna de rodilla con exóstosis en la radiografía: osteocondroma.", "preguntas": ["2025-011"], "nota": ""},
+    {"texto": "Tumoración malar deformante de años de evolución en un joven sugiere displasia fibrosa.", "preguntas": ["2020-011"], "nota": ""},
+    {"texto": "El sarcoma de alto grado muy proximal en el muslo puede requerir hemipelvectomía modificada.", "preguntas": ["2021-021"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "trauma-11",
+   "nombre": "Cirugía plástica y quemaduras",
+   "resumen": "Quemaduras, escarotomía, injertos, colgajos y expansión tisular. El MIR pregunta la escarotomía urgente y la irrigación de los colgajos de perforantes.",
+   "hechos": [
+    {"texto": "La quemadura circular sin pulso distal, también la eléctrica, exige escarotomía descompresiva urgente.", "preguntas": ["2015-135", "2016-173"], "nota": ""},
+    {"texto": "La exposición ósea con pérdida cutánea se cubre con un colgajo.", "preguntas": ["2011-129"], "nota": ""},
+    {"texto": "Un tendón sin paratendón en el lecho contraindica el injerto de piel parcial.", "preguntas": ["2025-051"], "nota": ""},
+    {"texto": "El colgajo anterolateral de muslo depende de la circunfleja femoral lateral. El DIEP depende de la epigástrica inferior profunda.", "preguntas": ["2019-209", "2025-050"], "nota": ""},
+    {"texto": "La quemadura de espesor parcial profundo destruye epidermis y dermis reticular, con pérdida de sensibilidad y más riesgo de infección.", "preguntas": ["2026-076"], "nota": ""},
+    {"texto": "El fallo más frecuente de la expansión tisular es una bolsa pequeña respecto al expansor.", "preguntas": ["2026-077"], "nota": ""},
+    {"texto": "Mama protésica rígida, deformada y desplazada años después sugiere contractura capsular.", "preguntas": ["2022-062"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "trauma-12",
+   "nombre": "Traumatología maxilofacial",
+   "resumen": "Fracturas de mandíbula y tercio medio facial y anquilosis temporomandibular. El MIR pregunta sobre todo la fractura de cóndilo tras un golpe en el mentón.",
+   "hechos": [
+    {"texto": "Un golpe en el mentón con limitación de la apertura y maloclusión sugiere fractura de cóndilo mandibular.", "preguntas": ["2021-059", "2023-058", "2019-112"], "nota": ""},
+    {"texto": "En la fractura condílea la mandíbula se desvía hacia el lado fracturado y hay mordida abierta contralateral.", "preguntas": ["2019-112"], "nota": ""},
+    {"texto": "Limitación progresiva de la apertura años después de un traumatismo facial infantil obliga a descartar anquilosis temporomandibular.", "preguntas": ["2025-049"], "nota": ""},
+    {"texto": "El enoftalmos es una complicación frecuente de la fractura órbito-malar.", "preguntas": ["2022-060"], "nota": ""},
+    {"texto": "Un traumatismo directo anterior puede causar fractura bilateral inestable de ramas horizontales mandibulares.", "preguntas": ["2024-002"], "nota": ""}
+   ],
+   "diagrama": ""
+  }
+ ],
+ "asignacion": {
+  "2009-085": "trauma-03", "2009-086": "trauma-02", "2009-087": "trauma-02", "2009-088": "trauma-02", "2009-089": "trauma-04", "2009-090": "trauma-01", "2009-091": "trauma-08", "2009-191": "trauma-07", "2009-192": "trauma-07",
+  "2010-084": "trauma-07", "2010-085": "trauma-02", "2010-086": "trauma-01", "2010-087": "trauma-05", "2010-088": "trauma-06", "2010-089": "trauma-07", "2010-090": "trauma-09", "2010-169": "trauma-07",
+  "2011-025": "trauma-04", "2011-026": "trauma-04", "2011-094": "trauma-02", "2011-095": "trauma-05", "2011-096": "trauma-05", "2011-097": "trauma-09", "2011-098": "trauma-01", "2011-129": "trauma-11", "2011-157": "trauma-07", "2011-220": "trauma-06",
+  "2012-013": "trauma-02", "2012-014": "trauma-02", "2012-075": "trauma-05", "2012-143": "trauma-07",
+  "2013-025": "trauma-02", "2013-026": "trauma-02", "2013-079": "trauma-09", "2013-107": "trauma-08", "2013-108": "trauma-06", "2013-109": "trauma-04",
+  "2014-134": "trauma-01", "2014-158": "trauma-07", "2014-159": "trauma-02", "2014-160": "trauma-09", "2014-161": "trauma-10",
+  "2015-017": "trauma-10", "2015-018": "trauma-10", "2015-029": "trauma-01", "2015-116": "trauma-04", "2015-117": "trauma-04", "2015-118": "trauma-08", "2015-119": "trauma-06", "2015-135": "trauma-11", "2015-201": "trauma-06",
+  "2016-026": "trauma-07", "2016-146": "trauma-02", "2016-147": "trauma-08", "2016-148": "trauma-10", "2016-173": "trauma-11", "2016-230": "trauma-05",
+  "2017-033": "trauma-02", "2017-198": "trauma-04", "2017-199": "trauma-01", "2017-200": "trauma-02", "2017-201": "trauma-05", "2017-202": "trauma-08", "2017-203": "trauma-06",
+  "2018-022": "trauma-05", "2018-023": "trauma-04", "2018-165": "trauma-07", "2018-173": "trauma-01", "2018-174": "trauma-03", "2018-175": "trauma-09", "2018-176": "trauma-01",
+  "2019-034": "trauma-02", "2019-112": "trauma-12", "2019-198": "trauma-03", "2019-199": "trauma-05", "2019-200": "trauma-09", "2019-201": "trauma-06", "2019-202": "trauma-10", "2019-209": "trauma-11",
+  "2020-011": "trauma-10", "2020-017": "trauma-03", "2020-023": "trauma-04", "2020-091": "trauma-08", "2020-137": "trauma-04", "2020-138": "trauma-05", "2020-139": "trauma-07", "2020-140": "trauma-02", "2020-141": "trauma-09", "2020-142": "trauma-01",
+  "2021-019": "trauma-07", "2021-020": "trauma-04", "2021-021": "trauma-10", "2021-059": "trauma-12", "2021-106": "trauma-02", "2021-107": "trauma-03", "2021-108": "trauma-04", "2021-109": "trauma-07", "2021-110": "trauma-09", "2021-111": "trauma-06", "2021-180": "trauma-04",
+  "2022-060": "trauma-12", "2022-062": "trauma-11", "2022-110": "trauma-10", "2022-111": "trauma-03", "2022-112": "trauma-09", "2022-113": "trauma-09", "2022-114": "trauma-06", "2022-115": "trauma-06", "2022-116": "trauma-04", "2022-117": "trauma-07", "2022-118": "trauma-06", "2022-119": "trauma-08", "2022-208": "trauma-09",
+  "2023-003": "trauma-02", "2023-058": "trauma-12", "2023-108": "trauma-09", "2023-110": "trauma-02", "2023-111": "trauma-03", "2023-112": "trauma-02", "2023-113": "trauma-09", "2023-114": "trauma-10",
+  "2024-002": "trauma-12", "2024-021": "trauma-04", "2024-022": "trauma-04", "2024-029": "trauma-03", "2024-098": "trauma-08", "2024-099": "trauma-08", "2024-100": "trauma-03", "2024-101": "trauma-06", "2024-102": "trauma-03", "2024-103": "trauma-01", "2024-104": "trauma-03", "2024-105": "trauma-07", "2024-107": "trauma-09",
+  "2025-008": "trauma-08", "2025-009": "trauma-03", "2025-010": "trauma-07", "2025-011": "trauma-10", "2025-049": "trauma-12", "2025-050": "trauma-11", "2025-051": "trauma-11", "2025-088": "trauma-03", "2025-089": "trauma-09", "2025-090": "trauma-06", "2025-091": "trauma-06", "2025-092": "trauma-05", "2025-093": "trauma-05", "2025-200": "trauma-10", "2025-202": "trauma-03",
+  "2026-001": "trauma-10", "2026-002": "trauma-10", "2026-076": "trauma-11", "2026-077": "trauma-11", "2026-089": "trauma-06", "2026-090": "trauma-09", "2026-091": "trauma-04", "2026-092": "trauma-02", "2026-146": "trauma-01"
+ }
+}
