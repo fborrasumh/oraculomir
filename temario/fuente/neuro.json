@@ -6,342 +6,2875 @@
    "nombre": "Semiología y neuroanatomía",
    "resumen": "Localización de lesiones: vía piramidal, motoneurona, campos visuales, afasias, Horner y cerebelo. El MIR pregunta sobre todo la topografía de la lesión.",
    "hechos": [
-    {"texto": "En un diestro, trastorno motor, sensitivo y afasia indican infarto de la ACM izquierda. Una hemianopsia derecha también puede deberse a ella.", "preguntas": ["2012-077", "2009-052"], "nota": ""},
-    {"texto": "La afasia de Wernicke tiene habla fluente con parafasias, mala comprensión y mala repetición.", "preguntas": ["2013-076", "2022-100"], "nota": ""},
-    {"texto": "Una lesión de la cintilla óptica derecha causa hemianopsia homónima izquierda.", "preguntas": ["2024-060"], "nota": ""},
-    {"texto": "La lesión de neurona motora inferior da parálisis, amiotrofia, fasciculaciones y arreflexia. No da hipoestesia.", "preguntas": ["2014-151"], "nota": ""},
-    {"texto": "La lesión corticoespinal da debilidad global, hiperreflexia y Babinski. La hipertonía es espástica, no rígida.", "preguntas": ["2023-096"], "nota": ""},
-    {"texto": "La espasticidad es una resistencia que depende de la velocidad del movimiento.", "preguntas": ["2026-170"], "nota": ""},
-    {"texto": "Hemiparesia contralateral con parálisis facial periférica ipsilateral localiza la lesión en la protuberancia caudal medial.", "preguntas": ["2012-208"], "nota": ""},
-    {"texto": "La ptosis y miosis del Horner se deben a lesión de la vía simpática, desde el hipotálamo hasta la columna intermediolateral.", "preguntas": ["2014-036"], "nota": ""},
-    {"texto": "Debilidad focal con hiperreflexia y Babinski indica afectación de primera motoneurona y probable de segunda.", "preguntas": ["2011-062"], "nota": ""},
-    {"texto": "La ataxia cerebelosa produce dismetría.", "preguntas": ["2016-134"], "nota": ""},
-    {"texto": "La astereognosia es no reconocer un objeto por palpación con sensibilidades básicas normales.", "preguntas": ["2024-090"], "nota": ""},
-    {"texto": "Hipoacusia y acúfenos no orientan a vértigo central. Diplopia y nistagmo vertical sí lo hacen.", "preguntas": ["2022-202"], "nota": ""}
+    {
+     "texto": "En un diestro, trastorno motor, sensitivo y afasia indican infarto de la ACM izquierda. Una hemianopsia derecha también puede deberse a ella.",
+     "preguntas": [
+      "2012-077",
+      "2009-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La afasia de Wernicke tiene habla fluente con parafasias, mala comprensión y mala repetición.",
+     "preguntas": [
+      "2013-076",
+      "2022-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una lesión de la cintilla óptica derecha causa hemianopsia homónima izquierda.",
+     "preguntas": [
+      "2024-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lesión de neurona motora inferior da parálisis, amiotrofia, fasciculaciones y arreflexia. No da hipoestesia.",
+     "preguntas": [
+      "2014-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lesión corticoespinal da debilidad global, hiperreflexia y Babinski. La hipertonía es espástica, no rígida.",
+     "preguntas": [
+      "2023-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La espasticidad es una resistencia que depende de la velocidad del movimiento.",
+     "preguntas": [
+      "2026-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hemiparesia contralateral con parálisis facial periférica ipsilateral localiza la lesión en la protuberancia caudal medial.",
+     "preguntas": [
+      "2012-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ptosis y miosis del Horner se deben a lesión de la vía simpática, desde el hipotálamo hasta la columna intermediolateral.",
+     "preguntas": [
+      "2014-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Debilidad focal con hiperreflexia y Babinski indica afectación de primera motoneurona y probable de segunda.",
+     "preguntas": [
+      "2011-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ataxia cerebelosa produce dismetría.",
+     "preguntas": [
+      "2016-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La astereognosia es no reconocer un objeto por palpación con sensibilidades básicas normales.",
+     "preguntas": [
+      "2024-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hipoacusia y acúfenos no orientan a vértigo central. Diplopia y nistagmo vertical sí lo hacen.",
+     "preguntas": [
+      "2022-202"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Primera y segunda motoneurona",
+     "puntos": [
+      "La primera motoneurona va de la corteza motora al asta anterior por la vía corticoespinal.",
+      "Su lesión da debilidad, hiperreflexia, Babinski y espasticidad. La debilidad focal con estos signos indica lesión de primera motoneurona.",
+      "La espasticidad es una resistencia que aumenta con la velocidad del movimiento pasivo. La rigidez extrapiramidal no depende de la velocidad.",
+      "La segunda motoneurona va del asta anterior al músculo. Su lesión da parálisis, amiotrofia, fasciculaciones y arreflexia.",
+      "Ninguna de las dos lesiones da hipoestesia, porque son vías motoras puras."
+     ]
+    },
+    {
+     "titulo": "Tronco del encéfalo y Horner",
+     "puntos": [
+      "La lesión del tronco da clínica cruzada: pares craneales ipsilaterales y vías largas contralaterales.",
+      "La vía piramidal cruza en el bulbo caudal. Por eso la hemiparesia es contralateral a la lesión del tronco.",
+      "Hemiparesia contralateral con parálisis facial periférica ipsilateral localiza la lesión en la protuberancia caudal medial.",
+      "El Horner es ptosis, miosis y anhidrosis por lesión de la vía simpática.",
+      "La primera neurona simpática baja del hipotálamo a la columna intermediolateral C8-T2. La segunda llega al ganglio cervical superior. La tercera sigue a la carótida interna."
+     ]
+    },
+    {
+     "titulo": "Vía visual",
+     "puntos": [
+      "La lesión del nervio óptico da ceguera monocular. La del quiasma da hemianopsia bitemporal.",
+      "Detrás del quiasma, toda lesión da hemianopsia homónima contralateral.",
+      "La cintilla óptica derecha lesionada causa hemianopsia homónima izquierda.",
+      "Las radiaciones temporales dan cuadrantanopsia superior. Las parietales dan cuadrantanopsia inferior.",
+      "La lesión occipital da hemianopsia homónima con respeto macular."
+     ]
+    },
+    {
+     "titulo": "Corteza: lenguaje y gnosias",
+     "puntos": [
+      "En el diestro, el lenguaje está en el hemisferio izquierdo, territorio de la ACM.",
+      "El infarto de la ACM izquierda da hemiparesia y hemihipoestesia derechas con afasia. Puede añadir hemianopsia derecha.",
+      "La afasia de Broca es no fluente, con comprensión conservada y repetición alterada.",
+      "La afasia de Wernicke es fluente, con parafasias, mala comprensión y mala repetición.",
+      "En la afasia de conducción solo falla la repetición. En las transcorticales la repetición se conserva.",
+      "La astereognosia es no reconocer un objeto al palparlo con la sensibilidad básica normal. Indica lesión parietal contralateral."
+     ]
+    },
+    {
+     "titulo": "Cerebelo y vértigo",
+     "puntos": [
+      "La lesión cerebelosa da ataxia ipsilateral, dismetría, disdiadococinesia, temblor intencional e hipotonía.",
+      "El vermis da ataxia de tronco y de la marcha. Los hemisferios dan ataxia de los miembros ipsilaterales.",
+      "El vértigo periférico tiene nistagmo horizontal que se inhibe con la fijación. Suele asociar hipoacusia y acúfenos.",
+      "El vértigo central tiene nistagmo vertical o que cambia de dirección. Se acompaña de diplopia u otros signos de tronco."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Dónde está la lesión si hay hemiparesia contralateral y parálisis facial periférica ipsilateral?",
+     "r": "En la protuberancia caudal medial."
+    },
+    {
+     "p": "¿Qué defecto campimétrico da una lesión de la cintilla óptica derecha?",
+     "r": "Hemianopsia homónima izquierda."
+    },
+    {
+     "p": "¿Cómo es la afasia de Wernicke?",
+     "r": "Fluente, con parafasias, mala comprensión y mala repetición."
+    },
+    {
+     "p": "¿Da hipoestesia la lesión de la segunda motoneurona?",
+     "r": "No. Da parálisis, amiotrofia, fasciculaciones y arreflexia."
+    },
+    {
+     "p": "¿Qué define la espasticidad?",
+     "r": "Una resistencia que aumenta con la velocidad del movimiento pasivo."
+    },
+    {
+     "p": "¿Qué datos orientan a vértigo central?",
+     "r": "Diplopia, nistagmo vertical y otros signos de tronco. La hipoacusia y los acúfenos orientan a periférico."
+    }
+   ]
   },
   {
    "id": "neuro-02",
    "nombre": "Médula espinal y raquis",
    "resumen": "Síndromes medulares, mielopatías y estenosis de canal. El MIR pregunta sobre todo el patrón sensitivo de cada síndrome medular.",
    "hechos": [
-    {"texto": "La mielosis funicular por déficit de B12 altera la sensibilidad profunda y cursa con macrocitosis. Se pide hemograma y B12.", "preguntas": ["2023-149", "2015-072"], "nota": ""},
-    {"texto": "El síndrome centromedular cervical da anestesia termoalgésica en manos con sensibilidad posicional y vibratoria conservadas.", "preguntas": ["2012-076"], "nota": ""},
-    {"texto": "La siringomielia pierde la sensibilidad termoalgésica y conserva tacto y vibración. Se asocia a Chiari e hidrocefalia.", "preguntas": ["2024-020"], "nota": ""},
-    {"texto": "El síndrome hemimedular da pérdida termoalgésica contralateral y pérdida propioceptiva y paresia ipsilaterales.", "preguntas": ["2018-154"], "nota": ""},
-    {"texto": "La estenosis de canal lumbar da claudicación que mejora con la flexión y pulsos presentes. No da hiperreflexia.", "preguntas": ["2009-057"], "nota": ""},
-    {"texto": "La mielopatía cervicoartrósica da paraparesia lenta, a veces asimétrica. No es una enfermedad de motoneurona.", "preguntas": ["2025-007"], "nota": ""},
-    {"texto": "En un anticoagulado, dolor cervical con Valsalva, hemiparesia y Horner sugieren hematoma epidural cervical.", "preguntas": ["2009-063"], "nota": ""},
-    {"texto": "La espasticidad se trata con baclofeno, tizanidina o diazepam. La lacosamida no sirve.", "preguntas": ["2026-209"], "nota": ""}
+    {
+     "texto": "La mielosis funicular por déficit de B12 altera la sensibilidad profunda y cursa con macrocitosis. Se pide hemograma y B12.",
+     "preguntas": [
+      "2023-149",
+      "2015-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome centromedular cervical da anestesia termoalgésica en manos con sensibilidad posicional y vibratoria conservadas.",
+     "preguntas": [
+      "2012-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La siringomielia pierde la sensibilidad termoalgésica y conserva tacto y vibración. Se asocia a Chiari e hidrocefalia.",
+     "preguntas": [
+      "2024-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome hemimedular da pérdida termoalgésica contralateral y pérdida propioceptiva y paresia ipsilaterales.",
+     "preguntas": [
+      "2018-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estenosis de canal lumbar da claudicación que mejora con la flexión y pulsos presentes. No da hiperreflexia.",
+     "preguntas": [
+      "2009-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mielopatía cervicoartrósica da paraparesia lenta, a veces asimétrica. No es una enfermedad de motoneurona.",
+     "preguntas": [
+      "2025-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un anticoagulado, dolor cervical con Valsalva, hemiparesia y Horner sugieren hematoma epidural cervical.",
+     "preguntas": [
+      "2009-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La espasticidad se trata con baclofeno, tizanidina o diazepam. La lacosamida no sirve.",
+     "preguntas": [
+      "2026-209"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vías medulares y su cruce",
+     "puntos": [
+      "Los cordones posteriores llevan tacto fino, vibración y posición. Suben ipsilaterales y cruzan en el bulbo.",
+      "El haz espinotalámico lleva dolor y temperatura. Cruza en la comisura anterior cerca de su nivel de entrada.",
+      "El haz corticoespinal ya ha cruzado en el bulbo. Por eso la paresia de origen medular es ipsilateral."
+     ]
+    },
+    {
+     "titulo": "Síndromes medulares",
+     "puntos": [
+      "El síndrome hemimedular da paresia y pérdida propioceptiva ipsilaterales, y pérdida termoalgésica contralateral.",
+      "El síndrome centromedular lesiona la comisura anterior. Da anestesia termoalgésica suspendida con propiocepción y vibración conservadas.",
+      "El centromedular cervical traumático aparece en hiperextensión con espondilosis. Debilita más los brazos que las piernas.",
+      "La siringomielia es una cavidad centromedular. Pierde la sensibilidad termoalgésica y conserva tacto y vibración.",
+      "La siringomielia se asocia a malformación de Chiari tipo I e hidrocefalia.",
+      "El síndrome medular anterior da paraplejia y pérdida termoalgésica con cordones posteriores conservados."
+     ]
+    },
+    {
+     "titulo": "Mielosis funicular",
+     "puntos": [
+      "El déficit de B12 lesiona los cordones posteriores y laterales.",
+      "Da pérdida de vibración y posición, ataxia sensitiva y signos piramidales.",
+      "Puede coexistir con neuropatía: aquíleos abolidos con Babinski.",
+      "Suele haber anemia macrocítica, aunque puede faltar. Se piden hemograma y B12.",
+      "Causas: anemia perniciosa, gastrectomía, metformina y óxido nitroso. Se trata con B12 parenteral."
+     ]
+    },
+    {
+     "titulo": "Mielopatía cervical y estenosis lumbar",
+     "puntos": [
+      "La mielopatía cervicoartrósica da paraparesia espástica lenta, a veces asimétrica, y torpeza de manos.",
+      "No es una enfermedad de motoneurona, aunque pueda simular ELA. Suele haber alteración sensitiva y se ve en RM.",
+      "La estenosis de canal lumbar da claudicación neurógena al caminar o estar de pie.",
+      "La claudicación mejora con la flexión del tronco, al sentarse o inclinarse. Los pulsos están presentes.",
+      "Comprime raíces de la cola de caballo, es decir, segunda motoneurona. Por eso no da hiperreflexia."
+     ]
+    },
+    {
+     "titulo": "Urgencias y espasticidad",
+     "puntos": [
+      "El hematoma epidural espinal da dolor brusco y déficit progresivo. La anticoagulación es su principal factor de riesgo.",
+      "En un anticoagulado, dolor cervical con Valsalva, hemiparesia y Horner sugieren hematoma epidural cervical.",
+      "Se pide RM urgente y se descomprime.",
+      "La espasticidad se trata con baclofeno, tizanidina o diazepam. La toxina botulínica sirve en la espasticidad focal.",
+      "La lacosamida es un antiepiléptico y no trata la espasticidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué sensibilidades pierde y conserva la siringomielia?",
+     "r": "Pierde la termoalgésica y conserva tacto y vibración."
+    },
+    {
+     "p": "¿Qué da el síndrome hemimedular?",
+     "r": "Paresia y pérdida propioceptiva ipsilaterales, y pérdida termoalgésica contralateral."
+    },
+    {
+     "p": "¿Qué se pide ante sospecha de mielosis funicular?",
+     "r": "Hemograma y B12."
+    },
+    {
+     "p": "¿Qué postura alivia la estenosis de canal lumbar?",
+     "r": "La flexión del tronco."
+    },
+    {
+     "p": "Anticoagulado con dolor cervical con Valsalva, hemiparesia y Horner. ¿Diagnóstico?",
+     "r": "Hematoma epidural cervical."
+    },
+    {
+     "p": "¿Qué fármacos tratan la espasticidad?",
+     "r": "Baclofeno, tizanidina o diazepam."
+    }
+   ]
   },
   {
    "id": "neuro-03",
    "nombre": "Ictus isquémico y AIT",
    "resumen": "Síndromes vasculares, fibrinolisis, trombectomía y AIT. El MIR pregunta sobre todo la ventana y las indicaciones de la fibrinolisis.",
    "hechos": [
-    {"texto": "La fibrinolisis con rt-PA intravenoso se indica en las primeras 3 horas si la TC no muestra sangrado.", "preguntas": ["2011-063", "2009-053", "2013-078", "2016-231"], "nota": "Las guías actuales amplían la ventana a 4,5 horas."},
-    {"texto": "Si el paciente se vio bien por última vez 20 horas antes, no cumple criterios de fibrinolisis.", "preguntas": ["2018-019"], "nota": ""},
-    {"texto": "La TC de perfusión distingue el tejido en riesgo recuperable del infarto establecido.", "preguntas": ["2021-091"], "nota": ""},
-    {"texto": "La oclusión M2 con ASPECTS 8 se trata con trombectomía. El trombo distal M3-M4 se trata con fibrinolisis intravenosa.", "preguntas": ["2025-084", "2023-101"], "nota": ""},
-    {"texto": "El infarto lacunar da hemiplejia con disartria. La afasia es rara en los lacunares.", "preguntas": ["2018-155", "2013-077"], "nota": ""},
-    {"texto": "El síndrome de Wallenberg da Horner, ataxia, disfagia, disfonía, hipo y nistagmo. No da piramidalismo ni midriasis.", "preguntas": ["2015-076", "2019-161"], "nota": ""},
-    {"texto": "Dolor cervical tras esfuerzo con Horner e inestabilidad localiza la lesión en el bulbo.", "preguntas": ["2016-135"], "nota": ""},
-    {"texto": "El AIT carotídeo suele ser una embolia arterio-arterial. El eco-doppler de TSA es útil y la estenosis mayor de 70 % se opera.", "preguntas": ["2022-205"], "nota": ""},
-    {"texto": "En un hipertenso, una pérdida de fuerza transitoria es el síntoma de peor pronóstico.", "preguntas": ["2016-058"], "nota": ""},
-    {"texto": "El infarto de la ACP derecha da hemianopsia homónima izquierda.", "preguntas": ["2024-008"], "nota": ""},
-    {"texto": "En el infarto hemisférico izquierdo, las pupilas arreactivas son poco frecuentes.", "preguntas": ["2017-028"], "nota": ""}
+    {
+     "texto": "La fibrinolisis con rt-PA intravenoso se indica en las primeras 3 horas si la TC no muestra sangrado.",
+     "preguntas": [
+      "2011-063",
+      "2009-053",
+      "2013-078",
+      "2016-231"
+     ],
+     "nota": "Las guías actuales amplían la ventana a 4,5 horas."
+    },
+    {
+     "texto": "Si el paciente se vio bien por última vez 20 horas antes, no cumple criterios de fibrinolisis.",
+     "preguntas": [
+      "2018-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La TC de perfusión distingue el tejido en riesgo recuperable del infarto establecido.",
+     "preguntas": [
+      "2021-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La oclusión M2 con ASPECTS 8 se trata con trombectomía. El trombo distal M3-M4 se trata con fibrinolisis intravenosa.",
+     "preguntas": [
+      "2025-084",
+      "2023-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El infarto lacunar da hemiplejia con disartria. La afasia es rara en los lacunares.",
+     "preguntas": [
+      "2018-155",
+      "2013-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Wallenberg da Horner, ataxia, disfagia, disfonía, hipo y nistagmo. No da piramidalismo ni midriasis.",
+     "preguntas": [
+      "2015-076",
+      "2019-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor cervical tras esfuerzo con Horner e inestabilidad localiza la lesión en el bulbo.",
+     "preguntas": [
+      "2016-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El AIT carotídeo suele ser una embolia arterio-arterial. El eco-doppler de TSA es útil y la estenosis mayor de 70 % se opera.",
+     "preguntas": [
+      "2022-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un hipertenso, una pérdida de fuerza transitoria es el síntoma de peor pronóstico.",
+     "preguntas": [
+      "2016-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El infarto de la ACP derecha da hemianopsia homónima izquierda.",
+     "preguntas": [
+      "2024-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el infarto hemisférico izquierdo, las pupilas arreactivas son poco frecuentes.",
+     "preguntas": [
+      "2017-028"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Ictus isquémico agudo\"] --> B[\"TC sin sangrado\"]\n  B --> C[\"Dentro de ventana\"]\n  C --> D[\"Fibrinolisis rt-PA\"]\n  B --> E[\"Oclusión de gran vaso M2\"]\n  E --> F[\"Trombectomía mecánica\"]\n  B --> G[\"Duda de tiempo\"]\n  G --> H[\"TC de perfusión\"]"
+   "diagrama": "flowchart TD\n  A[\"Ictus isquémico agudo\"] --> B[\"TC sin sangrado\"]\n  B --> C[\"Dentro de ventana\"]\n  C --> D[\"Fibrinolisis rt-PA\"]\n  B --> E[\"Oclusión de gran vaso M2\"]\n  E --> F[\"Trombectomía mecánica\"]\n  B --> G[\"Duda de tiempo\"]\n  G --> H[\"TC de perfusión\"]",
+   "desarrollo": [
+    {
+     "titulo": "Síndromes vasculares",
+     "puntos": [
+      "La ACM izquierda da hemiparesia y hemihipoestesia derechas faciobraquiales, afasia y a veces hemianopsia derecha.",
+      "La ACA da paresia contralateral de predominio crural.",
+      "La ACP da hemianopsia homónima contralateral. El infarto de la ACP derecha da hemianopsia izquierda.",
+      "El infarto lacunar se debe a oclusión de una arteria perforante en el hipertenso.",
+      "Los lacunares dan síndromes puros, como hemiplejia motora pura o disartria-mano torpe. La afasia es rara porque no hay afectación cortical.",
+      "En el infarto hemisférico, las pupilas arreactivas son poco frecuentes."
+     ]
+    },
+    {
+     "titulo": "Síndrome de Wallenberg",
+     "puntos": [
+      "Es el infarto bulbar lateral por oclusión de la vertebral o de la PICA.",
+      "Suele seguir a una disección vertebral tras un esfuerzo, con dolor cervical.",
+      "Da Horner, ataxia, disfagia, disfonía e hipoestesia facial ipsilaterales, e hipoestesia termoalgésica del cuerpo contralateral.",
+      "También da vértigo, nistagmo e hipo.",
+      "No da piramidalismo, porque la vía piramidal es medial. No da midriasis, porque el Horner da miosis."
+     ]
+    },
+    {
+     "titulo": "Fibrinolisis intravenosa",
+     "puntos": [
+      "Busca recanalizar la arteria y salvar el tejido en penumbra.",
+      "Antes se hace una TC sin contraste para excluir sangrado.",
+      "El MIR antiguo dio una ventana de 3 horas. Hoy la ventana es de 4,5 horas desde la última vez visto bien.",
+      "Si se vio bien por última vez 20 horas antes, no cumple criterios de fibrinolisis.",
+      "La TC de perfusión distingue el tejido en riesgo recuperable del infarto establecido."
+     ]
+    },
+    {
+     "titulo": "Trombectomía",
+     "puntos": [
+      "Se indica en oclusión de gran vaso proximal, como carótida interna o M1.",
+      "Con imagen de tejido salvable puede hacerse hasta 24 horas después.",
+      "La oclusión M2 con ASPECTS 8 se trata con trombectomía.",
+      "El trombo distal M3-M4 se trata con fibrinolisis intravenosa.",
+      "Si el paciente cumple criterios, se fibrinolisa sin retrasar la trombectomía."
+     ]
+    },
+    {
+     "titulo": "AIT y prevención secundaria",
+     "puntos": [
+      "El AIT es un déficit transitorio sin infarto en la imagen.",
+      "El AIT carotídeo suele ser una embolia arterio-arterial desde una placa.",
+      "La pérdida de fuerza es el síntoma de peor pronóstico tras un AIT.",
+      "Se pide eco-doppler de TSA. La estenosis sintomática mayor de 70 % se opera con endarterectomía precoz.",
+      "En la fibrilación auricular se anticoagula. En el resto se antiagrega y se da estatina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La ESO propone tenecteplasa 0,25 mg/kg como alternativa segura y eficaz a la alteplasa en las primeras 4,5 horas. La prefiere en la oclusión de gran vaso.",
+     "fuente": "ESO 2023 · Recomendación urgente sobre tenecteplasa en el ictus isquémico agudo",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10069183",
+     "anio": 2023
+    },
+    {
+     "texto": "Los ensayos SELECT2 y ANGEL-ASPECT muestran que la trombectomía mejora la función a 90 días incluso con infarto extenso (ASPECTS 3-5). Son ensayos, no una guía.",
+     "fuente": "TCTMD 2023 · Resultados de SELECT2 y ANGEL-ASPECT en ictus con núcleo grande",
+     "url": "https://www.tctmd.com/news/endovascular-therapy-works-ischemic-strokes-large-cores-trials-affirm",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es hoy la ventana de la fibrinolisis intravenosa?",
+     "r": "4,5 horas desde la última vez visto bien. El MIR antiguo daba 3 horas."
+    },
+    {
+     "p": "¿Da piramidalismo el síndrome de Wallenberg?",
+     "r": "No. Da Horner, ataxia, disfagia, disfonía, hipo y nistagmo."
+    },
+    {
+     "p": "¿Cómo se trata una oclusión M2 con ASPECTS 8?",
+     "r": "Con trombectomía."
+    },
+    {
+     "p": "¿Qué distingue la TC de perfusión?",
+     "r": "El tejido en riesgo recuperable del infarto establecido."
+    },
+    {
+     "p": "¿Qué se hace con una estenosis carotídea sintomática mayor de 70 %?",
+     "r": "Endarterectomía."
+    },
+    {
+     "p": "¿Qué dosis de tenecteplasa recomienda la ESO en el ictus?",
+     "r": "0,25 mg/kg en bolo, como alternativa a la alteplasa."
+    }
+   ]
   },
   {
    "id": "neuro-04",
    "nombre": "Hemorragia cerebral y trombosis venosa",
    "resumen": "Hemorragia intraparenquimatosa por HTA o angiopatía amiloide y trombosis de senos. El MIR pregunta sobre todo la angiopatía amiloide.",
    "hechos": [
-    {"texto": "La angiopatía amiloide causa hematomas lobares, a veces múltiples, en ancianos con deterioro cognitivo.", "preguntas": ["2014-152", "2020-120", "2023-002"], "nota": ""},
-    {"texto": "La causa más probable de un hematoma profundo es la HTA.", "preguntas": ["2011-015"], "nota": ""},
-    {"texto": "El tratamiento inicial es controlar la presión arterial, la glucemia y la fiebre.", "preguntas": ["2011-016"], "nota": ""},
-    {"texto": "La cirugía no está indicada en el hematoma putaminal con Glasgow de 8 o menos. Sí en el cerebeloso mayor de 3 cm con deterioro.", "preguntas": ["2017-158"], "nota": ""},
-    {"texto": "La trombosis de senos venosos se trata con heparina intravenosa, aunque exista un hematoma.", "preguntas": ["2019-162"], "nota": ""}
+    {
+     "texto": "La angiopatía amiloide causa hematomas lobares, a veces múltiples, en ancianos con deterioro cognitivo.",
+     "preguntas": [
+      "2014-152",
+      "2020-120",
+      "2023-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La causa más probable de un hematoma profundo es la HTA.",
+     "preguntas": [
+      "2011-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tratamiento inicial es controlar la presión arterial, la glucemia y la fiebre.",
+     "preguntas": [
+      "2011-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cirugía no está indicada en el hematoma putaminal con Glasgow de 8 o menos. Sí en el cerebeloso mayor de 3 cm con deterioro.",
+     "preguntas": [
+      "2017-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La trombosis de senos venosos se trata con heparina intravenosa, aunque exista un hematoma.",
+     "preguntas": [
+      "2019-162"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Causa según la localización",
+     "puntos": [
+      "La HTA causa hematomas profundos: putamen, tálamo, protuberancia y cerebelo.",
+      "Lesiona las arterias perforantes por lipohialinosis. El putamen es la localización más frecuente.",
+      "La angiopatía amiloide deposita beta-amiloide en vasos corticales y leptomeníngeos.",
+      "Causa hematomas lobares, recurrentes y a veces múltiples, en ancianos con deterioro cognitivo.",
+      "La RM muestra microsangrados lobares y siderosis superficial.",
+      "En el joven o con localización atípica se buscan malformación vascular, tumor, drogas o anticoagulantes."
+     ]
+    },
+    {
+     "titulo": "Tratamiento médico",
+     "puntos": [
+      "El tratamiento inicial controla la presión arterial, la glucemia y la fiebre.",
+      "Se baja la presión sistólica hacia 140 mmHg de forma suave y sostenida.",
+      "Se revierte la anticoagulación: complejo protrombínico y vitamina K para los antivitamina K.",
+      "Idarucizumab revierte el dabigatrán. Andexanet alfa revierte los anti-Xa.",
+      "No se dan corticoides ni antiepilépticos profilácticos."
+     ]
+    },
+    {
+     "titulo": "Cirugía",
+     "puntos": [
+      "El hematoma cerebeloso mayor de 3 cm con deterioro se evacua de urgencia.",
+      "También se opera si comprime el tronco o causa hidrocefalia.",
+      "El hematoma putaminal con Glasgow de 8 o menos no se opera.",
+      "La hidrocefalia aguda se trata con drenaje ventricular externo."
+     ]
+    },
+    {
+     "titulo": "Trombosis de senos venosos",
+     "puntos": [
+      "Afecta sobre todo a mujeres jóvenes. Factores: anticonceptivos, embarazo, puerperio, trombofilia, infección y cáncer.",
+      "Da cefalea, HTIC, crisis y focalidad. Las lesiones no respetan territorios arteriales.",
+      "Se diagnostica con angio-RM o angio-TC venosa.",
+      "Se trata con heparina, aunque exista un hematoma. El sangrado se debe a la congestión venosa.",
+      "Después se mantiene anticoagulación oral varios meses."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía AHA/ASA 2022 de hemorragia cerebral desaconseja corticoides profilácticos y antiepilépticos sin crisis. Sustituye las medias de compresión por compresión neumática intermitente.",
+     "fuente": "AHA/ASA 2022 · Guía de hemorragia intracerebral espontánea (resumen en MDedge)",
+     "url": "https://www.mdedge.com/familypracticenews/article/254788/stroke/updated-aha/asa-guideline-changes-care-spontaneous",
+     "anio": 2022
+    },
+    {
+     "texto": "En el ensayo INTERACT3, un paquete de medidas mejoró la función a 6 meses. Incluía sistólica menor de 140 en 1 hora, control de glucemia y temperatura, y revertir la warfarina.",
+     "fuente": "INTERACT3 2023 · Ensayo aleatorizado por conglomerados en hemorragia cerebral aguda",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10401723/",
+     "anio": 2023
+    },
+    {
+     "texto": "En la trombosis venosa cerebral, los anticoagulantes orales directos parecen tan eficaces y seguros como los antivitamina K. Se mantiene la heparina inicial varios días.",
+     "fuente": "Int J Stroke 2025 · Revisión sobre manejo actual de la trombosis venosa cerebral",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12664938",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Anciano con deterioro cognitivo y hematomas lobares múltiples. ¿Causa?",
+     "r": "Angiopatía amiloide."
+    },
+    {
+     "p": "¿Cuál es la causa más probable de un hematoma profundo?",
+     "r": "La HTA."
+    },
+    {
+     "p": "¿Cuándo se opera un hematoma cerebeloso?",
+     "r": "Si mide más de 3 cm y hay deterioro, compresión del tronco o hidrocefalia."
+    },
+    {
+     "p": "¿Se anticoagula una trombosis de senos con hematoma?",
+     "r": "Sí, con heparina."
+    },
+    {
+     "p": "¿Cuál es el tratamiento inicial de la hemorragia cerebral?",
+     "r": "Controlar la presión arterial, la glucemia y la fiebre."
+    },
+    {
+     "p": "¿Qué objetivos incluía el paquete de INTERACT3?",
+     "r": "Sistólica menor de 140 en 1 hora, glucemia, temperatura y revertir la warfarina."
+    }
+   ]
   },
   {
    "id": "neuro-05",
    "nombre": "Hemorragia subaracnoidea",
    "resumen": "Sospecha clínica y complicaciones de la HSA. El MIR pregunta el vasoespasmo, la hidrocefalia y el manejo del sodio.",
    "hechos": [
-    {"texto": "Una cefalea brusca e intensa, distinta de la habitual, puede ser una HSA con mortalidad mayor del 40 %.", "preguntas": ["2009-054"], "nota": ""},
-    {"texto": "El vasoespasmo aparece sobre todo entre los días 4 y 14. No se restringe el agua.", "preguntas": ["2020-136"], "nota": ""},
-    {"texto": "Un deterioro subagudo un mes después de la HSA se debe sobre todo a hidrocefalia.", "preguntas": ["2022-107"], "nota": ""},
-    {"texto": "La HSA perimesencefálica con angiografía normal tiene probable origen venoso o capilar.", "preguntas": ["2025-006"], "nota": ""}
+    {
+     "texto": "Una cefalea brusca e intensa, distinta de la habitual, puede ser una HSA con mortalidad mayor del 40 %.",
+     "preguntas": [
+      "2009-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El vasoespasmo aparece sobre todo entre los días 4 y 14. No se restringe el agua.",
+     "preguntas": [
+      "2020-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un deterioro subagudo un mes después de la HSA se debe sobre todo a hidrocefalia.",
+     "preguntas": [
+      "2022-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La HSA perimesencefálica con angiografía normal tiene probable origen venoso o capilar.",
+     "preguntas": [
+      "2025-006"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Causa y clínica",
+     "puntos": [
+      "La HSA espontánea se debe sobre todo a la rotura de un aneurisma sacular del polígono de Willis.",
+      "Factores de riesgo: HTA, tabaco, alcohol, antecedente familiar y poliquistosis renal.",
+      "Da cefalea brusca e intensa, distinta de la habitual. Puede asociar vómitos, rigidez de nuca y pérdida de conciencia.",
+      "La mortalidad supera el 40 %. Toda cefalea brusca distinta de la habitual exige descartarla.",
+      "Una parálisis del III par con midriasis sugiere aneurisma de comunicante posterior."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "La TC sin contraste es la primera prueba. Su sensibilidad baja con las horas.",
+      "Si la TC es normal y la sospecha es alta, se hace punción lumbar para buscar xantocromía.",
+      "La angio-TC o la arteriografía localizan el aneurisma.",
+      "La HSA perimesencefálica con angiografía normal tiene probable origen venoso o capilar. Tiene buen pronóstico."
+     ]
+    },
+    {
+     "titulo": "Complicaciones según el tiempo",
+     "puntos": [
+      "El resangrado es más probable en las primeras 24 horas.",
+      "El vasoespasmo aparece sobre todo entre los días 4 y 14. Causa isquemia cerebral diferida.",
+      "La hidrocefalia puede ser aguda o tardía. Un deterioro subagudo un mes después se debe sobre todo a hidrocefalia.",
+      "La hiponatremia se debe a pérdida cerebral de sal o a SIADH."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Se excluye pronto el aneurisma con embolización endovascular o clipaje.",
+      "Todos los pacientes reciben nimodipino oral. Mejora el pronóstico neurológico.",
+      "Se mantiene la euvolemia. No se restringe el agua, porque la hipovolemia agrava la isquemia por vasoespasmo.",
+      "La hiponatremia por pérdida de sal se trata con suero salino, no con restricción hídrica.",
+      "La hidrocefalia aguda se trata con drenaje ventricular. La crónica, con derivación ventriculoperitoneal."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía AHA/ASA 2023 recomienda reparar el aneurisma en las primeras 24 horas, salvo pronóstico muy malo.",
+     "fuente": "AAFP 2024 · Resumen de la guía AHA/ASA 2023 de HSA aneurismática",
+     "url": "https://www.aafp.org/afp/2024/0800/practice-guidelines-aneurysmal-subarachnoid-hemorrhage",
+     "anio": 2023
+    },
+    {
+     "texto": "La misma guía destaca la euvolemia y la estabilidad tensional. Pide sistólica de 160 mmHg o menos y evitar la hipotensión.",
+     "fuente": "AAFP 2024 · Resumen de la guía AHA/ASA 2023 de HSA aneurismática",
+     "url": "https://www.aafp.org/afp/2024/0800/practice-guidelines-aneurysmal-subarachnoid-hemorrhage",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuándo aparece el vasoespasmo tras una HSA?",
+     "r": "Sobre todo entre los días 4 y 14."
+    },
+    {
+     "p": "¿Se restringe el agua en la hiponatremia tras una HSA?",
+     "r": "No. Se mantiene la euvolemia."
+    },
+    {
+     "p": "¿Qué causa un deterioro subagudo un mes después de una HSA?",
+     "r": "Sobre todo hidrocefalia."
+    },
+    {
+     "p": "¿Qué origen tiene la HSA perimesencefálica con angiografía normal?",
+     "r": "Probablemente venoso o capilar."
+    },
+    {
+     "p": "¿Qué fármaco reciben todos los pacientes con HSA aneurismática?",
+     "r": "Nimodipino oral."
+    },
+    {
+     "p": "¿Cuándo recomienda la AHA/ASA 2023 reparar el aneurisma?",
+     "r": "En las primeras 24 horas, salvo pronóstico muy malo."
+    }
+   ]
   },
   {
    "id": "neuro-06",
    "nombre": "Epilepsia",
    "resumen": "Tipos de crisis, síndromes epilépticos, tratamiento y diagnóstico diferencial con el síncope. El MIR pregunta sobre todo la epilepsia mioclónica juvenil.",
    "hechos": [
-    {"texto": "La epilepsia mioclónica juvenil da mioclonías al despertar, desencadenadas por falta de sueño y alcohol, con polipunta-onda.", "preguntas": ["2012-082", "2017-156", "2023-099", "2024-091"], "nota": ""},
-    {"texto": "La epilepsia mioclónica juvenil se trata con valproato, también tras la primera crisis generalizada.", "preguntas": ["2014-145", "2024-091", "2023-099"], "nota": ""},
-    {"texto": "El valproato se evita en la mujer fértil por su teratogenia.", "preguntas": ["2020-119"], "nota": ""},
-    {"texto": "La epilepsia de ausencias infantil da punta-onda a 3 Hz que provoca la hiperventilación. Se trata con valproato.", "preguntas": ["2015-019", "2015-020", "2013-071"], "nota": ""},
-    {"texto": "Aura epigástrica, olor desagradable, automatismos y amnesia indican crisis parcial compleja temporal.", "preguntas": ["2018-149", "2022-102"], "nota": ""},
-    {"texto": "Inicio focal seguido de convulsión generalizada es una crisis parcial secundariamente generalizada. Con glioma es sintomática.", "preguntas": ["2009-055", "2016-130"], "nota": ""},
-    {"texto": "Síntomas focales breves con consciencia conservada son una crisis focal simple.", "preguntas": ["2021-094"], "nota": ""},
-    {"texto": "El síncope se recupera rápido sin confusión. Puede dar sacudidas breves e incontinencia. La cianosis facial apoya crisis.", "preguntas": ["2026-167", "2020-121", "2016-172"], "nota": ""},
-    {"texto": "Si se sospechan crisis psicógenas, se pide monitorización vídeo-EEG.", "preguntas": ["2011-065"], "nota": ""}
+    {
+     "texto": "La epilepsia mioclónica juvenil da mioclonías al despertar, desencadenadas por falta de sueño y alcohol, con polipunta-onda.",
+     "preguntas": [
+      "2012-082",
+      "2017-156",
+      "2023-099",
+      "2024-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La epilepsia mioclónica juvenil se trata con valproato, también tras la primera crisis generalizada.",
+     "preguntas": [
+      "2014-145",
+      "2024-091",
+      "2023-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El valproato se evita en la mujer fértil por su teratogenia.",
+     "preguntas": [
+      "2020-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La epilepsia de ausencias infantil da punta-onda a 3 Hz que provoca la hiperventilación. Se trata con valproato.",
+     "preguntas": [
+      "2015-019",
+      "2015-020",
+      "2013-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aura epigástrica, olor desagradable, automatismos y amnesia indican crisis parcial compleja temporal.",
+     "preguntas": [
+      "2018-149",
+      "2022-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Inicio focal seguido de convulsión generalizada es una crisis parcial secundariamente generalizada. Con glioma es sintomática.",
+     "preguntas": [
+      "2009-055",
+      "2016-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Síntomas focales breves con consciencia conservada son una crisis focal simple.",
+     "preguntas": [
+      "2021-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síncope se recupera rápido sin confusión. Puede dar sacudidas breves e incontinencia. La cianosis facial apoya crisis.",
+     "preguntas": [
+      "2026-167",
+      "2020-121",
+      "2016-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si se sospechan crisis psicógenas, se pide monitorización vídeo-EEG.",
+     "preguntas": [
+      "2011-065"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de crisis",
+     "puntos": [
+      "La crisis focal empieza en una red de un hemisferio. La generalizada empieza en redes bilaterales.",
+      "Síntomas focales breves con consciencia conservada son una crisis focal simple.",
+      "La crisis parcial compleja altera la consciencia y suele tener automatismos y amnesia.",
+      "Un inicio focal seguido de convulsión generalizada es una crisis parcial secundariamente generalizada.",
+      "Con un glioma u otra lesión, la epilepsia es sintomática o estructural."
+     ]
+    },
+    {
+     "titulo": "Epilepsia del lóbulo temporal",
+     "puntos": [
+      "Es la epilepsia focal más frecuente del adulto. Suele deberse a esclerosis de hipocampo.",
+      "El aura típica es epigástrica ascendente, con olores desagradables, miedo o déjà vu.",
+      "Siguen desconexión, automatismos oroalimentarios y amnesia de la crisis.",
+      "Si es refractaria, la cirugía temporal da buenos resultados."
+     ]
+    },
+    {
+     "titulo": "Epilepsias generalizadas idiopáticas",
+     "puntos": [
+      "La epilepsia mioclónica juvenil da mioclonías al despertar en adolescentes.",
+      "Las desencadenan la falta de sueño y el alcohol. El EEG muestra polipunta-onda.",
+      "Se trata con valproato, también tras la primera crisis generalizada, porque recurre mucho.",
+      "Carbamazepina y fenitoína pueden empeorar mioclonías y ausencias.",
+      "La epilepsia de ausencias infantil da punta-onda a 3 Hz que provoca la hiperventilación. Se trata con valproato o etosuximida."
+     ]
+    },
+    {
+     "titulo": "Valproato y mujer fértil",
+     "puntos": [
+      "El valproato es el antiepiléptico más teratógeno. Causa malformaciones y trastornos del neurodesarrollo.",
+      "Se evita en la mujer fértil. Si no hay alternativa, exige un programa de prevención de embarazo.",
+      "Las alternativas habituales son lamotrigina y levetiracetam."
+     ]
+    },
+    {
+     "titulo": "Síncope y crisis psicógenas",
+     "puntos": [
+      "El síncope tiene desencadenante, palidez y recuperación rápida sin confusión.",
+      "El síncope puede dar sacudidas breves e incontinencia.",
+      "Apoyan una crisis la cianosis facial, la mordedura lateral de lengua y la confusión posterior.",
+      "Si se sospechan crisis psicógenas, se pide monitorización vídeo-EEG."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La ILAE 2025 agrupa las crisis en focales, generalizadas, de inicio desconocido y no clasificadas. Una crisis focal que se extiende sigue siendo focal.",
+     "fuente": "ILAE 2025 · Clasificación actualizada de las crisis (resumen de Epilepsy Action)",
+     "url": "https://www.epilepsy.org.uk/news/ilae-updates-how-seizures-are-classified",
+     "anio": 2025
+    },
+    {
+     "texto": "La EMA pide precaución con valproato en varones: anticoncepción eficaz durante el tratamiento y 3 meses después. El riesgo para la descendencia es potencial y no está confirmado.",
+     "fuente": "EMA 2024 · Medidas de precaución en varones tratados con valproato",
+     "url": "https://www.ema.europa.eu/en/news/precautionary-measures-address-potential-risk-neurodevelopmental-disorders-children-born-men-treated-valproate-medicines",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué clínica y EEG tiene la epilepsia mioclónica juvenil?",
+     "r": "Mioclonías al despertar tras falta de sueño o alcohol, con polipunta-onda."
+    },
+    {
+     "p": "¿Cuál es el tratamiento de la epilepsia mioclónica juvenil?",
+     "r": "Valproato, salvo en la mujer fértil."
+    },
+    {
+     "p": "Punta-onda a 3 Hz provocada por hiperventilación. ¿Diagnóstico?",
+     "r": "Epilepsia de ausencias infantil."
+    },
+    {
+     "p": "Aura epigástrica, olor desagradable, automatismos y amnesia. ¿Tipo de crisis?",
+     "r": "Crisis parcial compleja temporal."
+    },
+    {
+     "p": "¿Qué prueba se pide si se sospechan crisis psicógenas?",
+     "r": "Monitorización vídeo-EEG."
+    },
+    {
+     "p": "¿Qué pide la EMA a los varones tratados con valproato?",
+     "r": "Anticoncepción eficaz durante el tratamiento y 3 meses después, y no donar semen."
+    }
+   ]
   },
   {
    "id": "neuro-07",
    "nombre": "Cefaleas y neuralgias",
    "resumen": "Cefalea en racimos, hemicránea paroxística, migraña, tensional y neuralgia del trigémino. El MIR pregunta los rasgos de cada cefalea y su tratamiento.",
    "hechos": [
-    {"texto": "La cefalea en racimos predomina en varones, es nocturna y tiene síntomas vegetativos ipsilaterales. Dura 15 a 180 minutos.", "preguntas": ["2011-064", "2019-156"], "nota": ""},
-    {"texto": "La neuralgia del trigémino es lancinante, con punto gatillo y sin dolor nocturno. No da hipoestesia.", "preguntas": ["2023-103", "2024-095", "2021-096"], "nota": ""},
-    {"texto": "La carbamazepina es de elección en la neuralgia del trigémino. La radiocirugía tiene riesgo de recidiva.", "preguntas": ["2024-095", "2021-096"], "nota": ""},
-    {"texto": "La cefalea tensional es opresiva y bilateral. La forma crónica se previene con amitriptilina.", "preguntas": ["2026-168", "2012-080", "2025-082"], "nota": ""},
-    {"texto": "Crisis periorbitarias cortas y muy frecuentes indican hemicránea paroxística. Responden a indometacina.", "preguntas": ["2014-143", "2017-154"], "nota": ""},
-    {"texto": "Preventivos de migraña: propranolol, topiramato, flunarizina y valproico. Sumatriptán y carbamazepina no lo son.", "preguntas": ["2013-233", "2015-068"], "nota": ""},
-    {"texto": "La cefalea en racimos se previene con prednisona y verapamilo. La crisis se trata con oxígeno al 100 %.", "preguntas": ["2022-103", "2019-156"], "nota": ""},
-    {"texto": "Una cefalea que aparece al incorporarse tras una punción lumbar es una cefalea pospunción.", "preguntas": ["2016-128"], "nota": ""}
+    {
+     "texto": "La cefalea en racimos predomina en varones, es nocturna y tiene síntomas vegetativos ipsilaterales. Dura 15 a 180 minutos.",
+     "preguntas": [
+      "2011-064",
+      "2019-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La neuralgia del trigémino es lancinante, con punto gatillo y sin dolor nocturno. No da hipoestesia.",
+     "preguntas": [
+      "2023-103",
+      "2024-095",
+      "2021-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La carbamazepina es de elección en la neuralgia del trigémino. La radiocirugía tiene riesgo de recidiva.",
+     "preguntas": [
+      "2024-095",
+      "2021-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cefalea tensional es opresiva y bilateral. La forma crónica se previene con amitriptilina.",
+     "preguntas": [
+      "2026-168",
+      "2012-080",
+      "2025-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Crisis periorbitarias cortas y muy frecuentes indican hemicránea paroxística. Responden a indometacina.",
+     "preguntas": [
+      "2014-143",
+      "2017-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Preventivos de migraña: propranolol, topiramato, flunarizina y valproico. Sumatriptán y carbamazepina no lo son.",
+     "preguntas": [
+      "2013-233",
+      "2015-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cefalea en racimos se previene con prednisona y verapamilo. La crisis se trata con oxígeno al 100 %.",
+     "preguntas": [
+      "2022-103",
+      "2019-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una cefalea que aparece al incorporarse tras una punción lumbar es una cefalea pospunción.",
+     "preguntas": [
+      "2016-128"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Migraña",
+     "puntos": [
+      "Es unilateral y pulsátil, con náuseas, fotofobia y sonofobia. Empeora con la actividad.",
+      "Las crisis se tratan con AINE o paracetamol. Las moderadas o graves, con triptanes.",
+      "Los triptanes se evitan en la cardiopatía isquémica.",
+      "Preventivos: propranolol, topiramato, flunarizina, valproico, amitriptilina y anticuerpos anti-CGRP.",
+      "Sumatriptán y carbamazepina no previenen la migraña."
+     ]
+    },
+    {
+     "titulo": "Cefalea tensional",
+     "puntos": [
+      "Es la cefalea primaria más frecuente.",
+      "Es opresiva y bilateral, sin náuseas y sin empeorar con la actividad.",
+      "Las crisis se tratan con analgésicos simples. La forma crónica se previene con amitriptilina.",
+      "El abuso de analgésicos cronifica cualquier cefalea."
+     ]
+    },
+    {
+     "titulo": "Cefaleas trigémino-autonómicas",
+     "puntos": [
+      "La cefalea en racimos predomina en varones. Es orbitaria, muy intensa y nocturna.",
+      "Dura 15 a 180 minutos, con lagrimeo, rinorrea e inyección conjuntival ipsilaterales.",
+      "La crisis se trata con oxígeno al 100 % o sumatriptán subcutáneo.",
+      "Se previene con verapamilo. La prednisona sirve de puente.",
+      "Crisis periorbitarias cortas y muy frecuentes indican hemicránea paroxística. Responde a indometacina."
+     ]
+    },
+    {
+     "titulo": "Neuralgia del trigémino",
+     "puntos": [
+      "El dolor es lancinante, de segundos, en V2 o V3, con punto gatillo.",
+      "No suele haber dolor nocturno. La exploración es normal y no hay hipoestesia.",
+      "Con hipoestesia, afectación bilateral o paciente joven se piensa en EM o tumor y se pide RM.",
+      "La carbamazepina es de elección.",
+      "Si fracasa, se valora descompresión microvascular o radiocirugía. La radiocirugía tiene riesgo de recidiva."
+     ]
+    },
+    {
+     "titulo": "Cefalea pospunción",
+     "puntos": [
+      "Aparece al incorporarse tras una punción lumbar y cede al tumbarse.",
+      "Se debe a fuga de LCR e hipotensión intracraneal.",
+      "Se trata con reposo, hidratación, cafeína o parche hemático epidural."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EHF 2022 propone los anticuerpos anti-CGRP como opción de primera línea cuando se necesita prevención. Es un consenso de expertos; antes eran tercera línea.",
+     "fuente": "EHF 2022 · Guía sobre anticuerpos anti-CGRP en la prevención de la migraña",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9188162",
+     "anio": 2022
+    },
+    {
+     "texto": "La misma guía ofrece anti-CGRP también con abuso de medicación. No exige desintoxicación previa.",
+     "fuente": "EHF 2022 · Guía sobre anticuerpos anti-CGRP en la prevención de la migraña",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9188162",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se trata la crisis de cefalea en racimos?",
+     "r": "Con oxígeno al 100 %."
+    },
+    {
+     "p": "¿Cómo se previene la cefalea en racimos?",
+     "r": "Con verapamilo y prednisona."
+    },
+    {
+     "p": "Crisis periorbitarias cortas y muy frecuentes que responden a indometacina. ¿Diagnóstico?",
+     "r": "Hemicránea paroxística."
+    },
+    {
+     "p": "¿Cuál es el tratamiento de elección de la neuralgia del trigémino?",
+     "r": "Carbamazepina."
+    },
+    {
+     "p": "¿Es preventivo el sumatriptán en la migraña?",
+     "r": "No. Es un tratamiento de la crisis."
+    },
+    {
+     "p": "¿Qué lugar da la EHF 2022 a los anti-CGRP?",
+     "r": "Opción de primera línea cuando se necesita prevención."
+    }
+   ]
   },
   {
    "id": "neuro-08",
    "nombre": "Hipertensión intracraneal e hidrocefalia",
    "resumen": "Pseudotumor cerebri, herniación, medidas contra la HTIC e hidrocefalia normotensiva. El MIR pregunta sobre todo el perfil del pseudotumor cerebri.",
    "hechos": [
-    {"texto": "La hipertensión intracraneal idiopática afecta a mujeres jóvenes obesas y puede causar pérdida visual.", "preguntas": ["2013-069", "2026-210", "2014-229", "2024-006"], "nota": ""},
-    {"texto": "Se confirma con punción lumbar tras una imagen normal. Se trata con acetazolamida o furosemida.", "preguntas": ["2014-229", "2024-006"], "nota": ""},
-    {"texto": "La herniación transtentorial uncal da midriasis y alteración del III par ipsilaterales.", "preguntas": ["2009-240"], "nota": ""},
-    {"texto": "Contra la HTIC se eleva la cabeza y se usa hiperventilación moderada. El drenaje lumbar no es aceptado.", "preguntas": ["2022-106"], "nota": ""},
-    {"texto": "La hidrocefalia normotensiva da trastorno de la marcha, incontinencia urinaria y deterioro cognitivo.", "preguntas": ["2026-165"], "nota": ""}
+    {
+     "texto": "La hipertensión intracraneal idiopática afecta a mujeres jóvenes obesas y puede causar pérdida visual.",
+     "preguntas": [
+      "2013-069",
+      "2026-210",
+      "2014-229",
+      "2024-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se confirma con punción lumbar tras una imagen normal. Se trata con acetazolamida o furosemida.",
+     "preguntas": [
+      "2014-229",
+      "2024-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La herniación transtentorial uncal da midriasis y alteración del III par ipsilaterales.",
+     "preguntas": [
+      "2009-240"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Contra la HTIC se eleva la cabeza y se usa hiperventilación moderada. El drenaje lumbar no es aceptado.",
+     "preguntas": [
+      "2022-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hidrocefalia normotensiva da trastorno de la marcha, incontinencia urinaria y deterioro cognitivo.",
+     "preguntas": [
+      "2026-165"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fisiopatología de la HTIC",
+     "puntos": [
+      "El cráneo es rígido. Si crece un componente, deben bajar los otros.",
+      "La presión de perfusión cerebral es la presión arterial media menos la PIC.",
+      "La HTIC da cefalea matutina, vómitos, papiledema y diplopia por paresia del VI par.",
+      "La tríada de Cushing es HTA, bradicardia y respiración irregular. Es un signo tardío."
+     ]
+    },
+    {
+     "titulo": "Herniaciones",
+     "puntos": [
+      "En la herniación uncal, el uncus comprime el III par ipsilateral.",
+      "Da midriasis y alteración del III par ipsilaterales, y bajada de conciencia.",
+      "La herniación amigdalar comprime el bulbo y causa apnea."
+     ]
+    },
+    {
+     "titulo": "Medidas contra la HTIC",
+     "puntos": [
+      "Se eleva la cabecera a unos 30 grados y se evita la hipertermia.",
+      "Se usa osmoterapia con manitol o suero salino hipertónico.",
+      "La hiperventilación moderada causa vasoconstricción y baja la PIC. Si es prolongada, causa isquemia.",
+      "Se drena LCR por vía ventricular. El drenaje lumbar no es aceptado por riesgo de herniación.",
+      "En casos refractarios se valora la craniectomía descompresiva."
+     ]
+    },
+    {
+     "titulo": "Hipertensión intracraneal idiopática",
+     "puntos": [
+      "Afecta a mujeres jóvenes obesas. Puede causar pérdida visual permanente.",
+      "Da cefalea, papiledema y diplopia por VI par.",
+      "Se confirma con punción lumbar tras una imagen normal. La presión de apertura está alta y el LCR es normal.",
+      "La imagen excluye masa y trombosis de senos.",
+      "Se trata con pérdida de peso y acetazolamida o furosemida. Si progresa la pérdida visual, se recurre a cirugía."
+     ]
+    },
+    {
+     "titulo": "Hidrocefalia normotensiva",
+     "puntos": [
+      "Da trastorno de la marcha, incontinencia urinaria y deterioro cognitivo.",
+      "La marcha suele ser el primer síntoma y el que mejor responde.",
+      "La imagen muestra ventrículos grandes, desproporcionados a la atrofia.",
+      "Si mejora tras una punción evacuadora, se coloca una derivación ventriculoperitoneal."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "En el ensayo IIH:WT, la cirugía bariátrica bajó más la PIC a 12 meses que un programa comunitario de peso. Es un ensayo, no una guía.",
+     "fuente": "JAMA Neurology 2021 · Ensayo IIH:WT de cirugía bariátrica en HII",
+     "url": "https://www.birmingham.ac.uk/news-archive/2021/weight-loss-surgery-significantly-reduces-brain-pressure-in-patients-with-increasingly-common-neurological-condition-study-finds",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿A quién afecta la hipertensión intracraneal idiopática?",
+     "r": "A mujeres jóvenes obesas. Puede causar pérdida visual."
+    },
+    {
+     "p": "¿Cómo se confirma la hipertensión intracraneal idiopática?",
+     "r": "Con punción lumbar tras una imagen normal."
+    },
+    {
+     "p": "¿Qué da la herniación transtentorial uncal?",
+     "r": "Midriasis y alteración del III par ipsilaterales."
+    },
+    {
+     "p": "¿Se acepta el drenaje lumbar contra la HTIC?",
+     "r": "No. Se eleva la cabeza y se usa hiperventilación moderada."
+    },
+    {
+     "p": "¿Cuál es la tríada de la hidrocefalia normotensiva?",
+     "r": "Trastorno de la marcha, incontinencia urinaria y deterioro cognitivo."
+    },
+    {
+     "p": "¿Qué mostró el ensayo IIH:WT?",
+     "r": "La cirugía bariátrica bajó más la PIC que el programa comunitario de peso."
+    }
+   ]
   },
   {
    "id": "neuro-09",
    "nombre": "Esclerosis múltiple",
    "resumen": "Clínica, diagnóstico, LCR y tratamiento de la EM. El MIR pregunta sobre todo el LCR y el tratamiento según la forma clínica.",
    "hechos": [
-    {"texto": "En la EM el LCR tiene bandas oligoclonales en un 85 %. Proteínas mayores de 100 o pleocitosis alta cuestionan el diagnóstico.", "preguntas": ["2020-021", "2026-164", "2013-070"], "nota": ""},
-    {"texto": "La forma primaria progresiva recibe tratamiento sintomático. El interferón beta no está indicado.", "preguntas": ["2012-017", "2012-018", "2014-144"], "nota": "Hoy existe ocrelizumab para la forma primaria progresiva."},
-    {"texto": "La EM es más frecuente en mujeres de 20 a 40 años. El síntoma más frecuente es sensitivo.", "preguntas": ["2024-187"], "nota": ""},
-    {"texto": "Neuritis óptica, Lhermitte y piramidalismo sugieren EM. Las alteraciones auditivas son raras.", "preguntas": ["2018-235", "2016-129"], "nota": ""},
-    {"texto": "Los brotes se tratan con corticoides intravenosos.", "preguntas": ["2019-234"], "nota": ""},
-    {"texto": "Tras una neuritis óptica, un segundo brote en otro territorio da EM definitiva.", "preguntas": ["2017-155"], "nota": ""},
-    {"texto": "Modifican el curso interferón beta, glatiramero y mitoxantrona. El interferón alfa no.", "preguntas": ["2009-061"], "nota": ""},
-    {"texto": "Parálisis facial con diplopia en una mujer joven sugiere lesión protuberancial por EM.", "preguntas": ["2015-069"], "nota": ""},
-    {"texto": "En la EM participan linfocitos T CD4 y CD8, linfocitos B y macrófagos. No participan los basófilos.", "preguntas": ["2011-066"], "nota": ""}
+    {
+     "texto": "En la EM el LCR tiene bandas oligoclonales en un 85 %. Proteínas mayores de 100 o pleocitosis alta cuestionan el diagnóstico.",
+     "preguntas": [
+      "2020-021",
+      "2026-164",
+      "2013-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La forma primaria progresiva recibe tratamiento sintomático. El interferón beta no está indicado.",
+     "preguntas": [
+      "2012-017",
+      "2012-018",
+      "2014-144"
+     ],
+     "nota": "Hoy existe ocrelizumab para la forma primaria progresiva."
+    },
+    {
+     "texto": "La EM es más frecuente en mujeres de 20 a 40 años. El síntoma más frecuente es sensitivo.",
+     "preguntas": [
+      "2024-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Neuritis óptica, Lhermitte y piramidalismo sugieren EM. Las alteraciones auditivas son raras.",
+     "preguntas": [
+      "2018-235",
+      "2016-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los brotes se tratan con corticoides intravenosos.",
+     "preguntas": [
+      "2019-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras una neuritis óptica, un segundo brote en otro territorio da EM definitiva.",
+     "preguntas": [
+      "2017-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Modifican el curso interferón beta, glatiramero y mitoxantrona. El interferón alfa no.",
+     "preguntas": [
+      "2009-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Parálisis facial con diplopia en una mujer joven sugiere lesión protuberancial por EM.",
+     "preguntas": [
+      "2015-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la EM participan linfocitos T CD4 y CD8, linfocitos B y macrófagos. No participan los basófilos.",
+     "preguntas": [
+      "2011-066"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Concepto y epidemiología",
+     "puntos": [
+      "La EM es una enfermedad inflamatoria desmielinizante crónica del SNC.",
+      "Es más frecuente en mujeres de 20 a 40 años.",
+      "Participan linfocitos T CD4 y CD8, linfocitos B y macrófagos. No participan los basófilos."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "El síntoma más frecuente es sensitivo.",
+      "La neuritis óptica da pérdida visual con dolor al mover el ojo.",
+      "Sugieren EM la neuritis óptica, el signo de Lhermitte y el piramidalismo.",
+      "La oftalmoplejia internuclear bilateral en un joven sugiere EM.",
+      "Parálisis facial con diplopia en una mujer joven sugiere lesión protuberancial por EM.",
+      "Las alteraciones auditivas son raras."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Exige diseminación en espacio y en tiempo, tras excluir otras causas.",
+      "La RM muestra lesiones periventriculares, yuxtacorticales, infratentoriales y medulares.",
+      "Tras una neuritis óptica, un segundo brote en otro territorio da EM definitiva.",
+      "El LCR tiene bandas oligoclonales en un 85 %.",
+      "Proteínas mayores de 100 mg/dl o pleocitosis alta cuestionan el diagnóstico."
+     ]
+    },
+    {
+     "titulo": "Formas clínicas",
+     "puntos": [
+      "La forma remitente-recurrente es la más frecuente.",
+      "Puede evolucionar a secundariamente progresiva.",
+      "La primaria progresiva progresa desde el inicio, sin brotes."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Los brotes se tratan con corticoides intravenosos.",
+      "Modifican el curso interferón beta, glatiramero y mitoxantrona. El interferón alfa no.",
+      "Hay fármacos de alta eficacia, como natalizumab u ocrelizumab. El natalizumab conlleva riesgo de LMP.",
+      "La ficha MIR dice que la primaria progresiva solo recibe tratamiento sintomático.",
+      "Hoy el ocrelizumab está aprobado para la primaria progresiva. El interferón beta sigue sin estar indicado en ella."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Los criterios de McDonald 2024 añaden el nervio óptico como quinta región. Bastan lesiones típicas en dos de cinco regiones para la diseminación en espacio.",
+     "fuente": "McDonald 2024 · Criterios revisados de EM (resumen de Cleveland Clinic)",
+     "url": "https://consultqd.clevelandclinic.org/revised-mcdonald-criteria-for-multiple-sclerosis",
+     "anio": 2024
+    },
+    {
+     "texto": "El índice de cadenas ligeras libres kappa puede sustituir a las bandas oligoclonales. El signo de la vena central ayuda a separar la EM de lesiones vasculares.",
+     "fuente": "McDonald 2024 · Criterios revisados de EM (resumen de Cleveland Clinic)",
+     "url": "https://consultqd.clevelandclinic.org/revised-mcdonald-criteria-for-multiple-sclerosis",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿En qué porcentaje hay bandas oligoclonales en la EM?",
+     "r": "En un 85 %."
+    },
+    {
+     "p": "¿Cómo se tratan los brotes de EM?",
+     "r": "Con corticoides intravenosos."
+    },
+    {
+     "p": "¿Cuál es el síntoma más frecuente de la EM?",
+     "r": "El sensitivo."
+    },
+    {
+     "p": "¿Sirve el interferón beta en la EM primaria progresiva?",
+     "r": "No. Hoy existe ocrelizumab para esa forma."
+    },
+    {
+     "p": "¿Qué célula no participa en la patogenia de la EM?",
+     "r": "El basófilo."
+    },
+    {
+     "p": "¿Qué quinta región añaden los criterios de McDonald 2024?",
+     "r": "El nervio óptico."
+    }
+   ]
   },
   {
    "id": "neuro-10",
    "nombre": "Parkinson y trastornos del movimiento",
    "resumen": "Enfermedad de Parkinson, parkinsonismos atípicos, Wilson y temblor esencial. El MIR pregunta sobre todo los datos que hacen dudar del Parkinson.",
    "hechos": [
-    {"texto": "Hacen dudar del Parkinson: falta de respuesta a levodopa, caídas precoces, disautonomía precoz y disartria grave. La asimetría es típica.", "preguntas": ["2009-062", "2013-072", "2021-092", "2023-098", "2025-078"], "nota": ""},
-    {"texto": "Apoyan el Parkinson la anosmia y un DaTSCAN con hipocaptación nigroestriada.", "preguntas": ["2026-169", "2025-078"], "nota": ""},
-    {"texto": "Un joven con parkinsonismo, distonía y trastorno de conducta exige descartar Wilson con cobre en orina.", "preguntas": ["2013-074", "2018-150"], "nota": ""},
-    {"texto": "El Parkinson degenera la sustancia negra y baja la dopamina estriatal. Se ven cuerpos de Lewy.", "preguntas": ["2023-095", "2025-023"], "nota": ""},
-    {"texto": "Síntomas no motores: hipotensión ortostática y pesadillas vívidas del sueño REM.", "preguntas": ["2014-146", "2015-070"], "nota": ""},
-    {"texto": "Las alucinaciones en el Parkinson se tratan con quetiapina.", "preguntas": ["2019-158"], "nota": ""},
-    {"texto": "Los síntomas que no responden a levodopa desaconsejan la cirugía.", "preguntas": ["2025-085"], "nota": ""},
-    {"texto": "Apraxia, parkinsonismo asimétrico y mano alienígena indican degeneración corticobasal.", "preguntas": ["2016-131"], "nota": ""},
-    {"texto": "El temblor esencial mejora con propranolol.", "preguntas": ["2015-230"], "nota": ""},
-    {"texto": "La distonía es la contracción simultánea de agonistas y antagonistas.", "preguntas": ["2017-161"], "nota": ""},
-    {"texto": "La corea de Sydenham no es un síndrome acinético-rígido.", "preguntas": ["2017-157"], "nota": ""}
+    {
+     "texto": "Hacen dudar del Parkinson: falta de respuesta a levodopa, caídas precoces, disautonomía precoz y disartria grave. La asimetría es típica.",
+     "preguntas": [
+      "2009-062",
+      "2013-072",
+      "2021-092",
+      "2023-098",
+      "2025-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Apoyan el Parkinson la anosmia y un DaTSCAN con hipocaptación nigroestriada.",
+     "preguntas": [
+      "2026-169",
+      "2025-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un joven con parkinsonismo, distonía y trastorno de conducta exige descartar Wilson con cobre en orina.",
+     "preguntas": [
+      "2013-074",
+      "2018-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Parkinson degenera la sustancia negra y baja la dopamina estriatal. Se ven cuerpos de Lewy.",
+     "preguntas": [
+      "2023-095",
+      "2025-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Síntomas no motores: hipotensión ortostática y pesadillas vívidas del sueño REM.",
+     "preguntas": [
+      "2014-146",
+      "2015-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las alucinaciones en el Parkinson se tratan con quetiapina.",
+     "preguntas": [
+      "2019-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los síntomas que no responden a levodopa desaconsejan la cirugía.",
+     "preguntas": [
+      "2025-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Apraxia, parkinsonismo asimétrico y mano alienígena indican degeneración corticobasal.",
+     "preguntas": [
+      "2016-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El temblor esencial mejora con propranolol.",
+     "preguntas": [
+      "2015-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distonía es la contracción simultánea de agonistas y antagonistas.",
+     "preguntas": [
+      "2017-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La corea de Sydenham no es un síndrome acinético-rígido.",
+     "preguntas": [
+      "2017-157"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fisiopatología",
+     "puntos": [
+      "El Parkinson degenera la sustancia negra y baja la dopamina estriatal.",
+      "Se ven cuerpos de Lewy, inclusiones de alfa-sinucleína.",
+      "Es una sinucleinopatía, no una tauopatía."
+     ]
+    },
+    {
+     "titulo": "Clínica y diagnóstico",
+     "puntos": [
+      "Da bradicinesia con temblor de reposo o rigidez. La asimetría es típica.",
+      "Síntomas no motores: anosmia, estreñimiento, depresión e hipotensión ortostática.",
+      "El trastorno de conducta del sueño REM da pesadillas vívidas y puede preceder años al cuadro motor.",
+      "El diagnóstico es clínico. Una buena respuesta a levodopa lo apoya.",
+      "La anosmia y un DaTSCAN con hipocaptación nigroestriada apoyan el Parkinson."
+     ]
+    },
+    {
+     "titulo": "Datos que hacen dudar",
+     "puntos": [
+      "Falta de respuesta a levodopa, caídas precoces, disautonomía precoz y disartria grave.",
+      "La atrofia multisistémica añade disautonomía grave o ataxia.",
+      "La parálisis supranuclear progresiva limita la mirada vertical y da caídas precoces.",
+      "Apraxia, parkinsonismo asimétrico y mano alienígena indican degeneración corticobasal.",
+      "Un joven con parkinsonismo, distonía y trastorno de conducta exige descartar Wilson con cobre en orina."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "La levodopa es el fármaco más eficaz. A largo plazo da fluctuaciones y discinesias.",
+      "Otros fármacos: agonistas dopaminérgicos, IMAO-B, ICOMT y amantadina.",
+      "Las alucinaciones se tratan con quetiapina. Se evitan los neurolépticos clásicos.",
+      "La estimulación cerebral profunda mejora los síntomas que responden a levodopa.",
+      "Los síntomas que no responden a levodopa desaconsejan la cirugía."
+     ]
+    },
+    {
+     "titulo": "Otros trastornos del movimiento",
+     "puntos": [
+      "El temblor esencial es postural y de acción, a menudo familiar. Mejora con propranolol.",
+      "La distonía es la contracción simultánea de agonistas y antagonistas.",
+      "La corea de Sydenham es hipercinética y posestreptocócica. No es un síndrome acinético-rígido."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Dos propuestas de 2024 definen el Parkinson por su biología: alfa-sinucleína, neurodegeneración y genética. Usan la amplificación de semillas de alfa-sinucleína en LCR. Son propuestas de investigación, no criterios clínicos.",
+     "fuente": "Alzforum 2024 · Propuestas SynNeurGe y NSD-ISS de definición biológica del Parkinson",
+     "url": "https://alzforum.org/node/3000531",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué datos hacen dudar del Parkinson?",
+     "r": "Falta de respuesta a levodopa, caídas precoces, disautonomía precoz y disartria grave."
+    },
+    {
+     "p": "¿Es típica la asimetría en el Parkinson?",
+     "r": "Sí."
+    },
+    {
+     "p": "Joven con parkinsonismo, distonía y trastorno de conducta. ¿Qué se descarta?",
+     "r": "Enfermedad de Wilson, con cobre en orina."
+    },
+    {
+     "p": "¿Cómo se tratan las alucinaciones en el Parkinson?",
+     "r": "Con quetiapina."
+    },
+    {
+     "p": "¿Qué fármaco mejora el temblor esencial?",
+     "r": "Propranolol."
+    },
+    {
+     "p": "¿Qué detecta la amplificación de semillas en las nuevas propuestas biológicas?",
+     "r": "Agregados de alfa-sinucleína en LCR."
+    }
+   ]
   },
   {
    "id": "neuro-11",
    "nombre": "Demencias",
    "resumen": "Alzheimer, cuerpos de Lewy, frontotemporal, CADASIL y priones. El MIR pregunta sobre todo la demencia con cuerpos de Lewy.",
    "hechos": [
-    {"texto": "La demencia con cuerpos de Lewy da fluctuaciones, alucinaciones visuales, parkinsonismo y mala tolerancia a neurolépticos.", "preguntas": ["2011-149", "2012-079", "2014-149", "2020-143", "2011-067"], "nota": ""},
-    {"texto": "La demencia con cuerpos de Lewy tiene trastorno de conducta del sueño REM y DaTSCAN alterado. No limita la mirada vertical.", "preguntas": ["2019-159"], "nota": ""},
-    {"texto": "El alelo ApoE4 es factor de riesgo de Alzheimer.", "preguntas": ["2011-068", "2025-077"], "nota": ""},
-    {"texto": "En el Alzheimer la tau del LCR sube y hay atrofia temporal medial. No se espera trastorno de conducta REM.", "preguntas": ["2025-077", "2018-152"], "nota": ""},
-    {"texto": "El Alzheimer muestra placas seniles y degeneración neurofibrilar.", "preguntas": ["2009-231"], "nota": ""},
-    {"texto": "El Alzheimer da pérdida de memoria lenta y progresiva. Se trata con inhibidores de la acetilcolinesterasa.", "preguntas": ["2013-073", "2014-148"], "nota": ""},
-    {"texto": "La afasia progresiva logopénica se debe probablemente a Alzheimer.", "preguntas": ["2021-095"], "nota": ""},
-    {"texto": "La demencia frontotemporal da desinhibición y ecolalia. No tiene inicio rápido.", "preguntas": ["2021-098"], "nota": ""},
-    {"texto": "El Parkinson no es una tauopatía. Alzheimer, frontotemporal y PSP sí lo son.", "preguntas": ["2022-101"], "nota": ""},
-    {"texto": "Demencia precoz con migraña y leucoencefalopatía obliga a estudiar NOTCH3 por CADASIL.", "preguntas": ["2022-105"], "nota": ""},
-    {"texto": "Demencia rápida con mioclonías orienta a Creutzfeldt-Jakob, con proteína 14-3-3 en LCR.", "preguntas": ["2017-159"], "nota": ""},
-    {"texto": "La evaluación neuropsicológica caracteriza mejor el déficit cognitivo.", "preguntas": ["2016-132"], "nota": ""}
+    {
+     "texto": "La demencia con cuerpos de Lewy da fluctuaciones, alucinaciones visuales, parkinsonismo y mala tolerancia a neurolépticos.",
+     "preguntas": [
+      "2011-149",
+      "2012-079",
+      "2014-149",
+      "2020-143",
+      "2011-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La demencia con cuerpos de Lewy tiene trastorno de conducta del sueño REM y DaTSCAN alterado. No limita la mirada vertical.",
+     "preguntas": [
+      "2019-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El alelo ApoE4 es factor de riesgo de Alzheimer.",
+     "preguntas": [
+      "2011-068",
+      "2025-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el Alzheimer la tau del LCR sube y hay atrofia temporal medial. No se espera trastorno de conducta REM.",
+     "preguntas": [
+      "2025-077",
+      "2018-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Alzheimer muestra placas seniles y degeneración neurofibrilar.",
+     "preguntas": [
+      "2009-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Alzheimer da pérdida de memoria lenta y progresiva. Se trata con inhibidores de la acetilcolinesterasa.",
+     "preguntas": [
+      "2013-073",
+      "2014-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La afasia progresiva logopénica se debe probablemente a Alzheimer.",
+     "preguntas": [
+      "2021-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La demencia frontotemporal da desinhibición y ecolalia. No tiene inicio rápido.",
+     "preguntas": [
+      "2021-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Parkinson no es una tauopatía. Alzheimer, frontotemporal y PSP sí lo son.",
+     "preguntas": [
+      "2022-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Demencia precoz con migraña y leucoencefalopatía obliga a estudiar NOTCH3 por CADASIL.",
+     "preguntas": [
+      "2022-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Demencia rápida con mioclonías orienta a Creutzfeldt-Jakob, con proteína 14-3-3 en LCR.",
+     "preguntas": [
+      "2017-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La evaluación neuropsicológica caracteriza mejor el déficit cognitivo.",
+     "preguntas": [
+      "2016-132"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Alzheimer: patología y genética",
+     "puntos": [
+      "Es la causa más frecuente de demencia.",
+      "Muestra placas seniles de beta-amiloide y degeneración neurofibrilar de tau.",
+      "El alelo ApoE4 es el principal factor de riesgo genético.",
+      "Las formas familiares precoces se deben a mutaciones de APP, PSEN1 o PSEN2."
+     ]
+    },
+    {
+     "titulo": "Alzheimer: clínica, diagnóstico y tratamiento",
+     "puntos": [
+      "Da pérdida de memoria reciente lenta y progresiva. Después afecta lenguaje, praxias y orientación.",
+      "La afasia progresiva logopénica se debe probablemente a Alzheimer.",
+      "La RM muestra atrofia temporal medial. En el LCR baja el beta-amiloide y sube la tau.",
+      "No se espera trastorno de conducta del sueño REM.",
+      "La evaluación neuropsicológica caracteriza mejor el déficit cognitivo.",
+      "Se trata con inhibidores de la acetilcolinesterasa. La memantina se añade en fases moderadas o graves."
+     ]
+    },
+    {
+     "titulo": "Demencia con cuerpos de Lewy",
+     "puntos": [
+      "Da fluctuaciones, alucinaciones visuales, parkinsonismo y mala tolerancia a neurolépticos.",
+      "Tiene trastorno de conducta del sueño REM y DaTSCAN alterado.",
+      "La demencia aparece antes o en el primer año del parkinsonismo.",
+      "No limita la mirada vertical. Ese dato orienta a parálisis supranuclear progresiva."
+     ]
+    },
+    {
+     "titulo": "Demencia frontotemporal y tauopatías",
+     "puntos": [
+      "La demencia frontotemporal empieza antes de los 65 años, de forma insidiosa.",
+      "Da desinhibición, apatía, cambios de conducta y ecolalia. La memoria se conserva al inicio.",
+      "No tiene inicio rápido.",
+      "Son tauopatías el Alzheimer, parte de la frontotemporal y la PSP. El Parkinson no lo es."
+     ]
+    },
+    {
+     "titulo": "Otras demencias",
+     "puntos": [
+      "Demencia precoz con migraña y leucoencefalopatía obliga a estudiar NOTCH3 por CADASIL.",
+      "CADASIL es autosómica dominante y da ictus lacunares de repetición.",
+      "Demencia rápida con mioclonías orienta a Creutzfeldt-Jakob.",
+      "En el Creutzfeldt-Jakob aparece proteína 14-3-3 en LCR y complejos periódicos en el EEG.",
+      "Siempre se descartan causas tratables: hipotiroidismo, déficit de B12, hidrocefalia normotensiva y depresión."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La Alzheimer's Association define el Alzheimer por su biología. Un biomarcador central anormal, como PET amiloide o p-tau217 plasmática precisa, basta para diagnosticarlo.",
+     "fuente": "Alzheimer's Association 2024 · Criterios revisados de diagnóstico y estadificación",
+     "url": "https://alz.org/news/2024/revised-alzheimers-diagnostic-staging-criteria",
+     "anio": 2024
+    },
+    {
+     "texto": "La EMA recomendó lecanemab para el Alzheimer temprano solo en personas con una o ninguna copia de ApoE4. Exige RM seriadas por riesgo de ARIA.",
+     "fuente": "EMA 2024 · Leqembi recomendado para el Alzheimer temprano",
+     "url": "https://www.ema.europa.eu/en/news/leqembi-recommended-treatment-early-alzheimers-disease",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué rasgos tiene la demencia con cuerpos de Lewy?",
+     "r": "Fluctuaciones, alucinaciones visuales, parkinsonismo y mala tolerancia a neurolépticos."
+    },
+    {
+     "p": "¿Qué alelo es factor de riesgo de Alzheimer?",
+     "r": "ApoE4."
+    },
+    {
+     "p": "¿Qué ocurre con la tau del LCR en el Alzheimer?",
+     "r": "Sube."
+    },
+    {
+     "p": "Demencia rápida con mioclonías. ¿Qué se busca en el LCR?",
+     "r": "Proteína 14-3-3, por sospecha de Creutzfeldt-Jakob."
+    },
+    {
+     "p": "Demencia precoz, migraña y leucoencefalopatía. ¿Qué gen se estudia?",
+     "r": "NOTCH3, por CADASIL."
+    },
+    {
+     "p": "¿En quién autoriza la EMA el lecanemab?",
+     "r": "En Alzheimer temprano con una o ninguna copia de ApoE4."
+    }
+   ]
   },
   {
    "id": "neuro-12",
    "nombre": "Nervios periféricos y pares craneales",
    "resumen": "Guillain-Barré, parálisis facial, atrapamientos, radiculopatías y seno cavernoso. El MIR pregunta sobre todo el Guillain-Barré y la parálisis facial.",
    "hechos": [
-    {"texto": "El Guillain-Barré da debilidad arrefléxica y proteínas altas sin células en LCR. No altera esfínteres.", "preguntas": ["2015-074", "2020-135", "2025-066", "2014-150"], "nota": ""},
-    {"texto": "El Guillain-Barré se trata con inmunoglobulina intravenosa, no con corticoides.", "preguntas": ["2020-135", "2025-066"], "nota": ""},
-    {"texto": "La parálisis de Bell se trata con corticoides orales. No produce hipoestesia facial.", "preguntas": ["2016-133", "2022-104"], "nota": ""},
-    {"texto": "Una parálisis facial que respeta frente y párpados es de origen central.", "preguntas": ["2025-080"], "nota": ""},
-    {"texto": "Pie caído con hipoestesia en el dorso del pie indica radiculopatía L5. Con reflejos conservados orienta a peroneo.", "preguntas": ["2013-027", "2013-028", "2023-097"], "nota": ""},
-    {"texto": "El túnel carpiano afecta los dedos primero a tercero. La compresión cubital proximal afecta el borde interno y los dedos cuarto y quinto.", "preguntas": ["2020-123", "2009-059"], "nota": ""},
-    {"texto": "La infiltración del seno cavernoso afecta los pares III, IV, VI y V1.", "preguntas": ["2025-032", "2020-019"], "nota": ""},
-    {"texto": "Tras cirugía ginecológica, debilidad de flexión de cadera y extensión de rodilla indica neuropatía femoral.", "preguntas": ["2020-092"], "nota": ""},
-    {"texto": "Un tumor de vértice pulmonar invade las raíces cervicales bajas del plexo braquial con Horner.", "preguntas": ["2013-200"], "nota": ""},
-    {"texto": "La pinza de la mano requiere el nervio mediano y el radial.", "preguntas": ["2012-209"], "nota": ""},
-    {"texto": "En un traumatismo facial, la ptosis no se debe a lesión del VII par.", "preguntas": ["2017-112"], "nota": ""},
-    {"texto": "La amiloidosis puede dar hipotensión ortostática sin respuesta cronotrópica.", "preguntas": ["2026-015"], "nota": ""}
+    {
+     "texto": "El Guillain-Barré da debilidad arrefléxica y proteínas altas sin células en LCR. No altera esfínteres.",
+     "preguntas": [
+      "2015-074",
+      "2020-135",
+      "2025-066",
+      "2014-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Guillain-Barré se trata con inmunoglobulina intravenosa, no con corticoides.",
+     "preguntas": [
+      "2020-135",
+      "2025-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La parálisis de Bell se trata con corticoides orales. No produce hipoestesia facial.",
+     "preguntas": [
+      "2016-133",
+      "2022-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una parálisis facial que respeta frente y párpados es de origen central.",
+     "preguntas": [
+      "2025-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pie caído con hipoestesia en el dorso del pie indica radiculopatía L5. Con reflejos conservados orienta a peroneo.",
+     "preguntas": [
+      "2013-027",
+      "2013-028",
+      "2023-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El túnel carpiano afecta los dedos primero a tercero. La compresión cubital proximal afecta el borde interno y los dedos cuarto y quinto.",
+     "preguntas": [
+      "2020-123",
+      "2009-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La infiltración del seno cavernoso afecta los pares III, IV, VI y V1.",
+     "preguntas": [
+      "2025-032",
+      "2020-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras cirugía ginecológica, debilidad de flexión de cadera y extensión de rodilla indica neuropatía femoral.",
+     "preguntas": [
+      "2020-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un tumor de vértice pulmonar invade las raíces cervicales bajas del plexo braquial con Horner.",
+     "preguntas": [
+      "2013-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pinza de la mano requiere el nervio mediano y el radial.",
+     "preguntas": [
+      "2012-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un traumatismo facial, la ptosis no se debe a lesión del VII par.",
+     "preguntas": [
+      "2017-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amiloidosis puede dar hipotensión ortostática sin respuesta cronotrópica.",
+     "preguntas": [
+      "2026-015"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Guillain-Barré",
+     "puntos": [
+      "Es una polirradiculoneuropatía aguda autoinmune. Suele seguir a una infección respiratoria o digestiva.",
+      "Da debilidad ascendente simétrica y arreflexia. Puede dar disautonomía y diplejía facial.",
+      "No altera esfínteres. Si los altera, se piensa en mielopatía.",
+      "El LCR tiene proteínas altas sin células. En la primera semana puede ser normal.",
+      "Se trata con inmunoglobulina intravenosa o plasmaféresis, no con corticoides.",
+      "Se vigila la capacidad vital por riesgo de insuficiencia respiratoria."
+     ]
+    },
+    {
+     "titulo": "Parálisis facial",
+     "puntos": [
+      "La parálisis periférica afecta toda la hemicara, incluidas la frente y el cierre palpebral.",
+      "Una parálisis facial que respeta frente y párpados es de origen central.",
+      "La parálisis de Bell se trata con corticoides orales y protección ocular.",
+      "La parálisis de Bell no produce hipoestesia facial, porque la sensibilidad depende del V par.",
+      "El VII cierra el ojo. En un traumatismo facial, la ptosis no se debe a lesión del VII par."
+     ]
+    },
+    {
+     "titulo": "Atrapamientos y radiculopatías",
+     "puntos": [
+      "El túnel carpiano comprime el mediano y afecta los dedos primero a tercero.",
+      "La compresión cubital proximal afecta el borde interno y los dedos cuarto y quinto.",
+      "Pie caído con hipoestesia en el dorso del pie indica radiculopatía L5.",
+      "Si los reflejos están conservados y la inversión del pie también, orienta a neuropatía del peroneo.",
+      "Tras cirugía ginecológica, debilidad de flexión de cadera y extensión de rodilla indica neuropatía femoral.",
+      "Según el MIR, la pinza de la mano requiere el nervio mediano y el radial."
+     ]
+    },
+    {
+     "titulo": "Pares craneales, plexo y sistema autónomo",
+     "puntos": [
+      "La infiltración del seno cavernoso afecta los pares III, IV, VI y V1.",
+      "Un tumor de vértice pulmonar invade las raíces cervicales bajas del plexo braquial.",
+      "Ese tumor también afecta la cadena simpática y causa Horner.",
+      "La amiloidosis puede dar hipotensión ortostática sin respuesta cronotrópica por neuropatía autonómica."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía EAN/PNS 2023 de Guillain-Barré recomienda inmunoglobulina 0,4 g/kg/día durante 5 días o plasmaféresis. No da preferencia entre ambas.",
+     "fuente": "EAN/PNS 2023 · Guía de diagnóstico y tratamiento del síndrome de Guillain-Barré",
+     "url": "https://ddd.uab.cat/pub/artpub/2023/300094/300094_1.pdf",
+     "anio": 2023
+    },
+    {
+     "texto": "La misma guía desaconseja una segunda dosis de inmunoglobulina en mal pronóstico. También desaconseja los corticoides orales.",
+     "fuente": "EAN/PNS 2023 · Guía de diagnóstico y tratamiento del síndrome de Guillain-Barré",
+     "url": "https://ddd.uab.cat/pub/artpub/2023/300094/300094_1.pdf",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo es el LCR del Guillain-Barré?",
+     "r": "Proteínas altas sin células."
+    },
+    {
+     "p": "¿Cómo se trata el Guillain-Barré?",
+     "r": "Con inmunoglobulina intravenosa o plasmaféresis. No con corticoides."
+    },
+    {
+     "p": "¿Qué indica una parálisis facial que respeta frente y párpados?",
+     "r": "Origen central."
+    },
+    {
+     "p": "¿Cómo se trata la parálisis de Bell?",
+     "r": "Con corticoides orales."
+    },
+    {
+     "p": "¿Qué pares afecta la infiltración del seno cavernoso?",
+     "r": "III, IV, VI y V1."
+    },
+    {
+     "p": "¿Recomienda la EAN/PNS 2023 una segunda dosis de inmunoglobulina?",
+     "r": "No, ni siquiera en mal pronóstico."
+    }
+   ]
   },
   {
    "id": "neuro-13",
    "nombre": "Motoneurona, unión neuromuscular y miopatías",
    "resumen": "ELA, miastenia, Eaton-Lambert y distrofias. El MIR pregunta sobre todo la miastenia y la distrofia miotónica.",
    "hechos": [
-    {"texto": "La miastenia tiene anticuerpos antirreceptor de acetilcolina. Puede asociar otra autoinmunidad y no suele ser familiar.", "preguntas": ["2017-026", "2025-079"], "nota": ""},
-    {"texto": "La sospecha de ELA se confirma con electromiografía.", "preguntas": ["2018-153", "2009-058"], "nota": ""},
-    {"texto": "La distrofia miotónica es autosómica dominante, con debilidad distal, cataratas y bloqueos cardiacos.", "preguntas": ["2017-160", "2012-015"], "nota": ""},
-    {"texto": "En la crisis miasténica, un ruido inspiratorio con sudoración obliga a avisar a UCI.", "preguntas": ["2011-069"], "nota": ""},
-    {"texto": "En la miastenia el potencial de acción muscular inicial es normal o algo reducido.", "preguntas": ["2019-160"], "nota": ""},
-    {"texto": "El Eaton-Lambert mejora con el ejercicio y da respuesta incremental. Se asocia a cáncer de pulmón.", "preguntas": ["2017-213"], "nota": ""},
-    {"texto": "La distrofia facioescapulohumeral afecta pronto el pectoral mayor.", "preguntas": ["2022-203"], "nota": ""},
-    {"texto": "Ptosis y disfagia con vacuolas ribeteadas y antecedente familiar sugieren distrofia oculofaríngea.", "preguntas": ["2025-173"], "nota": ""}
+    {
+     "texto": "La miastenia tiene anticuerpos antirreceptor de acetilcolina. Puede asociar otra autoinmunidad y no suele ser familiar.",
+     "preguntas": [
+      "2017-026",
+      "2025-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sospecha de ELA se confirma con electromiografía.",
+     "preguntas": [
+      "2018-153",
+      "2009-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distrofia miotónica es autosómica dominante, con debilidad distal, cataratas y bloqueos cardiacos.",
+     "preguntas": [
+      "2017-160",
+      "2012-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la crisis miasténica, un ruido inspiratorio con sudoración obliga a avisar a UCI.",
+     "preguntas": [
+      "2011-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la miastenia el potencial de acción muscular inicial es normal o algo reducido.",
+     "preguntas": [
+      "2019-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Eaton-Lambert mejora con el ejercicio y da respuesta incremental. Se asocia a cáncer de pulmón.",
+     "preguntas": [
+      "2017-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distrofia facioescapulohumeral afecta pronto el pectoral mayor.",
+     "preguntas": [
+      "2022-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ptosis y disfagia con vacuolas ribeteadas y antecedente familiar sugieren distrofia oculofaríngea.",
+     "preguntas": [
+      "2025-173"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Esclerosis lateral amiotrófica",
+     "puntos": [
+      "Degenera la primera y la segunda motoneurona.",
+      "Combina amiotrofia y fasciculaciones con hiperreflexia y Babinski.",
+      "Respeta la sensibilidad, los esfínteres y la motilidad ocular.",
+      "La sospecha se confirma con electromiografía. La RM excluye una mielopatía.",
+      "El riluzol prolonga algo la supervivencia. La ventilación no invasiva y la gastrostomía mejoran el pronóstico."
+     ]
+    },
+    {
+     "titulo": "Miastenia gravis",
+     "puntos": [
+      "Tiene anticuerpos antirreceptor de acetilcolina. Puede asociar timoma y otra autoinmunidad.",
+      "No suele ser familiar.",
+      "Da debilidad fluctuante y fatigable: ptosis, diplopia, disfagia y debilidad proximal.",
+      "El potencial de acción muscular inicial es normal o algo reducido. La estimulación repetitiva da respuesta decremental.",
+      "Se trata con piridostigmina, corticoides, inmunosupresores y timectomía."
+     ]
+    },
+    {
+     "titulo": "Crisis miasténica",
+     "puntos": [
+      "Es la insuficiencia respiratoria por debilidad muscular.",
+      "Un ruido inspiratorio con sudoración obliga a avisar a UCI.",
+      "Se vigila la capacidad vital y se trata con inmunoglobulina o plasmaféresis."
+     ]
+    },
+    {
+     "titulo": "Eaton-Lambert",
+     "puntos": [
+      "Tiene anticuerpos contra canales de calcio presinápticos.",
+      "Se asocia a cáncer de pulmón, sobre todo microcítico.",
+      "Da debilidad proximal de piernas, arreflexia y sequedad de boca.",
+      "Mejora con el ejercicio y da respuesta incremental en la estimulación repetitiva."
+     ]
+    },
+    {
+     "titulo": "Distrofias musculares",
+     "puntos": [
+      "La distrofia miotónica es autosómica dominante y tiene anticipación.",
+      "Da debilidad distal y facial, miotonía, cataratas, calvicie frontal y bloqueos cardiacos.",
+      "Los bloqueos cardiacos causan muerte súbita y pueden exigir marcapasos.",
+      "La distrofia facioescapulohumeral afecta pronto la cara, las escápulas y el pectoral mayor.",
+      "Ptosis y disfagia con vacuolas ribeteadas y antecedente familiar sugieren distrofia oculofaríngea."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EMA recomendó tofersen para adultos con ELA y mutación en SOD1. Es un antisentido que reduce la proteína SOD1, autorizado en circunstancias excepcionales.",
+     "fuente": "EMA 2024 · Nuevo tratamiento recomendado para una enfermedad de motoneurona rara",
+     "url": "https://www.ema.europa.eu/en/news/new-treatment-rare-motor-neurone-disease-recommended-approval",
+     "anio": 2024
+    },
+    {
+     "texto": "Efgartigimod bloquea el receptor Fc neonatal y baja los autoanticuerpos. Está autorizado en la miastenia generalizada con anticuerpos antirreceptor de acetilcolina.",
+     "fuente": "EMA 2022 · EPAR de Vyvgart (efgartigimod alfa)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyvgart",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué anticuerpos tiene la miastenia gravis?",
+     "r": "Antirreceptor de acetilcolina."
+    },
+    {
+     "p": "¿Con qué prueba se confirma la sospecha de ELA?",
+     "r": "Con electromiografía."
+    },
+    {
+     "p": "¿Qué herencia y rasgos tiene la distrofia miotónica?",
+     "r": "Autosómica dominante, con debilidad distal, cataratas y bloqueos cardiacos."
+    },
+    {
+     "p": "¿Qué ocurre con la fuerza en el Eaton-Lambert tras el ejercicio?",
+     "r": "Mejora, con respuesta incremental."
+    },
+    {
+     "p": "Crisis miasténica con ruido inspiratorio y sudoración. ¿Qué se hace?",
+     "r": "Avisar a UCI."
+    },
+    {
+     "p": "¿Para qué ELA está indicado el tofersen?",
+     "r": "Para la ELA con mutación en SOD1."
+    }
+   ]
   },
   {
    "id": "neuro-14",
    "nombre": "Infecciones, encefalitis autoinmunes y carencias",
    "resumen": "Absceso cerebral, LMP, encefalitis anti-NMDAR y Wernicke. El MIR pregunta sobre todo la encefalitis anti-NMDAR.",
    "hechos": [
-    {"texto": "La encefalitis anti-NMDAR da clínica psiquiátrica, discinesias y crisis. Se diagnostica con anticuerpos en LCR y suero.", "preguntas": ["2023-100", "2021-178", "2025-083"], "nota": ""},
-    {"texto": "La encefalitis anti-NMDAR afecta también a menores de 1 año. Puede seguir a un herpes simple.", "preguntas": ["2021-178"], "nota": ""},
-    {"texto": "La RM con hiperseñal hipocampal no es patognomónica de la encefalitis anti-NMDAR.", "preguntas": ["2025-083"], "nota": ""},
-    {"texto": "La leucoencefalopatía multifocal progresiva en VIH se diagnostica con PCR de virus JC.", "preguntas": ["2011-027", "2011-028"], "nota": ""},
-    {"texto": "Ante sospecha de absceso cerebral con papiledema, la punción lumbar está contraindicada.", "preguntas": ["2009-257", "2018-012"], "nota": ""},
-    {"texto": "Confusión, paresia de rectos externos y ataxia obligan a dar tiamina de inmediato.", "preguntas": ["2015-073"], "nota": ""}
+    {
+     "texto": "La encefalitis anti-NMDAR da clínica psiquiátrica, discinesias y crisis. Se diagnostica con anticuerpos en LCR y suero.",
+     "preguntas": [
+      "2023-100",
+      "2021-178",
+      "2025-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La encefalitis anti-NMDAR afecta también a menores de 1 año. Puede seguir a un herpes simple.",
+     "preguntas": [
+      "2021-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La RM con hiperseñal hipocampal no es patognomónica de la encefalitis anti-NMDAR.",
+     "preguntas": [
+      "2025-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La leucoencefalopatía multifocal progresiva en VIH se diagnostica con PCR de virus JC.",
+     "preguntas": [
+      "2011-027",
+      "2011-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante sospecha de absceso cerebral con papiledema, la punción lumbar está contraindicada.",
+     "preguntas": [
+      "2009-257",
+      "2018-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Confusión, paresia de rectos externos y ataxia obligan a dar tiamina de inmediato.",
+     "preguntas": [
+      "2015-073"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Encefalitis anti-NMDAR",
+     "puntos": [
+      "Es una encefalitis autoinmune por anticuerpos contra el receptor NMDA.",
+      "Afecta a mujeres jóvenes y niños, también menores de 1 año. Se asocia a teratoma ovárico.",
+      "Puede seguir a una encefalitis por herpes simple.",
+      "Da clínica psiquiátrica, discinesias, crisis, disautonomía y bajada de conciencia.",
+      "Se diagnostica con anticuerpos en LCR y suero. El LCR es la muestra más sensible.",
+      "La RM suele ser normal. La hiperseñal hipocampal no es patognomónica."
+     ]
+    },
+    {
+     "titulo": "Tratamiento de la anti-NMDAR",
+     "puntos": [
+      "Se busca y se extirpa el teratoma.",
+      "La primera línea es corticoides, inmunoglobulina o plasmaféresis.",
+      "Si no responde, se usa rituximab o ciclofosfamida."
+     ]
+    },
+    {
+     "titulo": "Absceso cerebral",
+     "puntos": [
+      "Llega por contigüidad desde oído, senos o dientes, o por vía hematógena.",
+      "Da cefalea, focalidad y crisis. La fiebre puede faltar.",
+      "La TC o la RM muestran una lesión con captación en anillo.",
+      "Ante sospecha de absceso con papiledema, la punción lumbar está contraindicada por riesgo de herniación.",
+      "Se trata con antibióticos empíricos y drenaje si es grande."
+     ]
+    },
+    {
+     "titulo": "Leucoencefalopatía multifocal progresiva",
+     "puntos": [
+      "Se debe a la reactivación del virus JC en inmunodeprimidos.",
+      "Aparece en VIH con CD4 bajos o con fármacos como natalizumab.",
+      "Da déficits focales subagudos. La RM muestra lesiones de sustancia blanca sin efecto masa.",
+      "Se diagnostica con PCR de virus JC en LCR. Se trata restaurando la inmunidad."
+     ]
+    },
+    {
+     "titulo": "Encefalopatía de Wernicke",
+     "puntos": [
+      "Se debe a déficit de tiamina en alcohólicos, desnutridos o tras vómitos prolongados.",
+      "Da confusión, paresia de rectos externos, nistagmo y ataxia. La tríada completa es rara.",
+      "Obliga a dar tiamina de inmediato, antes de la glucosa.",
+      "Sin tratamiento evoluciona a Korsakoff, con amnesia y confabulación."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué clínica da la encefalitis anti-NMDAR?",
+     "r": "Clínica psiquiátrica, discinesias y crisis."
+    },
+    {
+     "p": "¿Cómo se diagnostica la encefalitis anti-NMDAR?",
+     "r": "Con anticuerpos en LCR y suero."
+    },
+    {
+     "p": "¿Qué tumor se asocia a la encefalitis anti-NMDAR?",
+     "r": "El teratoma ovárico."
+    },
+    {
+     "p": "¿Cómo se diagnostica la LMP en un paciente con VIH?",
+     "r": "Con PCR de virus JC en LCR."
+    },
+    {
+     "p": "¿Se hace punción lumbar ante sospecha de absceso cerebral con papiledema?",
+     "r": "No. Está contraindicada."
+    },
+    {
+     "p": "Confusión, paresia de rectos externos y ataxia. ¿Qué se hace?",
+     "r": "Dar tiamina de inmediato."
+    }
+   ]
   },
   {
    "id": "neuro-15",
    "nombre": "Tumores del sistema nervioso",
    "resumen": "Tumores primarios, metástasis, apoplejía hipofisaria y facomatosis. El MIR pregunta la localización típica de cada tumor.",
    "hechos": [
-    {"texto": "Un tumor de vermis cerebeloso en un niño es un meduloblastoma.", "preguntas": ["2015-071"], "nota": ""},
-    {"texto": "Un tumor pineal con parálisis de la mirada vertical en un niño es un tumor de células germinales.", "preguntas": ["2018-151"], "nota": ""},
-    {"texto": "El glioblastoma se trata con resección máxima y quimiorradioterapia.", "preguntas": ["2019-025"], "nota": ""},
-    {"texto": "El schwannoma vestibular da hipoacusia neurosensorial y se ve en RM con contraste.", "preguntas": ["2024-007"], "nota": ""},
-    {"texto": "El meningioma es extraaxial y bien definido. Su extirpación completa puede ser curativa.", "preguntas": ["2026-079"], "nota": ""},
-    {"texto": "Las metástasis múltiples no suelen poder extirparse todas. Las leptomeníngeas no suelen dar hemiparesia.", "preguntas": ["2026-078", "2022-210"], "nota": ""},
-    {"texto": "La cefalea tumoral predomina por la mañana.", "preguntas": ["2018-148"], "nota": ""},
-    {"texto": "La apoplejía hipofisaria no suele cursar con hiperfunción hormonal. Suele haber un tumor previo.", "preguntas": ["2024-094"], "nota": ""},
-    {"texto": "La esclerosis tuberosa da crisis, angiofibromas y astrocitoma subependimario. No da neurinomas.", "preguntas": ["2023-102"], "nota": ""}
+    {
+     "texto": "Un tumor de vermis cerebeloso en un niño es un meduloblastoma.",
+     "preguntas": [
+      "2015-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un tumor pineal con parálisis de la mirada vertical en un niño es un tumor de células germinales.",
+     "preguntas": [
+      "2018-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El glioblastoma se trata con resección máxima y quimiorradioterapia.",
+     "preguntas": [
+      "2019-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El schwannoma vestibular da hipoacusia neurosensorial y se ve en RM con contraste.",
+     "preguntas": [
+      "2024-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El meningioma es extraaxial y bien definido. Su extirpación completa puede ser curativa.",
+     "preguntas": [
+      "2026-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las metástasis múltiples no suelen poder extirparse todas. Las leptomeníngeas no suelen dar hemiparesia.",
+     "preguntas": [
+      "2026-078",
+      "2022-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cefalea tumoral predomina por la mañana.",
+     "preguntas": [
+      "2018-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La apoplejía hipofisaria no suele cursar con hiperfunción hormonal. Suele haber un tumor previo.",
+     "preguntas": [
+      "2024-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La esclerosis tuberosa da crisis, angiofibromas y astrocitoma subependimario. No da neurinomas.",
+     "preguntas": [
+      "2023-102"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tumores del adulto",
+     "puntos": [
+      "Las metástasis son el tumor cerebral más frecuente del adulto. Vienen sobre todo de pulmón, mama y melanoma.",
+      "El glioblastoma es el tumor primario maligno más frecuente. Capta en anillo irregular con necrosis.",
+      "El glioblastoma se trata con resección máxima y quimiorradioterapia con temozolomida.",
+      "El meningioma es extraaxial, bien definido y con base dural. Su extirpación completa puede ser curativa.",
+      "El schwannoma vestibular da hipoacusia neurosensorial unilateral y se ve en RM con contraste."
+     ]
+    },
+    {
+     "titulo": "Tumores infantiles",
+     "puntos": [
+      "En el niño predominan los tumores de fosa posterior.",
+      "Un tumor de vermis cerebeloso en un niño es un meduloblastoma. Puede diseminarse por el LCR.",
+      "El astrocitoma pilocítico es quístico y benigno.",
+      "Un tumor pineal con parálisis de la mirada vertical en un niño es un tumor de células germinales.",
+      "El craneofaringioma es supraselar y calcificado. Da alteración visual y déficit hormonal."
+     ]
+    },
+    {
+     "titulo": "Clínica y metástasis",
+     "puntos": [
+      "La cefalea tumoral predomina por la mañana y empeora con Valsalva.",
+      "La dexametasona reduce el edema vasogénico.",
+      "Las metástasis múltiples no suelen poder extirparse todas. Se tratan con radioterapia o radiocirugía.",
+      "Las metástasis leptomeníngeas dan cefalea y afectación de pares craneales y raíces. No suelen dar hemiparesia."
+     ]
+    },
+    {
+     "titulo": "Apoplejía hipofisaria",
+     "puntos": [
+      "Es la hemorragia o el infarto de un adenoma hipofisario.",
+      "Suele haber un tumor previo, a menudo no funcionante. No suele cursar con hiperfunción hormonal.",
+      "Da cefalea brusca, alteración visual, oftalmoplejia e insuficiencia suprarrenal.",
+      "Se trata con hidrocortisona urgente y cirugía si hay déficit visual grave."
+     ]
+    },
+    {
+     "titulo": "Facomatosis",
+     "puntos": [
+      "La esclerosis tuberosa da crisis, angiofibromas y astrocitoma subependimario. No da neurinomas.",
+      "La neurofibromatosis tipo 1 da manchas café con leche, neurofibromas y glioma óptico.",
+      "La neurofibromatosis tipo 2 da schwannomas vestibulares bilaterales y meningiomas.",
+      "Von Hippel-Lindau da hemangioblastomas cerebelosos y retinianos, y carcinoma renal."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La clasificación OMS 2021 integra datos moleculares en el diagnóstico. El glioblastoma del adulto es solo IDH nativo; el astrocitoma IDH mutado va de grado 2 a 4.",
+     "fuente": "OMS 2021 · Clasificación de tumores del SNC, 5.ª edición (resumen)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/8328013",
+     "anio": 2021
+    },
+    {
+     "texto": "La FDA aprobó vorasidenib tras la cirugía en astrocitoma u oligodendroglioma grado 2 con mutación IDH1 o IDH2. En el ensayo INDIGO alargó la supervivencia libre de progresión.",
+     "fuente": "FDA 2024 · Aprobación de vorasidenib en glioma de grado 2 con mutación IDH",
+     "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Niño con tumor de vermis cerebeloso. ¿Diagnóstico?",
+     "r": "Meduloblastoma."
+    },
+    {
+     "p": "Niño con tumor pineal y parálisis de la mirada vertical. ¿Diagnóstico?",
+     "r": "Tumor de células germinales."
+    },
+    {
+     "p": "¿Cómo se trata el glioblastoma?",
+     "r": "Con resección máxima y quimiorradioterapia."
+    },
+    {
+     "p": "¿Cuándo predomina la cefalea tumoral?",
+     "r": "Por la mañana."
+    },
+    {
+     "p": "¿Da neurinomas la esclerosis tuberosa?",
+     "r": "No. Da crisis, angiofibromas y astrocitoma subependimario."
+    },
+    {
+     "p": "Según la OMS 2021, ¿qué estado de IDH tiene el glioblastoma del adulto?",
+     "r": "IDH nativo."
+    }
+   ]
   },
   {
    "id": "neuro-16",
    "nombre": "Traumatismo craneoencefálico",
    "resumen": "Fracturas de base, hematomas, lesión axonal difusa y manejo del TCE leve. El MIR pregunta sobre todo los hematomas epidural y subdural.",
    "hechos": [
-    {"texto": "El hematoma epidural se debe a rotura de la arteria meníngea media. El subdural no avanza más rápido.", "preguntas": ["2019-026"], "nota": ""},
-    {"texto": "Un anticoagulado con lenguaje incoherente y colección en TC sugiere hematoma subdural.", "preguntas": ["2022-015"], "nota": ""},
-    {"texto": "En la fractura de base, la ausencia de licuorrea no excluye brecha dural. El neumococo causa la meningitis.", "preguntas": ["2009-064"], "nota": ""},
-    {"texto": "Exoftalmos pulsátil, soplo y quemosis tras un TCE indican fístula carótido-cavernosa.", "preguntas": ["2012-081"], "nota": ""},
-    {"texto": "Coma con hemorragias puntiformes en cuerpo calloso indica lesión axonal difusa grave.", "preguntas": ["2014-147"], "nota": ""},
-    {"texto": "Un TCE leve con Glasgow 15 y exploración normal no necesita prueba de imagen.", "preguntas": ["2022-198"], "nota": ""},
-    {"texto": "Las lesiones penetrantes y graves favorecen las crisis postraumáticas.", "preguntas": ["2023-104"], "nota": ""}
+    {
+     "texto": "El hematoma epidural se debe a rotura de la arteria meníngea media. El subdural no avanza más rápido.",
+     "preguntas": [
+      "2019-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un anticoagulado con lenguaje incoherente y colección en TC sugiere hematoma subdural.",
+     "preguntas": [
+      "2022-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fractura de base, la ausencia de licuorrea no excluye brecha dural. El neumococo causa la meningitis.",
+     "preguntas": [
+      "2009-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Exoftalmos pulsátil, soplo y quemosis tras un TCE indican fístula carótido-cavernosa.",
+     "preguntas": [
+      "2012-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Coma con hemorragias puntiformes en cuerpo calloso indica lesión axonal difusa grave.",
+     "preguntas": [
+      "2014-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un TCE leve con Glasgow 15 y exploración normal no necesita prueba de imagen.",
+     "preguntas": [
+      "2022-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las lesiones penetrantes y graves favorecen las crisis postraumáticas.",
+     "preguntas": [
+      "2023-104"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hematoma epidural",
+     "puntos": [
+      "Se forma entre el hueso y la duramadre.",
+      "Se debe a rotura de la arteria meníngea media, a menudo por fractura temporal.",
+      "Puede haber intervalo lúcido seguido de deterioro rápido.",
+      "La TC muestra una lente biconvexa que no cruza suturas. Se opera de urgencia."
+     ]
+    },
+    {
+     "titulo": "Hematoma subdural",
+     "puntos": [
+      "Se debe a rotura de venas puente. La TC muestra una semiluna que cruza suturas.",
+      "El subdural no avanza más rápido que el epidural.",
+      "El subdural agudo suele asociar lesión cerebral y tiene peor pronóstico.",
+      "El crónico aparece en ancianos, alcohólicos y anticoagulados, a veces tras un golpe leve.",
+      "Un anticoagulado con lenguaje incoherente y colección en TC sugiere hematoma subdural."
+     ]
+    },
+    {
+     "titulo": "Fracturas de base de cráneo",
+     "puntos": [
+      "Dan ojos de mapache, signo de Battle, hemotímpano, otorragia o licuorrea.",
+      "La ausencia de licuorrea no excluye brecha dural.",
+      "La fístula de LCR predispone a meningitis. El neumococo es el germen más frecuente.",
+      "Exoftalmos pulsátil, soplo y quemosis tras un TCE indican fístula carótido-cavernosa."
+     ]
+    },
+    {
+     "titulo": "Lesión axonal difusa",
+     "puntos": [
+      "Se debe a fuerzas de aceleración, desaceleración y rotación.",
+      "Da coma desde el inicio con una TC poco llamativa.",
+      "Coma con hemorragias puntiformes en cuerpo calloso indica lesión axonal difusa grave.",
+      "La RM es más sensible que la TC. El pronóstico funcional es malo."
+     ]
+    },
+    {
+     "titulo": "TCE leve y crisis postraumáticas",
+     "puntos": [
+      "Un TCE leve con Glasgow 15 y exploración normal no necesita prueba de imagen.",
+      "Se pide TC si hay bajada del Glasgow, focalidad, crisis, vómitos repetidos o sospecha de fractura.",
+      "La anticoagulación también es motivo para valorar TC.",
+      "Las lesiones penetrantes y graves favorecen las crisis postraumáticas."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía NICE NG232 propone valorar TC en 8 horas a quien toma anticoagulantes o antiagregantes, salvo aspirina sola. Se aplica aunque no haya otra indicación.",
+     "fuente": "RCEM 2023 · Posición sobre la guía NICE NG232 de traumatismo craneal",
+     "url": "https://rcem.ac.uk/wp-content/uploads/2024/03/Nice_Head_Injury_Position_Statement_October_2023.pdf",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué vaso se rompe en el hematoma epidural?",
+     "r": "La arteria meníngea media."
+    },
+    {
+     "p": "Anticoagulado con lenguaje incoherente y colección en TC. ¿Diagnóstico?",
+     "r": "Hematoma subdural."
+    },
+    {
+     "p": "¿Excluye la ausencia de licuorrea una brecha dural?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué germen causa la meningitis tras fractura de base de cráneo?",
+     "r": "El neumococo."
+    },
+    {
+     "p": "Exoftalmos pulsátil, soplo y quemosis tras un TCE. ¿Diagnóstico?",
+     "r": "Fístula carótido-cavernosa."
+    },
+    {
+     "p": "Según NICE NG232, ¿qué se valora en un TCE con anticoagulantes?",
+     "r": "TC en las primeras 8 horas, aunque no haya otra indicación."
+    }
+   ]
   },
   {
    "id": "neuro-17",
    "nombre": "Sueño y dolor neuropático",
    "resumen": "Piernas inquietas, narcolepsia, fisiología del sueño y dolor neuropático. El MIR pregunta sobre todo el síndrome de piernas inquietas.",
    "hechos": [
-    {"texto": "Las piernas inquietas se diagnostican por clínica. Se tratan con pramipexol, hierro si hay ferropenia o pregabalina.", "preguntas": ["2013-075", "2018-184", "2024-092"], "nota": ""},
-    {"texto": "Las piernas inquietas no se tratan con metilfenidato ni se confirman con biopsia.", "preguntas": ["2024-092", "2013-075"], "nota": ""},
-    {"texto": "Las piernas inquietas son más frecuentes en mujeres. La ferropenia es factor de riesgo.", "preguntas": ["2021-099"], "nota": ""},
-    {"texto": "El dolor neuropático se trata con gabapentina. En la neuralgia postherpética el ibuprofeno no está indicado.", "preguntas": ["2021-089", "2020-149"], "nota": ""},
-    {"texto": "La narcolepsia tipo 1 se asocia a déficit de hipocretina en LCR.", "preguntas": ["2026-166"], "nota": ""},
-    {"texto": "La temperatura corporal baja ligeramente durante el sueño.", "preguntas": ["2017-041"], "nota": ""}
+    {
+     "texto": "Las piernas inquietas se diagnostican por clínica. Se tratan con pramipexol, hierro si hay ferropenia o pregabalina.",
+     "preguntas": [
+      "2013-075",
+      "2018-184",
+      "2024-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las piernas inquietas no se tratan con metilfenidato ni se confirman con biopsia.",
+     "preguntas": [
+      "2024-092",
+      "2013-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las piernas inquietas son más frecuentes en mujeres. La ferropenia es factor de riesgo.",
+     "preguntas": [
+      "2021-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dolor neuropático se trata con gabapentina. En la neuralgia postherpética el ibuprofeno no está indicado.",
+     "preguntas": [
+      "2021-089",
+      "2020-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La narcolepsia tipo 1 se asocia a déficit de hipocretina en LCR.",
+     "preguntas": [
+      "2026-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La temperatura corporal baja ligeramente durante el sueño.",
+     "preguntas": [
+      "2017-041"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Piernas inquietas: clínica",
+     "puntos": [
+      "Es una necesidad urgente de mover las piernas, con molestias, en reposo y por la tarde o noche.",
+      "El movimiento alivia los síntomas.",
+      "Se diagnostica por clínica. No se confirma con biopsia.",
+      "Es más frecuente en mujeres. La ferropenia es factor de riesgo.",
+      "Otras causas secundarias son la ERC, el embarazo y la neuropatía."
+     ]
+    },
+    {
+     "titulo": "Piernas inquietas: tratamiento",
+     "puntos": [
+      "Se estudia el hierro y se da hierro si hay ferropenia.",
+      "La ficha MIR cita pramipexol, hierro y pregabalina.",
+      "Los agonistas dopaminérgicos pueden causar aumentación: los síntomas empeoran y se adelantan.",
+      "No se trata con metilfenidato.",
+      "Antihistamínicos, antidepresivos y neurolépticos pueden empeorarlas."
+     ]
+    },
+    {
+     "titulo": "Narcolepsia",
+     "puntos": [
+      "Da somnolencia diurna excesiva, cataplejía, parálisis del sueño y alucinaciones hipnagógicas.",
+      "La narcolepsia tipo 1 se asocia a déficit de hipocretina en LCR.",
+      "Se debe a pérdida de neuronas hipotalámicas productoras de hipocretina.",
+      "El test de latencias múltiples muestra latencia corta y entradas precoces en REM."
+     ]
+    },
+    {
+     "titulo": "Fisiología del sueño",
+     "puntos": [
+      "El sueño alterna fases NREM y REM en ciclos de unos 90 minutos.",
+      "El sueño profundo predomina en la primera mitad de la noche. El REM, en la segunda.",
+      "El REM tiene atonía muscular y movimientos oculares rápidos.",
+      "La temperatura corporal baja ligeramente durante el sueño."
+     ]
+    },
+    {
+     "titulo": "Dolor neuropático",
+     "puntos": [
+      "Se debe a lesión del sistema somatosensitivo. Da quemazón, descargas y alodinia.",
+      "Se trata con gabapentina, pregabalina, duloxetina o amitriptilina.",
+      "En la neuralgia postherpética el ibuprofeno no está indicado.",
+      "La neuralgia del trigémino es una excepción: se trata con carbamazepina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía AASM 2024 recomienda estudiar el hierro en toda persona con piernas inquietas. Da recomendación fuerte a gabapentinoides y a la carboximaltosa férrica intravenosa.",
+     "fuente": "AASM 2024 · Guía de tratamiento del síndrome de piernas inquietas",
+     "url": "https://aasm.org/new-guideline-provides-treatment-recommendations-for-restless-legs-syndrome/",
+     "anio": 2024
+    },
+    {
+     "texto": "La misma guía desaconseja de forma condicional el uso estándar de pramipexol y ropinirol, por riesgo de aumentación. Cambia la respuesta clásica del MIR.",
+     "fuente": "AASM 2024 · Guía de tratamiento del síndrome de piernas inquietas",
+     "url": "https://aasm.org/new-guideline-provides-treatment-recommendations-for-restless-legs-syndrome/",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se diagnostican las piernas inquietas?",
+     "r": "Por clínica."
+    },
+    {
+     "p": "¿Qué factor de riesgo de piernas inquietas debe buscarse?",
+     "r": "La ferropenia."
+    },
+    {
+     "p": "¿Qué déficit tiene la narcolepsia tipo 1?",
+     "r": "Déficit de hipocretina en LCR."
+    },
+    {
+     "p": "¿Qué le ocurre a la temperatura corporal durante el sueño?",
+     "r": "Baja ligeramente."
+    },
+    {
+     "p": "¿Qué fármaco trata la neuralgia postherpética?",
+     "r": "Gabapentina. El ibuprofeno no está indicado."
+    },
+    {
+     "p": "¿Por qué la AASM 2024 desaconseja el uso estándar de agonistas dopaminérgicos?",
+     "r": "Por el riesgo de aumentación."
+    }
+   ]
   }
  ],
  "asignacion": {
-  "2009-052": "neuro-01", "2009-053": "neuro-03", "2009-054": "neuro-05", "2009-055": "neuro-06",
-  "2009-057": "neuro-02", "2009-058": "neuro-13", "2009-059": "neuro-12", "2009-061": "neuro-09",
-  "2009-062": "neuro-10", "2009-063": "neuro-02", "2009-064": "neuro-16", "2009-231": "neuro-11",
-  "2009-240": "neuro-08", "2009-257": "neuro-14",
-  "2010-060": "neuro-15", "2010-061": "neuro-03", "2010-062": "neuro-14", "2010-063": "neuro-03",
-  "2010-064": "neuro-09", "2010-065": "neuro-13", "2010-066": "neuro-11", "2010-067": "neuro-07",
-  "2010-068": "neuro-06", "2010-069": "neuro-10", "2010-168": "neuro-06", "2010-224": "neuro-01",
-  "2010-228": "neuro-09", "2010-230": "neuro-16",
-  "2011-015": "neuro-04", "2011-016": "neuro-04", "2011-027": "neuro-14", "2011-028": "neuro-14",
-  "2011-062": "neuro-01", "2011-063": "neuro-03", "2011-064": "neuro-07", "2011-065": "neuro-06",
-  "2011-066": "neuro-09", "2011-067": "neuro-11", "2011-068": "neuro-11", "2011-069": "neuro-13",
-  "2011-149": "neuro-11", "2011-218": "neuro-01",
-  "2012-015": "neuro-13", "2012-017": "neuro-09", "2012-018": "neuro-09", "2012-076": "neuro-02",
-  "2012-077": "neuro-01", "2012-079": "neuro-11", "2012-080": "neuro-07", "2012-081": "neuro-16",
-  "2012-082": "neuro-06", "2012-208": "neuro-01", "2012-209": "neuro-12", "2012-224": "neuro-01",
-  "2013-027": "neuro-12", "2013-028": "neuro-12", "2013-069": "neuro-08", "2013-070": "neuro-09",
-  "2013-071": "neuro-06", "2013-072": "neuro-10", "2013-073": "neuro-11", "2013-074": "neuro-10",
-  "2013-075": "neuro-17", "2013-076": "neuro-01", "2013-077": "neuro-03", "2013-078": "neuro-03",
-  "2013-200": "neuro-12", "2013-233": "neuro-07",
-  "2014-036": "neuro-01", "2014-037": "neuro-12", "2014-143": "neuro-07", "2014-144": "neuro-09",
-  "2014-145": "neuro-06", "2014-146": "neuro-10", "2014-147": "neuro-16", "2014-148": "neuro-11",
-  "2014-149": "neuro-11", "2014-150": "neuro-12", "2014-151": "neuro-01", "2014-152": "neuro-04",
+  "2009-052": "neuro-01",
+  "2009-053": "neuro-03",
+  "2009-054": "neuro-05",
+  "2009-055": "neuro-06",
+  "2009-057": "neuro-02",
+  "2009-058": "neuro-13",
+  "2009-059": "neuro-12",
+  "2009-061": "neuro-09",
+  "2009-062": "neuro-10",
+  "2009-063": "neuro-02",
+  "2009-064": "neuro-16",
+  "2009-231": "neuro-11",
+  "2009-240": "neuro-08",
+  "2009-257": "neuro-14",
+  "2010-060": "neuro-15",
+  "2010-061": "neuro-03",
+  "2010-062": "neuro-14",
+  "2010-063": "neuro-03",
+  "2010-064": "neuro-09",
+  "2010-065": "neuro-13",
+  "2010-066": "neuro-11",
+  "2010-067": "neuro-07",
+  "2010-068": "neuro-06",
+  "2010-069": "neuro-10",
+  "2010-168": "neuro-06",
+  "2010-224": "neuro-01",
+  "2010-228": "neuro-09",
+  "2010-230": "neuro-16",
+  "2011-015": "neuro-04",
+  "2011-016": "neuro-04",
+  "2011-027": "neuro-14",
+  "2011-028": "neuro-14",
+  "2011-062": "neuro-01",
+  "2011-063": "neuro-03",
+  "2011-064": "neuro-07",
+  "2011-065": "neuro-06",
+  "2011-066": "neuro-09",
+  "2011-067": "neuro-11",
+  "2011-068": "neuro-11",
+  "2011-069": "neuro-13",
+  "2011-149": "neuro-11",
+  "2011-218": "neuro-01",
+  "2012-015": "neuro-13",
+  "2012-017": "neuro-09",
+  "2012-018": "neuro-09",
+  "2012-076": "neuro-02",
+  "2012-077": "neuro-01",
+  "2012-079": "neuro-11",
+  "2012-080": "neuro-07",
+  "2012-081": "neuro-16",
+  "2012-082": "neuro-06",
+  "2012-208": "neuro-01",
+  "2012-209": "neuro-12",
+  "2012-224": "neuro-01",
+  "2013-027": "neuro-12",
+  "2013-028": "neuro-12",
+  "2013-069": "neuro-08",
+  "2013-070": "neuro-09",
+  "2013-071": "neuro-06",
+  "2013-072": "neuro-10",
+  "2013-073": "neuro-11",
+  "2013-074": "neuro-10",
+  "2013-075": "neuro-17",
+  "2013-076": "neuro-01",
+  "2013-077": "neuro-03",
+  "2013-078": "neuro-03",
+  "2013-200": "neuro-12",
+  "2013-233": "neuro-07",
+  "2014-036": "neuro-01",
+  "2014-037": "neuro-12",
+  "2014-143": "neuro-07",
+  "2014-144": "neuro-09",
+  "2014-145": "neuro-06",
+  "2014-146": "neuro-10",
+  "2014-147": "neuro-16",
+  "2014-148": "neuro-11",
+  "2014-149": "neuro-11",
+  "2014-150": "neuro-12",
+  "2014-151": "neuro-01",
+  "2014-152": "neuro-04",
   "2014-229": "neuro-08",
-  "2015-019": "neuro-06", "2015-020": "neuro-06", "2015-068": "neuro-07", "2015-069": "neuro-09",
-  "2015-070": "neuro-10", "2015-071": "neuro-15", "2015-072": "neuro-02", "2015-073": "neuro-14",
-  "2015-074": "neuro-12", "2015-076": "neuro-03", "2015-230": "neuro-10",
-  "2016-058": "neuro-03", "2016-128": "neuro-07", "2016-129": "neuro-09", "2016-130": "neuro-06",
-  "2016-131": "neuro-10", "2016-132": "neuro-11", "2016-133": "neuro-12", "2016-134": "neuro-01",
-  "2016-135": "neuro-03", "2016-172": "neuro-06", "2016-231": "neuro-03",
-  "2017-026": "neuro-13", "2017-028": "neuro-03", "2017-041": "neuro-17", "2017-112": "neuro-12",
-  "2017-154": "neuro-07", "2017-155": "neuro-09", "2017-156": "neuro-06", "2017-157": "neuro-10",
-  "2017-158": "neuro-04", "2017-159": "neuro-11", "2017-160": "neuro-13", "2017-161": "neuro-10",
+  "2015-019": "neuro-06",
+  "2015-020": "neuro-06",
+  "2015-068": "neuro-07",
+  "2015-069": "neuro-09",
+  "2015-070": "neuro-10",
+  "2015-071": "neuro-15",
+  "2015-072": "neuro-02",
+  "2015-073": "neuro-14",
+  "2015-074": "neuro-12",
+  "2015-076": "neuro-03",
+  "2015-230": "neuro-10",
+  "2016-058": "neuro-03",
+  "2016-128": "neuro-07",
+  "2016-129": "neuro-09",
+  "2016-130": "neuro-06",
+  "2016-131": "neuro-10",
+  "2016-132": "neuro-11",
+  "2016-133": "neuro-12",
+  "2016-134": "neuro-01",
+  "2016-135": "neuro-03",
+  "2016-172": "neuro-06",
+  "2016-231": "neuro-03",
+  "2017-026": "neuro-13",
+  "2017-028": "neuro-03",
+  "2017-041": "neuro-17",
+  "2017-112": "neuro-12",
+  "2017-154": "neuro-07",
+  "2017-155": "neuro-09",
+  "2017-156": "neuro-06",
+  "2017-157": "neuro-10",
+  "2017-158": "neuro-04",
+  "2017-159": "neuro-11",
+  "2017-160": "neuro-13",
+  "2017-161": "neuro-10",
   "2017-213": "neuro-13",
-  "2018-012": "neuro-14", "2018-019": "neuro-03", "2018-148": "neuro-15", "2018-149": "neuro-06",
-  "2018-150": "neuro-10", "2018-151": "neuro-15", "2018-152": "neuro-11", "2018-153": "neuro-13",
-  "2018-154": "neuro-02", "2018-155": "neuro-03", "2018-184": "neuro-17", "2018-235": "neuro-09",
-  "2019-025": "neuro-15", "2019-026": "neuro-16", "2019-156": "neuro-07", "2019-158": "neuro-10",
-  "2019-159": "neuro-11", "2019-160": "neuro-13", "2019-161": "neuro-03", "2019-162": "neuro-04",
+  "2018-012": "neuro-14",
+  "2018-019": "neuro-03",
+  "2018-148": "neuro-15",
+  "2018-149": "neuro-06",
+  "2018-150": "neuro-10",
+  "2018-151": "neuro-15",
+  "2018-152": "neuro-11",
+  "2018-153": "neuro-13",
+  "2018-154": "neuro-02",
+  "2018-155": "neuro-03",
+  "2018-184": "neuro-17",
+  "2018-235": "neuro-09",
+  "2019-025": "neuro-15",
+  "2019-026": "neuro-16",
+  "2019-156": "neuro-07",
+  "2019-158": "neuro-10",
+  "2019-159": "neuro-11",
+  "2019-160": "neuro-13",
+  "2019-161": "neuro-03",
+  "2019-162": "neuro-04",
   "2019-234": "neuro-09",
-  "2020-019": "neuro-12", "2020-021": "neuro-09", "2020-056": "neuro-12", "2020-092": "neuro-12",
-  "2020-119": "neuro-06", "2020-120": "neuro-04", "2020-121": "neuro-06", "2020-123": "neuro-12",
-  "2020-135": "neuro-12", "2020-136": "neuro-05", "2020-143": "neuro-11", "2020-149": "neuro-17",
-  "2021-089": "neuro-17", "2021-091": "neuro-03", "2021-092": "neuro-10", "2021-094": "neuro-06",
-  "2021-095": "neuro-11", "2021-096": "neuro-07", "2021-098": "neuro-11", "2021-099": "neuro-17",
+  "2020-019": "neuro-12",
+  "2020-021": "neuro-09",
+  "2020-056": "neuro-12",
+  "2020-092": "neuro-12",
+  "2020-119": "neuro-06",
+  "2020-120": "neuro-04",
+  "2020-121": "neuro-06",
+  "2020-123": "neuro-12",
+  "2020-135": "neuro-12",
+  "2020-136": "neuro-05",
+  "2020-143": "neuro-11",
+  "2020-149": "neuro-17",
+  "2021-089": "neuro-17",
+  "2021-091": "neuro-03",
+  "2021-092": "neuro-10",
+  "2021-094": "neuro-06",
+  "2021-095": "neuro-11",
+  "2021-096": "neuro-07",
+  "2021-098": "neuro-11",
+  "2021-099": "neuro-17",
   "2021-178": "neuro-14",
-  "2022-015": "neuro-16", "2022-100": "neuro-01", "2022-101": "neuro-11", "2022-102": "neuro-06",
-  "2022-103": "neuro-07", "2022-104": "neuro-12", "2022-105": "neuro-11", "2022-106": "neuro-08",
-  "2022-107": "neuro-05", "2022-198": "neuro-16", "2022-202": "neuro-01", "2022-203": "neuro-13",
-  "2022-205": "neuro-03", "2022-210": "neuro-15",
-  "2023-002": "neuro-04", "2023-095": "neuro-10", "2023-096": "neuro-01", "2023-097": "neuro-12",
-  "2023-098": "neuro-10", "2023-099": "neuro-06", "2023-100": "neuro-14", "2023-101": "neuro-03",
-  "2023-102": "neuro-15", "2023-103": "neuro-07", "2023-104": "neuro-16", "2023-149": "neuro-02",
-  "2024-006": "neuro-08", "2024-007": "neuro-15", "2024-008": "neuro-03", "2024-020": "neuro-02",
-  "2024-060": "neuro-01", "2024-090": "neuro-01", "2024-091": "neuro-06", "2024-092": "neuro-17",
-  "2024-094": "neuro-15", "2024-095": "neuro-07", "2024-187": "neuro-09",
-  "2025-006": "neuro-05", "2025-007": "neuro-02", "2025-023": "neuro-10", "2025-032": "neuro-12",
-  "2025-066": "neuro-12", "2025-077": "neuro-11", "2025-078": "neuro-10", "2025-079": "neuro-13",
-  "2025-080": "neuro-12", "2025-082": "neuro-07", "2025-083": "neuro-14", "2025-084": "neuro-03",
-  "2025-085": "neuro-10", "2025-173": "neuro-13",
-  "2026-015": "neuro-12", "2026-078": "neuro-15", "2026-079": "neuro-15", "2026-164": "neuro-09",
-  "2026-165": "neuro-08", "2026-166": "neuro-17", "2026-167": "neuro-06", "2026-168": "neuro-07",
-  "2026-169": "neuro-10", "2026-170": "neuro-01", "2026-209": "neuro-02", "2026-210": "neuro-08"
+  "2022-015": "neuro-16",
+  "2022-100": "neuro-01",
+  "2022-101": "neuro-11",
+  "2022-102": "neuro-06",
+  "2022-103": "neuro-07",
+  "2022-104": "neuro-12",
+  "2022-105": "neuro-11",
+  "2022-106": "neuro-08",
+  "2022-107": "neuro-05",
+  "2022-198": "neuro-16",
+  "2022-202": "neuro-01",
+  "2022-203": "neuro-13",
+  "2022-205": "neuro-03",
+  "2022-210": "neuro-15",
+  "2023-002": "neuro-04",
+  "2023-095": "neuro-10",
+  "2023-096": "neuro-01",
+  "2023-097": "neuro-12",
+  "2023-098": "neuro-10",
+  "2023-099": "neuro-06",
+  "2023-100": "neuro-14",
+  "2023-101": "neuro-03",
+  "2023-102": "neuro-15",
+  "2023-103": "neuro-07",
+  "2023-104": "neuro-16",
+  "2023-149": "neuro-02",
+  "2024-006": "neuro-08",
+  "2024-007": "neuro-15",
+  "2024-008": "neuro-03",
+  "2024-020": "neuro-02",
+  "2024-060": "neuro-01",
+  "2024-090": "neuro-01",
+  "2024-091": "neuro-06",
+  "2024-092": "neuro-17",
+  "2024-094": "neuro-15",
+  "2024-095": "neuro-07",
+  "2024-187": "neuro-09",
+  "2025-006": "neuro-05",
+  "2025-007": "neuro-02",
+  "2025-023": "neuro-10",
+  "2025-032": "neuro-12",
+  "2025-066": "neuro-12",
+  "2025-077": "neuro-11",
+  "2025-078": "neuro-10",
+  "2025-079": "neuro-13",
+  "2025-080": "neuro-12",
+  "2025-082": "neuro-07",
+  "2025-083": "neuro-14",
+  "2025-084": "neuro-03",
+  "2025-085": "neuro-10",
+  "2025-173": "neuro-13",
+  "2026-015": "neuro-12",
+  "2026-078": "neuro-15",
+  "2026-079": "neuro-15",
+  "2026-164": "neuro-09",
+  "2026-165": "neuro-08",
+  "2026-166": "neuro-17",
+  "2026-167": "neuro-06",
+  "2026-168": "neuro-07",
+  "2026-169": "neuro-10",
+  "2026-170": "neuro-01",
+  "2026-209": "neuro-02",
+  "2026-210": "neuro-08"
  }
 }
