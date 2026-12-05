@@ -6,351 +6,3037 @@
    "nombre": "Fisiología respiratoria",
    "resumen": "Surfactante, relación ventilación-perfusión, circulación pulmonar e intercambio gaseoso. El MIR pregunta sobre todo la vasoconstricción pulmonar hipóxica.",
    "hechos": [
-    {"texto": "La hipoxia alveolar produce vasoconstricción de los vasos pulmonares adyacentes, no vasodilatación.", "preguntas": ["2022-031", "2024-031"], "nota": ""},
-    {"texto": "El ejercicio aumenta el flujo en todas las zonas pulmonares sin grandes aumentos de la presión arterial pulmonar.", "preguntas": ["2022-031", "2024-031"], "nota": ""},
-    {"texto": "En bipedestación, la ventilación alveolar es mayor en las bases. El cociente V/Q es mayor en los vértices.", "preguntas": ["2021-030"], "nota": ""},
-    {"texto": "El surfactante reduce la tensión superficial alveolar. Contiene fosfolípidos y proteínas.", "preguntas": ["2009-248"], "nota": ""},
-    {"texto": "La intoxicación por CO baja la saturación de la hemoglobina sin bajar la PaO2.", "preguntas": ["2015-211"], "nota": ""},
-    {"texto": "Con espacio muerto aumentado, la PCO2 al final de la espiración es menor que la PCO2 alveolar.", "preguntas": ["2019-048"], "nota": ""},
-    {"texto": "Los macrófagos alveolares son las células de la inmunidad innata más numerosas en el pulmón.", "preguntas": ["2025-109"], "nota": ""}
+    {
+     "texto": "La hipoxia alveolar produce vasoconstricción de los vasos pulmonares adyacentes, no vasodilatación.",
+     "preguntas": [
+      "2022-031",
+      "2024-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ejercicio aumenta el flujo en todas las zonas pulmonares sin grandes aumentos de la presión arterial pulmonar.",
+     "preguntas": [
+      "2022-031",
+      "2024-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En bipedestación, la ventilación alveolar es mayor en las bases. El cociente V/Q es mayor en los vértices.",
+     "preguntas": [
+      "2021-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El surfactante reduce la tensión superficial alveolar. Contiene fosfolípidos y proteínas.",
+     "preguntas": [
+      "2009-248"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La intoxicación por CO baja la saturación de la hemoglobina sin bajar la PaO2.",
+     "preguntas": [
+      "2015-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con espacio muerto aumentado, la PCO2 al final de la espiración es menor que la PCO2 alveolar.",
+     "preguntas": [
+      "2019-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los macrófagos alveolares son las células de la inmunidad innata más numerosas en el pulmón.",
+     "preguntas": [
+      "2025-109"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ventilación y perfusión en bipedestación",
+     "puntos": [
+      "La gravedad hace que la perfusión y la ventilación sean mayores en las bases.",
+      "La perfusión cae del vértice a la base de forma más intensa que la ventilación.",
+      "Por eso el cociente V/Q es alto en los vértices y bajo en las bases.",
+      "El V/Q alto del vértice favorece la reactivación de la tuberculosis."
+     ]
+    },
+    {
+     "titulo": "Vasoconstricción pulmonar hipóxica",
+     "puntos": [
+      "La hipoxia alveolar contrae las arteriolas pulmonares vecinas. En la circulación sistémica la hipoxia dilata.",
+      "Este reflejo desvía la sangre hacia alvéolos bien ventilados y mejora el V/Q.",
+      "Si la hipoxia es crónica y difusa, el reflejo produce hipertensión pulmonar, como en la EPOC.",
+      "Los vasodilatadores pueden anular el reflejo y empeorar la hipoxemia."
+     ]
+    },
+    {
+     "titulo": "Circulación pulmonar y ejercicio",
+     "puntos": [
+      "La circulación pulmonar es un sistema de baja presión y baja resistencia.",
+      "En el ejercicio se reclutan y distienden capilares cerrados.",
+      "Así aumenta el flujo en todas las zonas sin grandes subidas de la presión arterial pulmonar."
+     ]
+    },
+    {
+     "titulo": "Surfactante y defensa alveolar",
+     "puntos": [
+      "Los neumocitos tipo II producen el surfactante.",
+      "Contiene sobre todo fosfolípidos, como la dipalmitoilfosfatidilcolina, y proteínas SP-A, SP-B, SP-C y SP-D.",
+      "Reduce la tensión superficial y evita el colapso alveolar en la espiración.",
+      "Su déficit causa la enfermedad de membrana hialina del prematuro.",
+      "Los macrófagos alveolares son las células de la inmunidad innata más numerosas del pulmón."
+     ]
+    },
+    {
+     "titulo": "Intercambio gaseoso y trampas",
+     "puntos": [
+      "La PaO2 mide el O2 disuelto. La saturación mide el O2 unido a la hemoglobina.",
+      "En la intoxicación por CO la PaO2 es normal y la saturación real baja.",
+      "El pulsioxímetro convencional da cifras falsamente normales con CO. Se necesita cooximetría.",
+      "Con espacio muerto aumentado, el aire no perfundido diluye el CO2 espirado.",
+      "Por eso la PCO2 al final de la espiración es menor que la PCO2 alveolar."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué produce la hipoxia alveolar en los vasos pulmonares?",
+     "r": "Vasoconstricción pulmonar hipóxica."
+    },
+    {
+     "p": "¿Dónde es mayor el cociente V/Q en bipedestación?",
+     "r": "En los vértices."
+    },
+    {
+     "p": "¿Qué ocurre con la PaO2 en la intoxicación por CO?",
+     "r": "Es normal; baja la saturación de hemoglobina."
+    },
+    {
+     "p": "¿Qué células producen el surfactante?",
+     "r": "Los neumocitos tipo II."
+    },
+    {
+     "p": "Espacio muerto aumentado: ¿cómo es la PCO2 espirada final frente a la alveolar?",
+     "r": "Menor."
+    },
+    {
+     "p": "¿Qué células de la inmunidad innata predominan en el pulmón?",
+     "r": "Los macrófagos alveolares."
+    }
+   ]
   },
   {
    "id": "neumo-02",
    "nombre": "Semiología respiratoria",
    "resumen": "Exploración física del tórax, patrones respiratorios, acropaquias y radiología básica. El MIR pregunta sobre todo la semiología del derrame pleural.",
    "hechos": [
-    {"texto": "El derrame pleural da matidez, vibraciones vocales disminuidas y murmullo vesicular disminuido.", "preguntas": ["2015-065", "2018-146", "2011-056"], "nota": ""},
-    {"texto": "Un derrame masivo desplaza la tráquea al lado contrario.", "preguntas": ["2019-154"], "nota": ""},
-    {"texto": "Las acropaquias de nueva aparición en un EPOC sugieren carcinoma pulmonar.", "preguntas": ["2016-125"], "nota": ""},
-    {"texto": "La coartación de aorta no causa acropaquias. Sí las causan cardiopatías congénitas cianóticas, neoplasia pulmonar y absceso.", "preguntas": ["2017-153"], "nota": ""},
-    {"texto": "La fibrosis intersticial da crepitantes finos tipo velcro, no sibilancias.", "preguntas": ["2025-111", "2013-056"], "nota": ""},
-    {"texto": "El estridor indica obstrucción de vía aérea superior, no bronquiolar.", "preguntas": ["2013-056"], "nota": ""},
-    {"texto": "Cheyne-Stokes: respiraciones que crecen y decrecen en amplitud entre periodos de apnea.", "preguntas": ["2012-067"], "nota": ""},
-    {"texto": "La radiografía simple de tórax es la primera prueba ante la sospecha de enfermedad torácica.", "preguntas": ["2011-014"], "nota": ""},
-    {"texto": "La disnea progresiva puede deberse a insuficiencia cardiaca izquierda.", "preguntas": ["2019-021"], "nota": ""},
-    {"texto": "La pérdida de volumen con opacidad sin broncograma se encuadra como atelectasia.", "preguntas": ["2017-023"], "nota": ""}
+    {
+     "texto": "El derrame pleural da matidez, vibraciones vocales disminuidas y murmullo vesicular disminuido.",
+     "preguntas": [
+      "2015-065",
+      "2018-146",
+      "2011-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un derrame masivo desplaza la tráquea al lado contrario.",
+     "preguntas": [
+      "2019-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las acropaquias de nueva aparición en un EPOC sugieren carcinoma pulmonar.",
+     "preguntas": [
+      "2016-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coartación de aorta no causa acropaquias. Sí las causan cardiopatías congénitas cianóticas, neoplasia pulmonar y absceso.",
+     "preguntas": [
+      "2017-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fibrosis intersticial da crepitantes finos tipo velcro, no sibilancias.",
+     "preguntas": [
+      "2025-111",
+      "2013-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estridor indica obstrucción de vía aérea superior, no bronquiolar.",
+     "preguntas": [
+      "2013-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cheyne-Stokes: respiraciones que crecen y decrecen en amplitud entre periodos de apnea.",
+     "preguntas": [
+      "2012-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La radiografía simple de tórax es la primera prueba ante la sospecha de enfermedad torácica.",
+     "preguntas": [
+      "2011-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disnea progresiva puede deberse a insuficiencia cardiaca izquierda.",
+     "preguntas": [
+      "2019-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pérdida de volumen con opacidad sin broncograma se encuadra como atelectasia.",
+     "preguntas": [
+      "2017-023"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Matidez a la percusión\"] --> B[\"Vibraciones vocales disminuidas\"]\n  A --> C[\"Vibraciones vocales aumentadas\"]\n  B --> D[\"Derrame pleural\"]\n  C --> E[\"Condensación\"]\n  F[\"Timpanismo con vibraciones abolidas\"] --> G[\"Neumotórax\"]"
+   "diagrama": "flowchart TD\n  A[\"Matidez a la percusión\"] --> B[\"Vibraciones vocales disminuidas\"]\n  A --> C[\"Vibraciones vocales aumentadas\"]\n  B --> D[\"Derrame pleural\"]\n  C --> E[\"Condensación\"]\n  F[\"Timpanismo con vibraciones abolidas\"] --> G[\"Neumotórax\"]",
+   "desarrollo": [
+    {
+     "titulo": "Semiología del derrame pleural",
+     "puntos": [
+      "El líquido separa el pulmón de la pared y amortigua el sonido.",
+      "Da matidez, vibraciones vocales disminuidas y murmullo vesicular disminuido.",
+      "Un derrame masivo desplaza la tráquea al lado contrario.",
+      "Si un derrame masivo no desplaza la tráquea, sospecha atelectasia asociada por obstrucción bronquial."
+     ]
+    },
+    {
+     "titulo": "Otros patrones físicos",
+     "puntos": [
+      "Neumotórax: timpanismo, vibraciones vocales abolidas y murmullo abolido.",
+      "Condensación: matidez, vibraciones vocales aumentadas y soplo tubárico.",
+      "Atelectasia: matidez y retracción de la tráquea hacia el mismo lado.",
+      "En la radiografía, la atelectasia da pérdida de volumen con opacidad sin broncograma aéreo."
+     ]
+    },
+    {
+     "titulo": "Ruidos y patrones respiratorios",
+     "puntos": [
+      "Los crepitantes finos tipo velcro son típicos de la fibrosis intersticial.",
+      "Las sibilancias indican obstrucción de vías intratorácicas, como en el asma.",
+      "El estridor indica obstrucción de la vía aérea superior, no bronquiolar.",
+      "Cheyne-Stokes: respiraciones que crecen y decrecen entre periodos de apnea. Aparece en insuficiencia cardiaca y lesión neurológica.",
+      "Kussmaul: respiración profunda y rápida de la acidosis metabólica."
+     ]
+    },
+    {
+     "titulo": "Acropaquias",
+     "puntos": [
+      "Las causan la neoplasia pulmonar, el absceso, las bronquiectasias y la fibrosis pulmonar.",
+      "También las causan las cardiopatías congénitas cianóticas y la endocarditis.",
+      "La EPOC no causa acropaquias. Si aparecen en un EPOC, sospecha carcinoma pulmonar.",
+      "La coartación de aorta no causa acropaquias.",
+      "El mecanismo exacto no se conoce. Se implican factores de crecimiento plaquetarios en la periferia."
+     ]
+    },
+    {
+     "titulo": "Primer paso diagnóstico",
+     "puntos": [
+      "La radiografía simple de tórax es la primera prueba ante sospecha de enfermedad torácica.",
+      "La disnea progresiva no siempre es pulmonar. La insuficiencia cardiaca izquierda es causa frecuente."
+     ]
+    },
+    {
+     "titulo": "Trampas de examen",
+     "puntos": [
+      "Vibraciones vocales aumentadas: piensa en condensación. Abolidas: derrame o neumotórax.",
+      "La matidez separa el derrame del neumotórax, que da timpanismo.",
+      "El broncograma aéreo indica condensación con bronquio permeable, no atelectasia obstructiva."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Semiología del derrame pleural",
+     "r": "Matidez, vibraciones vocales y murmullo disminuidos."
+    },
+    {
+     "p": "¿Hacia dónde desplaza la tráquea un derrame masivo?",
+     "r": "Hacia el lado contrario."
+    },
+    {
+     "p": "Acropaquias nuevas en un EPOC: ¿qué sospechas?",
+     "r": "Carcinoma pulmonar."
+    },
+    {
+     "p": "¿Qué indica el estridor?",
+     "r": "Obstrucción de la vía aérea superior."
+    },
+    {
+     "p": "¿Qué ruido da la fibrosis intersticial?",
+     "r": "Crepitantes finos tipo velcro."
+    },
+    {
+     "p": "¿Causa acropaquias la coartación de aorta?",
+     "r": "No."
+    }
+   ]
   },
   {
    "id": "neumo-03",
    "nombre": "Pruebas funcionales y broncoscopia",
    "resumen": "Espirometría, DLCO, volúmenes, función muscular y técnicas broncoscópicas. El MIR pregunta la interpretación de los patrones funcionales.",
    "hechos": [
-    {"texto": "La caída de la FVC en decúbito supino frente a sedestación indica debilidad diafragmática.", "preguntas": ["2012-058", "2013-055"], "nota": ""},
-    {"texto": "FEV1/FVC menor de 0,7 con FEV1 del 31 % indica obstrucción grave.", "preguntas": ["2009-038"], "nota": ""},
-    {"texto": "Volúmenes y espirometría normales con DLCO muy baja sugieren enfermedad vascular pulmonar.", "preguntas": ["2018-145"], "nota": ""},
-    {"texto": "Si la curva flujo-volumen sugiere obstrucción de vía aérea central, se indica broncofibroscopia.", "preguntas": ["2017-024"], "nota": ""},
-    {"texto": "La criobiopsia rinde más que la biopsia transbronquial en enfermedad difusa, con más hemorragia y neumotórax.", "preguntas": ["2024-128"], "nota": ""}
+    {
+     "texto": "La caída de la FVC en decúbito supino frente a sedestación indica debilidad diafragmática.",
+     "preguntas": [
+      "2012-058",
+      "2013-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "FEV1/FVC menor de 0,7 con FEV1 del 31 % indica obstrucción grave.",
+     "preguntas": [
+      "2009-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Volúmenes y espirometría normales con DLCO muy baja sugieren enfermedad vascular pulmonar.",
+     "preguntas": [
+      "2018-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la curva flujo-volumen sugiere obstrucción de vía aérea central, se indica broncofibroscopia.",
+     "preguntas": [
+      "2017-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La criobiopsia rinde más que la biopsia transbronquial en enfermedad difusa, con más hemorragia y neumotórax.",
+     "preguntas": [
+      "2024-128"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Patrones espirométricos",
+     "puntos": [
+      "Obstrucción: FEV1/FVC menor de 0,7 tras broncodilatador.",
+      "La gravedad se gradúa con el FEV1. Leve: 80 % o más. Moderada: 50-79 %.",
+      "Grave: 30-49 %. Muy grave: menos del 30 %.",
+      "Un FEV1 del 31 % con cociente bajo es obstrucción grave.",
+      "La restricción se confirma con una TLC baja en la pletismografía. La FVC baja solo la sugiere.",
+      "La FVC baja con cociente normal o alto sugiere restricción."
+     ]
+    },
+    {
+     "titulo": "Difusión (DLCO)",
+     "puntos": [
+      "La DLCO mide el paso de gas por la membrana alveolocapilar.",
+      "Baja en enfisema, enfermedad intersticial, anemia y enfermedad vascular pulmonar.",
+      "Volúmenes y espirometría normales con DLCO muy baja sugieren enfermedad vascular pulmonar.",
+      "Sube en hemorragia alveolar, poliglobulia y, a veces, asma."
+     ]
+    },
+    {
+     "titulo": "Función muscular",
+     "puntos": [
+      "La debilidad diafragmática empeora en decúbito, porque el contenido abdominal empuja el diafragma.",
+      "Una caída de la FVC en supino frente a sedestación indica debilidad diafragmática.",
+      "Las presiones inspiratoria y espiratoria máximas bajas confirman la debilidad muscular."
+     ]
+    },
+    {
+     "titulo": "Curva flujo-volumen",
+     "puntos": [
+      "La obstrucción fija de vía aérea central aplana las ramas inspiratoria y espiratoria.",
+      "La obstrucción variable extratorácica aplana la rama inspiratoria.",
+      "La obstrucción variable intratorácica aplana la rama espiratoria.",
+      "Si la curva sugiere obstrucción central, se indica broncofibroscopia."
+     ]
+    },
+    {
+     "titulo": "Técnicas broncoscópicas",
+     "puntos": [
+      "La broncoscopia permite LBA, biopsia bronquial y biopsia transbronquial.",
+      "La criobiopsia obtiene muestras más grandes que la biopsia transbronquial en la enfermedad difusa.",
+      "A cambio, produce más hemorragia y más neumotórax.",
+      "La ecobroncoscopia (EBUS) punciona adenopatías mediastínicas para estadificar.",
+      "El LBA ayuda en la proteinosis alveolar, la sarcoidosis y las infecciones oportunistas."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La norma ERS/ATS 2022 pide interpretar con el límite inferior de la normalidad y el z-score, no con porcentajes fijos del teórico.",
+     "fuente": "ERS/ATS 2022 · Norma técnica de estrategias de interpretación de las pruebas de función pulmonar",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34949706/",
+     "anio": 2022
+    },
+    {
+     "texto": "La misma norma define la respuesta broncodilatadora como un cambio mayor del 10 % del valor teórico del FEV1 o la FVC.",
+     "fuente": "ERS/ATS 2022 · Norma técnica de estrategias de interpretación de las pruebas de función pulmonar",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34949706/",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Caída de la FVC en decúbito supino: ¿qué indica?",
+     "r": "Debilidad diafragmática."
+    },
+    {
+     "p": "FEV1/FVC menor de 0,7 con FEV1 del 31 %",
+     "r": "Obstrucción grave."
+    },
+    {
+     "p": "Espirometría y volúmenes normales con DLCO muy baja",
+     "r": "Enfermedad vascular pulmonar."
+    },
+    {
+     "p": "Curva flujo-volumen con ambas ramas aplanadas",
+     "r": "Obstrucción fija de vía aérea central."
+    },
+    {
+     "p": "Criobiopsia frente a biopsia transbronquial",
+     "r": "Más rendimiento, más hemorragia y neumotórax."
+    },
+    {
+     "p": "Según ERS/ATS 2022, ¿con qué se define la normalidad funcional?",
+     "r": "Con el LIN y el z-score."
+    }
+   ]
   },
   {
    "id": "neumo-04",
    "nombre": "Gasometría e insuficiencia respiratoria",
    "resumen": "Interpretación de la gasometría, mecanismos de hipoxemia y gradiente alveolo-arterial. El MIR pregunta sobre todo casos de hipoventilación y alcalosis respiratoria.",
    "hechos": [
-    {"texto": "Hipercapnia con gradiente alveolo-arterial normal indica hipoventilación alveolar, por ejemplo enfermedad neuromuscular u opiáceos.", "preguntas": ["2011-057", "2017-150", "2014-137"], "nota": ""},
-    {"texto": "pH bajo, PaCO2 alta y bicarbonato normal indican acidosis respiratoria aguda pura.", "preguntas": ["2014-137", "2022-132"], "nota": ""},
-    {"texto": "Hipoxemia con PaCO2 alta es insuficiencia respiratoria global.", "preguntas": ["2022-132"], "nota": ""},
-    {"texto": "pH alto con PaCO2 baja indica alcalosis respiratoria aguda, por ejemplo en ansiedad o neumonía.", "preguntas": ["2009-039", "2019-151", "2012-059"], "nota": ""},
-    {"texto": "La sobredosis de benzodiacepinas causa hipercapnia, no hipocapnia.", "preguntas": ["2016-123"], "nota": ""},
-    {"texto": "El desequilibrio V/Q es la causa más frecuente de hipoxemia.", "preguntas": ["2024-126"], "nota": ""},
-    {"texto": "La hipoxemia que no corrige con FiO2 de 1 se debe a cortocircuito.", "preguntas": ["2016-121"], "nota": ""},
-    {"texto": "El EPOC agudizado con PaCO2 alta hipoventila. Su gradiente alveolo-arterial está elevado.", "preguntas": ["2013-050"], "nota": ""},
-    {"texto": "La debilidad muscular con atelectasias combina hipoventilación y trastorno V/Q.", "preguntas": ["2015-062"], "nota": ""},
-    {"texto": "La hipoxemia tardía tras un traumatismo torácico grave se debe a contusión pulmonar.", "preguntas": ["2020-128"], "nota": ""}
+    {
+     "texto": "Hipercapnia con gradiente alveolo-arterial normal indica hipoventilación alveolar, por ejemplo enfermedad neuromuscular u opiáceos.",
+     "preguntas": [
+      "2011-057",
+      "2017-150",
+      "2014-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "pH bajo, PaCO2 alta y bicarbonato normal indican acidosis respiratoria aguda pura.",
+     "preguntas": [
+      "2014-137",
+      "2022-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hipoxemia con PaCO2 alta es insuficiencia respiratoria global.",
+     "preguntas": [
+      "2022-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "pH alto con PaCO2 baja indica alcalosis respiratoria aguda, por ejemplo en ansiedad o neumonía.",
+     "preguntas": [
+      "2009-039",
+      "2019-151",
+      "2012-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sobredosis de benzodiacepinas causa hipercapnia, no hipocapnia.",
+     "preguntas": [
+      "2016-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El desequilibrio V/Q es la causa más frecuente de hipoxemia.",
+     "preguntas": [
+      "2024-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipoxemia que no corrige con FiO2 de 1 se debe a cortocircuito.",
+     "preguntas": [
+      "2016-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El EPOC agudizado con PaCO2 alta hipoventila. Su gradiente alveolo-arterial está elevado.",
+     "preguntas": [
+      "2013-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La debilidad muscular con atelectasias combina hipoventilación y trastorno V/Q.",
+     "preguntas": [
+      "2015-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipoxemia tardía tras un traumatismo torácico grave se debe a contusión pulmonar.",
+     "preguntas": [
+      "2020-128"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Hipoxemia\"] --> B[\"PaCO2 alta, gradiente normal\"]\n  B --> C[\"Hipoventilación\"]\n  A --> D[\"Gradiente elevado\"]\n  D --> E[\"Corrige con O2: V/Q\"]\n  D --> F[\"No corrige con O2: shunt\"]"
+   "diagrama": "flowchart TD\n  A[\"Hipoxemia\"] --> B[\"PaCO2 alta, gradiente normal\"]\n  B --> C[\"Hipoventilación\"]\n  A --> D[\"Gradiente elevado\"]\n  D --> E[\"Corrige con O2: V/Q\"]\n  D --> F[\"No corrige con O2: shunt\"]",
+   "desarrollo": [
+    {
+     "titulo": "Conceptos básicos",
+     "puntos": [
+      "Insuficiencia respiratoria: PaO2 menor de 60 mmHg respirando aire ambiente.",
+      "Si además la PaCO2 supera 45 mmHg, es insuficiencia respiratoria global o hipercápnica.",
+      "El gradiente alveolo-arterial de O2 es normal por debajo de 15-20 mmHg y aumenta con la edad."
+     ]
+    },
+    {
+     "titulo": "Mecanismos de hipoxemia",
+     "puntos": [
+      "Desequilibrio V/Q: es la causa más frecuente. Gradiente elevado y corrige con O2.",
+      "Cortocircuito: gradiente elevado. No corrige con FiO2 de 1.",
+      "Hipoventilación: PaCO2 alta con gradiente normal. Corrige con O2.",
+      "Alteración de la difusión: empeora con el ejercicio.",
+      "FiO2 baja, como en la altitud: gradiente normal.",
+      "Si el gradiente es normal, la causa está fuera del pulmón: centro respiratorio, nervio, músculo o pared."
+     ]
+    },
+    {
+     "titulo": "Hipoventilación alveolar",
+     "puntos": [
+      "Causas: enfermedad neuromuscular, opiáceos, benzodiacepinas y deformidad torácica.",
+      "La sobredosis de benzodiacepinas deprime el centro respiratorio y causa hipercapnia, no hipocapnia.",
+      "El EPOC agudizado hipoventila, pero su gradiente está elevado por el trastorno V/Q.",
+      "La debilidad muscular con atelectasias combina hipoventilación y trastorno V/Q."
+     ]
+    },
+    {
+     "titulo": "Trastornos ácido-base respiratorios",
+     "puntos": [
+      "Acidosis respiratoria aguda: pH bajo, PaCO2 alta y bicarbonato casi normal.",
+      "En la acidosis crónica el riñón retiene bicarbonato y el pH se normaliza en parte.",
+      "Alcalosis respiratoria aguda: pH alto y PaCO2 baja. Aparece en ansiedad, neumonía, TEP y fase inicial del asma."
+     ]
+    },
+    {
+     "titulo": "Trauma torácico",
+     "puntos": [
+      "La contusión pulmonar produce hemorragia y edema en el parénquima.",
+      "Empeora en las primeras 24-48 horas y explica la hipoxemia tardía tras un trauma grave.",
+      "Se asocia a fracturas costales. La radiografía inicial puede ser normal."
+     ]
+    },
+    {
+     "titulo": "Cómo leer una gasometría",
+     "puntos": [
+      "Primero mira el pH: acidemia o alcalemia.",
+      "Después la PaCO2 y el bicarbonato: cuál explica el pH.",
+      "Por último calcula el gradiente alveolo-arterial para localizar el problema."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ERS 2022 sugiere la cánula nasal de alto flujo frente al oxígeno convencional en la insuficiencia respiratoria aguda hipoxémica.",
+     "fuente": "ERS 2022 · Guía de práctica clínica de la cánula nasal de alto flujo en la insuficiencia respiratoria aguda",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34649974/",
+     "anio": 2022
+    },
+    {
+     "texto": "En la insuficiencia hipercápnica, la misma guía mantiene la VMNI como primera opción antes que el alto flujo.",
+     "fuente": "ERS 2022 · Guía de práctica clínica de la cánula nasal de alto flujo en la insuficiencia respiratoria aguda",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34649974/",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Hipercapnia con gradiente A-a normal",
+     "r": "Hipoventilación alveolar."
+    },
+    {
+     "p": "Hipoxemia que no corrige con FiO2 de 1",
+     "r": "Cortocircuito (shunt)."
+    },
+    {
+     "p": "Causa más frecuente de hipoxemia",
+     "r": "Desequilibrio V/Q."
+    },
+    {
+     "p": "pH bajo, PaCO2 alta, bicarbonato normal",
+     "r": "Acidosis respiratoria aguda."
+    },
+    {
+     "p": "¿Qué produce la sobredosis de benzodiacepinas en la PaCO2?",
+     "r": "Hipercapnia."
+    },
+    {
+     "p": "Hipoxemia aguda sin hipercapnia: ¿alto flujo u oxígeno convencional según ERS 2022?",
+     "r": "Alto flujo nasal."
+    }
+   ]
   },
   {
    "id": "neumo-05",
    "nombre": "EPOC: concepto, diagnóstico y gravedad",
    "resumen": "Etiología, función pulmonar, índices de gravedad y comorbilidades de la EPOC. El MIR pregunta el perfil funcional del enfisema.",
    "hechos": [
-    {"texto": "El enfisema baja la DLCO y aumenta la TLC. Una DLCO normal es improbable.", "preguntas": ["2016-228", "2018-143", "2015-013"], "nota": ""},
-    {"texto": "En la EPOC los volúmenes pulmonares están aumentados, no disminuidos.", "preguntas": ["2014-140", "2018-143"], "nota": ""},
-    {"texto": "La obstrucción se define por FEV1/FVC menor de 0,70. La EPOC tiene componente inflamatorio.", "preguntas": ["2014-135", "2024-123"], "nota": ""},
-    {"texto": "El tabaco es el principal factor de riesgo. El déficit de alfa-1-antitripsina es el factor genético mejor documentado.", "preguntas": ["2014-135", "2015-014"], "nota": ""},
-    {"texto": "Fumador con tos y disnea: primero radiografía de tórax y espirometría con prueba broncodilatadora.", "preguntas": ["2012-061"], "nota": ""},
-    {"texto": "El FEV1 es el índice más usado para la gravedad de la EPOC.", "preguntas": ["2013-054"], "nota": ""},
-    {"texto": "La distancia recorrida está en el BODE, pero no en el BODEX.", "preguntas": ["2018-142"], "nota": ""},
-    {"texto": "En un enfisema no se piden pruebas cutáneas de alergia.", "preguntas": ["2015-014"], "nota": ""},
-    {"texto": "El hipotiroidismo no es comorbilidad típica de la EPOC. Sí lo son SAHS, osteoporosis, anemia y ansiedad.", "preguntas": ["2013-231"], "nota": ""}
+    {
+     "texto": "El enfisema baja la DLCO y aumenta la TLC. Una DLCO normal es improbable.",
+     "preguntas": [
+      "2016-228",
+      "2018-143",
+      "2015-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la EPOC los volúmenes pulmonares están aumentados, no disminuidos.",
+     "preguntas": [
+      "2014-140",
+      "2018-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La obstrucción se define por FEV1/FVC menor de 0,70. La EPOC tiene componente inflamatorio.",
+     "preguntas": [
+      "2014-135",
+      "2024-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tabaco es el principal factor de riesgo. El déficit de alfa-1-antitripsina es el factor genético mejor documentado.",
+     "preguntas": [
+      "2014-135",
+      "2015-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fumador con tos y disnea: primero radiografía de tórax y espirometría con prueba broncodilatadora.",
+     "preguntas": [
+      "2012-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El FEV1 es el índice más usado para la gravedad de la EPOC.",
+     "preguntas": [
+      "2013-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distancia recorrida está en el BODE, pero no en el BODEX.",
+     "preguntas": [
+      "2018-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un enfisema no se piden pruebas cutáneas de alergia.",
+     "preguntas": [
+      "2015-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hipotiroidismo no es comorbilidad típica de la EPOC. Sí lo son SAHS, osteoporosis, anemia y ansiedad.",
+     "preguntas": [
+      "2013-231"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Concepto y factores de riesgo",
+     "puntos": [
+      "La EPOC es una obstrucción crónica, poco reversible, con inflamación de vía aérea y parénquima.",
+      "El tabaco es el principal factor de riesgo.",
+      "El déficit de alfa-1-antitripsina es el factor genético mejor documentado. Se mide en todo EPOC una vez.",
+      "El tabaco da enfisema centrolobulillar de lóbulos superiores. El déficit de alfa-1 da enfisema panacinar basal."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Fumador con tos y disnea: radiografía de tórax y espirometría con prueba broncodilatadora.",
+      "La obstrucción se define por FEV1/FVC menor de 0,70 tras broncodilatador.",
+      "La bronquitis crónica es tos productiva 3 meses al año durante 2 años seguidos.",
+      "La espirometría es imprescindible. La clínica y la radiografía no bastan para diagnosticar EPOC."
+     ]
+    },
+    {
+     "titulo": "Perfil funcional del enfisema",
+     "puntos": [
+      "La destrucción alveolar reduce la superficie de intercambio y baja la DLCO.",
+      "La pérdida de retracción elástica atrapa aire y aumenta la TLC y el volumen residual.",
+      "En la EPOC los volúmenes están aumentados. Una DLCO normal hace improbable el enfisema.",
+      "En un enfisema no se piden pruebas cutáneas de alergia."
+     ]
+    },
+    {
+     "titulo": "Gravedad y pronóstico",
+     "puntos": [
+      "El FEV1 es el índice más usado para graduar la gravedad.",
+      "El BODE incluye IMC, obstrucción, disnea y distancia recorrida en 6 minutos.",
+      "El BODEx sustituye la distancia recorrida por las exacerbaciones.",
+      "La disnea se gradúa con la escala mMRC."
+     ]
+    },
+    {
+     "titulo": "Comorbilidades",
+     "puntos": [
+      "Son típicas la cardiopatía isquémica, el SAHS, la osteoporosis, la anemia, la ansiedad y la depresión.",
+      "También el cáncer de pulmón y la disfunción muscular.",
+      "El hipotiroidismo no es comorbilidad típica de la EPOC."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "GOLD 2023 sustituye los grupos ABCD por ABE. El grupo E reúne a los pacientes con exacerbaciones, sin mirar los síntomas.",
+     "fuente": "GOLD 2023 · Cambios de nomenclatura y de tratamiento inicial (resumen MDedge)",
+     "url": "https://mdedge.com/content/2023-gold-update-changes-copd-nomenclature-and-initial-therapy",
+     "anio": 2023
+    },
+    {
+     "texto": "GOLD 2023 describe la PRISm: FEV1/FVC de 0,70 o más con FEV1 menor del 80 %. Tiene más mortalidad.",
+     "fuente": "GOLD 2023 · Cambios de nomenclatura y de tratamiento inicial (resumen MDedge)",
+     "url": "https://mdedge.com/content/2023-gold-update-changes-copd-nomenclature-and-initial-therapy",
+     "anio": 2023
+    },
+    {
+     "texto": "GOLD 2025 acepta descartar EPOC con espirometría prebroncodilatador si el cociente supera 0,7. Mantiene el corte fijo de 0,7.",
+     "fuente": "GOLD 2025 · Editorial «What’s new in the 2025 GOLD report»",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12097743/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "DLCO y TLC en el enfisema",
+     "r": "DLCO baja y TLC alta."
+    },
+    {
+     "p": "Definición espirométrica de obstrucción",
+     "r": "FEV1/FVC menor de 0,70 tras broncodilatador."
+    },
+    {
+     "p": "Factor genético mejor documentado de EPOC",
+     "r": "Déficit de alfa-1-antitripsina."
+    },
+    {
+     "p": "¿Qué variable está en el BODE y no en el BODEx?",
+     "r": "La distancia recorrida en 6 minutos."
+    },
+    {
+     "p": "Índice más usado para la gravedad de la EPOC",
+     "r": "El FEV1."
+    },
+    {
+     "p": "¿Qué grupos usa GOLD desde 2023?",
+     "r": "A, B y E."
+    }
+   ]
   },
   {
    "id": "neumo-06",
    "nombre": "EPOC: tratamiento y exacerbaciones",
    "resumen": "Tratamiento estable según GOLD, oxigenoterapia, cirugía y manejo de la agudización hipercápnica. El MIR pregunta cuándo iniciar VMNI y la triple terapia.",
    "hechos": [
-    {"texto": "Exacerbación con acidosis respiratoria e hipercapnia pese a tratamiento: ventilación mecánica no invasiva.", "preguntas": ["2011-058", "2015-061", "2020-118"], "nota": ""},
-    {"texto": "Si hay coma con acidosis grave, se indica intubación y ventilación mecánica.", "preguntas": ["2009-041"], "nota": ""},
-    {"texto": "Agudizador con eosinófilos de 300 o más: triple terapia LAMA/LABA/ICS.", "preguntas": ["2026-022", "2026-114", "2025-112"], "nota": ""},
-    {"texto": "La cirugía de reducción de volumen beneficia el enfisema de lóbulos superiores con rehabilitación previa. El enfisema difuso la desaconseja.", "preguntas": ["2015-059", "2019-150"], "nota": ""},
-    {"texto": "Dejar de fumar, la oxigenoterapia en hipoxemia y la reducción de volumen cambian la evolución. La N-acetilcisteína no.", "preguntas": ["2017-149"], "nota": ""},
-    {"texto": "La rehabilitación mejora disnea, ejercicio y calidad de vida, pero no la mortalidad.", "preguntas": ["2012-063"], "nota": ""},
-    {"texto": "El ipratropio regular no reduce la mortalidad.", "preguntas": ["2015-060"], "nota": ""},
-    {"texto": "La oxigenoterapia crónica requiere PaO2 menor de 55, o menor de 60 con hipertensión pulmonar o poliglobulia. Con PaO2 58 sin ellas se optimiza la broncodilatación.", "preguntas": ["2024-125"], "nota": ""},
-    {"texto": "La exacerbación se trata con prednisona oral 40 mg al día durante 5 días.", "preguntas": ["2022-133"], "nota": ""},
-    {"texto": "No se usan corticoides orales prolongados para prevenir exacerbaciones.", "preguntas": ["2016-122"], "nota": ""},
-    {"texto": "GOLD 1 con poca disnea y sin exacerbaciones: tratamiento no farmacológico. Con más síntomas: LAMA.", "preguntas": ["2023-127", "2013-052"], "nota": ""},
-    {"texto": "La morfina está indicada para la disnea refractaria en EPOC avanzada de mal pronóstico.", "preguntas": ["2024-185"], "nota": ""}
+    {
+     "texto": "Exacerbación con acidosis respiratoria e hipercapnia pese a tratamiento: ventilación mecánica no invasiva.",
+     "preguntas": [
+      "2011-058",
+      "2015-061",
+      "2020-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si hay coma con acidosis grave, se indica intubación y ventilación mecánica.",
+     "preguntas": [
+      "2009-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Agudizador con eosinófilos de 300 o más: triple terapia LAMA/LABA/ICS.",
+     "preguntas": [
+      "2026-022",
+      "2026-114",
+      "2025-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cirugía de reducción de volumen beneficia el enfisema de lóbulos superiores con rehabilitación previa. El enfisema difuso la desaconseja.",
+     "preguntas": [
+      "2015-059",
+      "2019-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dejar de fumar, la oxigenoterapia en hipoxemia y la reducción de volumen cambian la evolución. La N-acetilcisteína no.",
+     "preguntas": [
+      "2017-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rehabilitación mejora disnea, ejercicio y calidad de vida, pero no la mortalidad.",
+     "preguntas": [
+      "2012-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ipratropio regular no reduce la mortalidad.",
+     "preguntas": [
+      "2015-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La oxigenoterapia crónica requiere PaO2 menor de 55, o menor de 60 con hipertensión pulmonar o poliglobulia. Con PaO2 58 sin ellas se optimiza la broncodilatación.",
+     "preguntas": [
+      "2024-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exacerbación se trata con prednisona oral 40 mg al día durante 5 días.",
+     "preguntas": [
+      "2022-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No se usan corticoides orales prolongados para prevenir exacerbaciones.",
+     "preguntas": [
+      "2016-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "GOLD 1 con poca disnea y sin exacerbaciones: tratamiento no farmacológico. Con más síntomas: LAMA.",
+     "preguntas": [
+      "2023-127",
+      "2013-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La morfina está indicada para la disnea refractaria en EPOC avanzada de mal pronóstico.",
+     "preguntas": [
+      "2024-185"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Exacerbación de EPOC\"] --> B[\"Broncodilatadores, corticoides, O2 controlado\"]\n  B --> C[\"Persiste acidosis respiratoria\"]\n  C --> D[\"Consciente: VMNI\"]\n  C --> E[\"Coma o acidosis extrema: intubación\"]"
+   "diagrama": "flowchart TD\n  A[\"Exacerbación de EPOC\"] --> B[\"Broncodilatadores, corticoides, O2 controlado\"]\n  B --> C[\"Persiste acidosis respiratoria\"]\n  C --> D[\"Consciente: VMNI\"]\n  C --> E[\"Coma o acidosis extrema: intubación\"]",
+   "desarrollo": [
+    {
+     "titulo": "Lo que cambia la evolución",
+     "puntos": [
+      "Dejar de fumar, la oxigenoterapia crónica en hipoxemia y la reducción de volumen reducen la mortalidad.",
+      "La N-acetilcisteína no cambia la evolución.",
+      "La rehabilitación mejora disnea, ejercicio y calidad de vida, pero no la mortalidad.",
+      "El ipratropio regular no reduce la mortalidad."
+     ]
+    },
+    {
+     "titulo": "Tratamiento farmacológico estable",
+     "puntos": [
+      "GOLD 1 con poca disnea y sin exacerbaciones: tratamiento no farmacológico y broncodilatador a demanda.",
+      "Con más síntomas: un broncodilatador de acción larga, como un LAMA. La doble LAMA/LABA es la base si persisten.",
+      "Agudizador con eosinófilos de 300 o más: triple terapia LAMA/LABA/ICS.",
+      "No se usan corticoides orales prolongados para prevenir exacerbaciones.",
+      "La morfina está indicada en la disnea refractaria de la EPOC avanzada con mal pronóstico."
+     ]
+    },
+    {
+     "titulo": "Oxigenoterapia crónica",
+     "puntos": [
+      "Indicación: PaO2 menor de 55 mmHg en fase estable.",
+      "También PaO2 de 55-60 con hipertensión pulmonar, cor pulmonale o poliglobulia.",
+      "Con PaO2 de 58 sin esos datos, se optimiza la broncodilatación.",
+      "Se usa al menos 15 horas al día para reducir la mortalidad."
+     ]
+    },
+    {
+     "titulo": "Cirugía",
+     "puntos": [
+      "La reducción de volumen beneficia el enfisema heterogéneo de lóbulos superiores con baja tolerancia al esfuerzo.",
+      "Exige rehabilitación previa. El enfisema difuso la desaconseja.",
+      "El trasplante es la opción en enfermedad muy avanzada sin otras alternativas."
+     ]
+    },
+    {
+     "titulo": "Exacerbación",
+     "puntos": [
+      "Se trata con broncodilatadores de acción corta y prednisona oral 40 mg al día durante 5 días.",
+      "Se añade antibiótico si aumenta la purulencia del esputo.",
+      "Acidosis respiratoria con hipercapnia pese al tratamiento: ventilación mecánica no invasiva.",
+      "Coma con acidosis grave o fracaso de la VMNI: intubación y ventilación mecánica."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "GOLD 2025 prefiere la triple terapia a la combinación ICS-LABA cuando hay indicación de corticoide inhalado.",
+     "fuente": "GOLD 2025 · Editorial «What’s new in the 2025 GOLD report»",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12097743/",
+     "anio": 2025
+    },
+    {
+     "texto": "GOLD 2025 añade dupilumab a la triple terapia si persisten exacerbaciones con eosinófilos de 300 o más y bronquitis crónica.",
+     "fuente": "GOLD 2025 · Editorial «What’s new in the 2025 GOLD report»",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12097743/",
+     "anio": 2025
+    },
+    {
+     "texto": "GOLD 2025 propone ensifentrina añadida a la doble broncodilatación si persiste la disnea.",
+     "fuente": "GOLD 2025 · Editorial «What’s new in the 2025 GOLD report»",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12097743/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Exacerbación con acidosis respiratoria hipercápnica pese a tratamiento",
+     "r": "VMNI."
+    },
+    {
+     "p": "Agudizador con eosinófilos de 300 o más",
+     "r": "Triple terapia LAMA/LABA/ICS."
+    },
+    {
+     "p": "Pauta de corticoide en la exacerbación",
+     "r": "Prednisona 40 mg al día, 5 días."
+    },
+    {
+     "p": "Criterio básico de oxigenoterapia crónica",
+     "r": "PaO2 menor de 55 mmHg en fase estable."
+    },
+    {
+     "p": "¿Reduce la mortalidad la rehabilitación?",
+     "r": "No; mejora síntomas y calidad de vida."
+    },
+    {
+     "p": "Biológico que añade GOLD 2025 en EPOC eosinofílica con bronquitis crónica",
+     "r": "Dupilumab."
+    }
+   ]
   },
   {
    "id": "neumo-07",
    "nombre": "Asma",
    "resumen": "Diagnóstico, tratamiento escalonado, biológicos, embarazo y crisis asmática. El MIR pregunta sobre todo el tratamiento de mantenimiento y la gravedad de la crisis.",
    "hechos": [
-    {"texto": "Asma no controlada con ICS a dosis bajas: pasar a ICS a dosis bajas más LABA.", "preguntas": ["2011-233", "2012-062"], "nota": ""},
-    {"texto": "El silencio auscultatorio indica crisis grave. Se acompaña de espiración alargada y timpanismo.", "preguntas": ["2017-146", "2019-147"], "nota": ""},
-    {"texto": "En el embarazo se mantiene el tratamiento. La budesonida es el corticoide inhalado preferido.", "preguntas": ["2014-186", "2018-139"], "nota": ""},
-    {"texto": "El diagnóstico se confirma con obstrucción reversible en la espirometría.", "preguntas": ["2015-058"], "nota": ""},
-    {"texto": "Clínica de asma con espirometría normal: test de metacolina.", "preguntas": ["2016-119"], "nota": ""},
-    {"texto": "Asma grave eosinofílica T2 con poliposis: mepolizumab. Asma alérgica grave con IgE: omalizumab.", "preguntas": ["2025-113", "2013-051"], "nota": ""},
-    {"texto": "La crisis grave se trata con beta2 nebulizados y, sin respuesta temprana, corticoides intravenosos.", "preguntas": ["2024-121"], "nota": ""},
-    {"texto": "La crisis leve se trata con SABA con cámara y alta con prednisona oral, ICS más LABA y plan escrito.", "preguntas": ["2026-108"], "nota": ""},
-    {"texto": "En la fase inicial de la crisis la gasometría muestra PaCO2 baja y pH alto.", "preguntas": ["2022-207"], "nota": ""},
-    {"texto": "En la crisis grave con PaCO2 normal no se inicia VMNI. Se aumenta O2 y se dan corticoides, ipratropio y magnesio.", "preguntas": ["2014-133"], "nota": ""}
+    {
+     "texto": "Asma no controlada con ICS a dosis bajas: pasar a ICS a dosis bajas más LABA.",
+     "preguntas": [
+      "2011-233",
+      "2012-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El silencio auscultatorio indica crisis grave. Se acompaña de espiración alargada y timpanismo.",
+     "preguntas": [
+      "2017-146",
+      "2019-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el embarazo se mantiene el tratamiento. La budesonida es el corticoide inhalado preferido.",
+     "preguntas": [
+      "2014-186",
+      "2018-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diagnóstico se confirma con obstrucción reversible en la espirometría.",
+     "preguntas": [
+      "2015-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clínica de asma con espirometría normal: test de metacolina.",
+     "preguntas": [
+      "2016-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Asma grave eosinofílica T2 con poliposis: mepolizumab. Asma alérgica grave con IgE: omalizumab.",
+     "preguntas": [
+      "2025-113",
+      "2013-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La crisis grave se trata con beta2 nebulizados y, sin respuesta temprana, corticoides intravenosos.",
+     "preguntas": [
+      "2024-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La crisis leve se trata con SABA con cámara y alta con prednisona oral, ICS más LABA y plan escrito.",
+     "preguntas": [
+      "2026-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fase inicial de la crisis la gasometría muestra PaCO2 baja y pH alto.",
+     "preguntas": [
+      "2022-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la crisis grave con PaCO2 normal no se inicia VMNI. Se aumenta O2 y se dan corticoides, ipratropio y magnesio.",
+     "preguntas": [
+      "2014-133"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "El asma es una inflamación crónica con obstrucción variable y reversible.",
+      "Se confirma con una prueba broncodilatadora positiva en la espirometría.",
+      "Con clínica de asma y espirometría normal: test de metacolina.",
+      "La metacolina tiene alta sensibilidad. Una prueba negativa casi descarta asma.",
+      "La FeNO elevada indica inflamación eosinofílica de la vía aérea."
+     ]
+    },
+    {
+     "titulo": "Mantenimiento escalonado",
+     "puntos": [
+      "Todo asmático necesita corticoide inhalado. El LABA nunca se usa sin ICS.",
+      "Asma no controlada con ICS a dosis bajas: pasar a ICS a dosis bajas más LABA.",
+      "Antes de subir escalón, revisa técnica inhalatoria, adherencia y desencadenantes.",
+      "En el embarazo se mantiene el tratamiento. La budesonida es el ICS preferido."
+     ]
+    },
+    {
+     "titulo": "Biológicos en asma grave",
+     "puntos": [
+      "Asma alérgica grave con IgE elevada: omalizumab, anti-IgE.",
+      "Asma eosinofílica T2 con poliposis: mepolizumab, anti-IL-5.",
+      "Otros: benralizumab (anti-receptor de IL-5), dupilumab (anti-IL-4Rα) y tezepelumab (anti-TSLP).",
+      "Para indicar un biológico, primero se confirma el asma grave y se fenotipa: eosinófilos, IgE y FeNO."
+     ]
+    },
+    {
+     "titulo": "Gravedad de la crisis",
+     "puntos": [
+      "En la fase inicial la hiperventilación da PaCO2 baja y pH alto.",
+      "Una PaCO2 normal o alta indica agotamiento y crisis grave.",
+      "El silencio auscultatorio indica crisis grave. Se acompaña de espiración alargada y timpanismo."
+     ]
+    },
+    {
+     "titulo": "Tratamiento de la crisis",
+     "puntos": [
+      "Crisis leve: SABA con cámara y alta con prednisona oral, ICS más LABA y plan escrito.",
+      "Crisis grave: O2, beta2 nebulizados e ipratropio. Sin respuesta temprana, corticoides intravenosos.",
+      "Si no mejora, se añade sulfato de magnesio intravenoso.",
+      "En la crisis grave con PaCO2 normal no se inicia VMNI. Se intensifica el tratamiento médico.",
+      "Antes del alta se revisa la técnica inhalatoria y se da un plan de acción escrito."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "GINA 2024 desaconseja tratar a adultos y adolescentes solo con SABA. Todos deben recibir un fármaco con ICS.",
+     "fuente": "GINA 2024 · Revisión «Update on Asthma Management Guidelines»",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39421468/",
+     "anio": 2024
+    },
+    {
+     "texto": "GINA 2024 prefiere como rescate ICS-formoterol a demanda a dosis bajas (vía 1). La vía 2 mantiene SABA con ICS.",
+     "fuente": "GINA 2024 · Informe principal de la estrategia global del asma",
+     "url": "https://ginasthma.org/wp-content/uploads/2024/05/GINA-2024-Main-Report-WMS-1.pdf",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Asma no controlada con ICS a dosis bajas",
+     "r": "ICS a dosis bajas más LABA."
+    },
+    {
+     "p": "Clínica de asma con espirometría normal",
+     "r": "Test de metacolina."
+    },
+    {
+     "p": "Silencio auscultatorio en una crisis asmática",
+     "r": "Crisis grave."
+    },
+    {
+     "p": "ICS preferido en el embarazo",
+     "r": "Budesonida."
+    },
+    {
+     "p": "Asma alérgica grave con IgE elevada",
+     "r": "Omalizumab."
+    },
+    {
+     "p": "Rescate preferido por GINA 2024 en adultos",
+     "r": "ICS-formoterol a demanda."
+    }
+   ]
   },
   {
    "id": "neumo-08",
    "nombre": "Bronquiectasias y fibrosis quística",
    "resumen": "Bronquiectasias, hemoptisis, ABPA y CFTR. El MIR pregunta la sospecha clínica de bronquiectasias.",
    "hechos": [
-    {"texto": "Expectoración crónica purulenta con reagudizaciones frecuentes y hemoptisis sugiere bronquiectasias.", "preguntas": ["2025-110", "2023-007"], "nota": ""},
-    {"texto": "Las bronquiectasias son la causa más frecuente de hemoptisis leve o moderada.", "preguntas": ["2014-141"], "nota": ""},
-    {"texto": "En la ABPA se pide IgE específica frente a Aspergillus fumigatus.", "preguntas": ["2021-145"], "nota": ""},
-    {"texto": "La CFTR es un canal de cloro que regula la hidratación de las secreciones.", "preguntas": ["2026-160"], "nota": ""}
+    {
+     "texto": "Expectoración crónica purulenta con reagudizaciones frecuentes y hemoptisis sugiere bronquiectasias.",
+     "preguntas": [
+      "2025-110",
+      "2023-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las bronquiectasias son la causa más frecuente de hemoptisis leve o moderada.",
+     "preguntas": [
+      "2014-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la ABPA se pide IgE específica frente a Aspergillus fumigatus.",
+     "preguntas": [
+      "2021-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La CFTR es un canal de cloro que regula la hidratación de las secreciones.",
+     "preguntas": [
+      "2026-160"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Bronquiectasias: concepto y sospecha",
+     "puntos": [
+      "Son dilataciones bronquiales irreversibles por un ciclo de infección e inflamación.",
+      "Sospecha: expectoración crónica purulenta, reagudizaciones frecuentes y hemoptisis.",
+      "Causas: postinfecciosas, fibrosis quística, ABPA, discinesia ciliar e inmunodeficiencias.",
+      "La TC de alta resolución confirma el diagnóstico: bronquio más ancho que su arteria."
+     ]
+    },
+    {
+     "titulo": "Hemoptisis",
+     "puntos": [
+      "Las bronquiectasias son la causa más frecuente de hemoptisis leve o moderada.",
+      "La sangre suele proceder de las arterias bronquiales, de circulación sistémica.",
+      "La hemoptisis masiva se trata con protección de vía aérea y embolización de arterias bronquiales.",
+      "Otras causas de hemoptisis son la bronquitis crónica, el cáncer de pulmón y la tuberculosis."
+     ]
+    },
+    {
+     "titulo": "Tratamiento de las bronquiectasias",
+     "puntos": [
+      "Fisioterapia respiratoria y drenaje de secreciones.",
+      "Antibiótico según cultivo en las reagudizaciones.",
+      "La colonización crónica por Pseudomonas se trata con antibiótico inhalado.",
+      "Los macrólidos reducen las exacerbaciones en pacientes agudizadores."
+     ]
+    },
+    {
+     "titulo": "Aspergilosis broncopulmonar alérgica",
+     "puntos": [
+      "Es una hipersensibilidad a Aspergillus en asmáticos o fibrosis quística.",
+      "Da eosinofilia, IgE total muy alta y bronquiectasias centrales.",
+      "Se pide IgE específica frente a Aspergillus fumigatus.",
+      "Se trata con corticoides orales y, a veces, itraconazol."
+     ]
+    },
+    {
+     "titulo": "Fibrosis quística",
+     "puntos": [
+      "Es autosómica recesiva. La mutación más frecuente es F508del.",
+      "La CFTR es un canal de cloro que regula la hidratación de las secreciones.",
+      "Las secreciones espesas causan bronquiectasias, insuficiencia pancreática e infertilidad masculina.",
+      "Se diagnostica con cloro en sudor de 60 mmol/l o más.",
+      "Los moduladores de la CFTR corrigen la función del canal en mutaciones concretas.",
+      "El cribado neonatal mide la tripsina inmunorreactiva. Los gérmenes típicos son S. aureus y Pseudomonas."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ensayo fase 3 ASPEN (2025) muestra que brensocatib, inhibidor de DPP-1, reduce las exacerbaciones de las bronquiectasias. Es un ensayo, aún sin guía.",
+     "fuente": "Ensayo ASPEN 2025 · Brensocatib en bronquiectasias (resumen HCPLive)",
+     "url": "https://www.hcplive.com/view/brensocatib-improved-outcomes-slowed-decline-in-people-with-bronchiectasis",
+     "anio": 2025
+    },
+    {
+     "texto": "En ASPEN, la dosis de 25 mg frenó la caída del FEV1. Aumentó la hiperqueratosis como efecto adverso.",
+     "fuente": "Ensayo ASPEN 2025 · Brensocatib en bronquiectasias (resumen HCPLive)",
+     "url": "https://www.hcplive.com/view/brensocatib-improved-outcomes-slowed-decline-in-people-with-bronchiectasis",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Expectoración purulenta crónica con hemoptisis y reagudizaciones",
+     "r": "Bronquiectasias."
+    },
+    {
+     "p": "Causa más frecuente de hemoptisis leve o moderada",
+     "r": "Bronquiectasias."
+    },
+    {
+     "p": "Prueba específica en la sospecha de ABPA",
+     "r": "IgE específica frente a Aspergillus fumigatus."
+    },
+    {
+     "p": "¿Qué es la CFTR?",
+     "r": "Un canal de cloro."
+    },
+    {
+     "p": "Prueba de imagen que confirma bronquiectasias",
+     "r": "TC de alta resolución."
+    },
+    {
+     "p": "¿Qué enzima inhibe brensocatib?",
+     "r": "La DPP-1."
+    }
+   ]
   },
   {
    "id": "neumo-09",
    "nombre": "Neumonía y absceso pulmonar",
    "resumen": "Escalas de gravedad, tratamiento empírico de la NAC, absceso y otras infecciones pulmonares. El MIR pregunta CURB-65 y el lugar de tratamiento.",
    "hechos": [
-    {"texto": "CURB-65 de 2 indica ingreso en planta con cefalosporina de tercera generación más azitromicina.", "preguntas": ["2021-018", "2013-111"], "nota": ""},
-    {"texto": "CRB-65 de 2 puede requerir ingreso según criterio médico.", "preguntas": ["2023-126"], "nota": ""},
-    {"texto": "Neumonía con shock, confusión e hipoxemia grave requiere ingreso en UCI.", "preguntas": ["2020-164"], "nota": ""},
-    {"texto": "El absceso pulmonar se trata con cobertura de anaerobios. El metronidazol solo es poco eficaz.", "preguntas": ["2022-179", "2021-146", "2018-016"], "nota": ""},
-    {"texto": "El estudio etiológico completo se hace en NAC grave, hospitalizada o sin respuesta.", "preguntas": ["2026-162"], "nota": ""},
-    {"texto": "Nódulos cavitados en un ADVP sugieren embolismo séptico por S. aureus.", "preguntas": ["2012-023"], "nota": ""},
-    {"texto": "Un ADVP con neumotórax tras tos seca sugiere neumonía por Pneumocystis jiroveci.", "preguntas": ["2016-017"], "nota": ""},
-    {"texto": "Una masa dentro de una caverna tuberculosa antigua sugiere micetoma.", "preguntas": ["2017-022"], "nota": ""},
-    {"texto": "Un anciano con disfagia y delirio sugiere bronconeumonía aguda.", "preguntas": ["2020-026"], "nota": ""}
+    {
+     "texto": "CURB-65 de 2 indica ingreso en planta con cefalosporina de tercera generación más azitromicina.",
+     "preguntas": [
+      "2021-018",
+      "2013-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CRB-65 de 2 puede requerir ingreso según criterio médico.",
+     "preguntas": [
+      "2023-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Neumonía con shock, confusión e hipoxemia grave requiere ingreso en UCI.",
+     "preguntas": [
+      "2020-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El absceso pulmonar se trata con cobertura de anaerobios. El metronidazol solo es poco eficaz.",
+     "preguntas": [
+      "2022-179",
+      "2021-146",
+      "2018-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estudio etiológico completo se hace en NAC grave, hospitalizada o sin respuesta.",
+     "preguntas": [
+      "2026-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Nódulos cavitados en un ADVP sugieren embolismo séptico por S. aureus.",
+     "preguntas": [
+      "2012-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un ADVP con neumotórax tras tos seca sugiere neumonía por Pneumocystis jiroveci.",
+     "preguntas": [
+      "2016-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una masa dentro de una caverna tuberculosa antigua sugiere micetoma.",
+     "preguntas": [
+      "2017-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un anciano con disfagia y delirio sugiere bronconeumonía aguda.",
+     "preguntas": [
+      "2020-026"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Escalas de gravedad",
+     "puntos": [
+      "CURB-65: confusión, urea alta, frecuencia respiratoria de 30 o más, PA baja y edad de 65 o más.",
+      "Puntuación 0-1: tratamiento ambulatorio. Puntuación 2: ingreso en planta. 3 o más: neumonía grave.",
+      "CRB-65 omite la urea. Con 2 puntos puede requerir ingreso según criterio médico.",
+      "Neumonía con shock, confusión e hipoxemia grave requiere ingreso en UCI."
+     ]
+    },
+    {
+     "titulo": "Tratamiento empírico de la NAC",
+     "puntos": [
+      "Ingreso en planta: cefalosporina de tercera generación más azitromicina, o quinolona respiratoria.",
+      "En UCI: betalactámico más macrólido o quinolona.",
+      "El estudio etiológico completo se hace en NAC grave, hospitalizada o sin respuesta.",
+      "En NAC ambulatoria se usa amoxicilina a dosis altas o una quinolona respiratoria.",
+      "Legionella se sospecha con hiponatremia, diarrea y fallo a betalactámicos. Se detecta con antígeno en orina."
+     ]
+    },
+    {
+     "titulo": "Absceso pulmonar",
+     "puntos": [
+      "Suele deberse a aspiración de flora orofaríngea con anaerobios.",
+      "Afecta a segmentos declives: posterior del lóbulo superior y apical del inferior.",
+      "Se trata con amoxicilina-clavulánico o clindamicina. El metronidazol solo es poco eficaz.",
+      "La radiografía muestra una cavidad con nivel hidroaéreo."
+     ]
+    },
+    {
+     "titulo": "Infecciones según el contexto",
+     "puntos": [
+      "Nódulos cavitados en un ADVP sugieren embolismo séptico por S. aureus, con endocarditis tricuspídea.",
+      "Un ADVP con tos seca y neumotórax sugiere neumonía por Pneumocystis jirovecii.",
+      "Pneumocystis da infiltrados intersticiales bilaterales y LDH alta. Se trata con cotrimoxazol.",
+      "Una masa dentro de una caverna tuberculosa antigua sugiere micetoma por Aspergillus.",
+      "Un anciano con disfagia y delirio sugiere bronconeumonía aspirativa."
+     ]
+    },
+    {
+     "titulo": "Respuesta al tratamiento",
+     "puntos": [
+      "La fiebre debe ceder en 48-72 horas.",
+      "Si no mejora, se buscan complicaciones: empiema, absceso o germen resistente.",
+      "La radiografía tarda semanas en normalizarse. No se repite antes de 6 semanas si la evolución es buena."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía europea de NAC grave de 2023 sugiere corticoides en la NAC grave con shock. Excluye la neumonía vírica gripal.",
+     "fuente": "ERS/ESICM/ESCMID/ALAT 2023 · Guía de la neumonía comunitaria grave",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10069946",
+     "anio": 2023
+    },
+    {
+     "texto": "La misma guía sugiere añadir un macrólido, mejor que una quinolona, al betalactámico en la NAC grave hospitalizada.",
+     "fuente": "ERS/ESICM/ESCMID/ALAT 2023 · Guía de la neumonía comunitaria grave",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10069946",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "CURB-65 de 2",
+     "r": "Ingreso en planta."
+    },
+    {
+     "p": "Tratamiento empírico de la NAC en planta",
+     "r": "Cefalosporina de tercera generación más azitromicina."
+    },
+    {
+     "p": "Nódulos pulmonares cavitados en un ADVP",
+     "r": "Embolismo séptico por S. aureus."
+    },
+    {
+     "p": "Masa dentro de una caverna tuberculosa antigua",
+     "r": "Micetoma (aspergiloma)."
+    },
+    {
+     "p": "Gérmenes que debe cubrir el tratamiento del absceso pulmonar",
+     "r": "Anaerobios."
+    },
+    {
+     "p": "NAC grave con shock: ¿corticoides según la guía europea de 2023?",
+     "r": "Sí, se sugieren."
+    }
+   ]
   },
   {
    "id": "neumo-10",
    "nombre": "Enfermedades pulmonares intersticiales",
    "resumen": "FPI, NINE, neumonía organizada, neumonitis por hipersensibilidad, eosinófila, proteinosis y quísticas. El MIR pregunta la TC de la FPI y el perfil de la LAM e histiocitosis.",
    "hechos": [
-    {"texto": "La FPI da panal y patrón reticular basal en la TC. Su histología es la neumonía intersticial usual.", "preguntas": ["2022-135", "2017-034", "2012-007", "2016-022"], "nota": ""},
-    {"texto": "La FPI da patrón restrictivo con DLCO disminuida.", "preguntas": ["2012-008", "2013-012"], "nota": ""},
-    {"texto": "Pirfenidona y nintedanib frenan el deterioro funcional de la FPI.", "preguntas": ["2024-124"], "nota": ""},
-    {"texto": "Los síntomas sistémicos sugieren otro diagnóstico distinto de la FPI.", "preguntas": ["2012-228"], "nota": ""},
-    {"texto": "Mujer joven con neumotórax y quistes difusos de pared fina: linfangioleiomiomatosis.", "preguntas": ["2009-042", "2018-230", "2021-181"], "nota": ""},
-    {"texto": "Fumador joven con neumotórax y quistes en campos superiores: histiocitosis X.", "preguntas": ["2013-011"], "nota": ""},
-    {"texto": "El LBA tiene valor diagnóstico en la proteinosis alveolar, no en la FPI.", "preguntas": ["2025-114", "2026-163"], "nota": ""},
-    {"texto": "La NINE es el patrón intersticial más asociado a conectivopatías.", "preguntas": ["2017-151"], "nota": ""},
-    {"texto": "La neumonitis por hipersensibilidad no cursa con eosinofilia. Se trata retirando el antígeno, como un humidificador.", "preguntas": ["2019-152", "2023-209"], "nota": ""},
-    {"texto": "La neumonía organizada da consolidaciones migratorias, también por amiodarona.", "preguntas": ["2016-021", "2025-016"], "nota": ""},
-    {"texto": "La neumonía eosinófila crónica da infiltrados periféricos y se confirma con eosinofilia periférica.", "preguntas": ["2014-005", "2014-006"], "nota": ""},
-    {"texto": "La proteinosis autoinmune no se trata con corticoides. Se usan GM-CSF, plasmaféresis o rituximab.", "preguntas": ["2020-117"], "nota": ""}
+    {
+     "texto": "La FPI da panal y patrón reticular basal en la TC. Su histología es la neumonía intersticial usual.",
+     "preguntas": [
+      "2022-135",
+      "2017-034",
+      "2012-007",
+      "2016-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La FPI da patrón restrictivo con DLCO disminuida.",
+     "preguntas": [
+      "2012-008",
+      "2013-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pirfenidona y nintedanib frenan el deterioro funcional de la FPI.",
+     "preguntas": [
+      "2024-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los síntomas sistémicos sugieren otro diagnóstico distinto de la FPI.",
+     "preguntas": [
+      "2012-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mujer joven con neumotórax y quistes difusos de pared fina: linfangioleiomiomatosis.",
+     "preguntas": [
+      "2009-042",
+      "2018-230",
+      "2021-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fumador joven con neumotórax y quistes en campos superiores: histiocitosis X.",
+     "preguntas": [
+      "2013-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El LBA tiene valor diagnóstico en la proteinosis alveolar, no en la FPI.",
+     "preguntas": [
+      "2025-114",
+      "2026-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La NINE es el patrón intersticial más asociado a conectivopatías.",
+     "preguntas": [
+      "2017-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La neumonitis por hipersensibilidad no cursa con eosinofilia. Se trata retirando el antígeno, como un humidificador.",
+     "preguntas": [
+      "2019-152",
+      "2023-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La neumonía organizada da consolidaciones migratorias, también por amiodarona.",
+     "preguntas": [
+      "2016-021",
+      "2025-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La neumonía eosinófila crónica da infiltrados periféricos y se confirma con eosinofilia periférica.",
+     "preguntas": [
+      "2014-005",
+      "2014-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La proteinosis autoinmune no se trata con corticoides. Se usan GM-CSF, plasmaféresis o rituximab.",
+     "preguntas": [
+      "2020-117"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Quistes pulmonares con neumotórax\"] --> B[\"Mujer fértil, quistes difusos\"]\n  A --> C[\"Fumador, campos superiores\"]\n  B --> D[\"Linfangioleiomiomatosis\"]\n  C --> E[\"Histiocitosis X\"]"
+   "diagrama": "flowchart TD\n  A[\"Quistes pulmonares con neumotórax\"] --> B[\"Mujer fértil, quistes difusos\"]\n  A --> C[\"Fumador, campos superiores\"]\n  B --> D[\"Linfangioleiomiomatosis\"]\n  C --> E[\"Histiocitosis X\"]",
+   "desarrollo": [
+    {
+     "titulo": "Fibrosis pulmonar idiopática",
+     "puntos": [
+      "Afecta a varones mayores de 60 años, a menudo fumadores, con disnea, tos seca y crepitantes velcro.",
+      "La TC muestra patrón reticular subpleural basal con panal. Su histología es la neumonía intersticial usual.",
+      "Da patrón restrictivo con DLCO disminuida.",
+      "Los síntomas sistémicos sugieren otro diagnóstico, como una conectivopatía.",
+      "Pirfenidona y nintedanib frenan el deterioro funcional. Los corticoides no se usan."
+     ]
+    },
+    {
+     "titulo": "Otras neumonías intersticiales",
+     "puntos": [
+      "La NINE es el patrón más asociado a conectivopatías. Responde mejor a corticoides que la FPI.",
+      "La neumonía organizada da consolidaciones migratorias. Puede ser criptogénica o por fármacos como la amiodarona.",
+      "La neumonía eosinófila crónica da infiltrados periféricos y eosinofilia periférica. Responde a corticoides."
+     ]
+    },
+    {
+     "titulo": "Neumonitis por hipersensibilidad",
+     "puntos": [
+      "Se debe a inhalación de antígenos orgánicos: aves, hongos o humidificadores.",
+      "No cursa con eosinofilia. El LBA muestra linfocitosis con cociente CD4/CD8 bajo.",
+      "El tratamiento clave es retirar el antígeno.",
+      "La TC muestra vidrio deslustrado, nódulos centrolobulillares y atrapamiento aéreo en mosaico."
+     ]
+    },
+    {
+     "titulo": "Proteinosis alveolar",
+     "puntos": [
+      "La forma autoinmune se debe a anticuerpos contra el GM-CSF.",
+      "El LBA es lechoso y PAS positivo. Aquí sí tiene valor diagnóstico, a diferencia de la FPI.",
+      "No se trata con corticoides. Se usan lavado pulmonar total, GM-CSF, plasmaféresis o rituximab."
+     ]
+    },
+    {
+     "titulo": "Enfermedades quísticas",
+     "puntos": [
+      "Mujer joven con neumotórax y quistes difusos de pared fina: linfangioleiomiomatosis.",
+      "La LAM se asocia a esclerosis tuberosa, quilotórax y angiomiolipomas renales. Se trata con sirolimus.",
+      "Fumador joven con neumotórax y quistes y nódulos en campos superiores: histiocitosis X.",
+      "La histiocitosis respeta los ángulos costofrénicos. El tratamiento básico es dejar de fumar."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía de 2022 define la fibrosis pulmonar progresiva en EPID no FPI. Exige 2 de 3 criterios en un año.",
+     "fuente": "ATS/ERS/JRS/ALAT 2022 · Guía de FPI y fibrosis pulmonar progresiva",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/9851481",
+     "anio": 2022
+    },
+    {
+     "texto": "Los criterios son empeoramiento clínico, caída funcional o progresión radiológica. La guía sugiere nintedanib en esta fibrosis progresiva.",
+     "fuente": "ATS/ERS/JRS/ALAT 2022 · Guía de FPI y fibrosis pulmonar progresiva",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/9851481",
+     "anio": 2022
+    },
+    {
+     "texto": "La guía acepta la criobiopsia transbronquial como alternativa a la biopsia quirúrgica en centros con experiencia.",
+     "fuente": "ATS/ERS/JRS/ALAT 2022 · Guía de FPI y fibrosis pulmonar progresiva",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/9851481",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "TC típica de la FPI",
+     "r": "Patrón reticular basal subpleural con panal."
+    },
+    {
+     "p": "Antifibróticos de la FPI",
+     "r": "Pirfenidona y nintedanib."
+    },
+    {
+     "p": "Mujer joven con neumotórax y quistes difusos de pared fina",
+     "r": "Linfangioleiomiomatosis."
+    },
+    {
+     "p": "Patrón intersticial más asociado a conectivopatías",
+     "r": "NINE."
+    },
+    {
+     "p": "¿En qué EPID tiene valor diagnóstico el LBA?",
+     "r": "Proteinosis alveolar."
+    },
+    {
+     "p": "¿Qué antifibrótico sugiere la guía de 2022 en la fibrosis progresiva no FPI?",
+     "r": "Nintedanib."
+    }
+   ]
   },
   {
    "id": "neumo-11",
    "nombre": "Sarcoidosis",
    "resumen": "Clínica, estadios radiológicos, LBA y diagnóstico de la sarcoidosis. El MIR pregunta las adenopatías hiliares bilaterales y el síndrome de Löfgren.",
    "hechos": [
-    {"texto": "Adenopatías hiliares bilaterales en un joven asintomático o con artralgias sugieren sarcoidosis.", "preguntas": ["2009-084", "2018-021", "2020-015", "2011-059"], "nota": ""},
-    {"texto": "El LBA muestra linfocitosis con cociente CD4/CD8 alto. Un cociente menor de 3,5 no la sugiere.", "preguntas": ["2011-059", "2016-143"], "nota": ""},
-    {"texto": "Diagnóstico: clínica compatible y granulomas no caseificantes con cultivos negativos.", "preguntas": ["2014-156"], "nota": ""},
-    {"texto": "Estadio III: afectación parenquimatosa sin adenopatías hiliares.", "preguntas": ["2017-196"], "nota": ""},
-    {"texto": "Síndrome de Löfgren: eritema nodoso, artritis de tobillos y adenopatías hiliares.", "preguntas": ["2013-105"], "nota": ""}
+    {
+     "texto": "Adenopatías hiliares bilaterales en un joven asintomático o con artralgias sugieren sarcoidosis.",
+     "preguntas": [
+      "2009-084",
+      "2018-021",
+      "2020-015",
+      "2011-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El LBA muestra linfocitosis con cociente CD4/CD8 alto. Un cociente menor de 3,5 no la sugiere.",
+     "preguntas": [
+      "2011-059",
+      "2016-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diagnóstico: clínica compatible y granulomas no caseificantes con cultivos negativos.",
+     "preguntas": [
+      "2014-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estadio III: afectación parenquimatosa sin adenopatías hiliares.",
+     "preguntas": [
+      "2017-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Síndrome de Löfgren: eritema nodoso, artritis de tobillos y adenopatías hiliares.",
+     "preguntas": [
+      "2013-105"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Concepto y sospecha",
+     "puntos": [
+      "Es una enfermedad granulomatosa multisistémica de causa desconocida.",
+      "Predomina en adultos jóvenes. El pulmón y los ganglios hiliares son lo más afectado.",
+      "Adenopatías hiliares bilaterales en un joven asintomático o con artralgias sugieren sarcoidosis.",
+      "Puede afectar a piel, ojo, corazón, sistema nervioso, hígado y riñón."
+     ]
+    },
+    {
+     "titulo": "Estadios radiológicos",
+     "puntos": [
+      "Estadio 0: radiografía normal. Estadio I: solo adenopatías hiliares.",
+      "Estadio II: adenopatías y afectación parenquimatosa.",
+      "Estadio III: afectación parenquimatosa sin adenopatías hiliares.",
+      "Estadio IV: fibrosis pulmonar."
+     ]
+    },
+    {
+     "titulo": "Pruebas complementarias",
+     "puntos": [
+      "El LBA muestra linfocitosis con cociente CD4/CD8 alto.",
+      "Un cociente mayor de 3,5 apoya el diagnóstico. Un cociente menor de 3,5 no la sugiere.",
+      "La ECA sérica suele subir, pero no es específica.",
+      "Los macrófagos del granuloma activan vitamina D y causan hipercalciuria e hipercalcemia."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Requiere clínica compatible y granulomas no caseificantes.",
+      "Hay que excluir otras causas de granulomas, con cultivos negativos para micobacterias y hongos.",
+      "El síndrome de Löfgren típico no necesita biopsia.",
+      "La biopsia suele obtenerse por EBUS de adenopatías o por biopsia transbronquial."
+     ]
+    },
+    {
+     "titulo": "Síndromes clínicos y tratamiento",
+     "puntos": [
+      "Síndrome de Löfgren: eritema nodoso, artritis de tobillos y adenopatías hiliares. Tiene buen pronóstico.",
+      "Síndrome de Heerfordt: uveítis, parotiditis, parálisis facial y fiebre.",
+      "El estadio I asintomático no se trata.",
+      "Se tratan la afectación sintomática y la de órganos críticos: corazón, sistema nervioso, ojo e hipercalcemia.",
+      "Si los corticoides no bastan o hay toxicidad, se usan ahorradores como el metotrexato."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ERS 2021 mantiene los glucocorticoides como primera opción en la sarcoidosis sintomática. Advierte de su toxicidad a largo plazo.",
+     "fuente": "ERS 2021 · Guía de práctica clínica del tratamiento de la sarcoidosis",
+     "url": "https://scholarlycommons.henryford.com/pulmonary_articles/136",
+     "anio": 2021
+    },
+    {
+     "texto": "La guía decide el tratamiento según el órgano afectado, el riesgo de daño y el impacto en la calidad de vida.",
+     "fuente": "ERS 2021 · Guía de práctica clínica del tratamiento de la sarcoidosis",
+     "url": "https://scholarlycommons.henryford.com/pulmonary_articles/136",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Joven con adenopatías hiliares bilaterales y artralgias",
+     "r": "Sarcoidosis."
+    },
+    {
+     "p": "Cociente CD4/CD8 en el LBA de la sarcoidosis",
+     "r": "Alto, mayor de 3,5."
+    },
+    {
+     "p": "Componentes del síndrome de Löfgren",
+     "r": "Eritema nodoso, artritis de tobillos y adenopatías hiliares."
+    },
+    {
+     "p": "Estadio III de la sarcoidosis",
+     "r": "Afectación parenquimatosa sin adenopatías hiliares."
+    },
+    {
+     "p": "Hallazgo histológico de la sarcoidosis",
+     "r": "Granulomas no caseificantes."
+    },
+    {
+     "p": "Primera opción terapéutica en la sarcoidosis sintomática (ERS 2021)",
+     "r": "Glucocorticoides."
+    }
+   ]
   },
   {
    "id": "neumo-12",
    "nombre": "Enfermedades por asbesto",
    "resumen": "Placas pleurales, asbestosis y mesotelioma. El MIR pregunta qué hallazgos se esperan tras exposición al asbesto.",
    "hechos": [
-    {"texto": "El asbesto no causa adenopatías mediastínicas calcificadas. Sí causa placas, atelectasia redonda, mesotelioma y carcinoma.", "preguntas": ["2009-045"], "nota": ""},
-    {"texto": "El derrame en un expuesto al asbesto no indica por sí mismo mesotelioma. El cáncer de pulmón es el tumor más frecuente.", "preguntas": ["2023-207"], "nota": ""},
-    {"texto": "Placas pleurales con patrón reticular basal obligan a indagar la exposición ocupacional.", "preguntas": ["2015-063"], "nota": ""},
-    {"texto": "Ante sospecha de mesotelioma: toracocentesis y, si no es diagnóstica, toracoscopia con biopsia.", "preguntas": ["2022-136"], "nota": ""}
+    {
+     "texto": "El asbesto no causa adenopatías mediastínicas calcificadas. Sí causa placas, atelectasia redonda, mesotelioma y carcinoma.",
+     "preguntas": [
+      "2009-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El derrame en un expuesto al asbesto no indica por sí mismo mesotelioma. El cáncer de pulmón es el tumor más frecuente.",
+     "preguntas": [
+      "2023-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Placas pleurales con patrón reticular basal obligan a indagar la exposición ocupacional.",
+     "preguntas": [
+      "2015-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante sospecha de mesotelioma: toracocentesis y, si no es diagnóstica, toracoscopia con biopsia.",
+     "preguntas": [
+      "2022-136"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Exposición y latencia",
+     "puntos": [
+      "El asbesto se usó en construcción, astilleros, aislamientos y frenos.",
+      "Las enfermedades aparecen décadas después de la exposición.",
+      "Placas pleurales con patrón reticular basal obligan a indagar la exposición ocupacional.",
+      "La exposición puede ser indirecta, por ejemplo al lavar la ropa de un trabajador."
+     ]
+    },
+    {
+     "titulo": "Enfermedad pleural benigna",
+     "puntos": [
+      "Las placas pleurales son el hallazgo más frecuente. Son marcadores de exposición y no malignizan.",
+      "Suelen calcificarse y afectan a la pleura parietal y diafragmática.",
+      "El derrame pleural benigno es la manifestación más precoz.",
+      "La atelectasia redonda es una opacidad pleural con «cola de cometa» vascular."
+     ]
+    },
+    {
+     "titulo": "Asbestosis",
+     "puntos": [
+      "Es una fibrosis intersticial basal parecida a la FPI.",
+      "Da patrón restrictivo y DLCO baja.",
+      "La histología muestra cuerpos asbestósicos.",
+      "Las adenopatías mediastínicas calcificadas en «cáscara de huevo» son de silicosis, no de asbesto."
+     ]
+    },
+    {
+     "titulo": "Neoplasias",
+     "puntos": [
+      "El cáncer de pulmón es el tumor más frecuente en expuestos. El tabaco multiplica el riesgo.",
+      "El mesotelioma es el tumor más específico del asbesto. No depende del tabaco.",
+      "Un derrame en un expuesto no indica por sí mismo mesotelioma.",
+      "Ante sospecha de mesotelioma: toracocentesis y, si no es diagnóstica, toracoscopia con biopsia.",
+      "La citología del líquido rinde poco en el mesotelioma."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico diferencial",
+     "puntos": [
+      "Silicosis: nódulos en campos superiores y adenopatías calcificadas en cáscara de huevo.",
+      "Asbestosis: fibrosis basal con placas pleurales.",
+      "La silicosis aumenta el riesgo de tuberculosis."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ensayo CheckMate 743 (2021) muestra que nivolumab más ipilimumab prolonga la supervivencia frente a quimioterapia en mesotelioma irresecable.",
+     "fuente": "Ensayo CheckMate 743 (Lancet 2021) · Nivolumab más ipilimumab en mesotelioma",
+     "url": "https://pure.eur.nl/en/publications/first-line-nivolumab-plus-ipilimumab-in-unresectable-malignant-pl/",
+     "anio": 2021
+    },
+    {
+     "texto": "En ese ensayo, la supervivencia a 2 años fue del 41 % con inmunoterapia y del 27 % con platino-pemetrexed.",
+     "fuente": "Ensayo CheckMate 743 (Lancet 2021) · Nivolumab más ipilimumab en mesotelioma",
+     "url": "https://pure.eur.nl/en/publications/first-line-nivolumab-plus-ipilimumab-in-unresectable-malignant-pl/",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Causa el asbesto adenopatías mediastínicas calcificadas?",
+     "r": "No; son propias de la silicosis."
+    },
+    {
+     "p": "Tumor más frecuente en expuestos al asbesto",
+     "r": "Cáncer de pulmón."
+    },
+    {
+     "p": "Sospecha de mesotelioma con toracocentesis no diagnóstica",
+     "r": "Toracoscopia con biopsia."
+    },
+    {
+     "p": "Manifestación más frecuente de la exposición al asbesto",
+     "r": "Placas pleurales."
+    },
+    {
+     "p": "Manifestación más precoz",
+     "r": "Derrame pleural benigno."
+    },
+    {
+     "p": "Inmunoterapia de primera línea en mesotelioma irresecable (CheckMate 743)",
+     "r": "Nivolumab más ipilimumab."
+    }
+   ]
   },
   {
    "id": "neumo-13",
    "nombre": "Tromboembolismo pulmonar e hipertensión pulmonar",
    "resumen": "Sospecha, diagnóstico, estratificación y tratamiento del TEP, y definición de hipertensión pulmonar. El MIR pregunta la angio-TC y la fibrinólisis en el TEP con shock.",
    "hechos": [
-    {"texto": "El TEP se confirma con angio-TC de arterias pulmonares.", "preguntas": ["2011-060", "2022-014", "2025-190", "2013-095"], "nota": ""},
-    {"texto": "TEP con hipotensión: fibrinólisis con rt-PA 100 mg intravenoso.", "preguntas": ["2011-011", "2019-155", "2013-095"], "nota": ""},
-    {"texto": "Con alta sospecha se inicia heparina antes de la angio-TC.", "preguntas": ["2009-047"], "nota": ""},
-    {"texto": "Disfunción del ventrículo derecho con PAS menor de 90 mantenida es TEP de alto riesgo.", "preguntas": ["2024-202"], "nota": ""},
-    {"texto": "La disfunción progresiva del ventrículo derecho es la causa de muerte más frecuente.", "preguntas": ["2011-012"], "nota": ""},
-    {"texto": "Síncope, hipotensión e hipoxemia con auscultación normal sugieren TEP.", "preguntas": ["2015-228"], "nota": ""},
-    {"texto": "Si la anticoagulación está contraindicada, como en una hemorragia cerebral, se coloca filtro de vena cava.", "preguntas": ["2023-129"], "nota": ""},
-    {"texto": "TEP estable con datos de sobrecarga: heparina y monitorización estrecha.", "preguntas": ["2018-018"], "nota": ""},
-    {"texto": "La osteoporosis no es factor de riesgo de TEP. El cáncer, la inmovilización y el edema unilateral sí.", "preguntas": ["2016-126"], "nota": ""},
-    {"texto": "Hipertensión pulmonar: presión media pulmonar en reposo mayor de 20 mmHg por cateterismo.", "preguntas": ["2026-156"], "nota": ""},
-    {"texto": "En la EPOC la hipertensión pulmonar se debe a vasoconstricción hipóxica crónica.", "preguntas": ["2026-159"], "nota": ""},
-    {"texto": "Una opacidad periférica tras un viaje largo sugiere infarto pulmonar.", "preguntas": ["2017-025"], "nota": ""}
+    {
+     "texto": "El TEP se confirma con angio-TC de arterias pulmonares.",
+     "preguntas": [
+      "2011-060",
+      "2022-014",
+      "2025-190",
+      "2013-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "TEP con hipotensión: fibrinólisis con rt-PA 100 mg intravenoso.",
+     "preguntas": [
+      "2011-011",
+      "2019-155",
+      "2013-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con alta sospecha se inicia heparina antes de la angio-TC.",
+     "preguntas": [
+      "2009-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Disfunción del ventrículo derecho con PAS menor de 90 mantenida es TEP de alto riesgo.",
+     "preguntas": [
+      "2024-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disfunción progresiva del ventrículo derecho es la causa de muerte más frecuente.",
+     "preguntas": [
+      "2011-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Síncope, hipotensión e hipoxemia con auscultación normal sugieren TEP.",
+     "preguntas": [
+      "2015-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la anticoagulación está contraindicada, como en una hemorragia cerebral, se coloca filtro de vena cava.",
+     "preguntas": [
+      "2023-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "TEP estable con datos de sobrecarga: heparina y monitorización estrecha.",
+     "preguntas": [
+      "2018-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La osteoporosis no es factor de riesgo de TEP. El cáncer, la inmovilización y el edema unilateral sí.",
+     "preguntas": [
+      "2016-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hipertensión pulmonar: presión media pulmonar en reposo mayor de 20 mmHg por cateterismo.",
+     "preguntas": [
+      "2026-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la EPOC la hipertensión pulmonar se debe a vasoconstricción hipóxica crónica.",
+     "preguntas": [
+      "2026-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una opacidad periférica tras un viaje largo sugiere infarto pulmonar.",
+     "preguntas": [
+      "2017-025"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Sospecha de TEP\"] --> B[\"Alta probabilidad: heparina\"]\n  B --> C[\"Angio-TC\"]\n  C --> D[\"Hipotensión: fibrinólisis\"]\n  C --> E[\"Estable: anticoagulación\"]\n  C --> F[\"Anticoagulación contraindicada: filtro de cava\"]"
+   "diagrama": "flowchart TD\n  A[\"Sospecha de TEP\"] --> B[\"Alta probabilidad: heparina\"]\n  B --> C[\"Angio-TC\"]\n  C --> D[\"Hipotensión: fibrinólisis\"]\n  C --> E[\"Estable: anticoagulación\"]\n  C --> F[\"Anticoagulación contraindicada: filtro de cava\"]",
+   "desarrollo": [
+    {
+     "titulo": "Sospecha y factores de riesgo",
+     "puntos": [
+      "Son factores de riesgo el cáncer, la inmovilización, la cirugía y el edema unilateral de una pierna.",
+      "La osteoporosis no es factor de riesgo de TEP.",
+      "Síncope, hipotensión e hipoxemia con auscultación normal sugieren TEP.",
+      "La taquicardia sinusal es el hallazgo electrocardiográfico más frecuente.",
+      "Una opacidad periférica tras un viaje largo sugiere infarto pulmonar."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Con probabilidad baja o intermedia, un dímero D negativo descarta el TEP.",
+      "El TEP se confirma con angio-TC de arterias pulmonares.",
+      "Con alta sospecha se inicia heparina antes de la angio-TC.",
+      "En el paciente inestable, el ecocardiograma a pie de cama muestra la sobrecarga del VD.",
+      "Si el contraste está contraindicado, se usa la gammagrafía de ventilación-perfusión."
+     ]
+    },
+    {
+     "titulo": "Estratificación del riesgo",
+     "puntos": [
+      "La disfunción progresiva del ventrículo derecho es la causa de muerte más frecuente.",
+      "TEP de alto riesgo: disfunción del VD con PAS menor de 90 mmHg mantenida.",
+      "Riesgo intermedio: estable, pero con disfunción del VD o troponina elevada."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "TEP con hipotensión: fibrinólisis con rt-PA 100 mg intravenoso en 2 horas.",
+      "TEP estable con datos de sobrecarga: heparina y monitorización estrecha.",
+      "Si la anticoagulación está contraindicada, como en una hemorragia cerebral, se coloca filtro de vena cava."
+     ]
+    },
+    {
+     "titulo": "Hipertensión pulmonar",
+     "puntos": [
+      "Se define por presión media pulmonar en reposo mayor de 20 mmHg medida por cateterismo derecho.",
+      "Se clasifica en 5 grupos. El grupo 3 se debe a enfermedad pulmonar o hipoxia.",
+      "En la EPOC la hipertensión pulmonar se debe a vasoconstricción hipóxica crónica. El oxígeno es el tratamiento clave."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC/ERS 2022 define la hipertensión arterial pulmonar con resistencia vascular mayor de 2 UW y enclavamiento de 15 mmHg o menos.",
+     "fuente": "ESC/ERS 2022 · Guía de hipertensión pulmonar (puntos clave ACC)",
+     "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2022/08/30/19/11/2022-esc-guidelines-for-pulmonary-hypertension-esc-2022",
+     "anio": 2022
+    },
+    {
+     "texto": "La guía ACC/AHA 2026 clasifica el TEP en 5 categorías clínicas, de A a E, según la gravedad.",
+     "fuente": "ACC/AHA 2026 · Primera guía de manejo del TEP agudo (resumen ACC)",
+     "url": "https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/02/17/14/32/ACC-AHA-Release-First-Ever-Guideline-For-Treatment-and-Management-of-Acute-PE",
+     "anio": 2026
+    },
+    {
+     "texto": "Esa guía prefiere heparina de bajo peso a la no fraccionada al inicio y los ACOD a los antivitamina K.",
+     "fuente": "ACC/AHA 2026 · Primera guía de manejo del TEP agudo (resumen ACC)",
+     "url": "https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/02/17/14/32/ACC-AHA-Release-First-Ever-Guideline-For-Treatment-and-Management-of-Acute-PE",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Prueba que confirma el TEP",
+     "r": "Angio-TC de arterias pulmonares."
+    },
+    {
+     "p": "TEP con hipotensión",
+     "r": "Fibrinólisis con rt-PA 100 mg intravenoso."
+    },
+    {
+     "p": "TEP con anticoagulación contraindicada",
+     "r": "Filtro de vena cava inferior."
+    },
+    {
+     "p": "Causa de muerte más frecuente en el TEP",
+     "r": "Disfunción progresiva del ventrículo derecho."
+    },
+    {
+     "p": "Definición hemodinámica de hipertensión pulmonar",
+     "r": "Presión media pulmonar en reposo mayor de 20 mmHg."
+    },
+    {
+     "p": "Umbral de resistencia vascular de la HAP según ESC/ERS 2022",
+     "r": "Mayor de 2 unidades Wood."
+    }
+   ]
   },
   {
    "id": "neumo-14",
    "nombre": "Derrame pleural",
    "resumen": "Trasudado y exudado, derrame paraneumónico y empiema, tuberculosis pleural y quilotórax. El MIR pregunta el ADA en la tuberculosis y cuándo drenar.",
    "hechos": [
-    {"texto": "Exudado linfocítico con ADA alto sugiere tuberculosis pleural.", "preguntas": ["2012-064", "2014-138", "2020-115", "2016-106"], "nota": ""},
-    {"texto": "Derrame con pH bajo, glucosa baja o pus es empiema o complicado: antibiótico y tubo de drenaje.", "preguntas": ["2012-112", "2021-144"], "nota": ""},
-    {"texto": "Fiebre persistente en neumonía con derrame: toracocentesis para descartar empiema.", "preguntas": ["2013-057", "2020-133", "2017-231"], "nota": ""},
-    {"texto": "Un trasudado en cirrosis con ascitis se trata con el tratamiento de la hepatopatía.", "preguntas": ["2014-139"], "nota": ""},
-    {"texto": "Cociente de proteínas mayor de 0,5 o de LDH mayor de 0,6 define exudado, que obliga a buscar la causa.", "preguntas": ["2022-206"], "nota": ""},
-    {"texto": "El traumatismo es la causa más frecuente de quilotórax.", "preguntas": ["2016-124"], "nota": ""},
-    {"texto": "Quilotórax por linfoma: tubo de pleurostomía y octreótido como tratamiento inicial.", "preguntas": ["2019-153"], "nota": ""},
-    {"texto": "Exudado en paciente oncológico sin diagnóstico: biopsia pleural con aguja.", "preguntas": ["2017-152"], "nota": ""},
-    {"texto": "La atelectasia neoplásica obstructiva no requiere drenaje torácico.", "preguntas": ["2017-147"], "nota": ""}
+    {
+     "texto": "Exudado linfocítico con ADA alto sugiere tuberculosis pleural.",
+     "preguntas": [
+      "2012-064",
+      "2014-138",
+      "2020-115",
+      "2016-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Derrame con pH bajo, glucosa baja o pus es empiema o complicado: antibiótico y tubo de drenaje.",
+     "preguntas": [
+      "2012-112",
+      "2021-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre persistente en neumonía con derrame: toracocentesis para descartar empiema.",
+     "preguntas": [
+      "2013-057",
+      "2020-133",
+      "2017-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un trasudado en cirrosis con ascitis se trata con el tratamiento de la hepatopatía.",
+     "preguntas": [
+      "2014-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cociente de proteínas mayor de 0,5 o de LDH mayor de 0,6 define exudado, que obliga a buscar la causa.",
+     "preguntas": [
+      "2022-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El traumatismo es la causa más frecuente de quilotórax.",
+     "preguntas": [
+      "2016-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Quilotórax por linfoma: tubo de pleurostomía y octreótido como tratamiento inicial.",
+     "preguntas": [
+      "2019-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Exudado en paciente oncológico sin diagnóstico: biopsia pleural con aguja.",
+     "preguntas": [
+      "2017-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La atelectasia neoplásica obstructiva no requiere drenaje torácico.",
+     "preguntas": [
+      "2017-147"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Derrame pleural\"] --> B[\"Trasudado\"]\n  A --> C[\"Exudado\"]\n  B --> D[\"Tratar la causa\"]\n  C --> E[\"Linfocítico con ADA alto: tuberculosis\"]\n  C --> F[\"pH y glucosa bajos o pus: drenaje\"]\n  C --> G[\"Triglicéridos altos: quilotórax\"]"
+   "diagrama": "flowchart TD\n  A[\"Derrame pleural\"] --> B[\"Trasudado\"]\n  A --> C[\"Exudado\"]\n  B --> D[\"Tratar la causa\"]\n  C --> E[\"Linfocítico con ADA alto: tuberculosis\"]\n  C --> F[\"pH y glucosa bajos o pus: drenaje\"]\n  C --> G[\"Triglicéridos altos: quilotórax\"]",
+   "desarrollo": [
+    {
+     "titulo": "Trasudado y exudado",
+     "puntos": [
+      "Criterios de Light: cociente de proteínas mayor de 0,5 o de LDH mayor de 0,6 define exudado.",
+      "El exudado obliga a buscar la causa.",
+      "El trasudado se debe a insuficiencia cardiaca, cirrosis o síndrome nefrótico.",
+      "Un trasudado en cirrosis con ascitis se trata con el tratamiento de la hepatopatía.",
+      "La causa más frecuente de derrame pleural es la insuficiencia cardiaca.",
+      "Los diuréticos pueden convertir un trasudado en un falso exudado. El gradiente de albúmina mayor de 1,2 g/dl lo aclara."
+     ]
+    },
+    {
+     "titulo": "Derrame paraneumónico y empiema",
+     "puntos": [
+      "Fiebre persistente en neumonía con derrame: toracocentesis para descartar empiema.",
+      "pH bajo, glucosa baja, Gram o cultivo positivo, o pus indican derrame complicado o empiema.",
+      "Se tratan con antibiótico y tubo de drenaje.",
+      "Si persisten loculaciones, se valora fibrinólisis intrapleural o cirugía."
+     ]
+    },
+    {
+     "titulo": "Tuberculosis pleural",
+     "puntos": [
+      "Da un exudado linfocítico con ADA alto.",
+      "El cultivo del líquido rinde poco. La biopsia pleural muestra granulomas.",
+      "Un ADA bajo hace poco probable la tuberculosis pleural.",
+      "Las células mesoteliales escasean en el líquido tuberculoso."
+     ]
+    },
+    {
+     "titulo": "Quilotórax",
+     "puntos": [
+      "El líquido es lechoso, con triglicéridos altos y quilomicrones.",
+      "El traumatismo, incluida la cirugía torácica, es la causa más frecuente.",
+      "El linfoma es la causa no traumática más frecuente.",
+      "Quilotórax por linfoma: tubo de pleurostomía y octreótido como tratamiento inicial.",
+      "Otras medidas son la dieta con triglicéridos de cadena media y la ligadura del conducto torácico."
+     ]
+    },
+    {
+     "titulo": "Derrame maligno y trampas",
+     "puntos": [
+      "Exudado en paciente oncológico sin diagnóstico: biopsia pleural con aguja o toracoscopia.",
+      "La atelectasia neoplásica obstructiva no requiere drenaje torácico.",
+      "Un derrame grande sin desviación mediastínica sugiere obstrucción bronquial asociada."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía BTS 2023 valida la escala RAPID para estimar la mortalidad de la infección pleural.",
+     "fuente": "BTS 2023 · Guía de enfermedad pleural (revisión de actualizaciones)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11037506/",
+     "anio": 2023
+    },
+    {
+     "texto": "En infección pleural, la BTS 2023 apoya tPA más DNasa intrapleural. No recomienda ninguno de los dos por separado.",
+     "fuente": "BTS 2023 · Guía de enfermedad pleural (revisión de actualizaciones)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11037506/",
+     "anio": 2023
+    },
+    {
+     "texto": "En el derrame maligno, el catéter pleural tunelizado pasa a ser la primera opción, sobre todo con pulmón atrapado.",
+     "fuente": "BTS 2023 · Guía de enfermedad pleural (revisión de actualizaciones)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11037506/",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Exudado linfocítico con ADA alto",
+     "r": "Tuberculosis pleural."
+    },
+    {
+     "p": "Derrame con pH bajo, glucosa baja o pus",
+     "r": "Antibiótico y tubo de drenaje."
+    },
+    {
+     "p": "Criterios de exudado por cocientes",
+     "r": "Proteínas mayor de 0,5 o LDH mayor de 0,6."
+    },
+    {
+     "p": "Causa más frecuente de quilotórax",
+     "r": "El traumatismo."
+    },
+    {
+     "p": "Quilotórax por linfoma: tratamiento inicial",
+     "r": "Tubo de pleurostomía y octreótido."
+    },
+    {
+     "p": "Combinación intrapleural recomendada por la BTS 2023 en la infección pleural",
+     "r": "tPA más DNasa."
+    }
+   ]
   },
   {
    "id": "neumo-15",
    "nombre": "Neumotórax",
    "resumen": "Diagnóstico y tratamiento del neumotórax espontáneo. El MIR pregunta la semiología y las indicaciones de cirugía.",
    "hechos": [
-    {"texto": "Neumotórax sintomático: tubo de drenaje con sello de agua.", "preguntas": ["2013-010", "2018-017"], "nota": ""},
-    {"texto": "La recidiva indica cirugía por videotoracoscopia. El gran tamaño no es indicación.", "preguntas": ["2026-080", "2009-049"], "nota": ""},
-    {"texto": "Joven alto y delgado con dolor brusco y disnea sugiere neumotórax espontáneo.", "preguntas": ["2013-009"], "nota": ""},
-    {"texto": "El neumotórax da timpanismo y vibraciones vocales abolidas.", "preguntas": ["2022-131"], "nota": ""},
-    {"texto": "La tuberculosis puede causar neumotórax espontáneo secundario.", "preguntas": ["2011-010", "2011-009"], "nota": ""}
+    {
+     "texto": "Neumotórax sintomático: tubo de drenaje con sello de agua.",
+     "preguntas": [
+      "2013-010",
+      "2018-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La recidiva indica cirugía por videotoracoscopia. El gran tamaño no es indicación.",
+     "preguntas": [
+      "2026-080",
+      "2009-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Joven alto y delgado con dolor brusco y disnea sugiere neumotórax espontáneo.",
+     "preguntas": [
+      "2013-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El neumotórax da timpanismo y vibraciones vocales abolidas.",
+     "preguntas": [
+      "2022-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tuberculosis puede causar neumotórax espontáneo secundario.",
+     "preguntas": [
+      "2011-010",
+      "2011-009"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos y causas",
+     "puntos": [
+      "El primario se debe a rotura de bullas apicales subpleurales.",
+      "Joven alto y delgado, a menudo fumador, con dolor brusco y disnea: neumotórax espontáneo.",
+      "El secundario aparece sobre enfermedad pulmonar. La EPOC es la causa más frecuente.",
+      "La tuberculosis, Pneumocystis, la LAM y la histiocitosis también lo causan."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Exploración: timpanismo, vibraciones vocales abolidas y murmullo abolido.",
+      "La radiografía de tórax muestra la línea pleural sin trama vascular periférica.",
+      "Hipotensión con desviación traqueal contralateral indica neumotórax a tensión.",
+      "La radiografía en espiración no se necesita de rutina.",
+      "La TC ayuda a ver bullas y enfermedad de base."
+     ]
+    },
+    {
+     "titulo": "Tratamiento inicial",
+     "puntos": [
+      "Neumotórax sintomático: tubo de drenaje con sello de agua.",
+      "El neumotórax a tensión exige descompresión inmediata con aguja.",
+      "La aspiración con aguja es una alternativa en el primario sintomático.",
+      "El neumotórax pequeño y asintomático se observa con control radiológico.",
+      "El secundario tolera peor el colapso y suele requerir drenaje."
+     ]
+    },
+    {
+     "titulo": "Indicaciones de cirugía",
+     "puntos": [
+      "La recidiva indica cirugía por videotoracoscopia.",
+      "También la fuga aérea persistente, el neumotórax bilateral y las profesiones de riesgo, como pilotos.",
+      "El gran tamaño no es indicación de cirugía.",
+      "La cirugía reseca las bullas y añade pleurodesis.",
+      "Tras el primer episodio, dejar de fumar reduce la recidiva."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La BTS 2023 guía el tratamiento por los síntomas. Los pacientes asintomáticos o poco sintomáticos se tratan de forma conservadora.",
+     "fuente": "BTS 2023 · Guía de enfermedad pleural (revisión de actualizaciones)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11037506/",
+     "anio": 2023
+    },
+    {
+     "texto": "La BTS 2023 permite el manejo ambulatorio del neumotórax primario si hay buen soporte y seguimiento experto.",
+     "fuente": "BTS 2023 · Guía de enfermedad pleural (revisión de actualizaciones)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11037506/",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Neumotórax sintomático",
+     "r": "Tubo de drenaje con sello de agua."
+    },
+    {
+     "p": "Indicación quirúrgica más típica del neumotórax espontáneo",
+     "r": "La recidiva."
+    },
+    {
+     "p": "¿Es el gran tamaño indicación de cirugía?",
+     "r": "No."
+    },
+    {
+     "p": "Semiología del neumotórax",
+     "r": "Timpanismo y vibraciones vocales abolidas."
+    },
+    {
+     "p": "Joven alto y delgado con dolor torácico brusco y disnea",
+     "r": "Neumotórax espontáneo primario."
+    },
+    {
+     "p": "Neumotórax asintomático según la BTS 2023",
+     "r": "Tratamiento conservador."
+    }
+   ]
   },
   {
    "id": "neumo-16",
    "nombre": "Cáncer de pulmón y mediastino",
    "resumen": "Diagnóstico, estadificación y tratamiento del cáncer de pulmón, Pancoast y masas mediastínicas. El MIR pregunta la biopsia y la operabilidad.",
    "hechos": [
-    {"texto": "Pancoast: dolor cubital, síndrome de Horner y erosión costal.", "preguntas": ["2015-067", "2020-127"], "nota": ""},
-    {"texto": "El Pancoast se trata con quimiorradioterapia neoadyuvante seguida de cirugía.", "preguntas": ["2020-127"], "nota": ""},
-    {"texto": "La parálisis de la cuerda vocal izquierda sugiere lesión mediastínica o neoplasia pulmonar.", "preguntas": ["2009-044", "2016-127"], "nota": ""},
-    {"texto": "Carcinoma epidermoide localizado sin adenopatías ni metástasis: lobectomía directa.", "preguntas": ["2011-061"], "nota": ""},
-    {"texto": "Si no es operable, con VO2 máx menor de 10, se usa radioterapia estereotáxica.", "preguntas": ["2025-115"], "nota": ""},
-    {"texto": "Masa periférica con broncoscopia negativa: biopsia transparietal con cilindro.", "preguntas": ["2011-029"], "nota": ""},
-    {"texto": "Síndrome paraneoplásico en fumador: fibrobroncoscopia.", "preguntas": ["2012-009"], "nota": ""},
-    {"texto": "Masa mediastínica anterior con miastenia gravis: timoma.", "preguntas": ["2009-050"], "nota": ""},
-    {"texto": "La PET-TC con captación hiliar ipsilateral indica metástasis ganglionar ipsilateral.", "preguntas": ["2021-011"], "nota": ""},
-    {"texto": "El ensanchamiento mediastínico se estudia con TC.", "preguntas": ["2015-011", "2015-012"], "nota": ""},
-    {"texto": "Masa cavitada con invasión pleural en la pieza sugiere carcinoma primario.", "preguntas": ["2011-030"], "nota": ""},
-    {"texto": "La lesión de la imagen se localiza en el bronquio intermediario.", "preguntas": ["2019-001"], "nota": ""}
+    {
+     "texto": "Pancoast: dolor cubital, síndrome de Horner y erosión costal.",
+     "preguntas": [
+      "2015-067",
+      "2020-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Pancoast se trata con quimiorradioterapia neoadyuvante seguida de cirugía.",
+     "preguntas": [
+      "2020-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La parálisis de la cuerda vocal izquierda sugiere lesión mediastínica o neoplasia pulmonar.",
+     "preguntas": [
+      "2009-044",
+      "2016-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Carcinoma epidermoide localizado sin adenopatías ni metástasis: lobectomía directa.",
+     "preguntas": [
+      "2011-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si no es operable, con VO2 máx menor de 10, se usa radioterapia estereotáxica.",
+     "preguntas": [
+      "2025-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa periférica con broncoscopia negativa: biopsia transparietal con cilindro.",
+     "preguntas": [
+      "2011-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Síndrome paraneoplásico en fumador: fibrobroncoscopia.",
+     "preguntas": [
+      "2012-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa mediastínica anterior con miastenia gravis: timoma.",
+     "preguntas": [
+      "2009-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La PET-TC con captación hiliar ipsilateral indica metástasis ganglionar ipsilateral.",
+     "preguntas": [
+      "2021-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ensanchamiento mediastínico se estudia con TC.",
+     "preguntas": [
+      "2015-011",
+      "2015-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa cavitada con invasión pleural en la pieza sugiere carcinoma primario.",
+     "preguntas": [
+      "2011-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lesión de la imagen se localiza en el bronquio intermediario.",
+     "preguntas": [
+      "2019-001"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clínica y localización",
+     "puntos": [
+      "Pancoast: tumor del vértice que invade el plexo braquial y el ganglio estrellado.",
+      "Da dolor cubital, síndrome de Horner y erosión costal.",
+      "La parálisis de la cuerda vocal izquierda sugiere lesión mediastínica o neoplasia pulmonar.",
+      "El nervio recurrente izquierdo rodea el cayado aórtico y es vulnerable.",
+      "El bronquio intermediario está entre el bronquio del lóbulo superior derecho y los lóbulos medio e inferior.",
+      "El microcítico causa SIADH y Cushing ectópico. El epidermoide causa hipercalcemia por PTHrP."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Síndrome paraneoplásico en fumador: fibrobroncoscopia.",
+      "Masa periférica con broncoscopia negativa: biopsia transparietal con cilindro.",
+      "El ensanchamiento mediastínico se estudia con TC.",
+      "Una masa cavitada con invasión pleural en la pieza sugiere carcinoma primario. El epidermoide se cavita con frecuencia."
+     ]
+    },
+    {
+     "titulo": "Estadificación",
+     "puntos": [
+      "La PET-TC con captación hiliar ipsilateral indica metástasis ganglionar ipsilateral (N1).",
+      "Las adenopatías mediastínicas sospechosas se confirman con EBUS o mediastinoscopia.",
+      "El adenocarcinoma requiere estudio molecular: EGFR, ALK, ROS1 y PD-L1."
+     ]
+    },
+    {
+     "titulo": "Tratamiento y operabilidad",
+     "puntos": [
+      "Carcinoma epidermoide localizado sin adenopatías ni metástasis: lobectomía directa.",
+      "El Pancoast se trata con quimiorradioterapia neoadyuvante seguida de cirugía.",
+      "Un VO2 máx menor de 10 ml/kg/min indica alto riesgo quirúrgico.",
+      "Si no es operable, se usa radioterapia estereotáxica.",
+      "Antes de operar se valoran FEV1 y DLCO posoperatorios previstos.",
+      "El microcítico se trata con quimioterapia e inmunoterapia, no con cirugía."
+     ]
+    },
+    {
+     "titulo": "Masas mediastínicas",
+     "puntos": [
+      "Mediastino anterior: timoma, tumores germinales, tiroides y linfoma.",
+      "Masa mediastínica anterior con miastenia gravis: timoma.",
+      "Mediastino posterior: tumores neurogénicos."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La 9.ª edición del TNM rige desde 2025. Divide N2 en N2a, una estación, y N2b, varias estaciones.",
+     "fuente": "IASLC · 9.ª edición del TNM de cáncer de pulmón (revisión para radiólogos)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12165876/",
+     "anio": 2025
+    },
+    {
+     "texto": "La 9.ª edición divide M1c en M1c1, un sistema orgánico, y M1c2, varios sistemas. Ambos siguen en estadio IVB.",
+     "fuente": "IASLC · 9.ª edición del TNM de cáncer de pulmón (revisión para radiólogos)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12165876/",
+     "anio": 2025
+    },
+    {
+     "texto": "La recomendación europea de 2022 invita a estudiar el cribado con TC de baja dosis en fumadores de alto riesgo.",
+     "fuente": "Comisión Europea 2022 · Nueva recomendación del Consejo sobre cribado de cáncer",
+     "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_22_7548/IP_22_7548_EN.pdf",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Dolor cubital, síndrome de Horner y erosión costal",
+     "r": "Tumor de Pancoast."
+    },
+    {
+     "p": "Tratamiento del Pancoast",
+     "r": "Quimiorradioterapia neoadyuvante y cirugía."
+    },
+    {
+     "p": "Masa periférica con broncoscopia negativa",
+     "r": "Biopsia transparietal con cilindro."
+    },
+    {
+     "p": "Masa mediastínica anterior con miastenia gravis",
+     "r": "Timoma."
+    },
+    {
+     "p": "Parálisis de la cuerda vocal izquierda en un fumador",
+     "r": "Lesión mediastínica o neoplasia pulmonar."
+    },
+    {
+     "p": "¿Qué separa N2a de N2b en el TNM 9.ª edición?",
+     "r": "Una estación ganglionar frente a varias."
+    }
+   ]
   },
   {
    "id": "neumo-17",
    "nombre": "Síndrome de distrés respiratorio agudo",
    "resumen": "Definición, causas y fisiopatología del SDRA. El MIR pregunta la lesión de la membrana alveolocapilar y la PaO2/FiO2.",
    "hechos": [
-    {"texto": "El SDRA es un edema por lesión de la membrana alveolocapilar, con presión de enclavamiento normal.", "preguntas": ["2021-141", "2018-141", "2012-066"], "nota": ""},
-    {"texto": "Cursa con hipoxemia, shunt intrapulmonar y distensibilidad disminuida.", "preguntas": ["2026-158"], "nota": ""},
-    {"texto": "Requiere PaO2/FiO2 de 300 o menos e infiltrados bilaterales.", "preguntas": ["2026-158", "2023-208"], "nota": "En 2018-141 se dio como criterio PaO2/FiO2 de 200 o menos."},
-    {"texto": "La causa más frecuente es infecciosa.", "preguntas": ["2022-197"], "nota": ""}
+    {
+     "texto": "El SDRA es un edema por lesión de la membrana alveolocapilar, con presión de enclavamiento normal.",
+     "preguntas": [
+      "2021-141",
+      "2018-141",
+      "2012-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cursa con hipoxemia, shunt intrapulmonar y distensibilidad disminuida.",
+     "preguntas": [
+      "2026-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Requiere PaO2/FiO2 de 300 o menos e infiltrados bilaterales.",
+     "preguntas": [
+      "2026-158",
+      "2023-208"
+     ],
+     "nota": "En 2018-141 se dio como criterio PaO2/FiO2 de 200 o menos."
+    },
+    {
+     "texto": "La causa más frecuente es infecciosa.",
+     "preguntas": [
+      "2022-197"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Concepto",
+     "puntos": [
+      "El SDRA es un edema pulmonar no cardiogénico por lesión de la membrana alveolocapilar.",
+      "La presión de enclavamiento es normal, a diferencia del edema cardiogénico.",
+      "La causa más frecuente es infecciosa: neumonía y sepsis.",
+      "Otras causas: aspiración, politraumatismo, pancreatitis y transfusiones."
+     ]
+    },
+    {
+     "titulo": "Fisiopatología",
+     "puntos": [
+      "El líquido rico en proteínas inunda los alvéolos y forma membranas hialinas.",
+      "Los alvéolos inundados no ventilan y crean shunt intrapulmonar.",
+      "Por eso la hipoxemia responde mal al oxígeno.",
+      "La distensibilidad pulmonar disminuye y el pulmón se vuelve rígido.",
+      "La evolución pasa por una fase exudativa, otra proliferativa y, a veces, una fibrótica."
+     ]
+    },
+    {
+     "titulo": "Criterios diagnósticos (Berlín)",
+     "puntos": [
+      "Inicio en la primera semana tras la agresión.",
+      "Infiltrados bilaterales no explicados por derrame, atelectasia ni nódulos.",
+      "Edema no explicado por insuficiencia cardiaca ni sobrecarga de volumen.",
+      "PaO2/FiO2 de 300 o menos con PEEP de 5 o más. Leve 200-300, moderado 100-200, grave 100 o menos.",
+      "La definición antigua de 1994 exigía 200 o menos. Por eso una pregunta de 2018 usó ese corte."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Se trata la causa y se aplica ventilación protectora.",
+      "Volumen corriente de 6 ml/kg de peso ideal y presión meseta menor de 30 cmH2O.",
+      "La PEEP recluta alvéolos y mejora la oxigenación.",
+      "En el SDRA moderado-grave, el decúbito prono reduce la mortalidad.",
+      "Se usa una estrategia restrictiva de fluidos si no hay shock.",
+      "En el SDRA grave refractario se valoran bloqueo neuromuscular y ECMO."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La definición global de 2023 acepta SpO2/FiO2 de 315 o menos si la SpO2 es de 97 % o menos.",
+     "fuente": "Matthay et al. 2023 · Nueva definición global del SDRA (AJRCCM)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/",
+     "anio": 2023
+    },
+    {
+     "texto": "Añade el SDRA no intubado: alto flujo nasal de 30 l/min o más, o VMNI o CPAP con 5 cmH2O o más.",
+     "fuente": "Matthay et al. 2023 · Nueva definición global del SDRA (AJRCCM)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/",
+     "anio": 2023
+    },
+    {
+     "texto": "La definición acepta la ecografía pulmonar para ver la afectación bilateral si el operador está entrenado.",
+     "fuente": "Matthay et al. 2023 · Nueva definición global del SDRA (AJRCCM)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Presión de enclavamiento en el SDRA",
+     "r": "Normal."
+    },
+    {
+     "p": "Criterio de oxigenación del SDRA (Berlín)",
+     "r": "PaO2/FiO2 de 300 o menos."
+    },
+    {
+     "p": "Causa más frecuente de SDRA",
+     "r": "Infecciosa."
+    },
+    {
+     "p": "Mecanismo principal de la hipoxemia del SDRA",
+     "r": "Shunt intrapulmonar."
+    },
+    {
+     "p": "Volumen corriente en la ventilación protectora",
+     "r": "6 ml/kg de peso ideal."
+    },
+    {
+     "p": "Umbral de SpO2/FiO2 en la definición global de 2023",
+     "r": "315 o menos."
+    }
+   ]
   },
   {
    "id": "neumo-18",
    "nombre": "Trastornos respiratorios del sueño y neuromusculares",
    "resumen": "Apnea obstructiva y central del sueño e hipoventilación neuromuscular. El MIR pregunta cuándo indicar CPAP.",
    "hechos": [
-    {"texto": "IAH moderado sin somnolencia ni riesgo cardiovascular: medidas higiénico-dietéticas.", "preguntas": ["2013-053", "2022-134"], "nota": ""},
-    {"texto": "La CPAP se prioriza con IAH de 15 o más y Epworth mayor de 10.", "preguntas": ["2026-157"], "nota": ""},
-    {"texto": "La HTA refractaria con cefalea matutina e hipersomnia se estudia con polisomnografía.", "preguntas": ["2015-053", "2014-136"], "nota": ""},
-    {"texto": "La apnea central en la insuficiencia cardiaca se trata optimizando la insuficiencia cardiaca.", "preguntas": ["2024-122"], "nota": ""},
-    {"texto": "ELA con hipercapnia y ortopnea: ventilación mecánica no invasiva.", "preguntas": ["2024-127"], "nota": ""},
-    {"texto": "La reducción parcial del flujo con desaturación en la poligrafía es una hipopnea.", "preguntas": ["2022-025"], "nota": ""}
+    {
+     "texto": "IAH moderado sin somnolencia ni riesgo cardiovascular: medidas higiénico-dietéticas.",
+     "preguntas": [
+      "2013-053",
+      "2022-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La CPAP se prioriza con IAH de 15 o más y Epworth mayor de 10.",
+     "preguntas": [
+      "2026-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La HTA refractaria con cefalea matutina e hipersomnia se estudia con polisomnografía.",
+     "preguntas": [
+      "2015-053",
+      "2014-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La apnea central en la insuficiencia cardiaca se trata optimizando la insuficiencia cardiaca.",
+     "preguntas": [
+      "2024-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "ELA con hipercapnia y ortopnea: ventilación mecánica no invasiva.",
+     "preguntas": [
+      "2024-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reducción parcial del flujo con desaturación en la poligrafía es una hipopnea.",
+     "preguntas": [
+      "2022-025"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Conceptos de la apnea obstructiva",
+     "puntos": [
+      "Apnea: cese del flujo durante 10 segundos o más.",
+      "Hipopnea: reducción parcial del flujo con desaturación o microdespertar.",
+      "IAH: apneas más hipopneas por hora. Leve 5-14, moderado 15-29, grave 30 o más.",
+      "La obesidad, el sexo masculino y las alteraciones craneofaciales son factores de riesgo."
+     ]
+    },
+    {
+     "titulo": "Clínica y diagnóstico",
+     "puntos": [
+      "Ronquido, apneas observadas, hipersomnia diurna y cefalea matutina.",
+      "Se asocia a HTA, sobre todo refractaria, y a arritmias.",
+      "La HTA refractaria con cefalea matutina e hipersomnia se estudia con polisomnografía.",
+      "La poligrafía respiratoria es válida cuando la sospecha es alta.",
+      "La escala de Epworth mide la somnolencia diurna.",
+      "La polisomnografía es la prueba de referencia."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Todos reciben medidas higiénico-dietéticas: perder peso, evitar alcohol y sedantes, y dormir de lado.",
+      "IAH moderado sin somnolencia ni riesgo cardiovascular: solo medidas higiénico-dietéticas.",
+      "La CPAP se prioriza con IAH de 15 o más y Epworth mayor de 10.",
+      "Los dispositivos de avance mandibular son alternativa en casos leves o moderados."
+     ]
+    },
+    {
+     "titulo": "Apnea central",
+     "puntos": [
+      "Cesa el esfuerzo respiratorio, no solo el flujo.",
+      "En la insuficiencia cardiaca aparece como respiración de Cheyne-Stokes.",
+      "Se trata optimizando la insuficiencia cardiaca.",
+      "La servoventilación adaptativa está contraindicada con FEVI reducida de 45 % o menos."
+     ]
+    },
+    {
+     "titulo": "Hipoventilación neuromuscular",
+     "puntos": [
+      "La debilidad muscular causa hipercapnia, primero nocturna.",
+      "ELA con hipercapnia y ortopnea: ventilación mecánica no invasiva.",
+      "La VMNI mejora la supervivencia y la calidad de vida en la ELA.",
+      "Otra indicación de VMNI en la ELA es la FVC menor del 50 %."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ensayo SURMOUNT-OSA (2024) muestra que tirzepatida reduce el IAH frente a placebo en apnea obstructiva moderada-grave con obesidad.",
+     "fuente": "SURMOUNT-OSA (NEJM 2024) · Tirzepatida en apnea obstructiva y obesidad",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38912654/",
+     "anio": 2024
+    },
+    {
+     "texto": "El beneficio de tirzepatida aparece con y sin CPAP. Es un ensayo, no una guía.",
+     "fuente": "SURMOUNT-OSA (NEJM 2024) · Tirzepatida en apnea obstructiva y obesidad",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38912654/",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "IAH moderado sin somnolencia ni riesgo cardiovascular",
+     "r": "Medidas higiénico-dietéticas."
+    },
+    {
+     "p": "¿Cuándo se prioriza la CPAP?",
+     "r": "IAH de 15 o más y Epworth mayor de 10."
+    },
+    {
+     "p": "ELA con hipercapnia y ortopnea",
+     "r": "Ventilación mecánica no invasiva."
+    },
+    {
+     "p": "Reducción parcial del flujo con desaturación en la poligrafía",
+     "r": "Hipopnea."
+    },
+    {
+     "p": "Apnea central en la insuficiencia cardiaca: tratamiento",
+     "r": "Optimizar la insuficiencia cardiaca."
+    },
+    {
+     "p": "Fármaco que redujo el IAH en el ensayo SURMOUNT-OSA",
+     "r": "Tirzepatida."
+    }
+   ]
   }
  ],
  "asignacion": {
-  "2009-038": "neumo-03", "2009-039": "neumo-04", "2009-041": "neumo-06", "2009-042": "neumo-10",
-  "2009-044": "neumo-16", "2009-045": "neumo-12", "2009-047": "neumo-13", "2009-049": "neumo-15",
-  "2009-050": "neumo-16", "2009-084": "neumo-11", "2009-248": "neumo-01",
-  "2010-009": "neumo-13", "2010-010": "neumo-13", "2010-011": "neumo-09", "2010-015": "neumo-16",
-  "2010-018": "neumo-11", "2010-052": "neumo-05", "2010-053": "neumo-02", "2010-054": "neumo-07",
-  "2010-055": "neumo-06", "2010-056": "neumo-10", "2010-058": "neumo-13", "2010-059": "neumo-14",
+  "2009-038": "neumo-03",
+  "2009-039": "neumo-04",
+  "2009-041": "neumo-06",
+  "2009-042": "neumo-10",
+  "2009-044": "neumo-16",
+  "2009-045": "neumo-12",
+  "2009-047": "neumo-13",
+  "2009-049": "neumo-15",
+  "2009-050": "neumo-16",
+  "2009-084": "neumo-11",
+  "2009-248": "neumo-01",
+  "2010-009": "neumo-13",
+  "2010-010": "neumo-13",
+  "2010-011": "neumo-09",
+  "2010-015": "neumo-16",
+  "2010-018": "neumo-11",
+  "2010-052": "neumo-05",
+  "2010-053": "neumo-02",
+  "2010-054": "neumo-07",
+  "2010-055": "neumo-06",
+  "2010-056": "neumo-10",
+  "2010-058": "neumo-13",
+  "2010-059": "neumo-14",
   "2010-227": "neumo-03",
-  "2011-009": "neumo-15", "2011-010": "neumo-15", "2011-011": "neumo-13", "2011-012": "neumo-13",
-  "2011-014": "neumo-02", "2011-029": "neumo-16", "2011-030": "neumo-16", "2011-056": "neumo-02",
-  "2011-057": "neumo-04", "2011-058": "neumo-06", "2011-059": "neumo-11", "2011-060": "neumo-13",
-  "2011-061": "neumo-16", "2011-233": "neumo-07",
-  "2012-007": "neumo-10", "2012-008": "neumo-10", "2012-009": "neumo-16", "2012-023": "neumo-09",
-  "2012-058": "neumo-03", "2012-059": "neumo-04", "2012-061": "neumo-05", "2012-062": "neumo-07",
-  "2012-063": "neumo-06", "2012-064": "neumo-14", "2012-065": "neumo-13", "2012-066": "neumo-17",
-  "2012-067": "neumo-02", "2012-112": "neumo-14", "2012-228": "neumo-10",
-  "2013-009": "neumo-15", "2013-010": "neumo-15", "2013-011": "neumo-10", "2013-012": "neumo-10",
-  "2013-050": "neumo-04", "2013-051": "neumo-07", "2013-052": "neumo-06", "2013-053": "neumo-18",
-  "2013-054": "neumo-05", "2013-055": "neumo-03", "2013-056": "neumo-02", "2013-057": "neumo-14",
-  "2013-095": "neumo-13", "2013-105": "neumo-11", "2013-111": "neumo-09", "2013-231": "neumo-05",
-  "2014-005": "neumo-10", "2014-006": "neumo-10", "2014-133": "neumo-07", "2014-135": "neumo-05",
-  "2014-136": "neumo-18", "2014-137": "neumo-04", "2014-138": "neumo-14", "2014-139": "neumo-14",
-  "2014-140": "neumo-05", "2014-141": "neumo-08", "2014-156": "neumo-11", "2014-186": "neumo-07",
-  "2015-011": "neumo-16", "2015-012": "neumo-16", "2015-013": "neumo-05", "2015-014": "neumo-05",
-  "2015-053": "neumo-18", "2015-058": "neumo-07", "2015-059": "neumo-06", "2015-060": "neumo-06",
-  "2015-061": "neumo-06", "2015-062": "neumo-04", "2015-063": "neumo-12", "2015-065": "neumo-02",
-  "2015-067": "neumo-16", "2015-211": "neumo-01", "2015-228": "neumo-13",
-  "2016-017": "neumo-09", "2016-021": "neumo-10", "2016-022": "neumo-10", "2016-106": "neumo-14",
-  "2016-119": "neumo-07", "2016-121": "neumo-04", "2016-122": "neumo-06", "2016-123": "neumo-04",
-  "2016-124": "neumo-14", "2016-125": "neumo-02", "2016-126": "neumo-13", "2016-127": "neumo-16",
-  "2016-143": "neumo-11", "2016-228": "neumo-05",
-  "2017-022": "neumo-09", "2017-023": "neumo-02", "2017-024": "neumo-03", "2017-025": "neumo-13",
-  "2017-034": "neumo-10", "2017-146": "neumo-07", "2017-147": "neumo-14", "2017-149": "neumo-06",
-  "2017-150": "neumo-04", "2017-151": "neumo-10", "2017-152": "neumo-14", "2017-153": "neumo-02",
-  "2017-196": "neumo-11", "2017-231": "neumo-14",
-  "2018-016": "neumo-09", "2018-017": "neumo-15", "2018-018": "neumo-13", "2018-021": "neumo-11",
-  "2018-139": "neumo-07", "2018-141": "neumo-17", "2018-142": "neumo-05", "2018-143": "neumo-05",
-  "2018-145": "neumo-03", "2018-146": "neumo-02", "2018-230": "neumo-10",
-  "2019-001": "neumo-16", "2019-021": "neumo-02", "2019-048": "neumo-01", "2019-147": "neumo-07",
-  "2019-150": "neumo-06", "2019-151": "neumo-04", "2019-152": "neumo-10", "2019-153": "neumo-14",
-  "2019-154": "neumo-02", "2019-155": "neumo-13",
-  "2020-015": "neumo-11", "2020-026": "neumo-09", "2020-115": "neumo-14", "2020-117": "neumo-10",
-  "2020-118": "neumo-06", "2020-127": "neumo-16", "2020-128": "neumo-04", "2020-133": "neumo-14",
+  "2011-009": "neumo-15",
+  "2011-010": "neumo-15",
+  "2011-011": "neumo-13",
+  "2011-012": "neumo-13",
+  "2011-014": "neumo-02",
+  "2011-029": "neumo-16",
+  "2011-030": "neumo-16",
+  "2011-056": "neumo-02",
+  "2011-057": "neumo-04",
+  "2011-058": "neumo-06",
+  "2011-059": "neumo-11",
+  "2011-060": "neumo-13",
+  "2011-061": "neumo-16",
+  "2011-233": "neumo-07",
+  "2012-007": "neumo-10",
+  "2012-008": "neumo-10",
+  "2012-009": "neumo-16",
+  "2012-023": "neumo-09",
+  "2012-058": "neumo-03",
+  "2012-059": "neumo-04",
+  "2012-061": "neumo-05",
+  "2012-062": "neumo-07",
+  "2012-063": "neumo-06",
+  "2012-064": "neumo-14",
+  "2012-065": "neumo-13",
+  "2012-066": "neumo-17",
+  "2012-067": "neumo-02",
+  "2012-112": "neumo-14",
+  "2012-228": "neumo-10",
+  "2013-009": "neumo-15",
+  "2013-010": "neumo-15",
+  "2013-011": "neumo-10",
+  "2013-012": "neumo-10",
+  "2013-050": "neumo-04",
+  "2013-051": "neumo-07",
+  "2013-052": "neumo-06",
+  "2013-053": "neumo-18",
+  "2013-054": "neumo-05",
+  "2013-055": "neumo-03",
+  "2013-056": "neumo-02",
+  "2013-057": "neumo-14",
+  "2013-095": "neumo-13",
+  "2013-105": "neumo-11",
+  "2013-111": "neumo-09",
+  "2013-231": "neumo-05",
+  "2014-005": "neumo-10",
+  "2014-006": "neumo-10",
+  "2014-133": "neumo-07",
+  "2014-135": "neumo-05",
+  "2014-136": "neumo-18",
+  "2014-137": "neumo-04",
+  "2014-138": "neumo-14",
+  "2014-139": "neumo-14",
+  "2014-140": "neumo-05",
+  "2014-141": "neumo-08",
+  "2014-156": "neumo-11",
+  "2014-186": "neumo-07",
+  "2015-011": "neumo-16",
+  "2015-012": "neumo-16",
+  "2015-013": "neumo-05",
+  "2015-014": "neumo-05",
+  "2015-053": "neumo-18",
+  "2015-058": "neumo-07",
+  "2015-059": "neumo-06",
+  "2015-060": "neumo-06",
+  "2015-061": "neumo-06",
+  "2015-062": "neumo-04",
+  "2015-063": "neumo-12",
+  "2015-065": "neumo-02",
+  "2015-067": "neumo-16",
+  "2015-211": "neumo-01",
+  "2015-228": "neumo-13",
+  "2016-017": "neumo-09",
+  "2016-021": "neumo-10",
+  "2016-022": "neumo-10",
+  "2016-106": "neumo-14",
+  "2016-119": "neumo-07",
+  "2016-121": "neumo-04",
+  "2016-122": "neumo-06",
+  "2016-123": "neumo-04",
+  "2016-124": "neumo-14",
+  "2016-125": "neumo-02",
+  "2016-126": "neumo-13",
+  "2016-127": "neumo-16",
+  "2016-143": "neumo-11",
+  "2016-228": "neumo-05",
+  "2017-022": "neumo-09",
+  "2017-023": "neumo-02",
+  "2017-024": "neumo-03",
+  "2017-025": "neumo-13",
+  "2017-034": "neumo-10",
+  "2017-146": "neumo-07",
+  "2017-147": "neumo-14",
+  "2017-149": "neumo-06",
+  "2017-150": "neumo-04",
+  "2017-151": "neumo-10",
+  "2017-152": "neumo-14",
+  "2017-153": "neumo-02",
+  "2017-196": "neumo-11",
+  "2017-231": "neumo-14",
+  "2018-016": "neumo-09",
+  "2018-017": "neumo-15",
+  "2018-018": "neumo-13",
+  "2018-021": "neumo-11",
+  "2018-139": "neumo-07",
+  "2018-141": "neumo-17",
+  "2018-142": "neumo-05",
+  "2018-143": "neumo-05",
+  "2018-145": "neumo-03",
+  "2018-146": "neumo-02",
+  "2018-230": "neumo-10",
+  "2019-001": "neumo-16",
+  "2019-021": "neumo-02",
+  "2019-048": "neumo-01",
+  "2019-147": "neumo-07",
+  "2019-150": "neumo-06",
+  "2019-151": "neumo-04",
+  "2019-152": "neumo-10",
+  "2019-153": "neumo-14",
+  "2019-154": "neumo-02",
+  "2019-155": "neumo-13",
+  "2020-015": "neumo-11",
+  "2020-026": "neumo-09",
+  "2020-115": "neumo-14",
+  "2020-117": "neumo-10",
+  "2020-118": "neumo-06",
+  "2020-127": "neumo-16",
+  "2020-128": "neumo-04",
+  "2020-133": "neumo-14",
   "2020-164": "neumo-09",
-  "2021-011": "neumo-16", "2021-018": "neumo-09", "2021-030": "neumo-01", "2021-141": "neumo-17",
-  "2021-144": "neumo-14", "2021-145": "neumo-08", "2021-146": "neumo-09", "2021-181": "neumo-10",
-  "2022-014": "neumo-13", "2022-025": "neumo-18", "2022-031": "neumo-01", "2022-131": "neumo-15",
-  "2022-132": "neumo-04", "2022-133": "neumo-06", "2022-134": "neumo-18", "2022-135": "neumo-10",
-  "2022-136": "neumo-12", "2022-179": "neumo-09", "2022-197": "neumo-17", "2022-206": "neumo-14",
+  "2021-011": "neumo-16",
+  "2021-018": "neumo-09",
+  "2021-030": "neumo-01",
+  "2021-141": "neumo-17",
+  "2021-144": "neumo-14",
+  "2021-145": "neumo-08",
+  "2021-146": "neumo-09",
+  "2021-181": "neumo-10",
+  "2022-014": "neumo-13",
+  "2022-025": "neumo-18",
+  "2022-031": "neumo-01",
+  "2022-131": "neumo-15",
+  "2022-132": "neumo-04",
+  "2022-133": "neumo-06",
+  "2022-134": "neumo-18",
+  "2022-135": "neumo-10",
+  "2022-136": "neumo-12",
+  "2022-179": "neumo-09",
+  "2022-197": "neumo-17",
+  "2022-206": "neumo-14",
   "2022-207": "neumo-07",
-  "2023-007": "neumo-08", "2023-126": "neumo-09", "2023-127": "neumo-06", "2023-129": "neumo-13",
-  "2023-207": "neumo-12", "2023-208": "neumo-17", "2023-209": "neumo-10",
-  "2024-031": "neumo-01", "2024-121": "neumo-07", "2024-122": "neumo-18", "2024-123": "neumo-05",
-  "2024-124": "neumo-10", "2024-125": "neumo-06", "2024-126": "neumo-04", "2024-127": "neumo-18",
-  "2024-128": "neumo-03", "2024-185": "neumo-06", "2024-202": "neumo-13",
-  "2025-016": "neumo-10", "2025-109": "neumo-01", "2025-110": "neumo-08", "2025-111": "neumo-02",
-  "2025-112": "neumo-06", "2025-113": "neumo-07", "2025-114": "neumo-10", "2025-115": "neumo-16",
+  "2023-007": "neumo-08",
+  "2023-126": "neumo-09",
+  "2023-127": "neumo-06",
+  "2023-129": "neumo-13",
+  "2023-207": "neumo-12",
+  "2023-208": "neumo-17",
+  "2023-209": "neumo-10",
+  "2024-031": "neumo-01",
+  "2024-121": "neumo-07",
+  "2024-122": "neumo-18",
+  "2024-123": "neumo-05",
+  "2024-124": "neumo-10",
+  "2024-125": "neumo-06",
+  "2024-126": "neumo-04",
+  "2024-127": "neumo-18",
+  "2024-128": "neumo-03",
+  "2024-185": "neumo-06",
+  "2024-202": "neumo-13",
+  "2025-016": "neumo-10",
+  "2025-109": "neumo-01",
+  "2025-110": "neumo-08",
+  "2025-111": "neumo-02",
+  "2025-112": "neumo-06",
+  "2025-113": "neumo-07",
+  "2025-114": "neumo-10",
+  "2025-115": "neumo-16",
   "2025-190": "neumo-13",
-  "2026-022": "neumo-06", "2026-080": "neumo-15", "2026-108": "neumo-07", "2026-114": "neumo-06",
-  "2026-156": "neumo-13", "2026-157": "neumo-18", "2026-158": "neumo-17", "2026-159": "neumo-13",
-  "2026-160": "neumo-08", "2026-162": "neumo-09", "2026-163": "neumo-10"
+  "2026-022": "neumo-06",
+  "2026-080": "neumo-15",
+  "2026-108": "neumo-07",
+  "2026-114": "neumo-06",
+  "2026-156": "neumo-13",
+  "2026-157": "neumo-18",
+  "2026-158": "neumo-17",
+  "2026-159": "neumo-13",
+  "2026-160": "neumo-08",
+  "2026-162": "neumo-09",
+  "2026-163": "neumo-10"
  }
 }

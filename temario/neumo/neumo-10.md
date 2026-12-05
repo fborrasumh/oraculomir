@@ -31,5 +31,62 @@ flowchart TD
   C --> E["Histiocitosis X"]
 ```
 
+## Desarrollo
+
+### Fibrosis pulmonar idiopática
+
+- Afecta a varones mayores de 60 años, a menudo fumadores, con disnea, tos seca y crepitantes velcro.
+- La TC muestra patrón reticular subpleural basal con panal. Su histología es la neumonía intersticial usual.
+- Da patrón restrictivo con DLCO disminuida.
+- Los síntomas sistémicos sugieren otro diagnóstico, como una conectivopatía.
+- Pirfenidona y nintedanib frenan el deterioro funcional. Los corticoides no se usan.
+
+### Otras neumonías intersticiales
+
+- La NINE es el patrón más asociado a conectivopatías. Responde mejor a corticoides que la FPI.
+- La neumonía organizada da consolidaciones migratorias. Puede ser criptogénica o por fármacos como la amiodarona.
+- La neumonía eosinófila crónica da infiltrados periféricos y eosinofilia periférica. Responde a corticoides.
+
+### Neumonitis por hipersensibilidad
+
+- Se debe a inhalación de antígenos orgánicos: aves, hongos o humidificadores.
+- No cursa con eosinofilia. El LBA muestra linfocitosis con cociente CD4/CD8 bajo.
+- El tratamiento clave es retirar el antígeno.
+- La TC muestra vidrio deslustrado, nódulos centrolobulillares y atrapamiento aéreo en mosaico.
+
+### Proteinosis alveolar
+
+- La forma autoinmune se debe a anticuerpos contra el GM-CSF.
+- El LBA es lechoso y PAS positivo. Aquí sí tiene valor diagnóstico, a diferencia de la FPI.
+- No se trata con corticoides. Se usan lavado pulmonar total, GM-CSF, plasmaféresis o rituximab.
+
+### Enfermedades quísticas
+
+- Mujer joven con neumotórax y quistes difusos de pared fina: linfangioleiomiomatosis.
+- La LAM se asocia a esclerosis tuberosa, quilotórax y angiomiolipomas renales. Se trata con sirolimus.
+- Fumador joven con neumotórax y quistes y nódulos en campos superiores: histiocitosis X.
+- La histiocitosis respeta los ángulos costofrénicos. El tratamiento básico es dejar de fumar.
+
+## Novedades que aún no han caído
+
+- La guía de 2022 define la fibrosis pulmonar progresiva en EPID no FPI. Exige 2 de 3 criterios en un año. <sub>([ATS/ERS/JRS/ALAT 2022 · Guía de FPI y fibrosis pulmonar progresiva](https://pmc.ncbi.nlm.nih.gov/articles/9851481))</sub>
+- Los criterios son empeoramiento clínico, caída funcional o progresión radiológica. La guía sugiere nintedanib en esta fibrosis progresiva. <sub>([ATS/ERS/JRS/ALAT 2022 · Guía de FPI y fibrosis pulmonar progresiva](https://pmc.ncbi.nlm.nih.gov/articles/9851481))</sub>
+- La guía acepta la criobiopsia transbronquial como alternativa a la biopsia quirúrgica en centros con experiencia. <sub>([ATS/ERS/JRS/ALAT 2022 · Guía de FPI y fibrosis pulmonar progresiva](https://pmc.ncbi.nlm.nih.gov/articles/9851481))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>TC típica de la FPI</summary>Patrón reticular basal subpleural con panal.</details>
+
+<details><summary>Antifibróticos de la FPI</summary>Pirfenidona y nintedanib.</details>
+
+<details><summary>Mujer joven con neumotórax y quistes difusos de pared fina</summary>Linfangioleiomiomatosis.</details>
+
+<details><summary>Patrón intersticial más asociado a conectivopatías</summary>NINE.</details>
+
+<details><summary>¿En qué EPID tiene valor diagnóstico el LBA?</summary>Proteinosis alveolar.</details>
+
+<details><summary>¿Qué antifibrótico sugiere la guía de 2022 en la fibrosis progresiva no FPI?</summary>Nintedanib.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._
