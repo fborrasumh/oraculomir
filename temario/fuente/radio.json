@@ -6,48 +6,484 @@
    "nombre": "Radiología de tórax",
    "resumen": "Signo de la silueta, atelectasias, masas pulmonares y mediastínicas, diafragma y aorta. El MIR pregunta sobre todo la atelectasia lobar por carcinoma broncogénico central.",
    "hechos": [
-    {"texto": "Una atelectasia lobar en un fumador sugiere primero un carcinoma broncogénico central.", "preguntas": ["2014-007", "2014-008", "2019-022"], "nota": ""},
-    {"texto": "La Rx de tórax puede mostrar colapso del lóbulo superior izquierdo, del lóbulo superior derecho o del lóbulo inferior izquierdo.", "preguntas": ["2014-007", "2019-022", "2023-025"], "nota": ""},
-    {"texto": "Una tumoración broncopulmonar central con adenopatías en un fumador sugiere carcinoma de células pequeñas.", "preguntas": ["2013-007", "2013-008"], "nota": ""},
-    {"texto": "Una masa que borra el borde cardiaco derecho en la Rx PA está en el lóbulo medio.", "preguntas": ["2009-046"], "nota": ""},
-    {"texto": "La Rx PA en espiración forzada ayuda a detectar un neumotórax mínimo.", "preguntas": ["2015-064"], "nota": ""},
-    {"texto": "La hernia de Bochdalek es un defecto diafragmático posterior visible en la Rx de tórax.", "preguntas": ["2016-023"], "nota": ""},
-    {"texto": "La hernia de hiato aparece en la Rx de tórax y puede causar dolor centrotorácico.", "preguntas": ["2022-013"], "nota": ""},
-    {"texto": "La Rx de tórax puede mostrar un patrón miliar.", "preguntas": ["2016-020"], "nota": ""},
-    {"texto": "El hematoma intramural aórtico tiene una imagen característica en la TC sin contraste.", "preguntas": ["2019-010"], "nota": ""},
-    {"texto": "En el politraumatizado la TC puede mostrar derrame pleural, derrame pericárdico y ensanchamiento mediastínico.", "preguntas": ["2018-140"], "nota": ""}
+    {
+     "texto": "Una atelectasia lobar en un fumador sugiere primero un carcinoma broncogénico central.",
+     "preguntas": [
+      "2014-007",
+      "2014-008",
+      "2019-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La Rx de tórax puede mostrar colapso del lóbulo superior izquierdo, del lóbulo superior derecho o del lóbulo inferior izquierdo.",
+     "preguntas": [
+      "2014-007",
+      "2019-022",
+      "2023-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una tumoración broncopulmonar central con adenopatías en un fumador sugiere carcinoma de células pequeñas.",
+     "preguntas": [
+      "2013-007",
+      "2013-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una masa que borra el borde cardiaco derecho en la Rx PA está en el lóbulo medio.",
+     "preguntas": [
+      "2009-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La Rx PA en espiración forzada ayuda a detectar un neumotórax mínimo.",
+     "preguntas": [
+      "2015-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hernia de Bochdalek es un defecto diafragmático posterior visible en la Rx de tórax.",
+     "preguntas": [
+      "2016-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hernia de hiato aparece en la Rx de tórax y puede causar dolor centrotorácico.",
+     "preguntas": [
+      "2022-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La Rx de tórax puede mostrar un patrón miliar.",
+     "preguntas": [
+      "2016-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hematoma intramural aórtico tiene una imagen característica en la TC sin contraste.",
+     "preguntas": [
+      "2019-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el politraumatizado la TC puede mostrar derrame pleural, derrame pericárdico y ensanchamiento mediastínico.",
+     "preguntas": [
+      "2018-140"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Signo de la silueta",
+     "puntos": [
+      "Dos estructuras de igual densidad en contacto pierden el borde que las separa.",
+      "Una lesión que borra el borde cardiaco derecho está en el lóbulo medio, porque contacta con la aurícula derecha.",
+      "Si borra el borde cardiaco izquierdo, está en la língula.",
+      "Si borra un hemidiafragma, está en el lóbulo inferior de ese lado.",
+      "Si el borde cardiaco se ve nítido, la lesión es posterior, por ejemplo en el lóbulo inferior."
+     ]
+    },
+    {
+     "titulo": "Atelectasia lobar",
+     "puntos": [
+      "La atelectasia es la pérdida de volumen de un lóbulo por obstrucción bronquial.",
+      "Signos directos: desplazamiento de cisuras y aumento de densidad del lóbulo.",
+      "Signos indirectos: elevación del hemidiafragma, desplazamiento del mediastino hacia el lado afecto e hiperinsuflación compensadora.",
+      "En un fumador adulto, la primera sospecha es un carcinoma broncogénico central que obstruye el bronquio.",
+      "El siguiente paso es la TC de tórax y la broncoscopia con biopsia."
+     ]
+    },
+    {
+     "titulo": "Patrones de colapso que pregunta el MIR",
+     "puntos": [
+      "Lóbulo superior derecho: la cisura menor sube. Una masa hiliar da el signo de la S de Golden.",
+      "Lóbulo superior izquierdo: aparece un velo difuso en el hemitórax izquierdo, sin borde neto, que borra el borde cardiaco izquierdo.",
+      "Lóbulo inferior izquierdo: aparece un triángulo denso retrocardiaco que borra el hemidiafragma izquierdo medial.",
+      "El colapso del lóbulo medio borra el borde cardiaco derecho."
+     ]
+    },
+    {
+     "titulo": "Masas y patrones pulmonares",
+     "puntos": [
+      "Una masa central con grandes adenopatías hiliares y mediastínicas en un fumador sugiere carcinoma de células pequeñas.",
+      "El carcinoma epidermoide también es central y puede cavitarse. El adenocarcinoma suele ser periférico.",
+      "El patrón miliar son nódulos de 1-3 mm difusos y uniformes.",
+      "Sus causas típicas son la tuberculosis miliar, las metástasis hematógenas, la sarcoidosis y la silicosis."
+     ]
+    },
+    {
+     "titulo": "Pleura, diafragma y mediastino",
+     "puntos": [
+      "La Rx en espiración forzada reduce el volumen pulmonar y hace más visible un neumotórax pequeño.",
+      "La hernia de Bochdalek es posterolateral y suele ser izquierda. La de Morgagni es anterior y suele ser derecha.",
+      "La hernia de hiato aparece como una masa retrocardiaca, a menudo con nivel hidroaéreo.",
+      "Puede causar dolor centrotorácico y simular un origen cardiaco."
+     ]
+    },
+    {
+     "titulo": "Aorta y politraumatismo",
+     "puntos": [
+      "El hematoma intramural es un sangrado en la media aórtica sin desgarro intimal visible.",
+      "En la TC sin contraste aparece como una semiluna hiperdensa en la pared aórtica.",
+      "No tiene flap intimal ni doble luz, a diferencia de la disección clásica.",
+      "En el politraumatizado, el ensanchamiento mediastínico sugiere lesión aórtica. La angio-TC confirma el diagnóstico.",
+      "La TC también muestra derrame pleural y derrame pericárdico."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La Recomendación del Consejo de la UE de 2022 invita a valorar el cribado de cáncer de pulmón con TC de baja dosis en grandes fumadores y exfumadores. Pide combinarlo con prevención y deshabituación tabáquica.",
+     "fuente": "Comisión Europea 2022 · Nota de prensa sobre la nueva recomendación de cribado de cáncer",
+     "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_22_7548/IP_22_7548_EN.pdf",
+     "anio": 2022
+    },
+    {
+     "texto": "La guía ESC 2024 de enfermedad arterial periférica y aórtica da recomendación de clase I a la reparación endovascular (TEVAR) del hematoma intramural tipo B complicado.",
+     "fuente": "ESC 2024 · Guía de enfermedades arteriales periféricas y aórticas (resumen del ACC)",
+     "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/09/03/18/59/2024-esc-guidelines-for-pad-esc-2024",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Fumador con atelectasia lobar en la Rx. ¿Primera sospecha?",
+     "r": "Carcinoma broncogénico central que obstruye el bronquio."
+    },
+    {
+     "p": "Una masa borra el borde cardiaco derecho en la Rx PA. ¿Dónde está?",
+     "r": "En el lóbulo medio."
+    },
+    {
+     "p": "Masa central con adenopatías mediastínicas en un fumador. ¿Tipo histológico más probable?",
+     "r": "Carcinoma de células pequeñas."
+    },
+    {
+     "p": "¿Qué proyección ayuda a ver un neumotórax mínimo?",
+     "r": "La Rx PA en espiración forzada."
+    },
+    {
+     "p": "¿Cómo se ve el hematoma intramural aórtico en la TC sin contraste?",
+     "r": "Como una semiluna hiperdensa en la pared aórtica, sin flap ni doble luz."
+    },
+    {
+     "p": "¿Qué prueba invita a valorar la UE desde 2022 para el cribado de cáncer de pulmón?",
+     "r": "La TC de baja dosis en grandes fumadores y exfumadores."
+    }
+   ]
   },
   {
    "id": "radio-02",
    "nombre": "Radiología de abdomen y pelvis",
    "resumen": "TC, ecografía y RM de hígado, vía biliar, páncreas, bazo, pared abdominal y pelvis. El MIR pregunta lesiones típicas en imagen, como el hepatocarcinoma y la coledocolitiasis.",
    "hechos": [
-    {"texto": "En cirrosis, un nódulo hipervascular en fase arterial con lavado en fase venosa es un carcinoma hepatocelular.", "preguntas": ["2012-001"], "nota": ""},
-    {"texto": "Ictericia con dolor en hipocondrio derecho: la ecografía puede mostrar litiasis y dilatación del colédoco.", "preguntas": ["2012-003"], "nota": ""},
-    {"texto": "Una masa en cabeza de páncreas con dilatación biliar y del Wirsung sugiere adenocarcinoma.", "preguntas": ["2014-001"], "nota": ""},
-    {"texto": "La RM pélvica de alta resolución del mesorrecto define el tratamiento local del cáncer de recto.", "preguntas": ["2026-206"], "nota": ""},
-    {"texto": "Dolor abdominal y anemia en un paciente anticoagulado con INR alto sugieren hematoma en la vaina del recto.", "preguntas": ["2020-013"], "nota": ""},
-    {"texto": "Dolor pélvico en una mujer con masa pélvica en la TC: el diagnóstico es teratoma ovárico maduro.", "preguntas": ["2021-015"], "nota": ""},
-    {"texto": "La ecografía por la línea axilar anterior derecha muestra diafragma, psoas y receso hepatorrenal, no la suprarrenal.", "preguntas": ["2019-003"], "nota": ""},
-    {"texto": "La esplenomegalia se reconoce en la radiografía simple de abdomen.", "preguntas": ["2018-033"], "nota": ""}
+    {
+     "texto": "En cirrosis, un nódulo hipervascular en fase arterial con lavado en fase venosa es un carcinoma hepatocelular.",
+     "preguntas": [
+      "2012-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ictericia con dolor en hipocondrio derecho: la ecografía puede mostrar litiasis y dilatación del colédoco.",
+     "preguntas": [
+      "2012-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una masa en cabeza de páncreas con dilatación biliar y del Wirsung sugiere adenocarcinoma.",
+     "preguntas": [
+      "2014-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La RM pélvica de alta resolución del mesorrecto define el tratamiento local del cáncer de recto.",
+     "preguntas": [
+      "2026-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor abdominal y anemia en un paciente anticoagulado con INR alto sugieren hematoma en la vaina del recto.",
+     "preguntas": [
+      "2020-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor pélvico en una mujer con masa pélvica en la TC: el diagnóstico es teratoma ovárico maduro.",
+     "preguntas": [
+      "2021-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecografía por la línea axilar anterior derecha muestra diafragma, psoas y receso hepatorrenal, no la suprarrenal.",
+     "preguntas": [
+      "2019-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La esplenomegalia se reconoce en la radiografía simple de abdomen.",
+     "preguntas": [
+      "2018-033"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hepatocarcinoma en imagen",
+     "puntos": [
+      "El hepatocarcinoma recibe sangre sobre todo de la arteria hepática. El hígado sano recibe sangre sobre todo de la porta.",
+      "Por eso el nódulo capta en fase arterial y se lava en fase venosa portal o tardía.",
+      "En un cirrótico, un nódulo de 1 cm o más con este patrón permite diagnosticar el hepatocarcinoma sin biopsia.",
+      "Sin cirrosis ni hepatitis B crónica, el patrón no basta y hace falta biopsia.",
+      "Se usa TC o RM multifásica con contraste."
+     ]
+    },
+    {
+     "titulo": "Vía biliar y páncreas",
+     "puntos": [
+      "Ante ictericia con dolor en hipocondrio derecho, la primera prueba es la ecografía abdominal.",
+      "La ecografía muestra litiasis biliar y dilatación del colédoco, pero ve mal el colédoco distal.",
+      "La colangio-RM o la ecoendoscopia confirman la coledocolitiasis. La CPRE se reserva para tratar.",
+      "Una masa en la cabeza pancreática con dilatación del colédoco y del Wirsung sugiere adenocarcinoma (signo del doble conducto).",
+      "La TC multifásica con protocolo de páncreas estadifica y valora la resecabilidad."
+     ]
+    },
+    {
+     "titulo": "Cáncer de recto",
+     "puntos": [
+      "La RM pélvica de alta resolución es la prueba clave para la estadificación local.",
+      "Valora la profundidad tumoral, las adenopatías, la invasión vascular extramural y la fascia mesorrectal.",
+      "Un margen circunferencial amenazado indica tratamiento neoadyuvante antes de la cirugía.",
+      "La ecoendoscopia rectal sirve sobre todo en tumores precoces."
+     ]
+    },
+    {
+     "titulo": "Pared abdominal y pelvis",
+     "puntos": [
+      "El hematoma de la vaina del recto aparece típicamente en anticoagulados con INR alto, tras tos o esfuerzo.",
+      "Causa dolor abdominal, masa palpable en la pared y anemia. La TC lo confirma.",
+      "El tratamiento suele ser conservador, con corrección de la anticoagulación.",
+      "El teratoma ovárico maduro contiene grasa y calcio en la TC. Es el tumor ovárico más frecuente en mujeres jóvenes.",
+      "El teratoma puede torsionarse y causar dolor pélvico agudo."
+     ]
+    },
+    {
+     "titulo": "Ecografía y radiografía simple",
+     "puntos": [
+      "Un corte por la línea axilar anterior derecha muestra el hígado, el riñón derecho, el receso hepatorrenal (Morison), el diafragma y el psoas.",
+      "La suprarrenal normal no se ve en ese corte.",
+      "El receso de Morison es el primer lugar donde se acumula líquido libre en la ecografía FAST.",
+      "La radiografía simple de abdomen puede mostrar esplenomegalia como una sombra en hipocondrio izquierdo que desplaza el colon y el estómago."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Las recomendaciones ESR-ESGAR de 2024 limitan el diagnóstico no invasivo del hepatocarcinoma a pacientes de alto riesgo. Prefieren la RM a la TC por su mayor sensibilidad.",
+     "fuente": "ESR/ESGAR 2024 · ESR Essentials: diagnóstico del carcinoma hepatocelular",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/10957713",
+     "anio": 2024
+    },
+    {
+     "texto": "En ese documento, la ecografía con contraste queda como técnica de resolución de problemas cuando la TC o la RM no son concluyentes. Las imágenes en diana sugieren otro tumor.",
+     "fuente": "ESR/ESGAR 2024 · ESR Essentials: diagnóstico del carcinoma hepatocelular",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/10957713",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Cirrótico con nódulo hipervascular en fase arterial y lavado venoso. ¿Diagnóstico?",
+     "r": "Carcinoma hepatocelular, sin necesidad de biopsia si mide 1 cm o más."
+    },
+    {
+     "p": "Ictericia con dolor en hipocondrio derecho. ¿Primera prueba de imagen?",
+     "r": "Ecografía abdominal: litiasis y dilatación del colédoco."
+    },
+    {
+     "p": "Masa en cabeza de páncreas con dilatación del colédoco y del Wirsung. ¿Sospecha?",
+     "r": "Adenocarcinoma de páncreas (signo del doble conducto)."
+    },
+    {
+     "p": "¿Qué prueba define el tratamiento local del cáncer de recto?",
+     "r": "La RM pélvica de alta resolución del mesorrecto."
+    },
+    {
+     "p": "Anticoagulado con INR alto, dolor abdominal, masa en la pared y anemia. ¿Diagnóstico?",
+     "r": "Hematoma de la vaina del recto."
+    },
+    {
+     "p": "¿Qué técnica prefieren ESR-ESGAR 2024 para diagnosticar el hepatocarcinoma?",
+     "r": "La RM con contraste, por su mayor sensibilidad que la TC."
+    }
+   ]
   },
   {
    "id": "radio-03",
    "nombre": "Neurorradiología, hueso y medicina nuclear",
    "resumen": "Cráneo, silla turca, TC craneal, metástasis óseas y gammagrafía ósea. El MIR pregunta lesiones líticas y blásticas y el aumento de la silla turca.",
    "hechos": [
-    {"texto": "Cefalea con alteraciones visuales sugiere macroadenoma hipofisario, con aumento de tamaño de la silla turca.", "preguntas": ["2012-019", "2023-020"], "nota": ""},
-    {"texto": "La Rx de cráneo puede mostrar lesiones líticas o cambios líticos y escleróticos.", "preguntas": ["2011-017", "2013-031"], "nota": ""},
-    {"texto": "En un varón anciano, las metástasis vertebrales blásticas sugieren cáncer de próstata.", "preguntas": ["2023-023"], "nota": ""},
-    {"texto": "Una tumoración frontal dolorosa en un niño pequeño sin traumatismo sugiere histiocitosis de células de Langerhans.", "preguntas": ["2021-014"], "nota": ""},
-    {"texto": "En el sarcoma de Ewing la gammagrafía ósea sirve para el estudio de extensión.", "preguntas": ["2023-019"], "nota": ""},
-    {"texto": "La TC craneal urgente tras un TCE diagnostica el hematoma subdural agudo.", "preguntas": ["2016-024"], "nota": ""}
+    {
+     "texto": "Cefalea con alteraciones visuales sugiere macroadenoma hipofisario, con aumento de tamaño de la silla turca.",
+     "preguntas": [
+      "2012-019",
+      "2023-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La Rx de cráneo puede mostrar lesiones líticas o cambios líticos y escleróticos.",
+     "preguntas": [
+      "2011-017",
+      "2013-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un varón anciano, las metástasis vertebrales blásticas sugieren cáncer de próstata.",
+     "preguntas": [
+      "2023-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una tumoración frontal dolorosa en un niño pequeño sin traumatismo sugiere histiocitosis de células de Langerhans.",
+     "preguntas": [
+      "2021-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el sarcoma de Ewing la gammagrafía ósea sirve para el estudio de extensión.",
+     "preguntas": [
+      "2023-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La TC craneal urgente tras un TCE diagnostica el hematoma subdural agudo.",
+     "preguntas": [
+      "2016-024"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Silla turca y macroadenoma",
+     "puntos": [
+      "El macroadenoma hipofisario mide más de 1 cm y agranda la silla turca.",
+      "Al crecer hacia arriba comprime el quiasma óptico y causa hemianopsia bitemporal.",
+      "La clínica típica es cefalea con alteraciones visuales.",
+      "La RM con gadolinio es la prueba de elección. La Rx de cráneo solo muestra la silla agrandada."
+     ]
+    },
+    {
+     "titulo": "Lesiones líticas y blásticas",
+     "puntos": [
+      "La lesión lítica destruye hueso. La blástica forma hueso nuevo y se ve más densa.",
+      "Lesiones líticas en cráneo: mieloma múltiple (en sacabocados), metástasis e histiocitosis.",
+      "La enfermedad de Paget combina fases líticas y escleróticas, con cráneo algodonoso.",
+      "En un varón anciano, las metástasis vertebrales blásticas sugieren cáncer de próstata.",
+      "El cáncer de mama da metástasis líticas o mixtas."
+     ]
+    },
+    {
+     "titulo": "Histiocitosis y sarcoma de Ewing",
+     "puntos": [
+      "La histiocitosis de células de Langerhans da lesiones líticas en sacabocados, sobre todo en la calota de niños.",
+      "Una tumoración craneal dolorosa sin traumatismo en un niño pequeño debe hacer pensar en ella.",
+      "El sarcoma de Ewing aparece en niños y adolescentes. Afecta la diáfisis con reacción perióstica en capas de cebolla.",
+      "La translocación típica del Ewing es t(11;22).",
+      "El estudio de extensión busca metástasis pulmonares, óseas y de médula ósea."
+     ]
+    },
+    {
+     "titulo": "Gammagrafía ósea",
+     "puntos": [
+      "Usa difosfonatos marcados con tecnecio-99m, que se fijan donde hay recambio óseo.",
+      "Detecta metástasis blásticas antes que la radiografía.",
+      "Da falsos negativos en lesiones puramente líticas, como el mieloma múltiple.",
+      "En el mieloma se prefiere la TC de baja dosis de cuerpo entero, la RM o la PET-TC."
+     ]
+    },
+    {
+     "titulo": "TC craneal en el traumatismo",
+     "puntos": [
+      "La TC craneal sin contraste es la prueba urgente tras un TCE.",
+      "El hematoma subdural agudo es una semiluna hiperdensa que cruza las suturas.",
+      "Se debe a la rotura de venas puente y es frecuente en ancianos y alcohólicos.",
+      "El hematoma epidural es biconvexo, no cruza suturas y suele romper la arteria meníngea media.",
+      "El epidural puede tener un intervalo lúcido antes del deterioro neurológico."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía EAU-EANM 2024 de cáncer de próstata considera la PET-TC con PSMA la técnica más exacta para estadificar metástasis. Permite sustituir la gammagrafía y la TC en alto riesgo.",
+     "fuente": "EAU-EANM-ESTRO-ESUR-ISUP-SIOG 2024 · Guía de cáncer de próstata, parte I",
+     "url": "https://eprints.whiterose.ac.uk/id/eprint/211946/1/EAU-EANM-ESTRO-ESUR-ISUP-SIOG%20Guidelines%20on%20Prostate%20Cancer.%20Part%20I.pdf",
+     "anio": 2024
+    },
+    {
+     "texto": "La guía ESMO 2021 de sarcomas óseos prefiere la PET-TC con FDG o la RM de cuerpo entero a la gammagrafía, si están disponibles. Con PET-TC, la biopsia de médula en el Ewing no es obligatoria.",
+     "fuente": "ESMO-EURACAN-GENTURIS-ERN PaedCan 2021 · Guía de sarcomas óseos",
+     "url": "https://cris.unibo.it/retrieve/ab56f395-b07c-4528-a68b-40e626734ab6/1-s2.0-S0923753421042800-am.pdf",
+     "anio": 2021
+    },
+    {
+     "texto": "La guía NICE NG232 propone considerar la TC craneal en la primera hora tras confirmar el fármaco en pacientes con TCE que toman anticoagulantes o antiagregantes distintos de la aspirina sola. Con aspirina sola y sin otro criterio, se puede dar el alta sin TC tras una decisión compartida.",
+     "fuente": "NICE 2023 · NG232 Traumatismo craneal: valoración y manejo inicial",
+     "url": "https://www.nice.org.uk/guidance/ng232/chapter/rationale-and-impact",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Cefalea y alteraciones visuales con silla turca aumentada. ¿Sospecha?",
+     "r": "Macroadenoma hipofisario."
+    },
+    {
+     "p": "Varón anciano con metástasis vertebrales blásticas. ¿Tumor primario más probable?",
+     "r": "Cáncer de próstata."
+    },
+    {
+     "p": "Niño pequeño con tumoración frontal dolorosa sin traumatismo. ¿Diagnóstico?",
+     "r": "Histiocitosis de células de Langerhans."
+    },
+    {
+     "p": "¿Qué imagen da el hematoma subdural agudo en la TC?",
+     "r": "Semiluna hiperdensa que cruza las suturas."
+    },
+    {
+     "p": "¿En qué tumor da falsos negativos la gammagrafía ósea?",
+     "r": "En el mieloma múltiple, por sus lesiones puramente líticas."
+    },
+    {
+     "p": "Según la EAU 2024, ¿qué técnica estadifica mejor las metástasis del cáncer de próstata?",
+     "r": "La PET-TC con PSMA."
+    }
+   ]
   }
  ],
  "asignacion": {
