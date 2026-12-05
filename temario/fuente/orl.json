@@ -1,0 +1,146 @@
+{
+ "asig": "orl",
+ "temas": [
+  {
+   "id": "orl-01",
+   "nombre": "Oído externo y medio",
+   "resumen": "Otitis externa, otitis media serosa, aguda y crónica, colesteatoma y complicaciones. El MIR pregunta sobre todo la otitis externa maligna y las complicaciones de la otitis media.",
+   "hechos": [
+    {"texto": "Anciano diabético con otalgia que no mejora y parálisis del VII par: sospecha otitis externa maligna.", "preguntas": ["2014-213", "2017-105"], "nota": ""},
+    {"texto": "La otitis externa maligna se trata con antibiótico intravenoso al inicio, unas 8 semanas en total. La ceftazidima es empírica razonable.", "preguntas": ["2017-105"], "nota": ""},
+    {"texto": "En la otitis externa maligna se toman cultivos del CAE con antibiograma. Su germen típico no es Haemophilus influenzae.", "preguntas": ["2017-105"], "nota": ""},
+    {"texto": "Otitis externa difusa: otalgia intensa que empeora al presionar el trago, otorrea e inflamación del CAE.", "preguntas": ["2020-074"], "nota": ""},
+    {"texto": "La otitis externa difusa se trata con limpieza del CAE, antibiótico tópico y analgésico oral.", "preguntas": ["2015-141"], "nota": ""},
+    {"texto": "Tímpano ambarino sin signos inflamatorios tras una otitis media aguda indica otitis media serosa.", "preguntas": ["2012-166"], "nota": ""},
+    {"texto": "La otitis media serosa unilateral en el adulto obliga a explorar la nasofaringe.", "preguntas": ["2022-067"], "nota": ""},
+    {"texto": "La otitis media secretora cura espontáneamente en la mayoría de los casos.", "preguntas": ["2026-103"], "nota": ""},
+    {"texto": "Fiebre con pabellón desplazado hacia fuera y abajo y piel retroauricular roja tras una otitis media aguda: mastoiditis.", "preguntas": ["2023-065"], "nota": ""},
+    {"texto": "La otitis media crónica colesteatomatosa puede causar absceso cerebral o cerebeloso y trombosis venosa cerebral.", "preguntas": ["2023-001", "2025-004"], "nota": ""},
+    {"texto": "Perforación atical con erosión del techo timpánico: se pide RM con técnicas de difusión.", "preguntas": ["2017-114"], "nota": ""},
+    {"texto": "La reactivación de una otitis media crónica simple con perforación central se trata con ciprofloxacino tópico.", "preguntas": ["2025-055"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "orl-02",
+   "nombre": "Hipoacusia y audiología",
+   "resumen": "Acumetría, audiometría, otosclerosis, hipoacusia súbita, neurinoma e hipoacusia infantil. El MIR pregunta sobre todo la interpretación de Rinne y Weber.",
+   "hechos": [
+    {"texto": "En la hipoacusia neurosensorial unilateral el Rinne es positivo y el Weber lateraliza al oído sano.", "preguntas": ["2018-125", "2025-057"], "nota": ""},
+    {"texto": "En la hipoacusia de transmisión el Rinne es negativo y el Weber lateraliza al oído enfermo.", "preguntas": ["2026-008"], "nota": ""},
+    {"texto": "La hipoacusia súbita exige audiometría tonal urgente y corticoides sistémicos o intratimpánicos.", "preguntas": ["2025-057"], "nota": ""},
+    {"texto": "Hipoacusia transmisiva con otoscopia normal y reflejo estapedial abolido sugiere otosclerosis.", "preguntas": ["2019-031"], "nota": ""},
+    {"texto": "Hipoacusia neurosensorial unilateral progresiva con acúfeno e inestabilidad obliga a RM para descartar neurinoma.", "preguntas": ["2009-156"], "nota": ""},
+    {"texto": "El reclutamiento es característico de las hipoacusias cocleares.", "preguntas": ["2014-214"], "nota": ""},
+    {"texto": "Hipoacusia infantil leve a grave confirmada: audioprótesis bilateral y logopedia sin esperar.", "preguntas": ["2015-143"], "nota": ""},
+    {"texto": "Los corticoides en el embarazo no son factor de riesgo de hipoacusia infantil. La toxoplasmosis, la meningitis, el bajo peso y la hiperbilirrubinemia sí lo son.", "preguntas": ["2009-190"], "nota": ""}
+   ],
+   "diagrama": "flowchart TD\n  A[\"Hipoacusia unilateral\"] --> B[\"Rinne negativo, Weber al oído enfermo\"]\n  A --> C[\"Rinne positivo, Weber al oído sano\"]\n  B --> D[\"Transmisión\"]\n  C --> E[\"Neurosensorial\"]"
+  },
+  {
+   "id": "orl-03",
+   "nombre": "Vértigo y nervio facial",
+   "resumen": "VPPB, enfermedad de Ménière, nistagmo periférico y parálisis facial. El MIR pregunta sobre todo el VPPB y su tratamiento.",
+   "hechos": [
+    {"texto": "El VPPB es la causa más frecuente de vértigo.", "preguntas": ["2016-210"], "nota": ""},
+    {"texto": "El VPPB se trata con maniobras de reposición otolítica, como la de Epley.", "preguntas": ["2017-113", "2018-127", "2022-066"], "nota": ""},
+    {"texto": "VPPB: mareo de segundos con giros de cabeza y nistagmo torsional con latencia en el Dix-Hallpike.", "preguntas": ["2022-066"], "nota": ""},
+    {"texto": "Ménière: crisis de vértigo de minutos a horas con plenitud ótica, acúfeno e hipoacusia neurosensorial fluctuante.", "preguntas": ["2013-143", "2023-066"], "nota": ""},
+    {"texto": "El nistagmo periférico es horizontal, unidireccional y aumenta al mirar hacia la fase rápida.", "preguntas": ["2016-209", "2024-061"], "nota": ""},
+    {"texto": "La parálisis facial que respeta la frente indica lesión supranuclear.", "preguntas": ["2014-212"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "orl-04",
+   "nombre": "Nariz, senos, faringe e infecciones cervicales",
+   "resumen": "Sinusitis y sus complicaciones, tumores nasosinusales, faringoamigdalitis e infecciones del cuello. El MIR pregunta las pruebas de imagen en sinusitis y la angina de Ludwig.",
+   "hechos": [
+    {"texto": "La angina de Ludwig es una infección del suelo de boca y espacios submandibulares. Su riesgo es la obstrucción de la vía aérea.", "preguntas": ["2017-111", "2022-018", "2011-140"], "nota": ""},
+    {"texto": "La TC coronal es la prueba más sensible para la sinusitis y el complejo osteomeatal.", "preguntas": ["2020-075"], "nota": ""},
+    {"texto": "Las complicaciones intracraneales de la sinusitis se estudian con RM con gadolinio.", "preguntas": ["2022-068"], "nota": ""},
+    {"texto": "En el lactante, fiebre con edema palpebral y rinorrea sugiere sinusitis etmoidal.", "preguntas": ["2015-144"], "nota": ""},
+    {"texto": "Ocupación de un seno maxilar con calcificaciones sin erosión ósea sugiere bola fúngica.", "preguntas": ["2013-142"], "nota": ""},
+    {"texto": "El papiloma invertido es un tumor nasosinusal benigno que puede malignizar.", "preguntas": ["2026-102"], "nota": ""},
+    {"texto": "La beta 2 transferrina es el marcador de LCR en la rinorrea.", "preguntas": ["2026-101"], "nota": ""},
+    {"texto": "Klebsiella ozaenae se aísla en las costras de la rinitis atrófica.", "preguntas": ["2016-211"], "nota": ""},
+    {"texto": "La faringoamigdalitis con rinorrea y disfonía es viral y se trata con paracetamol.", "preguntas": ["2013-139"], "nota": ""},
+    {"texto": "El pénfigo afecta a nariz, boca y orofaringe en el 70-80 % de los casos.", "preguntas": ["2024-062"], "nota": ""},
+    {"texto": "El divertículo de Zenker causa disfagia, regurgitación y halitosis.", "preguntas": ["2026-100"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "orl-05",
+   "nombre": "Laringe y voz",
+   "resumen": "Patología benigna de la voz, epiglotitis y parálisis laríngea. El MIR pregunta los nódulos vocales y la disfonía funcional.",
+   "hechos": [
+    {"texto": "Los nódulos vocales se deben a alteraciones funcionales y al esfuerzo vocal.", "preguntas": ["2012-163", "2021-002"], "nota": ""},
+    {"texto": "La disfonía espasmódica aductora se trata con toxina botulínica en la cuerda vocal.", "preguntas": ["2021-063"], "nota": ""},
+    {"texto": "Voz forzada sin lesión orgánica y estrechamiento del vestíbulo laríngeo al fonar: disfonía por tensión muscular.", "preguntas": ["2024-063"], "nota": ""},
+    {"texto": "Niño con fiebre alta brusca, estridor, voz apagada y babeo: epiglotitis.", "preguntas": ["2021-062"], "nota": ""},
+    {"texto": "Estridor tras extubar una tiroidectomía total sugiere parálisis bilateral de cuerdas vocales.", "preguntas": ["2013-141"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "orl-06",
+   "nombre": "Oncología de cabeza y cuello",
+   "resumen": "Carcinomas de laringe, faringe y cavidad oral, lesiones precancerosas y paraganglioma. El MIR pregunta la localización del tumor según la clínica.",
+   "hechos": [
+    {"texto": "Tabaco y alcohol son los principales factores de riesgo del carcinoma epidermoide de cabeza y cuello.", "preguntas": ["2011-141", "2011-137"], "nota": ""},
+    {"texto": "Fumador con disfonía, adenopatía cervical o disnea: carcinoma epidermoide de laringe.", "preguntas": ["2017-115", "2011-137"], "nota": ""},
+    {"texto": "Carcinoma de supraglotis: parestesias faríngeas, otalgia refleja y adenopatía precoz. Respeta las cuerdas vocales.", "preguntas": ["2009-153", "2024-024"], "nota": ""},
+    {"texto": "Odinofagia, otalgia refleja y lesión amigdalar o de base de lengua en fumador obliga a biopsia urgente.", "preguntas": ["2012-164", "2025-003"], "nota": ""},
+    {"texto": "Carcinoma de nasofaringe: adenopatía alta, obstrucción nasal, epistaxis y otitis serosa. Avanzado se trata con quimiorradioterapia simultánea.", "preguntas": ["2019-114", "2011-138"], "nota": ""},
+    {"texto": "El VPH se relaciona sobre todo con el carcinoma epidermoide de orofaringe.", "preguntas": ["2015-142"], "nota": ""},
+    {"texto": "El cáncer de lengua más frecuente es el epidermoide y metastatiza en ganglios cervicales.", "preguntas": ["2023-059"], "nota": ""},
+    {"texto": "Odinofagia con adenopatía en nivel III y lesión en seno piriforme: carcinoma de hipofaringe.", "preguntas": ["2022-012"], "nota": ""},
+    {"texto": "La candidiasis oral no es precancerosa.", "preguntas": ["2009-152"], "nota": ""},
+    {"texto": "Parálisis de IX y X pares con acúfeno pulsátil sugiere paraganglioma yugulotimpánico.", "preguntas": ["2013-140"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "orl-07",
+   "nombre": "Glándulas salivales y maxilofacial",
+   "resumen": "Tumores salivales, fracturas faciales, ATM, osteonecrosis y reconstrucción. El MIR pregunta sobre todo el adenoma pleomorfo y el carcinoma adenoide quístico.",
+   "hechos": [
+    {"texto": "El carcinoma adenoide quístico puede causar parálisis facial por neurotropismo.", "preguntas": ["2024-055", "2026-081"], "nota": ""},
+    {"texto": "El adenoma pleomorfo es el tumor salival más frecuente y asienta en la parótida.", "preguntas": ["2020-054"], "nota": ""},
+    {"texto": "El adenoma pleomorfo se trata con parotidectomía conservadora del nervio facial.", "preguntas": ["2016-208"], "nota": ""},
+    {"texto": "El tumor maligno más frecuente de la submaxilar es el carcinoma adenoide quístico.", "preguntas": ["2015-140"], "nota": ""},
+    {"texto": "Masa parotídea dura con parálisis facial sugiere tumor maligno de parótida.", "preguntas": ["2009-154"], "nota": ""},
+    {"texto": "El síndrome de Frey tras parotidectomía se trata con toxina botulínica intradérmica.", "preguntas": ["2018-126"], "nota": ""},
+    {"texto": "Los bifosfonatos causan osteonecrosis de los maxilares.", "preguntas": ["2011-139", "2012-165"], "nota": ""},
+    {"texto": "Hematoma palpebral, diplopía vertical y trismus sugieren fractura orbitomalar. Se confirma con TC.", "preguntas": ["2012-167"], "nota": ""},
+    {"texto": "La fractura de cóndilo no es la más frecuente del territorio maxilofacial.", "preguntas": ["2009-155"], "nota": ""},
+    {"texto": "Imposibilidad brusca de abrir la boca en bruxista: luxación anterior del menisco de la ATM.", "preguntas": ["2014-211"], "nota": ""},
+    {"texto": "El colgajo anterolateral de muslo pediculado no sirve para reconstruir la región cervical posterior.", "preguntas": ["2024-057"], "nota": ""}
+   ],
+   "diagrama": ""
+  }
+ ],
+ "asignacion": {
+  "2009-152": "orl-06", "2009-153": "orl-06", "2009-154": "orl-07", "2009-155": "orl-07",
+  "2009-156": "orl-02", "2009-190": "orl-02", "2010-140": "orl-07", "2010-142": "orl-01",
+  "2010-143": "orl-02", "2010-144": "orl-05", "2010-234": "orl-07", "2011-137": "orl-06",
+  "2011-138": "orl-06", "2011-139": "orl-07", "2011-140": "orl-04", "2011-141": "orl-06",
+  "2012-163": "orl-05", "2012-164": "orl-06", "2012-165": "orl-07", "2012-166": "orl-01",
+  "2012-167": "orl-07", "2013-139": "orl-04", "2013-140": "orl-06", "2013-141": "orl-05",
+  "2013-142": "orl-04", "2013-143": "orl-03", "2014-211": "orl-07", "2014-212": "orl-03",
+  "2014-213": "orl-01", "2014-214": "orl-02", "2015-140": "orl-07", "2015-141": "orl-01",
+  "2015-142": "orl-06", "2015-143": "orl-02", "2015-144": "orl-04", "2016-208": "orl-07",
+  "2016-209": "orl-03", "2016-210": "orl-03", "2016-211": "orl-04", "2017-105": "orl-01",
+  "2017-111": "orl-04", "2017-113": "orl-03", "2017-114": "orl-01", "2017-115": "orl-06",
+  "2018-125": "orl-02", "2018-126": "orl-07", "2018-127": "orl-03", "2019-031": "orl-02",
+  "2019-114": "orl-06", "2020-054": "orl-07", "2020-074": "orl-01", "2020-075": "orl-04",
+  "2021-002": "orl-05", "2021-062": "orl-05", "2021-063": "orl-05", "2022-012": "orl-06",
+  "2022-018": "orl-04", "2022-066": "orl-03", "2022-067": "orl-01", "2022-068": "orl-04",
+  "2023-001": "orl-01", "2023-059": "orl-06", "2023-065": "orl-01", "2023-066": "orl-03",
+  "2024-024": "orl-06", "2024-055": "orl-07", "2024-057": "orl-07", "2024-061": "orl-03",
+  "2024-062": "orl-04", "2024-063": "orl-05", "2025-003": "orl-06", "2025-004": "orl-01",
+  "2025-055": "orl-01", "2025-057": "orl-02", "2026-008": "orl-02", "2026-081": "orl-07",
+  "2026-100": "orl-04", "2026-101": "orl-04", "2026-102": "orl-04", "2026-103": "orl-01"
+ }
+}

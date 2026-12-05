@@ -261,6 +261,16 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Melanoma](derma/derma-06.md) · 6 preguntas · 0.4 previstas
 - [Anejos, piel en enfermedades sistémicas y miscelánea](derma/derma-07.md) · 18 preguntas · 1.1 previstas
 
+## Otorrinolaringología · 4.8 preguntas previstas en 2027
+
+- [Oído externo y medio](orl/orl-01.md) · 13 preguntas · 1.0 previstas
+- [Hipoacusia y audiología](orl/orl-02.md) · 9 preguntas · 0.5 previstas
+- [Vértigo y nervio facial](orl/orl-03.md) · 9 preguntas · 0.5 previstas
+- [Nariz, senos, faringe e infecciones cervicales](orl/orl-04.md) · 13 preguntas · 1.0 previstas
+- [Laringe y voz](orl/orl-05.md) · 7 preguntas · 0.4 previstas
+- [Oncología de cabeza y cuello](orl/orl-06.md) · 14 preguntas · 0.7 previstas
+- [Glándulas salivales y maxilofacial](orl/orl-07.md) · 15 preguntas · 0.7 previstas
+
 ## Estadística y Epidemiología · 4.2 preguntas previstas en 2027
 
 - [Variables, estadística descriptiva y muestreo](estadistica/estadistica-01.md) · 7 preguntas · 0.1 previstas
