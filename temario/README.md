@@ -72,3 +72,24 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Enfermedad renal crónica](nefro/nefro-12.md) · 26 preguntas · 1.4 previstas
 - [Trasplante renal](nefro/nefro-13.md) · 7 preguntas · 0.2 previstas
 - [Nefropatías hereditarias y pediátricas](nefro/nefro-14.md) · 5 preguntas · 0.2 previstas
+
+## Estadística y Epidemiología · 4.2 preguntas previstas en 2027
+
+- [Variables, estadística descriptiva y muestreo](estadistica/estadistica-01.md) · 7 preguntas · 0.1 previstas
+- [Estimación e intervalos de confianza](estadistica/estadistica-02.md) · 9 preguntas · 0.2 previstas
+- [Contraste de hipótesis, errores y potencia](estadistica/estadistica-03.md) · 10 preguntas · 0.1 previstas
+- [Pruebas estadísticas, correlación y regresión](estadistica/estadistica-04.md) · 9 preguntas · 0.1 previstas
+- [Análisis de supervivencia](estadistica/estadistica-05.md) · 5 preguntas · 0.1 previstas
+- [Medidas de frecuencia](estadistica/estadistica-06.md) · 7 preguntas · 0.3 previstas
+- [Medidas de asociación e impacto](estadistica/estadistica-07.md) · 9 preguntas · 0.3 previstas
+- [Validez, sesgos, confusión y causalidad](estadistica/estadistica-08.md) · 16 preguntas · 0.4 previstas
+- [Estudios descriptivos, transversales y ecológicos](estadistica/estadistica-09.md) · 12 preguntas · 0.3 previstas
+- [Estudios de cohortes](estadistica/estadistica-10.md) · 17 preguntas · 0.4 previstas
+- [Estudios de casos y controles](estadistica/estadistica-11.md) · 18 preguntas · 0.2 previstas
+- [Ensayo clínico: diseño](estadistica/estadistica-12.md) · 26 preguntas · 0.3 previstas
+- [Ensayo clínico: análisis e interpretación](estadistica/estadistica-13.md) · 20 preguntas · 0.4 previstas
+- [No inferioridad y bioequivalencia](estadistica/estadistica-14.md) · 6 preguntas · 0.1 previstas
+- [Sensibilidad, especificidad y punto de corte](estadistica/estadistica-15.md) · 11 preguntas · 0.1 previstas
+- [Valores predictivos, cocientes de probabilidad y concordancia](estadistica/estadistica-16.md) · 18 preguntas · 0.4 previstas
+- [Medicina basada en la evidencia y metaanálisis](estadistica/estadistica-17.md) · 18 preguntas · 0.4 previstas
+- [Evaluación económica](estadistica/estadistica-18.md) · 3 preguntas · 0.0 previstas
