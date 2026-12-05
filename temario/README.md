@@ -164,6 +164,20 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Vasculitis de pequeño y mediano vaso y Behçet](reuma/reuma-11.md) · 13 preguntas · 1.0 previstas
 - [Autoinflamatorias, IgG4 y otras](reuma/reuma-12.md) · 8 preguntas · 0.6 previstas
 
+## Pediatría · 8.1 preguntas previstas en 2027
+
+- [Crecimiento, desarrollo y pubertad](pedia/pedia-01.md) · 10 preguntas · 0.2 previstas
+- [Nutrición, lactancia y fluidos](pedia/pedia-02.md) · 9 preguntas · 0.6 previstas
+- [Recién nacido y reanimación neonatal](pedia/pedia-03.md) · 9 preguntas · 0.7 previstas
+- [Patología neonatal](pedia/pedia-04.md) · 9 preguntas · 0.8 previstas
+- [Cirugía pediátrica y malformaciones digestivas](pedia/pedia-05.md) · 20 preguntas · 0.8 previstas
+- [Gastroenterología pediátrica](pedia/pedia-06.md) · 15 preguntas · 0.5 previstas
+- [Infecciones respiratorias y bacterianas graves](pedia/pedia-07.md) · 15 preguntas · 1.0 previstas
+- [Exantemas, Kawasaki y Schönlein-Henoch](pedia/pedia-08.md) · 14 preguntas · 1.1 previstas
+- [Vacunas](pedia/pedia-09.md) · 7 preguntas · 0.4 previstas
+- [Maltrato, muerte súbita y neuropsiquiatría](pedia/pedia-10.md) · 15 preguntas · 1.0 previstas
+- [Cardiología, genética, endocrino, nefrología y oncología](pedia/pedia-11.md) · 14 preguntas · 1.0 previstas
+
 ## Nefrología · 6.9 preguntas previstas en 2027
 
 - [Fisiología renal](nefro/nefro-01.md) · 9 preguntas · 0.5 previstas
