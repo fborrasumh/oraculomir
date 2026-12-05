@@ -31,5 +31,62 @@ flowchart LR
   E["Ayuno prolongado"] --> F["Cuerpos cetónicos para el cerebro"]
 ```
 
+## Desarrollo
+
+### Adaptación al ayuno
+
+- En el ayuno nocturno la glucogenólisis hepática aporta la mayor parte de la glucosa.
+- Tras 24 horas el glucógeno se agota y domina la gluconeogénesis.
+- El hígado capta la alanina muscular y la convierte en glucosa. Es el ciclo glucosa-alanina.
+- En el ayuno prolongado el cerebro usa cuerpos cetónicos producidos por el hígado.
+- El ser humano no convierte ácidos grasos en glucosa. El acetil-CoA no forma glucosa neta.
+- El etanol inhibe la gluconeogénesis por exceso de NADH.
+
+### Glucogenosis
+
+- Las glucogenosis hepáticas debutan con hepatomegalia e hipoglucemia.
+- La tipo Ia de von Gierke se debe al déficit de glucosa-6-fosfatasa.
+- Cursa con hipoglucemia grave, lactato alto, hiperuricemia e hipertrigliceridemia.
+- Las glucogenosis musculares dan intolerancia al ejercicio y calambres.
+
+### Aminoácidos y ciclo de la urea
+
+- El músculo oxida los alfa-cetoácidos de los aminoácidos ramificados.
+- El primer nitrógeno de la urea entra como carbamoil fosfato.
+- El aspartato aporta el segundo nitrógeno al condensarse con citrulina.
+- El déficit de acil-CoA-deshidrogenasa reduce el acetil-CoA y el N-acetilglutamato. Disminuye la ureagénesis.
+- Tras una comida proteica el enterocito no aumenta el uso de citrulina.
+
+### Pentosas fosfato y lipoproteínas
+
+- La vía de las pentosas fosfato produce NADPH y ribosa-5-fosfato.
+- El NADPH mantiene el glutatión reducido y protege al eritrocito del daño oxidativo.
+- El déficit de G6PD causa hemólisis ante estrés oxidativo.
+- Las LDL llevan colesterol del hígado a los tejidos.
+- Las LDL entran en la célula por endocitosis mediada por receptor.
+
+### Otros datos preguntados
+
+- El ATP muscular almacenado dura solo unos segundos. La fosfocreatina lo repone.
+- La ubiquitina marca proteínas para su degradación en el proteasoma.
+- La CK-BB es la isoforma cerebral y sube en el ictus.
+- La vitamina B12 se deposita en el hígado durante años.
+- La albúmina transporta bilirrubina no conjugada, no la conjugada.
+
+## Tarjetas de repaso
+
+<details><summary>¿Cuál es la principal fuente de glucosa en el ayuno nocturno?</summary>La glucogenólisis hepática.</details>
+
+<details><summary>¿Qué combustible usa el cerebro en el ayuno prolongado?</summary>Cuerpos cetónicos del hígado.</details>
+
+<details><summary>¿Qué alteración analítica típica tiene la glucogenosis Ia?</summary>Lactato alto, con hipoglucemia y hepatomegalia.</details>
+
+<details><summary>¿Qué aminoácido aporta el segundo nitrógeno de la urea?</summary>El aspartato, al condensarse con citrulina.</details>
+
+<details><summary>¿Qué produce la vía de las pentosas fosfato?</summary>NADPH, que protege al eritrocito del daño oxidativo.</details>
+
+<details><summary>¿Por qué el etanol produce hipoglucemia?</summary>Inhibe la gluconeogénesis por exceso de NADH.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._
