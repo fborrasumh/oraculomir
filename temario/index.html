@@ -76,7 +76,7 @@ details.tj[open]{background:#fff;border:1.5px solid #5DCAA5}details.tj p{margin:
     <input type="search" id="busca" placeholder="Buscar tema: SIADH, ictus, Graves…" aria-label="Buscar tema">
   </div>
   <p class="leyenda" id="leyenda"></p>
-  <div id="mapa" role="list" aria-label="Temas del MIR"></div>
+  <div id="mapa" role="list" aria-label="Temas del MIR"><p class="vacio" style="padding:16px">Cargando el mapa…</p></div>
   <section id="ficha" aria-live="polite"><p class="vacio">Toca un tema del mapa.</p></section>
 </main>
 <script src="d3-hierarchy.min.js"></script>
@@ -89,6 +89,7 @@ let M = null, HIST = {}, modo = 'tend', sel = null;
 /* respuestas guardadas por la app en este navegador (IndexedDB «oraculomir», solo lectura) */
 function leeHistorial() {
   return new Promise(ok => {
+    setTimeout(() => ok({}), 1500);   /* si el navegador no responde, el mapa se dibuja igual */
     try {
       const r = indexedDB.open('oraculomir', 1);
       r.onupgradeneeded = () => r.result.createObjectStore('kv');
@@ -199,7 +200,8 @@ let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(dib
 (async () => {
   try {
     [M, HIST] = await Promise.all([fetch('temas.json', {cache: 'no-cache'}).then(r => r.json()), leeHistorial()]);
-  } catch { $('mapa').innerHTML = '<p class="vacio" style="padding:16px">No se pudo cargar el temario.</p>'; return; }
+  } catch { $('mapa').innerHTML = '<p class="vacio" style="padding:16px">No se pudo cargar el temario. Recarga la página.</p>'; return; }
+  if (!window.d3) { $('mapa').innerHTML = '<p class="vacio" style="padding:16px">No se pudo cargar el dibujo del mapa. Recarga la página.</p>'; return; }
   $('firma').textContent = M.firma;
   $('sub').textContent = `El temario que dibujan 18 exámenes oficiales (2009-2026): ${M.total_temas} temas en ${M.asignaturas.length} asignaturas. El tamaño de cada bloque son las preguntas previstas en 2027. Toca un tema para ver lo que pregunta el MIR.`;
   leyenda(); dibuja();
