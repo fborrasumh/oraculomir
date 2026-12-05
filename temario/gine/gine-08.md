@@ -29,5 +29,64 @@ flowchart TD
   E --> F["Histerectomía y doble anexectomía"]
 ```
 
+## Desarrollo
+
+### Sangrado posmenopáusico
+
+- Todo sangrado posmenopáusico obliga a descartar cáncer de endometrio.
+- La causa más frecuente es la atrofia endometrial.
+- El primer paso es la ecografía transvaginal.
+- Un endometrio de 4 mm o menos hace muy improbable el cáncer.
+- Un endometrio de 7 mm con sangrado está engrosado. Se biopsia con cánula de Cornier.
+
+### Biopsia e histeroscopia
+
+- La biopsia con cánula de Cornier es ambulatoria y sencilla.
+- La histeroscopia con biopsia dirigida es la prueba más sensible.
+- Se usa si la biopsia es insuficiente o el sangrado persiste.
+- No hay cribado del cáncer de endometrio en mujeres asintomáticas.
+
+### Factores de riesgo y protección
+
+- El riesgo depende de la exposición a estrógenos sin gestágeno.
+- Riesgo: obesidad, nuliparidad, SOP, tamoxifeno, estrógenos solos y diabetes.
+- El síndrome de Lynch aumenta sobre todo el riesgo de cáncer de endometrio.
+- Protegen los anticonceptivos combinados, los gestágenos y el tabaco.
+- El implante de etonorgestrel y el DIU de levonorgestrel protegen el endometrio.
+
+### Hiperplasia endometrial
+
+- La hiperplasia sin atipia se trata con gestágenos y control.
+- La hiperplasia atípica es precursora del carcinoma endometrioide.
+- Hiperplasia atípica en posmenopáusica: histerectomía con doble anexectomía.
+
+### Cáncer de endometrio
+
+- El tipo endometrioide depende de estrógenos y tiene buen pronóstico.
+- El seroso papilar y el de células claras son los de peor pronóstico.
+- La cirugía base es histerectomía total con doble anexectomía y estadificación ganglionar.
+- La clasificación molecular distingue cuatro grupos: POLE mutado, MMRd, p53 anormal y sin perfil específico.
+- El perfil molecular condiciona el tratamiento adyuvante.
+
+## Novedades que aún no han caído
+
+- La estadificación FIGO 2023 añade el perfil molecular. POLE mutado baja a estadio IA y p53 anormal con invasión miometrial sube a IIC. <sub>([FIGO 2023 · FIGO staging of endometrial cancer: 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10482588))</sub>
+- FIGO 2023 separa histologías agresivas y no agresivas. El endometrioide de grado 3 cuenta como agresivo si no hay estudio molecular. <sub>([FIGO 2023 · FIGO staging of endometrial cancer: 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10482588))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>Sangrado posmenopáusico: ¿primera prueba?</summary>Ecografía transvaginal.</details>
+
+<details><summary>Endometrio de 7 mm en posmenopáusica con sangrado: ¿conducta?</summary>Biopsia endometrial con cánula de Cornier.</details>
+
+<details><summary>Hiperplasia atípica en posmenopáusica: ¿tratamiento?</summary>Histerectomía con doble anexectomía.</details>
+
+<details><summary>¿Qué tipos histológicos tienen peor pronóstico?</summary>Seroso papilar y células claras.</details>
+
+<details><summary>¿Qué síndrome hereditario aumenta sobre todo el cáncer de endometrio?</summary>El síndrome de Lynch.</details>
+
+<details><summary>Según FIGO 2023, ¿qué estadio recibe un tumor POLE mutado limitado al útero?</summary>IA (IAm POLEmut).</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

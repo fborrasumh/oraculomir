@@ -95,7 +95,113 @@
      "nota": ""
     }
    ],
-   "diagrama": "flowchart TD\n  A[\"Amenorrea\"] --> B[\"FSH y LH altas, estradiol bajo\"]\n  A --> C[\"FSH y LH bajas\"]\n  B --> D[\"Insuficiencia ovárica prematura\"]\n  C --> E[\"Amenorrea hipotalámica funcional\"]\n  C --> F[\"Anticonceptivos, tumor hipofisario\"]"
+   "diagrama": "flowchart TD\n  A[\"Amenorrea\"] --> B[\"FSH y LH altas, estradiol bajo\"]\n  A --> C[\"FSH y LH bajas\"]\n  B --> D[\"Insuficiencia ovárica prematura\"]\n  C --> E[\"Amenorrea hipotalámica funcional\"]\n  C --> F[\"Anticonceptivos, tumor hipofisario\"]",
+   "desarrollo": [
+    {
+     "titulo": "Lectura hormonal de la amenorrea",
+     "puntos": [
+      "Descarta primero el embarazo con beta-HCG en toda amenorrea.",
+      "FSH y LH altas con estradiol bajo indican fallo ovárico: hipogonadismo hipergonadotropo.",
+      "FSH y LH bajas o normales con estradiol bajo indican causa central: hipotálamo o hipófisis.",
+      "La prolactina y la TSH entran siempre en el estudio inicial.",
+      "Los anticonceptivos hormonales frenan las gonadotropinas y dan un perfil central."
+     ]
+    },
+    {
+     "titulo": "Insuficiencia ovárica prematura",
+     "puntos": [
+      "Es el cese de la función ovárica antes de los 40 años, con FSH alta y estradiol bajo.",
+      "Se pide cariotipo para descartar Turner y mosaicos con cromosoma Y.",
+      "Se estudia también la premutación del gen FMR1 (X frágil).",
+      "Se trata con terapia hormonal sustitutiva hasta la edad media de la menopausia, unos 50 años.",
+      "La THM se indica aunque no haya síntomas: protege hueso y sistema cardiovascular."
+     ]
+    },
+    {
+     "titulo": "Amenorrea hipotalámica funcional",
+     "puntos": [
+      "La causan el ejercicio intenso, el bajo peso, los trastornos alimentarios y el estrés.",
+      "Cursa con FSH, LH y estradiol bajos.",
+      "Se pide RM selar para descartar tumores como el craneofaringioma o el prolactinoma.",
+      "El tratamiento es corregir el balance energético. El estrógeno bajo causa osteoporosis."
+     ]
+    },
+    {
+     "titulo": "Síndrome de ovario poliquístico",
+     "puntos": [
+      "Criterios de Rotterdam: oligoanovulación, hiperandrogenismo y morfología ovárica poliquística. Bastan dos.",
+      "El cociente LH/FSH suele estar elevado. Por eso FSH y LH orientan el estudio.",
+      "Aumenta el riesgo de resistencia a la insulina, diabetes tipo 2 y síndrome metabólico.",
+      "La anovulación crónica deja el endometrio expuesto a estrógeno sin gestágeno. Sube el riesgo de cáncer de endometrio.",
+      "El SOP no aumenta el riesgo de cáncer de ovario."
+     ]
+    },
+    {
+     "titulo": "Amenorrea primaria con malformación",
+     "puntos": [
+      "Rokitansky: cariotipo 46,XX, ovarios normales, caracteres sexuales normales y agenesia de útero y vagina.",
+      "Rokitansky se asocia a malformaciones renales, como la agenesia renal.",
+      "Insensibilidad androgénica completa: cariotipo 46,XY, testículos y fenotipo femenino.",
+      "En Morris hay mamas desarrolladas, vello escaso, vagina ciega y LH alta.",
+      "La gónada de Morris se extirpa tras la pubertad por riesgo de tumor."
+     ]
+    },
+    {
+     "titulo": "Terapia hormonal de la menopausia",
+     "puntos": [
+      "El WHI mostró más eventos coronarios, ictus, tromboembolia y cáncer de mama con estrógeno y gestágeno orales.",
+      "La mujer con útero necesita gestágeno para proteger el endometrio. El DIU de levonorgestrel cumple esa función.",
+      "La vía transdérmica tiene menos riesgo trombótico que la oral.",
+      "Los estrógenos vaginales a dosis baja tratan la atrofia urogenital y no necesitan gestágeno."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESHRE de 2024 acepta una sola FSH mayor de 25 UI/l para diagnosticar insuficiencia ovárica prematura. Recomienda cariotipo y estudio de FMR1 en todas.",
+     "fuente": "ESHRE, ASRM, CREWHIRL e IMS 2024 · Evidence-based guideline: premature ovarian insufficiency",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/11631070",
+     "anio": 2024
+    },
+    {
+     "texto": "La guía internacional de SOP de 2023 permite usar la AMH en lugar de la ecografía para la morfología ovárica en adultas. No la recomienda en adolescentes.",
+     "fuente": "Guía internacional basada en la evidencia sobre SOP 2023 · Recommendations from the 2023 International Evidence-based Guideline",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/10477934",
+     "anio": 2023
+    },
+    {
+     "texto": "La EMA autorizó en 2023 el fezolinetant, un tratamiento no hormonal de los sofocos de la menopausia.",
+     "fuente": "EMA 2023 · Veoza (fezolinetant), EPAR",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/veoza",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "FSH muy alta y estradiol bajo en una mujer de 35 años con amenorrea: ¿diagnóstico?",
+     "r": "Insuficiencia ovárica prematura."
+    },
+    {
+     "p": "¿Hasta cuándo se mantiene la THM en una menopausia precoz?",
+     "r": "Al menos hasta los 50 años, aunque no haya síntomas."
+    },
+    {
+     "p": "Amenorrea primaria, mamas normales, sin útero y agenesia renal: ¿diagnóstico?",
+     "r": "Síndrome de Rokitansky."
+    },
+    {
+     "p": "¿Qué cáncer aumenta el SOP?",
+     "r": "El de endometrio. No el de ovario."
+    },
+    {
+     "p": "¿Necesitan gestágeno los estrógenos vaginales a dosis baja?",
+     "r": "No."
+    },
+    {
+     "p": "¿Basta una sola FSH alta para diagnosticar insuficiencia ovárica prematura según ESHRE 2024?",
+     "r": "Sí, si es mayor de 25 UI/l con trastorno menstrual de al menos 4 meses."
+    }
+   ]
   },
   {
    "id": "gine-02",
@@ -146,7 +252,89 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Criterios de elegibilidad",
+     "puntos": [
+      "La OMS clasifica cada método en 4 categorías según el riesgo en cada situación clínica.",
+      "Categoría 4: riesgo inaceptable. El método no se usa.",
+      "Los estrógenos son el componente que más contraindicaciones tiene.",
+      "Los métodos de solo gestágeno y el DIU de cobre sirven en casi todas las situaciones."
+     ]
+    },
+    {
+     "titulo": "Contraindicaciones de los estrógenos",
+     "puntos": [
+      "Antecedente de trombosis venosa o trombofilia conocida.",
+      "Migraña con aura, por riesgo de ictus.",
+      "Fumadora de 35 años o más, HTA mal controlada y cardiopatía isquémica.",
+      "Cáncer de mama actual, hepatopatía grave y posparto inmediato.",
+      "En migraña con aura se usa DIU de levonorgestrel, gestágeno solo o DIU de cobre."
+     ]
+    },
+    {
+     "titulo": "Riesgo trombótico y cribado previo",
+     "puntos": [
+      "Los combinados con levonorgestrel (segunda generación) tienen menor riesgo de tromboembolia.",
+      "Desogestrel, gestodeno (tercera generación) y drospirenona (cuarta) tienen más riesgo.",
+      "No se criban de rutina trombofilia ni dislipemia antes de prescribir.",
+      "Basta con anamnesis y medir la presión arterial."
+     ]
+    },
+    {
+     "titulo": "Lactancia y situaciones especiales",
+     "puntos": [
+      "En la lactancia se prefieren métodos de solo gestágeno: píldora, implante o DIU de levonorgestrel.",
+      "Los estrógenos reducen la producción de leche y aumentan el riesgo trombótico del posparto.",
+      "Con acné se elige un combinado con gestágeno poco androgénico, como norgestimato o acetato de ciproterona.",
+      "Los inductores enzimáticos, como algunos antiepilépticos, reducen la eficacia de la píldora."
+     ]
+    },
+    {
+     "titulo": "Anticoncepción de urgencia",
+     "puntos": [
+      "Levonorgestrel 1,5 mg: hasta 72 horas tras el coito.",
+      "Acetato de ulipristal: hasta 120 horas y más eficaz que el levonorgestrel.",
+      "El DIU de cobre es el método de urgencia más eficaz, hasta 5 días.",
+      "Ninguno de ellos es abortivo: actúan sobre la ovulación o la implantación."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Los criterios de elegibilidad de los CDC de 2024 añaden la enfermedad renal crónica. También revisan lactancia, posparto, obesidad y trombofilia.",
+     "fuente": "CDC 2024 · U.S. Medical Eligibility Criteria for Contraceptive Use, 2024",
+     "url": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7304a1.htm",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué método se recomienda durante la lactancia?",
+     "r": "Un método de solo gestágeno, como el DIU de levonorgestrel."
+    },
+    {
+     "p": "Migraña con aura: ¿qué componente se evita?",
+     "r": "El estrógeno."
+    },
+    {
+     "p": "¿Se criba trombofilia antes de prescribir un anticonceptivo oral?",
+     "r": "No de rutina."
+    },
+    {
+     "p": "¿Qué generación de combinados tiene menor riesgo trombótico?",
+     "r": "La segunda, con levonorgestrel."
+    },
+    {
+     "p": "¿Cuál es el método de urgencia más eficaz?",
+     "r": "El DIU de cobre."
+    },
+    {
+     "p": "¿Qué condición nueva incluyen los criterios de elegibilidad de los CDC de 2024?",
+     "r": "La enfermedad renal crónica."
+    }
+   ]
   },
   {
    "id": "gine-03",
@@ -205,7 +393,90 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Definición y estudio básico",
+     "puntos": [
+      "Esterilidad: no lograr embarazo tras 12 meses de relaciones sin protección.",
+      "Se estudia antes, a los 6 meses, si la mujer tiene 35 años o más.",
+      "El estudio básico valora ovulación, reserva ovárica, permeabilidad tubárica y seminograma.",
+      "La permeabilidad tubárica se valora con histerosalpingografía o histerosonosalpingografía."
+     ]
+    },
+    {
+     "titulo": "Reserva ovárica",
+     "puntos": [
+      "La AMH, el recuento de folículos antrales y la FSH basal valoran la reserva ovárica.",
+      "La AMH sirve en cualquier día del ciclo, porque apenas varía.",
+      "La FSH basal se mide en los días 2-5 del ciclo.",
+      "La progesterona en fase lútea confirma ovulación, no reserva.",
+      "La edad es el principal factor pronóstico de la calidad ovocitaria."
+     ]
+    },
+    {
+     "titulo": "Elección de la técnica",
+     "puntos": [
+      "Inseminación artificial: trompas permeables, semen normal o con factor masculino leve.",
+      "FIV: obstrucción tubárica bilateral, endometriosis grave y factor masculino moderado.",
+      "También es FIV tras fallo de 3-4 inseminaciones.",
+      "El factor masculino grave requiere ICSI.",
+      "Mujer de 39 años con AMH normal: FIV con ovocitos propios. La donación queda para reserva agotada."
+     ]
+    },
+    {
+     "titulo": "SOP e inducción de la ovulación",
+     "puntos": [
+      "El SOP no es indicación directa de FIV.",
+      "Primero se induce la ovulación con fármacos orales.",
+      "Si fracasa, se usan gonadotropinas (FSH) a dosis bajas con coito programado o inseminación.",
+      "El SOP tiene más riesgo de hiperestimulación ovárica."
+     ]
+    },
+    {
+     "titulo": "Complicaciones de la reproducción asistida",
+     "puntos": [
+      "Embarazo múltiple, sobre todo si se transfieren varios embriones.",
+      "Síndrome de hiperestimulación ovárica: ascitis, hemoconcentración y riesgo trombótico.",
+      "Infección, sangrado tras la punción y estrés psicológico.",
+      "La hiperprolactinemia no es una complicación de la FIV."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía internacional de SOP de 2023 sitúa el letrozol como primera línea oral de inducción de la ovulación, por delante del clomifeno.",
+     "fuente": "Guía internacional basada en la evidencia sobre SOP 2023 · Recommendations from the 2023 International Evidence-based Guideline",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/10477934",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué parámetros valoran la reserva ovárica?",
+     "r": "AMH, recuento de folículos antrales y FSH basal."
+    },
+    {
+     "p": "¿En qué día del ciclo se mide la AMH?",
+     "r": "En cualquiera."
+    },
+    {
+     "p": "Trompas permeables y varón normal: ¿qué técnica?",
+     "r": "Inseminación artificial."
+    },
+    {
+     "p": "Obstrucción tubárica bilateral: ¿qué técnica?",
+     "r": "FIV."
+    },
+    {
+     "p": "¿Es la hiperprolactinemia una complicación de la FIV?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué fármaco oral es primera línea para inducir la ovulación en el SOP según la guía de 2023?",
+     "r": "El letrozol."
+    }
+   ]
   },
   {
    "id": "gine-04",
@@ -270,7 +541,95 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vulvovaginitis: claves diferenciales",
+     "puntos": [
+      "Candidiasis: prurito, leucorrea blanca en grumos y pH normal, menor de 4,5.",
+      "Vaginosis bacteriana: flujo gris, pH mayor de 4,5, células clave y olor a pescado con potasa.",
+      "Tricomoniasis: flujo amarillo-verdoso espumoso y cérvix en fresa. Se trata también a la pareja.",
+      "El olor a pescado con potasa es la prueba de aminas. Indica vaginosis."
+     ]
+    },
+    {
+     "titulo": "Vaginosis bacteriana",
+     "puntos": [
+      "Es polimicrobiana: Gardnerella y anaerobios sustituyen a los lactobacilos.",
+      "Solo se trata si da síntomas o antes de cirugía ginecológica.",
+      "El tratamiento es metronidazol oral o vaginal, o clindamicina vaginal.",
+      "Clásicamente no se trata a la pareja masculina."
+     ]
+    },
+    {
+     "titulo": "Candidiasis vulvovaginal",
+     "puntos": [
+      "Es la infección vulvovaginal más prevalente.",
+      "Favorecen la candidiasis la diabetes, los antibióticos, el embarazo y la inmunosupresión.",
+      "Se trata con clotrimazol vaginal 500 mg en dosis única o fluconazol oral.",
+      "Es recidivante si hay 4 o más episodios al año. Precisa pauta de mantenimiento."
+     ]
+    },
+    {
+     "titulo": "Enfermedad inflamatoria pélvica",
+     "puntos": [
+      "Es una infección ascendente desde el cérvix al endometrio, las trompas y el peritoneo.",
+      "La causan sobre todo gonococo y Chlamydia, a menudo con anaerobios.",
+      "Su secuela principal es la esterilidad tubárica. También el embarazo ectópico y el dolor crónico.",
+      "El diagnóstico es clínico: dolor pélvico con dolor a la movilización cervical o anexial."
+     ]
+    },
+    {
+     "titulo": "Tratamiento de la EPI",
+     "puntos": [
+      "Se trata en cuanto se sospecha, sin esperar cultivos.",
+      "Ambulatoria: ceftriaxona intramuscular más doxiciclina oral 14 días.",
+      "Criterios de ingreso: absceso tuboovárico, embarazo, mal estado general o fallo del tratamiento oral.",
+      "El absceso que no responde se drena.",
+      "La laparoscopia se reserva para dudas diagnósticas."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Los CDC de 2021 tratan la EPI ambulatoria con ceftriaxona 500 mg, doxiciclina y metronidazol durante 14 días.",
+     "fuente": "CDC 2021 · Sexually Transmitted Infections Treatment Guidelines (resumen AAFP 2022)",
+     "url": "https://www.aafp.org/afp/2022/0500/p553.html",
+     "anio": 2021
+    },
+    {
+     "texto": "Un ensayo de 2025 mostró que tratar a la pareja masculina reduce la recurrencia de la vaginosis bacteriana. Es un ensayo, aún sin cambio de guía.",
+     "fuente": "NEJM 2025 · Male-Partner Treatment to Prevent Recurrence of Bacterial Vaginosis (resumen CIDRAP)",
+     "url": "https://www.cidrap.umn.edu/sexually-transmitted-infections/trial-finds-male-partner-antibiotic-treatment-cuts-bacterial",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué gérmenes causan sobre todo la EPI?",
+     "r": "Gonococo y Chlamydia."
+    },
+    {
+     "p": "¿Cómo se diagnostica la EPI?",
+     "r": "Clínicamente."
+    },
+    {
+     "p": "Tratamiento ambulatorio de la EPI leve:",
+     "r": "Ceftriaxona y doxiciclina (los CDC añaden metronidazol)."
+    },
+    {
+     "p": "Olor a pescado con potasa: ¿diagnóstico?",
+     "r": "Vaginosis bacteriana."
+    },
+    {
+     "p": "¿Cuándo se considera recidivante la candidiasis vulvovaginal?",
+     "r": "Con 4 o más episodios al año."
+    },
+    {
+     "p": "¿Qué mostró en 2025 el tratamiento de la pareja masculina en la vaginosis?",
+     "r": "Menos recurrencias."
+    }
+   ]
   },
   {
    "id": "gine-05",
@@ -315,7 +674,88 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Concepto",
+     "puntos": [
+      "Es tejido endometrial funcionante fuera del útero.",
+      "Responde a los estrógenos. Por eso es una enfermedad de la edad fértil.",
+      "La teoría principal es la menstruación retrógrada.",
+      "Las localizaciones más frecuentes son ovario, ligamentos uterosacros y fondo de saco de Douglas."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Dismenorrea progresiva, dispareunia profunda y dolor pélvico crónico.",
+      "Disquecia y disuria cíclicas si afecta al intestino o a la vejiga.",
+      "La endometriosis intestinal da dolor cíclico con la menstruación.",
+      "Causa esterilidad por adherencias y por un ambiente peritoneal inflamatorio.",
+      "No da hipermenorrea. Esa es típica de miomas y adenomiosis."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "La exploración puede mostrar nódulos en uterosacros y útero fijo en retroversión.",
+      "La ecografía transvaginal identifica el endometrioma: quiste en vidrio esmerilado.",
+      "La RM y la ecografía experta valoran la endometriosis profunda.",
+      "La laparoscopia con biopsia da el diagnóstico de certeza.",
+      "El CA-125 puede subir, pero no sirve para diagnosticar."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Dolor: AINE y tratamiento hormonal con anticonceptivos combinados o gestágenos.",
+      "Segunda línea: análogos o antagonistas de la GnRH con terapia add-back.",
+      "Endometrioma grande o sintomático: quistectomía laparoscópica.",
+      "La quistectomía reduce la reserva ovárica. Se evita la cirugía repetida.",
+      "Endometrioma asintomático de 4 cm: se explora y se hace ecografía para descartar endometriosis profunda."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESHRE de 2022 deja de considerar la laparoscopia como patrón oro. Reserva la cirugía para imagen negativa o fallo del tratamiento empírico.",
+     "fuente": "ESHRE 2022 · Guía de endometriosis (comentario en Clin Exp Reprod Med 2022)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9732073",
+     "anio": 2022
+    },
+    {
+     "texto": "La EMA autorizó la combinación de relugolix, estradiol y noretisterona por vía oral para miomas y endometriosis.",
+     "fuente": "EMA · Ryeqo (relugolix, estradiol, acetato de noretisterona), EPAR",
+     "url": "https://www.ema.europa.eu/fr/medicines/human/EPAR/ryeqo",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Da hipermenorrea la endometriosis?",
+     "r": "No."
+    },
+    {
+     "p": "Síntomas típicos de la endometriosis:",
+     "r": "Dismenorrea, dispareunia, disquecia, dolor pélvico crónico y esterilidad."
+    },
+    {
+     "p": "¿Qué prueba da el diagnóstico de certeza clásico?",
+     "r": "La laparoscopia con biopsia."
+    },
+    {
+     "p": "Endometrioma de 7 cm doloroso: ¿tratamiento?",
+     "r": "Quistectomía laparoscópica."
+    },
+    {
+     "p": "¿Qué efecto adverso tiene la quistectomía sobre el ovario?",
+     "r": "Reduce la reserva ovárica."
+    },
+    {
+     "p": "¿Es la laparoscopia el patrón oro del diagnóstico según ESHRE 2022?",
+     "r": "No. Se diagnostica primero por imagen y clínica."
+    }
+   ]
   },
   {
    "id": "gine-06",
@@ -388,7 +828,92 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Miomas: cuándo tratar",
+     "puntos": [
+      "El mioma es el tumor benigno más frecuente del útero.",
+      "Se clasifica por su localización con la escala FIGO: submucoso, intramural o subseroso.",
+      "El mioma asintomático que no deforma la cavidad no se trata. Se vigila.",
+      "Se trata si da sangrado, dolor, compresión o esterilidad.",
+      "El mioma submucoso tipo 0 o 1 se extirpa por histeroscopia."
+     ]
+    },
+    {
+     "titulo": "Histeroscopia",
+     "puntos": [
+      "Diagnostica y trata la patología intracavitaria.",
+      "Trata pólipos endometriales, miomas submucosos, sinequias y tabiques uterinos.",
+      "No trata el embarazo tubárico, que está fuera de la cavidad.",
+      "El mioma en el embarazo puede sufrir necrosis roja y causar dolor.",
+      "El mioma en el embarazo favorece malposición y parto pretérmino. No degenera en leiomiosarcoma."
+     ]
+    },
+    {
+     "titulo": "Sangrado menstrual abundante y dismenorrea",
+     "puntos": [
+      "Primero se descartan causas orgánicas con ecografía y estudio de coagulación.",
+      "Con endometrio normal, el DIU de levonorgestrel es el tratamiento médico más eficaz.",
+      "Otras opciones: ácido tranexámico, AINE y anticonceptivos combinados.",
+      "Dismenorrea primaria: AINE, porque inhiben las prostaglandinas.",
+      "Si los AINE fallan, se añaden anticonceptivos hormonales."
+     ]
+    },
+    {
+     "titulo": "Incontinencia urinaria",
+     "puntos": [
+      "De esfuerzo: escape al toser por fallo del suelo pélvico. Se trata con ejercicios y bandas suburetrales.",
+      "De urgencia: deseo súbito y aumento de la frecuencia por hiperactividad del detrusor.",
+      "La urgencia empieza con diario miccional y reeducación vesical.",
+      "El fármaco de la urgencia es un anticolinérgico o mirabegrón.",
+      "El estudio urodinámico es la prueba más fiable para tipificar la incontinencia."
+     ]
+    },
+    {
+     "titulo": "Fístulas genitourinarias",
+     "puntos": [
+      "La fístula vesicovaginal da pérdida continua de orina por vagina.",
+      "En países desarrollados la causa más frecuente es la cirugía ginecológica, sobre todo la histerectomía.",
+      "En países pobres predomina el parto obstruido.",
+      "Se confirma con prueba de azul de metileno o cistoscopia."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EMA autorizó una combinación oral de relugolix, estradiol y noretisterona para los síntomas de los miomas.",
+     "fuente": "EMA · Ryeqo (relugolix, estradiol, acetato de noretisterona), EPAR",
+     "url": "https://www.ema.europa.eu/fr/medicines/human/EPAR/ryeqo",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Mioma intramural asintomático que no deforma la cavidad: ¿conducta?",
+     "r": "Vigilancia."
+    },
+    {
+     "p": "Mioma submucoso tipo 1: ¿tratamiento?",
+     "r": "Histeroscopia."
+    },
+    {
+     "p": "Sangrado menstrual abundante refractario con endometrio normal: ¿tratamiento?",
+     "r": "DIU de levonorgestrel."
+    },
+    {
+     "p": "Primer paso en la incontinencia de urgencia:",
+     "r": "Diario miccional y reeducación vesical."
+    },
+    {
+     "p": "Causa más frecuente de fístula vesicovaginal en nuestro medio:",
+     "r": "La cirugía ginecológica."
+    },
+    {
+     "p": "¿Qué antagonista oral de la GnRH en combinación autorizó la EMA para los miomas?",
+     "r": "El relugolix, con estradiol y noretisterona."
+    }
+   ]
   },
   {
    "id": "gine-07",
@@ -468,7 +993,101 @@
      "nota": ""
     }
    ],
-   "diagrama": "flowchart TD\n  A[\"Citología HSIL\"] --> B[\"Colposcopia y biopsia\"]\n  B --> C[\"HSIL\"]\n  B --> D[\"LSIL - CIN 1\"]\n  C --> E[\"Conización\"]\n  D --> F[\"Revisión en 6-12 meses\"]"
+   "diagrama": "flowchart TD\n  A[\"Citología HSIL\"] --> B[\"Colposcopia y biopsia\"]\n  B --> C[\"HSIL\"]\n  B --> D[\"LSIL - CIN 1\"]\n  C --> E[\"Conización\"]\n  D --> F[\"Revisión en 6-12 meses\"]",
+   "desarrollo": [
+    {
+     "titulo": "VPH y carcinogénesis",
+     "puntos": [
+      "La infección persistente por VPH de alto riesgo es la causa necesaria del cáncer de cérvix.",
+      "El genotipo 16 es el más oncogénico. El 18 se asocia al adenocarcinoma.",
+      "La mayoría de las infecciones son transitorias y se aclaran en 1-2 años.",
+      "En la lesión de alto grado el genoma viral se integra. E6 inactiva p53 y E7 inactiva Rb.",
+      "Cofactores: tabaco, inmunosupresión, VIH y multiparidad."
+     ]
+    },
+    {
+     "titulo": "Cribado",
+     "puntos": [
+      "De 25 a 34 años se hace citología cada 3 años.",
+      "De 35 a 65 años se prefiere la prueba de VPH cada 5 años.",
+      "Una mujer de 26 años sin citologías previas empieza con citología.",
+      "La citología anormal se completa con colposcopia."
+     ]
+    },
+    {
+     "titulo": "Manejo de las lesiones",
+     "puntos": [
+      "Citología HSIL: colposcopia con biopsia dirigida.",
+      "HSIL o CIN 2-3 confirmada por biopsia: conización con asa.",
+      "LSIL o CIN 1 en mujer joven: no se trata. Se revisa en 6-12 meses.",
+      "La CIN 1 regresa en la mayoría de los casos."
+     ]
+    },
+    {
+     "titulo": "Cáncer de cérvix invasor",
+     "puntos": [
+      "El tipo más frecuente es el carcinoma escamoso.",
+      "La estadificación FIGO incorpora imagen y anatomía patológica.",
+      "Microinvasor IA1, de 3 mm o menos: conización si los márgenes están libres.",
+      "Estadios IB-IIA pequeños: histerectomía radical con linfadenectomía o radioterapia.",
+      "Estadios localmente avanzados: quimiorradioterapia con cisplatino."
+     ]
+    },
+    {
+     "titulo": "Prevención primaria",
+     "puntos": [
+      "La vacuna frente al VPH previene las lesiones por los genotipos incluidos.",
+      "Su máximo efecto se logra antes del inicio de las relaciones sexuales.",
+      "La vacuna no sustituye al cribado."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS recomienda desde 2021 la prueba de ADN de VPH como cribado de elección, desde los 30 años y cada 5-10 años.",
+     "fuente": "OMS 2021 · New recommendations for screening and treatment to prevent cervical cancer",
+     "url": "https://www.who.int/news/item/06-07-2021-new-recommendations-for-screening-and-treatment-to-prevent-cervical-cancer",
+     "anio": 2021
+    },
+    {
+     "texto": "La OMS acepta desde 2022 una o dos dosis de vacuna del VPH hasta los 20 años.",
+     "fuente": "OMS 2022 · WHO updates recommendations on HPV vaccination schedule",
+     "url": "https://www.who.int/news/item/20-12-2022-WHO-updates-recommendations-on-hpv-vaccination-schedule",
+     "anio": 2022
+    },
+    {
+     "texto": "El ensayo SHAPE mostró que la histerectomía simple no es inferior a la radical en el cáncer de cérvix de bajo riesgo, de 2 cm o menos.",
+     "fuente": "NEJM 2024 · Ensayo SHAPE (resumen del NCI)",
+     "url": "https://www.cancer.gov/news-events/cancer-currents-blog/2024/cervical-cancer-simple-hysterectomy",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Citología HSIL: ¿siguiente paso?",
+     "r": "Colposcopia con biopsia."
+    },
+    {
+     "p": "HSIL confirmada por biopsia: ¿tratamiento?",
+     "r": "Conización."
+    },
+    {
+     "p": "¿Qué genotipo de VPH es el más oncogénico?",
+     "r": "El 16."
+    },
+    {
+     "p": "LSIL-CIN 1 en mujer joven: ¿conducta?",
+     "r": "No tratar y revisar en 6-12 meses."
+    },
+    {
+     "p": "¿Con qué prueba empieza el cribado una mujer de 26 años?",
+     "r": "Con citología."
+    },
+    {
+     "p": "¿Qué cirugía basta en el cáncer de cérvix de bajo riesgo según el ensayo SHAPE?",
+     "r": "La histerectomía simple."
+    }
+   ]
   },
   {
    "id": "gine-08",
@@ -542,7 +1161,96 @@
      "nota": ""
     }
    ],
-   "diagrama": "flowchart TD\n  A[\"Sangrado posmenopáusico\"] --> B[\"Ecografía transvaginal\"]\n  B --> C[\"Endometrio engrosado\"]\n  C --> D[\"Biopsia endometrial\"]\n  D --> E[\"Hiperplasia atípica\"]\n  E --> F[\"Histerectomía y doble anexectomía\"]"
+   "diagrama": "flowchart TD\n  A[\"Sangrado posmenopáusico\"] --> B[\"Ecografía transvaginal\"]\n  B --> C[\"Endometrio engrosado\"]\n  C --> D[\"Biopsia endometrial\"]\n  D --> E[\"Hiperplasia atípica\"]\n  E --> F[\"Histerectomía y doble anexectomía\"]",
+   "desarrollo": [
+    {
+     "titulo": "Sangrado posmenopáusico",
+     "puntos": [
+      "Todo sangrado posmenopáusico obliga a descartar cáncer de endometrio.",
+      "La causa más frecuente es la atrofia endometrial.",
+      "El primer paso es la ecografía transvaginal.",
+      "Un endometrio de 4 mm o menos hace muy improbable el cáncer.",
+      "Un endometrio de 7 mm con sangrado está engrosado. Se biopsia con cánula de Cornier."
+     ]
+    },
+    {
+     "titulo": "Biopsia e histeroscopia",
+     "puntos": [
+      "La biopsia con cánula de Cornier es ambulatoria y sencilla.",
+      "La histeroscopia con biopsia dirigida es la prueba más sensible.",
+      "Se usa si la biopsia es insuficiente o el sangrado persiste.",
+      "No hay cribado del cáncer de endometrio en mujeres asintomáticas."
+     ]
+    },
+    {
+     "titulo": "Factores de riesgo y protección",
+     "puntos": [
+      "El riesgo depende de la exposición a estrógenos sin gestágeno.",
+      "Riesgo: obesidad, nuliparidad, SOP, tamoxifeno, estrógenos solos y diabetes.",
+      "El síndrome de Lynch aumenta sobre todo el riesgo de cáncer de endometrio.",
+      "Protegen los anticonceptivos combinados, los gestágenos y el tabaco.",
+      "El implante de etonorgestrel y el DIU de levonorgestrel protegen el endometrio."
+     ]
+    },
+    {
+     "titulo": "Hiperplasia endometrial",
+     "puntos": [
+      "La hiperplasia sin atipia se trata con gestágenos y control.",
+      "La hiperplasia atípica es precursora del carcinoma endometrioide.",
+      "Hiperplasia atípica en posmenopáusica: histerectomía con doble anexectomía."
+     ]
+    },
+    {
+     "titulo": "Cáncer de endometrio",
+     "puntos": [
+      "El tipo endometrioide depende de estrógenos y tiene buen pronóstico.",
+      "El seroso papilar y el de células claras son los de peor pronóstico.",
+      "La cirugía base es histerectomía total con doble anexectomía y estadificación ganglionar.",
+      "La clasificación molecular distingue cuatro grupos: POLE mutado, MMRd, p53 anormal y sin perfil específico.",
+      "El perfil molecular condiciona el tratamiento adyuvante."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La estadificación FIGO 2023 añade el perfil molecular. POLE mutado baja a estadio IA y p53 anormal con invasión miometrial sube a IIC.",
+     "fuente": "FIGO 2023 · FIGO staging of endometrial cancer: 2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10482588",
+     "anio": 2023
+    },
+    {
+     "texto": "FIGO 2023 separa histologías agresivas y no agresivas. El endometrioide de grado 3 cuenta como agresivo si no hay estudio molecular.",
+     "fuente": "FIGO 2023 · FIGO staging of endometrial cancer: 2023",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10482588",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Sangrado posmenopáusico: ¿primera prueba?",
+     "r": "Ecografía transvaginal."
+    },
+    {
+     "p": "Endometrio de 7 mm en posmenopáusica con sangrado: ¿conducta?",
+     "r": "Biopsia endometrial con cánula de Cornier."
+    },
+    {
+     "p": "Hiperplasia atípica en posmenopáusica: ¿tratamiento?",
+     "r": "Histerectomía con doble anexectomía."
+    },
+    {
+     "p": "¿Qué tipos histológicos tienen peor pronóstico?",
+     "r": "Seroso papilar y células claras."
+    },
+    {
+     "p": "¿Qué síndrome hereditario aumenta sobre todo el cáncer de endometrio?",
+     "r": "El síndrome de Lynch."
+    },
+    {
+     "p": "Según FIGO 2023, ¿qué estadio recibe un tumor POLE mutado limitado al útero?",
+     "r": "IA (IAm POLEmut)."
+    }
+   ]
   },
   {
    "id": "gine-09",
@@ -602,7 +1310,95 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Origen y tipos",
+     "puntos": [
+      "Los tumores epiteliales son los más frecuentes. El seroso de alto grado predomina.",
+      "El seroso de alto grado nace en las fimbrias de la trompa, no en el ovario.",
+      "Otros grupos: germinales, de los cordones sexuales-estroma y metastásicos.",
+      "El carcinoide es un tumor germinal (teratoma monodérmico), no epitelial-estromal.",
+      "El tumor de Krukenberg es una metástasis, sobre todo de estómago."
+     ]
+    },
+    {
+     "titulo": "Factores de riesgo y protección",
+     "puntos": [
+      "Riesgo: mutaciones BRCA1 y BRCA2, síndrome de Lynch, nuliparidad y edad.",
+      "Protegen los anticonceptivos combinados, la multiparidad y la lactancia.",
+      "La explicación es que reducen el número de ovulaciones.",
+      "En portadoras de BRCA se indica salpingooforectomía bilateral reductora de riesgo."
+     ]
+    },
+    {
+     "titulo": "Clínica y diagnóstico",
+     "puntos": [
+      "Suele diagnosticarse en estadio avanzado por clínica inespecífica.",
+      "La diseminación más frecuente es la peritoneal. La ascitis sugiere tumor diseminado.",
+      "Masa ovárica con nódulos peritoneales: laparotomía exploradora aunque el CA-125 sea normal.",
+      "No hay cribado eficaz del cáncer de ovario en la población general."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "La base es la cirugía citorreductora, con el objetivo de no dejar tumor visible.",
+      "Después se da quimioterapia con carboplatino y paclitaxel.",
+      "Si la cirugía primaria no es viable, se usa quimioterapia neoadyuvante.",
+      "Los inhibidores de PARP se usan como mantenimiento, sobre todo con BRCA mutado."
+     ]
+    },
+    {
+     "titulo": "Cáncer de vulva",
+     "puntos": [
+      "Es típico de mujeres mayores con prurito vulvar crónico.",
+      "El tipo más frecuente es el carcinoma escamoso.",
+      "Se asocia al liquen escleroso y, en jóvenes, al VPH.",
+      "Se diagnostica con biopsia de toda lesión sospechosa."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Una revisión de 2024 confirma beneficio a largo plazo de los inhibidores de PARP de mantenimiento en BRCA mutado y HRD positivo.",
+     "fuente": "ESMO Open 2024 · Long-term outcomes of PARP inhibitors in ovarian cancer",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11613435",
+     "anio": 2024
+    },
+    {
+     "texto": "La salpinguectomía con ooforectomía diferida en alto riesgo mejora la calidad de vida. Su eficacia oncológica no está probada y se ofrece en ensayos.",
+     "fuente": "AJOG 2025 · Salpingectomy in individuals at high risk for tubo-ovarian cancer: consensus and precaution",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41183726/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Pilar del tratamiento del cáncer de ovario avanzado:",
+     "r": "Cirugía citorreductora y después carboplatino y paclitaxel."
+    },
+    {
+     "p": "Vía de diseminación más frecuente del cáncer de ovario:",
+     "r": "Peritoneal."
+    },
+    {
+     "p": "¿Dónde nace el carcinoma seroso de alto grado?",
+     "r": "En las fimbrias de la trompa."
+    },
+    {
+     "p": "¿Qué efecto tienen los anticonceptivos combinados sobre el cáncer de ovario?",
+     "r": "Reducen el riesgo."
+    },
+    {
+     "p": "Prurito vulvar crónico y tumoración en anciana: ¿diagnóstico?",
+     "r": "Carcinoma escamoso de vulva."
+    },
+    {
+     "p": "¿En qué pacientes beneficia más el mantenimiento con inhibidores de PARP?",
+     "r": "BRCA mutado y HRD positivo."
+    }
+   ]
   },
   {
    "id": "gine-10",
@@ -674,7 +1470,95 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Elección de la prueba de imagen",
+     "puntos": [
+      "En mujeres jóvenes la primera prueba es la ecografía, porque la mama es densa.",
+      "A partir de 30-35 años se usa mamografía, completada con ecografía.",
+      "La RM valora implantes mamarios, alto riesgo genético y extensión local.",
+      "Las microcalcificaciones sospechosas se biopsian por estereotaxia."
+     ]
+    },
+    {
+     "titulo": "Categorías BI-RADS",
+     "puntos": [
+      "BI-RADS 1 y 2: normal o benigno. Control habitual.",
+      "BI-RADS 3: probablemente benigno, menos del 2 % de cáncer. Control a 6 meses o biopsia.",
+      "BI-RADS 4: sospechoso. Biopsia con aguja gruesa. El 4A tiene 10 % o menos de malignidad.",
+      "BI-RADS 5: muy sugestivo, 95 % o más. Biopsia.",
+      "BI-RADS 6: cáncer ya confirmado por biopsia."
+     ]
+    },
+    {
+     "titulo": "Patología benigna",
+     "puntos": [
+      "El fibroadenoma es el tumor benigno más frecuente en jóvenes.",
+      "Telorragia unilateral uniorificial sin nódulo: papiloma intraductal.",
+      "La mastopatía fibroquística no aumenta el riesgo de cáncer.",
+      "La hiperplasia atípica sí aumenta el riesgo."
+     ]
+    },
+    {
+     "titulo": "Factores de riesgo del cáncer de mama",
+     "puntos": [
+      "Mutaciones BRCA1 y BRCA2 y antecedentes familiares.",
+      "Exposición estrogénica larga: menarquia precoz, menopausia tardía y nuliparidad.",
+      "Alcohol y obesidad posmenopáusica.",
+      "La lactancia y la multiparidad protegen."
+     ]
+    },
+    {
+     "titulo": "Estadificación y ganglio centinela",
+     "puntos": [
+      "El ganglio centinela es el primero que recibe el drenaje linfático del tumor.",
+      "Si el centinela es negativo, se evita la linfadenectomía axilar.",
+      "T1a: hasta 0,5 cm. T1b: más de 0,5 y hasta 1 cm. T1c: más de 1 y hasta 2 cm.",
+      "Tumor de 0,6 cm sin ganglios ni metástasis: pT1b N0 M0."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El USPSTF recomienda desde 2024 mamografía cada 2 años de los 40 a los 74 años. Antes empezaba a los 50.",
+     "fuente": "USPSTF 2024 · Breast Cancer: Screening, Final Recommendation Statement",
+     "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening",
+     "anio": 2024
+    },
+    {
+     "texto": "El USPSTF considera insuficiente la evidencia para añadir ecografía o RM en mamas densas con mamografía negativa.",
+     "fuente": "USPSTF 2024 · Breast Cancer: Screening, Final Recommendation Statement",
+     "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "BI-RADS 3: ¿riesgo de cáncer y conducta?",
+     "r": "Menos del 2 %. Seguimiento a 6-12 meses o biopsia."
+    },
+    {
+     "p": "BI-RADS 4A: ¿conducta?",
+     "r": "Biopsia con aguja gruesa."
+    },
+    {
+     "p": "Nódulo mamario en mujer joven: ¿primera prueba?",
+     "r": "Ecografía."
+    },
+    {
+     "p": "Telorragia unilateral uniorificial sin nódulo: ¿diagnóstico?",
+     "r": "Papiloma intraductal."
+    },
+    {
+     "p": "Carcinoma de 0,6 cm sin ganglios ni metástasis: ¿TNM?",
+     "r": "pT1b N0 M0."
+    },
+    {
+     "p": "¿Desde qué edad recomienda el USPSTF de 2024 la mamografía bienal?",
+     "r": "Desde los 40 años."
+    }
+   ]
   },
   {
    "id": "gine-11",
@@ -754,7 +1638,90 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Datación y primeras semanas",
+     "puntos": [
+      "La longitud cráneo-caudal del primer trimestre es el método más exacto para datar.",
+      "Si la LCC no coincide con la FUR, se corrige la fecha según la LCC.",
+      "El latido embrionario se ve por ecografía vaginal a los 21-28 días de la concepción.",
+      "Eso equivale a unas 5-6 semanas de amenorrea."
+     ]
+    },
+    {
+     "titulo": "Cribado de aneuploidías",
+     "puntos": [
+      "El cribado combinado del primer trimestre une edad, translucencia nucal, beta-HCG libre y PAPP-A.",
+      "Se hace entre las semanas 11 y 13+6.",
+      "La translucencia nucal es el marcador ecográfico más importante.",
+      "Riesgo alto (mayor de 1/250 o 1/270 según el programa): ADN fetal en sangre materna o prueba invasiva.",
+      "Con riesgo muy alto, como 1/30, se ofrece directamente prueba invasiva."
+     ]
+    },
+    {
+     "titulo": "Pruebas invasivas y marcadores",
+     "puntos": [
+      "La biopsia corial se hace en las semanas 11-14.",
+      "La amniocentesis se hace desde la semana 15.",
+      "El quiste de plexo coroideo es un marcador débil del segundo trimestre, no del primero.",
+      "El ADN fetal libre es una prueba de cribado, no diagnóstica."
+     ]
+    },
+    {
+     "titulo": "Isoinmunización Rh",
+     "puntos": [
+      "La gestante Rh negativa no sensibilizada recibe anti-D hacia la semana 28.",
+      "No se pone si el padre es Rh negativo conocido.",
+      "También se administra tras el parto de un recién nacido Rh positivo.",
+      "Se da además tras aborto, amniocentesis, traumatismo o sangrado."
+     ]
+    },
+    {
+     "titulo": "Infecciones en la gestación",
+     "puntos": [
+      "Estreptococo del grupo B: cultivo vagino-rectal en las semanas 35-37.",
+      "Si es positivo se da profilaxis intraparto con penicilina.",
+      "No se da profilaxis en cesárea programada sin parto y con bolsa íntegra.",
+      "VIH: tratamiento antirretroviral. La cesárea programada reduce la transmisión si la carga viral no está suprimida.",
+      "Las vacunas de virus vivos, como la de varicela, están contraindicadas. La gestante expuesta no inmune recibe inmunoglobulina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EMA autorizó en 2023 la primera vacuna frente al VRS que, puesta a la gestante, protege al lactante hasta los 6 meses.",
+     "fuente": "EMA 2023 · Abrysvo, EPAR (First RSV vaccine to protect infants up to 6 months of age and older adults)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/abrysvo",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "LCC del primer trimestre que no coincide con la FUR: ¿qué se hace?",
+     "r": "Se corrige la fecha según la LCC."
+    },
+    {
+     "p": "Marcador ecográfico más importante del cribado del primer trimestre:",
+     "r": "La translucencia nucal."
+    },
+    {
+     "p": "Riesgo combinado de trisomía 21 de 1/30: ¿conducta?",
+     "r": "Prueba invasiva."
+    },
+    {
+     "p": "Gestante Rh negativa no sensibilizada: ¿cuándo se pone anti-D?",
+     "r": "Hacia la semana 28 y tras el parto si el recién nacido es Rh positivo."
+    },
+    {
+     "p": "¿Se da profilaxis frente a SGB en cesárea programada con bolsa íntegra?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué protege la vacuna del VRS puesta en la gestación?",
+     "r": "Al lactante, hasta los 6 meses."
+    }
+   ]
   },
   {
    "id": "gine-12",
@@ -836,7 +1803,105 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Aborto espontáneo",
+     "puntos": [
+      "La causa más frecuente en el primer trimestre son las anomalías cromosómicas del embrión.",
+      "La trisomía más frecuente en abortos es la del cromosoma 16.",
+      "Aborto diferido: embrión sin latido con LCC menor que la amenorrea.",
+      "Se trata con misoprostol o con legrado por aspiración.",
+      "Dolor y sangrado con test positivo: primero ecografía vaginal."
+     ]
+    },
+    {
+     "titulo": "Embarazo ectópico",
+     "puntos": [
+      "La localización más frecuente es la porción ampular de la trompa.",
+      "Factores de riesgo: EPI, cirugía tubárica, ectópico previo, DIU y reproducción asistida.",
+      "Test positivo, útero vacío, dolor y hemoperitoneo: ectópico roto. Cirugía urgente.",
+      "Ectópico estable, sin latido y beta-HCG baja: metotrexato.",
+      "La histeroscopia no trata el embarazo tubárico."
+     ]
+    },
+    {
+     "titulo": "Aborto de repetición",
+     "puntos": [
+      "Estudio: cariotipo de ambos progenitores y valoración de la cavidad uterina.",
+      "La cavidad se valora con histeroscopia o ecografía 3D.",
+      "Se estudian trombofilias y anticuerpos antifosfolípido.",
+      "No se pide reserva ovárica ni histerosalpingografía.",
+      "El síndrome antifosfolípido se trata con aspirina y heparina de bajo peso molecular."
+     ]
+    },
+    {
+     "titulo": "Incompetencia cervical",
+     "puntos": [
+      "Causa abortos tardíos o partos pretérmino indoloros en el segundo trimestre.",
+      "Se trata con cerclaje programado hacia la semana 14.",
+      "El cerclaje se retira hacia la semana 37 o al iniciarse el parto."
+     ]
+    },
+    {
+     "titulo": "Enfermedad trofoblástica",
+     "puntos": [
+      "Mola completa: diploide, de origen paterno exclusivo y sin embrión.",
+      "Mola parcial: triploide, con material materno y paterno, y puede haber partes fetales.",
+      "Clínica: sangrado, útero grande, beta-HCG muy alta e imagen en copos de nieve.",
+      "Se trata con legrado por aspiración.",
+      "Seguimiento: beta-HCG semanal hasta normalizarse y luego mensual. Evitar embarazo mientras dura."
+     ]
+    },
+    {
+     "titulo": "Neoplasia trofoblástica",
+     "puntos": [
+      "La meseta o el ascenso de la beta-HCG tras la mola indica neoplasia trofoblástica.",
+      "El tumor del lecho placentario es una proliferación de trofoblasto intermedio.",
+      "Produce poca beta-HCG y responde mal a la quimioterapia. Se trata con histerectomía."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESHRE de 2022 desaconseja la levotiroxina en eutiroideas con anticuerpos antitiroideos y aborto de repetición.",
+     "fuente": "ESHRE 2022 · Recurrent pregnancy loss: an update in 2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9982362",
+     "anio": 2022
+    },
+    {
+     "texto": "ESHRE 2022 admite progesterona vaginal si hay 3 o más pérdidas y sangrado en un nuevo embarazo. Define el aborto de repetición desde 2 pérdidas.",
+     "fuente": "ESHRE 2022 · Recurrent pregnancy loss: an update in 2022",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9982362",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Tras una mola, ¿cómo se controla la beta-HCG?",
+     "r": "Semanal hasta normalizarse y después mensual hasta un año."
+    },
+    {
+     "p": "Imagen en copos de nieve con beta-HCG muy alta: ¿tratamiento?",
+     "r": "Legrado por aspiración."
+    },
+    {
+     "p": "¿Qué cariotipo tiene la mola parcial?",
+     "r": "Triploide."
+    },
+    {
+     "p": "Test positivo, dolor y hemoperitoneo: ¿diagnóstico?",
+     "r": "Embarazo ectópico roto."
+    },
+    {
+     "p": "¿Cuándo se hace el cerclaje programado?",
+     "r": "Hacia la semana 14."
+    },
+    {
+     "p": "¿Recomienda ESHRE 2022 levotiroxina en eutiroideas con anticuerpos y aborto de repetición?",
+     "r": "No."
+    }
+   ]
   },
   {
    "id": "gine-13",
@@ -932,7 +1997,106 @@
      "nota": ""
     }
    ],
-   "diagrama": "flowchart TD\n  A[\"Sangrado tercer trimestre\"] --> B[\"Indoloro, RCTG normal\"]\n  A --> C[\"Dolor e hipertonía\"]\n  A --> D[\"Cese de dinámica, presentación alta\"]\n  B --> E[\"Placenta previa\"]\n  C --> F[\"DPPNI\"]\n  D --> G[\"Rotura uterina\"]"
+   "diagrama": "flowchart TD\n  A[\"Sangrado tercer trimestre\"] --> B[\"Indoloro, RCTG normal\"]\n  A --> C[\"Dolor e hipertonía\"]\n  A --> D[\"Cese de dinámica, presentación alta\"]\n  B --> E[\"Placenta previa\"]\n  C --> F[\"DPPNI\"]\n  D --> G[\"Rotura uterina\"]",
+   "desarrollo": [
+    {
+     "titulo": "Diagnóstico diferencial del sangrado del tercer trimestre",
+     "puntos": [
+      "Placenta previa: sangrado rojo, indoloro, útero relajado y RCTG normal.",
+      "DPPNI: dolor brusco, sangrado oscuro, hipertonía uterina y RCTG patológico.",
+      "Rotura uterina: cesárea previa, dolor, cese de la dinámica y presentación que asciende.",
+      "Ante sangrado indoloro no se hace tacto vaginal. Se hace ecografía transvaginal cuidadosa."
+     ]
+    },
+    {
+     "titulo": "Placenta previa y DPPNI",
+     "puntos": [
+      "La cesárea previa es un factor de riesgo de placenta previa y de acretismo.",
+      "La placenta previa oclusiva total se finaliza por cesárea.",
+      "El DPPNI se asocia a HTA, preeclampsia, cocaína, tabaco y traumatismos.",
+      "El DPPNI con compromiso fetal o materno requiere extracción urgente.",
+      "El DPPNI grave puede causar coagulación intravascular diseminada."
+     ]
+    },
+    {
+     "titulo": "Parto y vigilancia fetal",
+     "puntos": [
+      "pH de calota mayor de 7,25: normal. Entre 7,20 y 7,25: prepatológico, se repite en 15-20 minutos.",
+      "pH menor de 7,20: patológico. Se extrae el feto.",
+      "Bradicardia en expulsivo con cabeza por debajo del III plano de Hodge: parto instrumental.",
+      "Por encima de ese plano la extracción se hace por cesárea.",
+      "La presentación de cara en mentoposterior obliga a cesárea."
+     ]
+    },
+    {
+     "titulo": "Mecanismo del parto y nalgas",
+     "puntos": [
+      "Movimientos: encajamiento, flexión, descenso, rotación interna, deflexión, rotación externa y expulsión.",
+      "La retroflexión no forma parte del mecanismo del parto.",
+      "En nalgas la vía depende de experiencia, peso estimado y actitud de la cabeza.",
+      "El diámetro biparietal no decide la vía del parto en nalgas."
+     ]
+    },
+    {
+     "titulo": "Hemorragia posparto",
+     "puntos": [
+      "La causa más frecuente es la atonía uterina.",
+      "Pasos: masaje uterino, sonda vesical, reposición de volemia y uterotónicos.",
+      "Uterotónicos: oxitocina, ergóticos, carboprost y misoprostol.",
+      "Se revisa el canal del parto y la cavidad para descartar desgarros y restos.",
+      "El ácido tranexámico precoz reduce la mortalidad por hemorragia."
+     ]
+    },
+    {
+     "titulo": "Mastitis puerperal",
+     "puntos": [
+      "La causa más frecuente es Staphylococcus aureus.",
+      "Se trata con antibiótico oral, como cloxacilina, y vaciado de la mama.",
+      "No se suspende la lactancia.",
+      "Si hay absceso, se drena."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ensayo E-MOTIVE redujo un 60 % la hemorragia grave con medición objetiva de la pérdida con bolsa colectora y un paquete de tratamiento inmediato.",
+     "fuente": "OMS 2023 · Lifesaving solution dramatically reduces severe bleeding after childbirth (E-MOTIVE)",
+     "url": "https://www.who.int/news/item/09-05-2023-lifesaving-solution-dramatically-reduces-severe-bleeding-after-childbirth",
+     "anio": 2023
+    },
+    {
+     "texto": "La OMS recomienda medir la pérdida de sangre posparto de forma objetiva y aplicar un paquete de tratamiento ante la hemorragia.",
+     "fuente": "OMS 2023 · WHO recommendations on the assessment of postpartum blood loss and use of a treatment bundle for postpartum haemorrhage",
+     "url": "https://www.who.int/publications/i/item/9789240085398",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Dolor brusco, sangrado oscuro, hipertonía y RCTG patológico: ¿diagnóstico?",
+     "r": "DPPNI."
+    },
+    {
+     "p": "Sangrado rojo indoloro con cesárea previa y RCTG normal: ¿diagnóstico?",
+     "r": "Placenta previa."
+    },
+    {
+     "p": "pH fetal de 7,22: ¿conducta?",
+     "r": "Repetir en 15-20 minutos."
+    },
+    {
+     "p": "Presentación de cara en mentoposterior: ¿vía del parto?",
+     "r": "Cesárea."
+    },
+    {
+     "p": "Mastitis puerperal: ¿tratamiento?",
+     "r": "Antibiótico oral y vaciado de la mama, sin suspender la lactancia."
+    },
+    {
+     "p": "¿Cómo mide la pérdida de sangre posparto el paquete E-MOTIVE?",
+     "r": "De forma objetiva, con una bolsa colectora calibrada."
+    }
+   ]
   },
   {
    "id": "gine-14",
@@ -1029,7 +2193,105 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clasificación de los estados hipertensivos",
+     "puntos": [
+      "HTA en gestación: TA de 140/90 o más.",
+      "HTA crónica: antes de la semana 20 o previa al embarazo.",
+      "HTA gestacional: desde la semana 20, sin proteinuria.",
+      "Preeclampsia: HTA desde la semana 20 con proteinuria o daño orgánico.",
+      "Ante una gestante con TA 140/90 se pide análisis de orina para buscar proteinuria."
+     ]
+    },
+    {
+     "titulo": "Preeclampsia grave y HELLP",
+     "puntos": [
+      "Gravedad: TA de 160/110 o más, cefalea, alteraciones visuales, oliguria o edema pulmonar.",
+      "HELLP: hemólisis microangiopática, elevación de transaminasas y trombopenia.",
+      "El sulfato de magnesio previene la eclampsia.",
+      "Los antihipertensivos de elección son labetalol, nifedipino o hidralazina.",
+      "El único tratamiento definitivo es finalizar la gestación."
+     ]
+    },
+    {
+     "titulo": "Cribado y prevención de la preeclampsia",
+     "puntos": [
+      "El cribado del primer trimestre combina factores maternos, presión arterial media, IP de arterias uterinas y PlGF.",
+      "El IP de las arterias uterinas es el marcador ecográfico y aumenta la detección.",
+      "Con riesgo alto se da aspirina a dosis baja por la noche desde antes de la semana 16.",
+      "La aspirina reduce sobre todo la preeclampsia pretérmino."
+     ]
+    },
+    {
+     "titulo": "Diabetes gestacional",
+     "puntos": [
+      "Se criba entre las semanas 24 y 28.",
+      "Estrategia en dos pasos: O'Sullivan con 50 g y confirmación con sobrecarga de 100 g.",
+      "Estrategia en un paso: sobrecarga de 75 g.",
+      "El tratamiento empieza con dieta y ejercicio. Si no basta, se usa insulina.",
+      "La diabetes mal controlada causa macrosomía e hipoglucemia neonatal."
+     ]
+    },
+    {
+     "titulo": "Trombosis y antifosfolípidos",
+     "puntos": [
+      "Síndrome antifosfolípido con mala historia obstétrica: aspirina y HBPM profiláctica.",
+      "Antecedente de embolia de pulmón: HBPM en el embarazo y 6 semanas posparto.",
+      "Los anticoagulantes orales antivitamina K son teratógenos en el primer trimestre."
+     ]
+    },
+    {
+     "titulo": "Colestasis y tóxicos",
+     "puntos": [
+      "Colestasis intrahepática: prurito palmoplantar nocturno en el tercer trimestre y ácidos biliares altos.",
+      "Se trata con ácido ursodesoxicólico.",
+      "Los ácidos biliares muy altos aumentan el riesgo de muerte fetal.",
+      "La cocaína causa DPPNI, HTA, CIR y teratogenia, pero no parto postérmino."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ensayo CHAP mostró que tratar la HTA crónica leve con objetivo menor de 140/90 mejora los resultados del embarazo.",
+     "fuente": "NEJM 2022 · Treatment for Mild Chronic Hypertension during Pregnancy (CHAP)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35363951/",
+     "anio": 2022
+    },
+    {
+     "texto": "El ensayo TOBOGM trató la diabetes gestacional detectada antes de la semana 20. Redujo moderadamente las complicaciones neonatales. Es un ensayo, no una guía.",
+     "fuente": "NEJM 2023 · Treatment of Gestational Diabetes Mellitus Diagnosed Early in Pregnancy (TOBOGM)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37144983/",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Preeclampsia grave o HELLP: ¿tratamiento?",
+     "r": "Sulfato de magnesio y finalización de la gestación."
+    },
+    {
+     "p": "¿Qué define el HELLP?",
+     "r": "Hemólisis, elevación de transaminasas y trombopenia."
+    },
+    {
+     "p": "HTA antes de la semana 20 sin proteinuria: ¿diagnóstico?",
+     "r": "HTA crónica."
+    },
+    {
+     "p": "¿Cuándo se criba la diabetes gestacional?",
+     "r": "Entre las semanas 24 y 28."
+    },
+    {
+     "p": "Prurito con colestasis en el tercer trimestre: ¿tratamiento?",
+     "r": "Ácido ursodesoxicólico."
+    },
+    {
+     "p": "¿Qué mostró el ensayo CHAP en la HTA crónica leve?",
+     "r": "Tratar con objetivo menor de 140/90 mejora los resultados."
+    }
+   ]
   },
   {
    "id": "gine-15",
@@ -1117,7 +2379,98 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Amenaza de parto pretérmino",
+     "puntos": [
+      "Contracciones regulares con modificación cervical antes de la semana 37.",
+      "La longitud cervical por ecografía estratifica el riesgo. Un cérvix de 20 mm está acortado.",
+      "Con contracciones y cérvix acortado se dan corticoides y tocolíticos.",
+      "Los tocolíticos (atosibán, nifedipino) retrasan el parto 48 horas para que actúen los corticoides.",
+      "Antes de la semana 32 se da sulfato de magnesio como neuroprotección si el parto es inminente."
+     ]
+    },
+    {
+     "titulo": "Rotura prematura de membranas pretérmino",
+     "puntos": [
+      "Sin infección ni compromiso fetal: conducta expectante.",
+      "Se dan antibióticos para alargar el periodo de latencia.",
+      "Se dan corticoides para la maduración pulmonar.",
+      "No se usa tocólisis.",
+      "El magnesio neuroprotector no se inicia sin parto en curso."
+     ]
+    },
+    {
+     "titulo": "Vigilancia de la RPM",
+     "puntos": [
+      "Se controlan temperatura, hemograma, PCR y RCTG.",
+      "El objetivo es detectar una corioamnionitis.",
+      "La longitud cervical no se mide en la RPM, por riesgo de infección y escasa utilidad.",
+      "La corioamnionitis obliga a antibióticos y finalizar la gestación."
+     ]
+    },
+    {
+     "titulo": "Crecimiento intrauterino restringido",
+     "puntos": [
+      "Biometría menor que la amenorrea con riesgo placentario: Doppler fetoplacentario.",
+      "Feto pequeño con Doppler y RCTG normales: controles ecográficos ambulatorios.",
+      "IP umbilical mayor de p95: inducción desde la semana 37.",
+      "Flujo diastólico ausente: finalizar hacia la semana 34.",
+      "Flujo diastólico revertido (tipo 3): finalizar hacia la semana 30."
+     ]
+    },
+    {
+     "titulo": "Gestación múltiple y postérmino",
+     "puntos": [
+      "La corionicidad se determina en el primer trimestre: signo lambda o signo T.",
+      "La transfusión feto-fetal aparece en monocoriales por anastomosis placentarias.",
+      "Donante con oligohidramnios sin vejiga. Receptor con polihidramnios y vejiga grande.",
+      "Se trata con coagulación láser de las anastomosis por fetoscopia.",
+      "Gestación de 42 semanas con RCTG no reactivo: finalizar la gestación."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS en 2022 limita los corticoides prenatales a antes de la semana 34 con parto inminente y sin infección materna.",
+     "fuente": "OMS 2022 · WHO recommendations on antenatal corticosteroids and tocolytic therapy for improving preterm birth outcomes",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9681658/",
+     "anio": 2022
+    },
+    {
+     "texto": "La OMS en 2022 deja de rechazar la tocólisis y propone el nifedipino como fármaco preferente.",
+     "fuente": "OMS 2022 · WHO recommendations on antenatal corticosteroids and tocolytic therapy for improving preterm birth outcomes",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9681658/",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "RPM pretérmino sin infección: ¿manejo?",
+     "r": "Antibióticos, corticoides y conducta expectante, sin tocólisis."
+    },
+    {
+     "p": "¿Se mide la longitud cervical en la RPM?",
+     "r": "No."
+    },
+    {
+     "p": "Contracciones y cérvix de 20 mm a las 30 semanas: ¿tratamiento?",
+     "r": "Corticoides y tocolíticos."
+    },
+    {
+     "p": "CIR con flujo diastólico revertido en arteria umbilical: ¿cuándo finalizar?",
+     "r": "Hacia la semana 30."
+    },
+    {
+     "p": "Monocorial con polihidramnios en un feto y oligohidramnios en el otro: ¿diagnóstico?",
+     "r": "Transfusión feto-fetal."
+    },
+    {
+     "p": "¿Qué tocolítico prefiere la OMS en 2022?",
+     "r": "El nifedipino."
+    }
+   ]
   }
  ],
  "asignacion": {

@@ -33,5 +33,72 @@ flowchart TD
   D --> G["Rotura uterina"]
 ```
 
+## Desarrollo
+
+### Diagnóstico diferencial del sangrado del tercer trimestre
+
+- Placenta previa: sangrado rojo, indoloro, útero relajado y RCTG normal.
+- DPPNI: dolor brusco, sangrado oscuro, hipertonía uterina y RCTG patológico.
+- Rotura uterina: cesárea previa, dolor, cese de la dinámica y presentación que asciende.
+- Ante sangrado indoloro no se hace tacto vaginal. Se hace ecografía transvaginal cuidadosa.
+
+### Placenta previa y DPPNI
+
+- La cesárea previa es un factor de riesgo de placenta previa y de acretismo.
+- La placenta previa oclusiva total se finaliza por cesárea.
+- El DPPNI se asocia a HTA, preeclampsia, cocaína, tabaco y traumatismos.
+- El DPPNI con compromiso fetal o materno requiere extracción urgente.
+- El DPPNI grave puede causar coagulación intravascular diseminada.
+
+### Parto y vigilancia fetal
+
+- pH de calota mayor de 7,25: normal. Entre 7,20 y 7,25: prepatológico, se repite en 15-20 minutos.
+- pH menor de 7,20: patológico. Se extrae el feto.
+- Bradicardia en expulsivo con cabeza por debajo del III plano de Hodge: parto instrumental.
+- Por encima de ese plano la extracción se hace por cesárea.
+- La presentación de cara en mentoposterior obliga a cesárea.
+
+### Mecanismo del parto y nalgas
+
+- Movimientos: encajamiento, flexión, descenso, rotación interna, deflexión, rotación externa y expulsión.
+- La retroflexión no forma parte del mecanismo del parto.
+- En nalgas la vía depende de experiencia, peso estimado y actitud de la cabeza.
+- El diámetro biparietal no decide la vía del parto en nalgas.
+
+### Hemorragia posparto
+
+- La causa más frecuente es la atonía uterina.
+- Pasos: masaje uterino, sonda vesical, reposición de volemia y uterotónicos.
+- Uterotónicos: oxitocina, ergóticos, carboprost y misoprostol.
+- Se revisa el canal del parto y la cavidad para descartar desgarros y restos.
+- El ácido tranexámico precoz reduce la mortalidad por hemorragia.
+
+### Mastitis puerperal
+
+- La causa más frecuente es Staphylococcus aureus.
+- Se trata con antibiótico oral, como cloxacilina, y vaciado de la mama.
+- No se suspende la lactancia.
+- Si hay absceso, se drena.
+
+## Novedades que aún no han caído
+
+- El ensayo E-MOTIVE redujo un 60 % la hemorragia grave con medición objetiva de la pérdida con bolsa colectora y un paquete de tratamiento inmediato. <sub>([OMS 2023 · Lifesaving solution dramatically reduces severe bleeding after childbirth (E-MOTIVE)](https://www.who.int/news/item/09-05-2023-lifesaving-solution-dramatically-reduces-severe-bleeding-after-childbirth))</sub>
+- La OMS recomienda medir la pérdida de sangre posparto de forma objetiva y aplicar un paquete de tratamiento ante la hemorragia. <sub>([OMS 2023 · WHO recommendations on the assessment of postpartum blood loss and use of a treatment bundle for postpartum haemorrhage](https://www.who.int/publications/i/item/9789240085398))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>Dolor brusco, sangrado oscuro, hipertonía y RCTG patológico: ¿diagnóstico?</summary>DPPNI.</details>
+
+<details><summary>Sangrado rojo indoloro con cesárea previa y RCTG normal: ¿diagnóstico?</summary>Placenta previa.</details>
+
+<details><summary>pH fetal de 7,22: ¿conducta?</summary>Repetir en 15-20 minutos.</details>
+
+<details><summary>Presentación de cara en mentoposterior: ¿vía del parto?</summary>Cesárea.</details>
+
+<details><summary>Mastitis puerperal: ¿tratamiento?</summary>Antibiótico oral y vaciado de la mama, sin suspender la lactancia.</details>
+
+<details><summary>¿Cómo mide la pérdida de sangre posparto el paquete E-MOTIVE?</summary>De forma objetiva, con una bolsa colectora calibrada.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._
