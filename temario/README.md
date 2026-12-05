@@ -97,6 +97,25 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Síndrome de distrés respiratorio agudo](neumo/neumo-17.md) · 6 preguntas · 0.4 previstas
 - [Trastornos respiratorios del sueño y neuromusculares](neumo/neumo-18.md) · 8 preguntas · 0.6 previstas
 
+## Endocrinología y Nutrición · 8.7 preguntas previstas en 2027
+
+- [Hipófisis: prolactina, apoplejía y tumores](endocrino/endocrino-01.md) · 13 preguntas · 0.6 previstas
+- [Diabetes insípida y SIADH](endocrino/endocrino-02.md) · 5 preguntas · 0.2 previstas
+- [Hipertiroidismo y tiroiditis](endocrino/endocrino-03.md) · 15 preguntas · 0.8 previstas
+- [Hipotiroidismo](endocrino/endocrino-04.md) · 9 preguntas · 0.4 previstas
+- [Nódulo y cáncer de tiroides](endocrino/endocrino-05.md) · 9 preguntas · 0.4 previstas
+- [Síndrome de Cushing](endocrino/endocrino-06.md) · 8 preguntas · 0.2 previstas
+- [Insuficiencia suprarrenal](endocrino/endocrino-07.md) · 7 preguntas · 0.3 previstas
+- [Hiperaldosteronismo, incidentaloma e hiperplasia suprarrenal congénita](endocrino/endocrino-08.md) · 7 preguntas · 0.5 previstas
+- [Calcio, paratiroides y hueso](endocrino/endocrino-09.md) · 19 preguntas · 0.7 previstas
+- [Diabetes: diagnóstico, tipos y fisiopatología](endocrino/endocrino-10.md) · 9 preguntas · 0.7 previstas
+- [Diabetes: tratamiento](endocrino/endocrino-11.md) · 24 preguntas · 1.6 previstas
+- [Complicaciones agudas y crónicas de la diabetes e hipoglucemia](endocrino/endocrino-12.md) · 12 preguntas · 0.3 previstas
+- [Gónadas y pubertad](endocrino/endocrino-13.md) · 11 preguntas · 0.5 previstas
+- [MEN y tumores neuroendocrinos pancreáticos](endocrino/endocrino-14.md) · 11 preguntas · 0.4 previstas
+- [Nutrición y obesidad](endocrino/endocrino-15.md) · 11 preguntas · 0.7 previstas
+- [Lípidos y síndrome metabólico](endocrino/endocrino-16.md) · 5 preguntas · 0.3 previstas
+
 ## Nefrología · 6.9 preguntas previstas en 2027
 
 - [Fisiología renal](nefro/nefro-01.md) · 9 preguntas · 0.5 previstas
