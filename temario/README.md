@@ -33,6 +33,26 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Tumores de páncreas y periampulares](digestivo/digestivo-25.md) · 21 preguntas · 1.2 previstas
 - [Cirugía general y miscelánea](digestivo/digestivo-26.md) · 15 preguntas · 1.0 previstas
 
+## Neurología y Neurocirugía · 11.7 preguntas previstas en 2027
+
+- [Semiología y neuroanatomía](neuro/neuro-01.md) · 17 preguntas · 0.8 previstas
+- [Médula espinal y raquis](neuro/neuro-02.md) · 9 preguntas · 0.6 previstas
+- [Ictus isquémico y AIT](neuro/neuro-03.md) · 19 preguntas · 0.8 previstas
+- [Hemorragia cerebral y trombosis venosa](neuro/neuro-04.md) · 7 preguntas · 0.3 previstas
+- [Hemorragia subaracnoidea](neuro/neuro-05.md) · 4 preguntas · 0.3 previstas
+- [Epilepsia](neuro/neuro-06.md) · 20 preguntas · 0.9 previstas
+- [Cefaleas y neuralgias](neuro/neuro-07.md) · 15 preguntas · 0.9 previstas
+- [Hipertensión intracraneal e hidrocefalia](neuro/neuro-08.md) · 7 preguntas · 0.6 previstas
+- [Esclerosis múltiple](neuro/neuro-09.md) · 16 preguntas · 0.6 previstas
+- [Parkinson y trastornos del movimiento](neuro/neuro-10.md) · 19 preguntas · 1.1 previstas
+- [Demencias](neuro/neuro-11.md) · 19 preguntas · 0.8 previstas
+- [Nervios periféricos y pares craneales](neuro/neuro-12.md) · 21 preguntas · 1.2 previstas
+- [Motoneurona, unión neuromuscular y miopatías](neuro/neuro-13.md) · 12 preguntas · 0.6 previstas
+- [Infecciones, encefalitis autoinmunes y carencias](neuro/neuro-14.md) · 9 preguntas · 0.4 previstas
+- [Tumores del sistema nervioso](neuro/neuro-15.md) · 11 preguntas · 0.9 previstas
+- [Traumatismo craneoencefálico](neuro/neuro-16.md) · 8 preguntas · 0.4 previstas
+- [Sueño y dolor neuropático](neuro/neuro-17.md) · 8 preguntas · 0.6 previstas
+
 ## Enfermedades infecciosas y Microbiología · 10.0 preguntas previstas en 2027
 
 - [Antimicrobianos y resistencias](infecciosas/infecciosas-01.md) · 12 preguntas · 0.4 previstas
