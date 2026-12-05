@@ -149,6 +149,21 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Nutrición y obesidad](endocrino/endocrino-15.md) · 11 preguntas · 0.7 previstas
 - [Lípidos y síndrome metabólico](endocrino/endocrino-16.md) · 5 preguntas · 0.3 previstas
 
+## Reumatología · 8.2 preguntas previstas en 2027
+
+- [Generalidades: autoanticuerpos, radiología y biológicos](reuma/reuma-01.md) · 5 preguntas · 0.1 previstas
+- [Artritis reumatoide](reuma/reuma-02.md) · 15 preguntas · 0.5 previstas
+- [Espondiloartritis](reuma/reuma-03.md) · 22 preguntas · 1.2 previstas
+- [Artritis infecciosa y monoartritis aguda](reuma/reuma-04.md) · 8 preguntas · 0.3 previstas
+- [Artropatías por microcristales](reuma/reuma-05.md) · 12 preguntas · 0.6 previstas
+- [Artrosis, fibromialgia, hueso y otras artropatías](reuma/reuma-06.md) · 14 preguntas · 0.5 previstas
+- [Lupus eritematoso sistémico y síndrome antifosfolípido](reuma/reuma-07.md) · 12 preguntas · 0.8 previstas
+- [Esclerosis sistémica, Raynaud y Sjögren](reuma/reuma-08.md) · 13 preguntas · 1.0 previstas
+- [Miopatías inflamatorias](reuma/reuma-09.md) · 9 preguntas · 0.7 previstas
+- [Arteritis de células gigantes, polimialgia y Takayasu](reuma/reuma-10.md) · 16 preguntas · 0.9 previstas
+- [Vasculitis de pequeño y mediano vaso y Behçet](reuma/reuma-11.md) · 13 preguntas · 1.0 previstas
+- [Autoinflamatorias, IgG4 y otras](reuma/reuma-12.md) · 8 preguntas · 0.6 previstas
+
 ## Nefrología · 6.9 preguntas previstas en 2027
 
 - [Fisiología renal](nefro/nefro-01.md) · 9 preguntas · 0.5 previstas
