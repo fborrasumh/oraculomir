@@ -359,3 +359,12 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Fisiología celular, muscular y cardiovascular](basicas/basicas-05.md) · 16 preguntas · 1.0 previstas
 - [Fisiología respiratoria y ácido-base](basicas/basicas-06.md) · 6 preguntas · 0.5 previstas
 - [Bioquímica y metabolismo](basicas/basicas-07.md) · 18 preguntas · 1.1 previstas
+
+## Genética · 3.1 preguntas previstas en 2027
+
+- [Bases moleculares y conceptos genéticos](genetica/genetica-01.md) · 9 preguntas · 0.5 previstas
+- [Patrones de herencia y consejo genético](genetica/genetica-02.md) · 19 preguntas · 1.0 previstas
+- [Enfermedades por expansión de tripletes](genetica/genetica-03.md) · 11 preguntas · 0.5 previstas
+- [Cromosomopatías y pruebas genéticas](genetica/genetica-04.md) · 6 preguntas · 0.3 previstas
+- [Cáncer hereditario](genetica/genetica-05.md) · 8 preguntas · 0.4 previstas
+- [Enfermedades metabólicas y otras monogénicas](genetica/genetica-06.md) · 8 preguntas · 0.2 previstas
