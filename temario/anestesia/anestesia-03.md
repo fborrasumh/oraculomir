@@ -21,5 +21,62 @@ Tipos de shock, manejo del shock séptico y anafilaxia. El MIR pregunta la norad
 - Anafilaxia en paciente con betabloqueante: adrenalina, antihistamínico y glucagón. <sub>(1×: 2021·105)</sub>
 - El qSOFA puntúa PAS de 100 mmHg o menos, FR de 22 o más y alteración mental. <sub>(1×: 2023·198)</sub>
 
+## Desarrollo
+
+### Tipos de shock
+
+- El shock es una hipoperfusión tisular con disfunción celular. El lactato alto la refleja.
+- Hipovolémico: gasto bajo, resistencias altas y PVC baja. Es típico del traumatismo con hemorragia.
+- Cardiogénico: gasto bajo, resistencias altas y PVC alta.
+- Distributivo: resistencias bajas, gasto alto y PVC baja. Incluye el séptico, el anafiláctico y el neurogénico.
+- El shock neurogénico da hipotensión con bradicardia y piel caliente, por pérdida del tono simpático.
+
+### Sepsis: definición y cribado
+
+- La sepsis es una disfunción orgánica por respuesta desregulada a la infección.
+- El qSOFA puntúa PAS de 100 mmHg o menos, FR de 22 o más y alteración mental.
+- El shock séptico necesita vasopresor para PAM de 65 mmHg y tiene lactato mayor de 2 mmol/l.
+
+### Primeras horas de la sepsis
+
+- Se extraen hemocultivos y lactato, sin retrasar el antibiótico.
+- El antibiótico empírico se da de forma precoz, idealmente en la primera hora.
+- Se dan cristaloides a 30 ml/kg en la hipoperfusión inicial.
+- El foco infeccioso se controla lo antes posible: drenaje, desbridamiento o retirada de catéter.
+
+### Vasopresores y corticoides
+
+- La noradrenalina es el vasopresor de elección. El objetivo inicial es PAM de 65 mmHg.
+- La dopamina da más arritmias. La dobutamina es un inotrópico, no un vasopresor de primera línea.
+- Sin vía central, el vasopresor puede empezar por una vía periférica.
+- La hidrocortisona se reserva para el shock que sigue necesitando vasopresor, no tras el primer litro de fluidos.
+
+### Anafilaxia y hemorragia
+
+- La adrenalina intramuscular es el tratamiento de primera línea de la anafilaxia.
+- Con betabloqueante, la anafilaxia puede resistir a la adrenalina. Entonces se añade glucagón.
+- En la hemorragia aguda, el hematocrito inicial es normal. No mide la pérdida hemática.
+
+## Novedades que aún no han caído
+
+- La guía Surviving Sepsis 2021 desaconseja usar el qSOFA como única herramienta de cribado de sepsis. <sub>([SCCM 2021 · Surviving Sepsis Campaign Guidelines 2021](https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021))</sub>
+- La misma guía sugiere cristaloides balanceados frente al suero salino. Los 30 ml/kg pasan a sugerencia débil. <sub>([SCCM 2021 · Surviving Sepsis Campaign Guidelines 2021](https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021))</sub>
+- Sugiere hidrocortisona si persiste la necesidad de vasopresor y empezar la noradrenalina por vía periférica antes que retrasarla. <sub>([SCCM 2021 · Surviving Sepsis Campaign Guidelines 2021](https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>¿Cuál es el vasopresor de elección en el shock séptico?</summary>La noradrenalina.</details>
+
+<details><summary>¿Qué PAM se busca en el shock séptico?</summary>Una PAM de 65 mmHg o más.</details>
+
+<details><summary>¿Qué perfil hemodinámico tiene el shock distributivo?</summary>Resistencias bajas, gasto cardiaco alto y PVC baja.</details>
+
+<details><summary>¿Qué indica hipotensión con bradicardia y piel caliente tras un traumatismo?</summary>Shock neurogénico.</details>
+
+<details><summary>¿Qué se añade en la anafilaxia de un paciente con betabloqueante?</summary>Glucagón, además de adrenalina y antihistamínico.</details>
+
+<details><summary>¿Recomienda la SSC 2021 el qSOFA como cribado único?</summary>No. Desaconseja usarlo como única herramienta.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

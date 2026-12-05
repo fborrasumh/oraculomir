@@ -6,173 +6,1496 @@
    "nombre": "Anestesia y perioperatorio",
    "resumen": "Valoración preanestésica, ASA, vía aérea, complicaciones anestésicas y dolor. El MIR pregunta sobre todo la hipertermia maligna y la toxicidad por anestésicos locales.",
    "hechos": [
-    {"texto": "La hipertermia maligna la producen los halogenados y la succinilcolina. El propofol no la produce.", "preguntas": ["2013-138", "2020-052", "2024-053"], "nota": ""},
-    {"texto": "Hipertermia maligna: suspender el halogenado, dar oxígeno al 100 % y administrar dantroleno.", "preguntas": ["2013-138", "2020-052"], "nota": ""},
-    {"texto": "La toxicidad por anestésicos locales da agitación, mareo, alteraciones auditivas y temblores.", "preguntas": ["2014-162", "2017-204"], "nota": ""},
-    {"texto": "Toxicidad por anestésicos locales: detener el procedimiento, dar benzodiacepina, oxígeno y soporte.", "preguntas": ["2014-162", "2017-204"], "nota": ""},
-    {"texto": "La clasificación ASA valora el estado físico y la comorbilidad. No depende del tipo de cirugía.", "preguntas": ["2019-203", "2022-059"], "nota": ""},
-    {"texto": "La HTA mal controlada es ASA III. Un paciente ASA I no tiene más riesgo de complicaciones pulmonares.", "preguntas": ["2024-054", "2022-059"], "nota": ""},
-    {"texto": "Una distancia tiromentoniana mayor de 6,5 cm no predice vía aérea difícil.", "preguntas": ["2019-204"], "nota": ""},
-    {"texto": "La inducción de secuencia rápida se usa cuando hay riesgo de regurgitación y aspiración.", "preguntas": ["2025-048"], "nota": ""},
-    {"texto": "Perioperatorio: mantener el IECA y suspender antidiabéticos orales, antidepresivo y diurético el día de la cirugía.", "preguntas": ["2009-258"], "nota": ""},
-    {"texto": "En un anciano activo y asintomático basta un ECG preoperatorio.", "preguntas": ["2016-170"], "nota": ""},
-    {"texto": "El control glucémico intensivo perioperatorio no mejora los resultados. El objetivo es 100 a 180 mg/dl.", "preguntas": ["2023-163"], "nota": ""},
-    {"texto": "En la gestante, una hemorragia quirúrgica afecta al feto: la circulación placentaria no se autorregula.", "preguntas": ["2009-167"], "nota": ""}
+    {
+     "texto": "La hipertermia maligna la producen los halogenados y la succinilcolina. El propofol no la produce.",
+     "preguntas": [
+      "2013-138",
+      "2020-052",
+      "2024-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hipertermia maligna: suspender el halogenado, dar oxígeno al 100 % y administrar dantroleno.",
+     "preguntas": [
+      "2013-138",
+      "2020-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La toxicidad por anestésicos locales da agitación, mareo, alteraciones auditivas y temblores.",
+     "preguntas": [
+      "2014-162",
+      "2017-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Toxicidad por anestésicos locales: detener el procedimiento, dar benzodiacepina, oxígeno y soporte.",
+     "preguntas": [
+      "2014-162",
+      "2017-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clasificación ASA valora el estado físico y la comorbilidad. No depende del tipo de cirugía.",
+     "preguntas": [
+      "2019-203",
+      "2022-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La HTA mal controlada es ASA III. Un paciente ASA I no tiene más riesgo de complicaciones pulmonares.",
+     "preguntas": [
+      "2024-054",
+      "2022-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una distancia tiromentoniana mayor de 6,5 cm no predice vía aérea difícil.",
+     "preguntas": [
+      "2019-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inducción de secuencia rápida se usa cuando hay riesgo de regurgitación y aspiración.",
+     "preguntas": [
+      "2025-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Perioperatorio: mantener el IECA y suspender antidiabéticos orales, antidepresivo y diurético el día de la cirugía.",
+     "preguntas": [
+      "2009-258"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un anciano activo y asintomático basta un ECG preoperatorio.",
+     "preguntas": [
+      "2016-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El control glucémico intensivo perioperatorio no mejora los resultados. El objetivo es 100 a 180 mg/dl.",
+     "preguntas": [
+      "2023-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la gestante, una hemorragia quirúrgica afecta al feto: la circulación placentaria no se autorregula.",
+     "preguntas": [
+      "2009-167"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Valoración preanestésica y ASA",
+     "puntos": [
+      "La clasificación ASA describe el estado físico del paciente antes de la anestesia.",
+      "Valora la comorbilidad y su repercusión funcional. No depende del tipo de cirugía.",
+      "ASA I es sano. ASA II tiene enfermedad sistémica leve y controlada.",
+      "ASA III tiene enfermedad sistémica grave, como HTA mal controlada. ASA IV supone amenaza vital constante.",
+      "Un paciente ASA I no tiene más riesgo de complicaciones pulmonares por su clase ASA."
+     ]
+    },
+    {
+     "titulo": "Pruebas y fármacos en el preoperatorio",
+     "puntos": [
+      "Las pruebas se piden según la clínica y la cirugía, no de rutina.",
+      "En un anciano activo y asintomático basta un ECG preoperatorio.",
+      "Según el MIR, el IECA se mantiene. Los antidiabéticos orales, el antidepresivo y el diurético se suspenden el día de la cirugía.",
+      "Algunas guías consideran suspender el IECA 24 horas antes por riesgo de hipotensión.",
+      "El objetivo glucémico perioperatorio es 100 a 180 mg/dl. El control intensivo no mejora resultados y causa hipoglucemias."
+     ]
+    },
+    {
+     "titulo": "Vía aérea y secuencia rápida",
+     "puntos": [
+      "Predicen vía aérea difícil: Mallampati alto, apertura bucal reducida y distancia tiromentoniana corta.",
+      "Una distancia tiromentoniana mayor de 6,5 cm es normal y no predice dificultad.",
+      "La inducción de secuencia rápida se usa con riesgo de regurgitación y aspiración: estómago lleno, obstrucción intestinal o gestante.",
+      "Combina preoxigenación, hipnótico y relajante de inicio rápido, sin ventilar con mascarilla si es posible."
+     ]
+    },
+    {
+     "titulo": "Hipertermia maligna",
+     "puntos": [
+      "Es una alteración genética del receptor de rianodina (RYR1) del músculo esquelético.",
+      "La desencadenan los halogenados y la succinilcolina. El propofol, los opioides y el óxido nitroso son seguros.",
+      "El signo precoz típico es el aumento del CO2 espirado, con taquicardia y rigidez. La fiebre es tardía.",
+      "Tratamiento: suspender el halogenado, oxígeno al 100 %, hiperventilar y dar dantroleno intravenoso.",
+      "El dantroleno bloquea la liberación de calcio del retículo sarcoplásmico."
+     ]
+    },
+    {
+     "titulo": "Toxicidad por anestésicos locales",
+     "puntos": [
+      "Aparece por inyección intravascular o dosis excesiva. La bupivacaína es la más cardiotóxica.",
+      "Primero da síntomas neurológicos: sabor metálico, mareo, acúfenos, agitación y temblores.",
+      "Después pueden aparecer convulsiones, arritmias y parada cardiaca.",
+      "Tratamiento: detener la inyección, oxígeno, benzodiacepina para las convulsiones y soporte. En toxicidad grave se usa emulsión lipídica."
+     ]
+    },
+    {
+     "titulo": "Gestante y hemorragia",
+     "puntos": [
+      "La circulación uteroplacentaria no se autorregula. Depende directamente de la presión materna.",
+      "Por eso la hipotensión o la hemorragia materna reducen la perfusión fetal."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ASA 2022 de vía aérea difícil limita los intentos con cada dispositivo a unos tres, más uno de un experto.",
+     "fuente": "APSF 2022 · Actualización de la guía ASA 2022 de vía aérea difícil",
+     "url": "https://apsf.org/article/anesthesia-patient-safety-foundation-update-2022-american-society-of-anesthesiologists-practice-guidelines-for-management-of-the-difficult-airway",
+     "anio": 2022
+    },
+    {
+     "texto": "La misma guía incluye por primera vez un algoritmo pediátrico y un árbol de decisión para la intubación despierto.",
+     "fuente": "APSF 2022 · Actualización de la guía ASA 2022 de vía aérea difícil",
+     "url": "https://apsf.org/article/anesthesia-patient-safety-foundation-update-2022-american-society-of-anesthesiologists-practice-guidelines-for-management-of-the-difficult-airway",
+     "anio": 2022
+    },
+    {
+     "texto": "La guía ESAIC actualizada de valoración preoperatoria pide una evaluación individualizada y pruebas guiadas por escalas predictivas.",
+     "fuente": "ESAIC 2025 · Valoración preoperatoria del adulto en cirugía no cardiaca programada",
+     "url": "https://kris.kl.ac.at/en/publications/preoperative-assessment-of-adults-undergoing-elective-noncardiac-/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué fármacos desencadenan la hipertermia maligna?",
+     "r": "Los halogenados y la succinilcolina. El propofol no."
+    },
+    {
+     "p": "¿Cuál es el tratamiento específico de la hipertermia maligna?",
+     "r": "Suspender el halogenado, oxígeno al 100 % y dantroleno intravenoso."
+    },
+    {
+     "p": "¿Qué síntomas iniciales da la toxicidad por anestésicos locales?",
+     "r": "Agitación, mareo, acúfenos, sabor metálico y temblores."
+    },
+    {
+     "p": "¿Depende la clase ASA del tipo de cirugía?",
+     "r": "No. Valora solo el estado físico y la comorbilidad."
+    },
+    {
+     "p": "¿Cuándo se usa la inducción de secuencia rápida?",
+     "r": "Cuando hay riesgo de regurgitación y aspiración pulmonar."
+    },
+    {
+     "p": "¿Cuántos intentos por dispositivo recomienda la guía ASA 2022 de vía aérea difícil?",
+     "r": "Unos tres, más uno de un clínico más experto."
+    }
+   ]
   },
   {
    "id": "anestesia-02",
    "nombre": "Reanimación cardiopulmonar",
    "resumen": "Soporte vital básico y avanzado. El MIR pregunta la desfibrilación en FV y el momento de la amiodarona.",
    "hechos": [
-    {"texto": "En FV o TV sin pulso, la prioridad es la desfibrilación y seguir con las compresiones.", "preguntas": ["2013-133", "2018-030", "2026-025"], "nota": ""},
-    {"texto": "La asistolia no se desfibrila.", "preguntas": ["2011-229"], "nota": ""},
-    {"texto": "La amiodarona se da si la FV persiste tras el tercer choque.", "preguntas": ["2013-132"], "nota": ""},
-    {"texto": "Sin respiración ni pulso, tras pedir ayuda, se inician compresiones torácicas.", "preguntas": ["2016-063"], "nota": ""},
-    {"texto": "La RCP básica sigue una pauta de 30 compresiones y 2 ventilaciones.", "preguntas": ["2020-172"], "nota": ""},
-    {"texto": "Cadena de supervivencia: reconocimiento y aviso, RCP precoz, desfibrilación precoz y cuidados postresucitación.", "preguntas": ["2015-052"], "nota": ""},
-    {"texto": "En la parada pediátrica, el primer fármaco es la adrenalina.", "preguntas": ["2019-224"], "nota": ""}
+    {
+     "texto": "En FV o TV sin pulso, la prioridad es la desfibrilación y seguir con las compresiones.",
+     "preguntas": [
+      "2013-133",
+      "2018-030",
+      "2026-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La asistolia no se desfibrila.",
+     "preguntas": [
+      "2011-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amiodarona se da si la FV persiste tras el tercer choque.",
+     "preguntas": [
+      "2013-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sin respiración ni pulso, tras pedir ayuda, se inician compresiones torácicas.",
+     "preguntas": [
+      "2016-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La RCP básica sigue una pauta de 30 compresiones y 2 ventilaciones.",
+     "preguntas": [
+      "2020-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cadena de supervivencia: reconocimiento y aviso, RCP precoz, desfibrilación precoz y cuidados postresucitación.",
+     "preguntas": [
+      "2015-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la parada pediátrica, el primer fármaco es la adrenalina.",
+     "preguntas": [
+      "2019-224"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Parada cardiaca\"] --> B[\"RCP 30:2 y monitor\"]\n  B --> C[\"FV o TV sin pulso\"]\n  B --> D[\"Asistolia\"]\n  C --> E[\"Desfibrilar y seguir compresiones\"]\n  E --> F[\"Amiodarona tras el tercer choque\"]\n  D --> G[\"No desfibrilar, adrenalina\"]"
+   "diagrama": "flowchart TD\n  A[\"Parada cardiaca\"] --> B[\"RCP 30:2 y monitor\"]\n  B --> C[\"FV o TV sin pulso\"]\n  B --> D[\"Asistolia\"]\n  C --> E[\"Desfibrilar y seguir compresiones\"]\n  E --> F[\"Amiodarona tras el tercer choque\"]\n  D --> G[\"No desfibrilar, adrenalina\"]",
+   "desarrollo": [
+    {
+     "titulo": "Cadena de supervivencia",
+     "puntos": [
+      "Tiene cuatro eslabones: reconocimiento y aviso, RCP precoz, desfibrilación precoz y cuidados postresucitación.",
+      "La supervivencia depende sobre todo de la RCP inmediata y de la desfibrilación precoz.",
+      "Ante una persona que no responde y no respira con normalidad, se pide ayuda y se inician compresiones.",
+      "La respiración agónica es un signo de parada. No se confunde con respiración normal."
+     ]
+    },
+    {
+     "titulo": "Soporte vital básico",
+     "puntos": [
+      "La pauta es 30 compresiones y 2 ventilaciones en el adulto.",
+      "Las compresiones se hacen en la mitad inferior del esternón, a 100-120 por minuto.",
+      "La profundidad es de 5 a 6 cm, con reexpansión completa del tórax.",
+      "Si el reanimador no sabe ventilar, hace compresiones continuas.",
+      "El DEA se usa en cuanto llega, con mínimas interrupciones."
+     ]
+    },
+    {
+     "titulo": "Ritmos desfibrilables",
+     "puntos": [
+      "La FV y la TV sin pulso son ritmos desfibrilables.",
+      "La prioridad es la desfibrilación precoz. Tras el choque se reanudan las compresiones sin comprobar el pulso.",
+      "El ritmo se revisa cada 2 minutos.",
+      "Tras el tercer choque se dan adrenalina 1 mg y amiodarona 300 mg.",
+      "La adrenalina se repite cada 3-5 minutos. La amiodarona 150 mg se da tras el quinto choque."
+     ]
+    },
+    {
+     "titulo": "Ritmos no desfibrilables",
+     "puntos": [
+      "La asistolia y la actividad eléctrica sin pulso no se desfibrilan.",
+      "En ellos se da adrenalina 1 mg lo antes posible y se mantiene la RCP.",
+      "Hay que buscar y tratar las causas reversibles: las 4 H y las 4 T."
+     ]
+    },
+    {
+     "titulo": "Parada pediátrica",
+     "puntos": [
+      "En el niño la parada suele ser de origen respiratorio, con ritmo no desfibrilable.",
+      "Por eso se empieza con ventilaciones de rescate.",
+      "El primer fármaco en la parada pediátrica es la adrenalina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Resuscitation Council UK 2025 mantiene adrenalina y amiodarona tras el tercer choque. Lidocaína 100 mg es alternativa a la amiodarona.",
+     "fuente": "Resuscitation Council UK 2025 · Guía de soporte vital avanzado del adulto",
+     "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+     "anio": 2025
+    },
+    {
+     "texto": "En la FV refractaria, esa guía propone cambiar el vector de desfibrilación a anteroposterior. No recomienda de rutina la desfibrilación secuencial doble.",
+     "fuente": "Resuscitation Council UK 2025 · Guía de soporte vital avanzado del adulto",
+     "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+     "anio": 2025
+    },
+    {
+     "texto": "La guía británica de SVB 2025 pide llamar ante cualquier persona que no responde y valorar la respiración durante la llamada.",
+     "fuente": "Resuscitation Council UK 2025 · Guía de soporte vital básico del adulto",
+     "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la prioridad en la FV o TV sin pulso?",
+     "r": "Desfibrilar cuanto antes y reanudar las compresiones."
+    },
+    {
+     "p": "¿Se desfibrila la asistolia?",
+     "r": "No. Se da adrenalina y se mantiene la RCP."
+    },
+    {
+     "p": "¿Cuándo se da la amiodarona en la FV?",
+     "r": "Si la FV persiste tras el tercer choque."
+    },
+    {
+     "p": "¿Qué relación compresiones-ventilaciones usa la RCP básica del adulto?",
+     "r": "30 compresiones y 2 ventilaciones."
+    },
+    {
+     "p": "¿Cuál es el primer fármaco en la parada pediátrica?",
+     "r": "La adrenalina."
+    },
+    {
+     "p": "¿Qué se propone en 2025 ante una FV refractaria?",
+     "r": "Cambiar el vector de desfibrilación a anteroposterior."
+    }
+   ]
   },
   {
    "id": "anestesia-03",
    "nombre": "Shock y sepsis",
    "resumen": "Tipos de shock, manejo del shock séptico y anafilaxia. El MIR pregunta la noradrenalina como vasopresor de elección y el objetivo de PAM.",
    "hechos": [
-    {"texto": "La noradrenalina es el vasopresor de elección en el shock séptico. La dopamina y la dobutamina no son primera elección.", "preguntas": ["2020-051", "2023-196", "2020-171"], "nota": ""},
-    {"texto": "Shock séptico: fluidos precoces con objetivo de PAM mayor de 65 mmHg.", "preguntas": ["2015-125", "2022-199"], "nota": ""},
-    {"texto": "La prioridad en la sepsis es antibiótico precoz y estabilización hemodinámica, con hemocultivos y lactato.", "preguntas": ["2009-119", "2020-171", "2023-196"], "nota": ""},
-    {"texto": "En el shock séptico se dan cristaloides a 30 ml/kg. La hidrocortisona no se da tras el primer litro.", "preguntas": ["2022-199"], "nota": ""},
-    {"texto": "Sin vía central, el vasopresor puede iniciarse por una vía periférica.", "preguntas": ["2026-037"], "nota": ""},
-    {"texto": "El control del foco infeccioso se hace lo antes posible.", "preguntas": ["2021-102"], "nota": ""},
-    {"texto": "Shock distributivo: resistencias vasculares bajas, gasto cardiaco alto y PVC baja.", "preguntas": ["2025-087"], "nota": ""},
-    {"texto": "Hipotensión con bradicardia y piel caliente tras un traumatismo indica shock neurogénico.", "preguntas": ["2014-226"], "nota": ""},
-    {"texto": "Traumatismo abdominal con hipotensión y taquicardia indica shock hipovolémico.", "preguntas": ["2015-134"], "nota": ""},
-    {"texto": "En la hemorragia digestiva aguda, el hematocrito inicial no mide la pérdida hemática.", "preguntas": ["2014-088"], "nota": ""},
-    {"texto": "Anafilaxia en paciente con betabloqueante: adrenalina, antihistamínico y glucagón.", "preguntas": ["2021-105"], "nota": ""},
-    {"texto": "El qSOFA puntúa PAS de 100 mmHg o menos, FR de 22 o más y alteración mental.", "preguntas": ["2023-198"], "nota": ""}
+    {
+     "texto": "La noradrenalina es el vasopresor de elección en el shock séptico. La dopamina y la dobutamina no son primera elección.",
+     "preguntas": [
+      "2020-051",
+      "2023-196",
+      "2020-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Shock séptico: fluidos precoces con objetivo de PAM mayor de 65 mmHg.",
+     "preguntas": [
+      "2015-125",
+      "2022-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prioridad en la sepsis es antibiótico precoz y estabilización hemodinámica, con hemocultivos y lactato.",
+     "preguntas": [
+      "2009-119",
+      "2020-171",
+      "2023-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el shock séptico se dan cristaloides a 30 ml/kg. La hidrocortisona no se da tras el primer litro.",
+     "preguntas": [
+      "2022-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sin vía central, el vasopresor puede iniciarse por una vía periférica.",
+     "preguntas": [
+      "2026-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El control del foco infeccioso se hace lo antes posible.",
+     "preguntas": [
+      "2021-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Shock distributivo: resistencias vasculares bajas, gasto cardiaco alto y PVC baja.",
+     "preguntas": [
+      "2025-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hipotensión con bradicardia y piel caliente tras un traumatismo indica shock neurogénico.",
+     "preguntas": [
+      "2014-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Traumatismo abdominal con hipotensión y taquicardia indica shock hipovolémico.",
+     "preguntas": [
+      "2015-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la hemorragia digestiva aguda, el hematocrito inicial no mide la pérdida hemática.",
+     "preguntas": [
+      "2014-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Anafilaxia en paciente con betabloqueante: adrenalina, antihistamínico y glucagón.",
+     "preguntas": [
+      "2021-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El qSOFA puntúa PAS de 100 mmHg o menos, FR de 22 o más y alteración mental.",
+     "preguntas": [
+      "2023-198"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de shock",
+     "puntos": [
+      "El shock es una hipoperfusión tisular con disfunción celular. El lactato alto la refleja.",
+      "Hipovolémico: gasto bajo, resistencias altas y PVC baja. Es típico del traumatismo con hemorragia.",
+      "Cardiogénico: gasto bajo, resistencias altas y PVC alta.",
+      "Distributivo: resistencias bajas, gasto alto y PVC baja. Incluye el séptico, el anafiláctico y el neurogénico.",
+      "El shock neurogénico da hipotensión con bradicardia y piel caliente, por pérdida del tono simpático."
+     ]
+    },
+    {
+     "titulo": "Sepsis: definición y cribado",
+     "puntos": [
+      "La sepsis es una disfunción orgánica por respuesta desregulada a la infección.",
+      "El qSOFA puntúa PAS de 100 mmHg o menos, FR de 22 o más y alteración mental.",
+      "El shock séptico necesita vasopresor para PAM de 65 mmHg y tiene lactato mayor de 2 mmol/l."
+     ]
+    },
+    {
+     "titulo": "Primeras horas de la sepsis",
+     "puntos": [
+      "Se extraen hemocultivos y lactato, sin retrasar el antibiótico.",
+      "El antibiótico empírico se da de forma precoz, idealmente en la primera hora.",
+      "Se dan cristaloides a 30 ml/kg en la hipoperfusión inicial.",
+      "El foco infeccioso se controla lo antes posible: drenaje, desbridamiento o retirada de catéter."
+     ]
+    },
+    {
+     "titulo": "Vasopresores y corticoides",
+     "puntos": [
+      "La noradrenalina es el vasopresor de elección. El objetivo inicial es PAM de 65 mmHg.",
+      "La dopamina da más arritmias. La dobutamina es un inotrópico, no un vasopresor de primera línea.",
+      "Sin vía central, el vasopresor puede empezar por una vía periférica.",
+      "La hidrocortisona se reserva para el shock que sigue necesitando vasopresor, no tras el primer litro de fluidos."
+     ]
+    },
+    {
+     "titulo": "Anafilaxia y hemorragia",
+     "puntos": [
+      "La adrenalina intramuscular es el tratamiento de primera línea de la anafilaxia.",
+      "Con betabloqueante, la anafilaxia puede resistir a la adrenalina. Entonces se añade glucagón.",
+      "En la hemorragia aguda, el hematocrito inicial es normal. No mide la pérdida hemática."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía Surviving Sepsis 2021 desaconseja usar el qSOFA como única herramienta de cribado de sepsis.",
+     "fuente": "SCCM 2021 · Surviving Sepsis Campaign Guidelines 2021",
+     "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+     "anio": 2021
+    },
+    {
+     "texto": "La misma guía sugiere cristaloides balanceados frente al suero salino. Los 30 ml/kg pasan a sugerencia débil.",
+     "fuente": "SCCM 2021 · Surviving Sepsis Campaign Guidelines 2021",
+     "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+     "anio": 2021
+    },
+    {
+     "texto": "Sugiere hidrocortisona si persiste la necesidad de vasopresor y empezar la noradrenalina por vía periférica antes que retrasarla.",
+     "fuente": "SCCM 2021 · Surviving Sepsis Campaign Guidelines 2021",
+     "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el vasopresor de elección en el shock séptico?",
+     "r": "La noradrenalina."
+    },
+    {
+     "p": "¿Qué PAM se busca en el shock séptico?",
+     "r": "Una PAM de 65 mmHg o más."
+    },
+    {
+     "p": "¿Qué perfil hemodinámico tiene el shock distributivo?",
+     "r": "Resistencias bajas, gasto cardiaco alto y PVC baja."
+    },
+    {
+     "p": "¿Qué indica hipotensión con bradicardia y piel caliente tras un traumatismo?",
+     "r": "Shock neurogénico."
+    },
+    {
+     "p": "¿Qué se añade en la anafilaxia de un paciente con betabloqueante?",
+     "r": "Glucagón, además de adrenalina y antihistamínico."
+    },
+    {
+     "p": "¿Recomienda la SSC 2021 el qSOFA como cribado único?",
+     "r": "No. Desaconseja usarlo como única herramienta."
+    }
+   ]
   },
   {
    "id": "anestesia-04",
    "nombre": "Politraumatizado y trauma torácico",
    "resumen": "Evaluación primaria, neumotórax a tensión, hemotórax, Glasgow y triaje. El MIR pregunta sobre todo el neumotórax a tensión y su drenaje.",
    "hechos": [
-    {"texto": "Hipotensión, ingurgitación yugular, desviación traqueal y ausencia de ventilación indican neumotórax a tensión.", "preguntas": ["2015-030", "2020-134", "2009-092"], "nota": ""},
-    {"texto": "El neumotórax a tensión con inestabilidad se drena sin esperar más pruebas.", "preguntas": ["2009-092", "2020-014"], "nota": ""},
-    {"texto": "Herida torácica estable con timpanismo: radiografía de tórax y drenaje según hallazgos.", "preguntas": ["2009-051"], "nota": ""},
-    {"texto": "El hemotórax se trata con drenaje de grueso calibre. Un drenaje de 1700 ml indica cirugía urgente.", "preguntas": ["2014-227", "2021-101"], "nota": ""},
-    {"texto": "La primera acción en el politraumatizado es cohibir la hemorragia externa masiva.", "preguntas": ["2026-198"], "nota": ""},
-    {"texto": "En el trauma, abrir la vía aérea con tracción mandibular es prioritario sobre el collarín.", "preguntas": ["2026-199"], "nota": ""},
-    {"texto": "Glasgow de 8 o menos con signos de herniación indica intubación con control cervical.", "preguntas": ["2017-225"], "nota": ""},
-    {"texto": "El Glasgow valora apertura ocular, respuesta verbal y motora. No incluye las pupilas.", "preguntas": ["2018-180", "2021-097"], "nota": ""},
-    {"texto": "Taquicardia con PA normal y pulso radial indica pérdida del 15 al 30 % de volemia.", "preguntas": ["2020-175"], "nota": ""},
-    {"texto": "La normalización del lactato guía la resucitación del shock. La respuesta transitoria a cristaloides pide sangre tipo-específica.", "preguntas": ["2016-145", "2021-104"], "nota": ""},
-    {"texto": "El control de daños evita acidosis, hipotermia y coagulopatía. En el trauma inestable se usa el e-FAST.", "preguntas": ["2026-096", "2025-193"], "nota": ""},
-    {"texto": "Ante un accidente, primero se protege la escena. En el triaje, los que caminan son verdes.", "preguntas": ["2018-192", "2018-179"], "nota": ""}
+    {
+     "texto": "Hipotensión, ingurgitación yugular, desviación traqueal y ausencia de ventilación indican neumotórax a tensión.",
+     "preguntas": [
+      "2015-030",
+      "2020-134",
+      "2009-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El neumotórax a tensión con inestabilidad se drena sin esperar más pruebas.",
+     "preguntas": [
+      "2009-092",
+      "2020-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Herida torácica estable con timpanismo: radiografía de tórax y drenaje según hallazgos.",
+     "preguntas": [
+      "2009-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hemotórax se trata con drenaje de grueso calibre. Un drenaje de 1700 ml indica cirugía urgente.",
+     "preguntas": [
+      "2014-227",
+      "2021-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La primera acción en el politraumatizado es cohibir la hemorragia externa masiva.",
+     "preguntas": [
+      "2026-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el trauma, abrir la vía aérea con tracción mandibular es prioritario sobre el collarín.",
+     "preguntas": [
+      "2026-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Glasgow de 8 o menos con signos de herniación indica intubación con control cervical.",
+     "preguntas": [
+      "2017-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Glasgow valora apertura ocular, respuesta verbal y motora. No incluye las pupilas.",
+     "preguntas": [
+      "2018-180",
+      "2021-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Taquicardia con PA normal y pulso radial indica pérdida del 15 al 30 % de volemia.",
+     "preguntas": [
+      "2020-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La normalización del lactato guía la resucitación del shock. La respuesta transitoria a cristaloides pide sangre tipo-específica.",
+     "preguntas": [
+      "2016-145",
+      "2021-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El control de daños evita acidosis, hipotermia y coagulopatía. En el trauma inestable se usa el e-FAST.",
+     "preguntas": [
+      "2026-096",
+      "2025-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante un accidente, primero se protege la escena. En el triaje, los que caminan son verdes.",
+     "preguntas": [
+      "2018-192",
+      "2018-179"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Evaluación primaria",
+     "puntos": [
+      "Primero se protege la escena. Después se valora al paciente.",
+      "La primera acción en el politraumatizado es cohibir la hemorragia externa masiva.",
+      "Después se abre la vía aérea con control cervical. La tracción mandibular es prioritaria sobre colocar el collarín.",
+      "Luego se valoran ventilación, circulación, estado neurológico y exposición con control de la hipotermia."
+     ]
+    },
+    {
+     "titulo": "Neumotórax a tensión",
+     "puntos": [
+      "El aire entra en la pleura y no sale. Desplaza el mediastino y reduce el retorno venoso.",
+      "Clínica: hipotensión, ingurgitación yugular, desviación traqueal, timpanismo y ausencia de murmullo.",
+      "El diagnóstico es clínico. Con inestabilidad se descomprime sin esperar la radiografía.",
+      "La descompresión se hace con aguja o toracostomía en el 4.º-5.º espacio intercostal, línea medioaxilar.",
+      "Después se coloca un drenaje torácico.",
+      "Si la herida torácica está estable, se hace radiografía y se drena según hallazgos."
+     ]
+    },
+    {
+     "titulo": "Hemotórax",
+     "puntos": [
+      "Da matidez y ausencia de murmullo con hipotensión.",
+      "Se trata con un drenaje torácico de grueso calibre.",
+      "Un drenaje inicial de unos 1500 ml o más indica toracotomía urgente. Por eso 1700 ml indica cirugía."
+     ]
+    },
+    {
+     "titulo": "Shock hemorrágico y resucitación",
+     "puntos": [
+      "Taquicardia con PA normal y pulso radial indica pérdida del 15 al 30 % de volemia.",
+      "La hipotensión aparece en pérdidas mayores del 30 %.",
+      "La respuesta transitoria a cristaloides indica sangrado activo y pide sangre tipo-específica.",
+      "La normalización del lactato guía la resucitación.",
+      "El control de daños evita la tríada letal: acidosis, hipotermia y coagulopatía. El e-FAST localiza el sangrado en el inestable."
+     ]
+    },
+    {
+     "titulo": "Glasgow y triaje",
+     "puntos": [
+      "El Glasgow valora apertura ocular, respuesta verbal y respuesta motora. No incluye las pupilas.",
+      "Un Glasgow de 8 o menos indica intubación con control cervical.",
+      "En el triaje START, los que caminan son verdes."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía europea de hemorragia en el trauma 2023 recomienda PAS de 80-90 mmHg hasta controlar el sangrado, salvo TCE grave.",
+     "fuente": "Critical Care 2023 · Guía europea de hemorragia mayor y coagulopatía en el trauma, 6.ª edición",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/",
+     "anio": 2023
+    },
+    {
+     "texto": "En el TCE grave con Glasgow de 8 o menos, esa guía pide mantener una PAM de al menos 80 mmHg.",
+     "fuente": "Critical Care 2023 · Guía europea de hemorragia mayor y coagulopatía en el trauma, 6.ª edición",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/",
+     "anio": 2023
+    },
+    {
+     "texto": "La 11.ª edición del ATLS empieza la evaluación primaria por el control de la hemorragia exanguinante, antes de la vía aérea.",
+     "fuente": "Mayo Clinic 2026 · Novedades de la 11.ª edición del ATLS",
+     "url": "https://www.mayoclinic.org/medical-professionals/trauma/news/atls-update-what-trauma-professionals-need-to-know/mac-20602992",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué indica hipotensión, ingurgitación yugular y desviación traqueal en un trauma?",
+     "r": "Neumotórax a tensión."
+    },
+    {
+     "p": "¿Se pide radiografía antes de drenar un neumotórax a tensión inestable?",
+     "r": "No. Se drena de inmediato."
+    },
+    {
+     "p": "¿Qué drenaje de un hemotórax indica cirugía urgente?",
+     "r": "Un drenaje inicial de unos 1500 ml o más."
+    },
+    {
+     "p": "¿Incluye el Glasgow la valoración de las pupilas?",
+     "r": "No. Valora apertura ocular, respuesta verbal y motora."
+    },
+    {
+     "p": "¿Qué color reciben en el triaje los heridos que caminan?",
+     "r": "Verde."
+    },
+    {
+     "p": "¿Qué PAS recomienda la guía europea 2023 en el trauma sangrante sin TCE grave?",
+     "r": "Entre 80 y 90 mmHg hasta controlar el sangrado."
+    }
+   ]
   },
   {
    "id": "anestesia-05",
    "nombre": "Quemaduras y golpe de calor",
    "resumen": "Valoración y tratamiento de quemaduras y golpe de calor. El MIR pregunta la conducta inicial ante el quemado.",
    "hechos": [
-    {"texto": "Ante un quemado, primero se hace la valoración completa del paciente, no de la quemadura.", "preguntas": ["2009-132"], "nota": ""},
-    {"texto": "La quemadura circunferencial profunda requiere escarotomías longitudinales urgentes.", "preguntas": ["2011-130"], "nota": ""},
-    {"texto": "La quemadura de segundo grado da dolor intenso, ampollas y exudado.", "preguntas": ["2013-136"], "nota": ""},
-    {"texto": "La quemadura eléctrica de alta tensión se traslada a un centro de grandes quemados.", "preguntas": ["2017-207"], "nota": ""},
-    {"texto": "En el gran quemado no se dan antibióticos profilácticos. Se usa Ringer lactato según Parkland.", "preguntas": ["2017-208"], "nota": ""},
-    {"texto": "La quemadura por cemento es por álcali: lavado abundante con agua y control del pH.", "preguntas": ["2019-208"], "nota": ""},
-    {"texto": "Golpe de calor: soporte, enfriamiento con esponjas húmedas e hidratación intravenosa.", "preguntas": ["2023-197"], "nota": ""},
-    {"texto": "En el golpe de calor se evitan los vasoconstrictores. El cerebelo es muy sensible a la temperatura.", "preguntas": ["2017-065", "2014-172"], "nota": ""}
+    {
+     "texto": "Ante un quemado, primero se hace la valoración completa del paciente, no de la quemadura.",
+     "preguntas": [
+      "2009-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La quemadura circunferencial profunda requiere escarotomías longitudinales urgentes.",
+     "preguntas": [
+      "2011-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La quemadura de segundo grado da dolor intenso, ampollas y exudado.",
+     "preguntas": [
+      "2013-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La quemadura eléctrica de alta tensión se traslada a un centro de grandes quemados.",
+     "preguntas": [
+      "2017-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el gran quemado no se dan antibióticos profilácticos. Se usa Ringer lactato según Parkland.",
+     "preguntas": [
+      "2017-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La quemadura por cemento es por álcali: lavado abundante con agua y control del pH.",
+     "preguntas": [
+      "2019-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Golpe de calor: soporte, enfriamiento con esponjas húmedas e hidratación intravenosa.",
+     "preguntas": [
+      "2023-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el golpe de calor se evitan los vasoconstrictores. El cerebelo es muy sensible a la temperatura.",
+     "preguntas": [
+      "2017-065",
+      "2014-172"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Atención inicial del quemado",
+     "puntos": [
+      "Primero se valora al paciente completo con el ABCDE, no la quemadura.",
+      "Se busca lesión por inhalación: quemaduras faciales, esputo carbonáceo, ronquera o estridor.",
+      "Si hay signos de inhalación, se intuba precozmente porque el edema progresa.",
+      "Se retiran ropa y joyas y se evita la hipotermia."
+     ]
+    },
+    {
+     "titulo": "Profundidad de la quemadura",
+     "puntos": [
+      "Primer grado: eritema doloroso sin ampollas.",
+      "Segundo grado superficial: dolor intenso, ampollas y exudado. Conserva la sensibilidad.",
+      "Segundo grado profundo y tercer grado: menos dolor, piel blanquecina o acartonada.",
+      "El tercer grado es indoloro porque destruye las terminaciones nerviosas.",
+      "La regla de los nueves estima la superficie quemada del adulto. Solo cuentan el segundo y el tercer grado."
+     ]
+    },
+    {
+     "titulo": "Fluidos y tratamiento",
+     "puntos": [
+      "La fórmula de Parkland calcula 4 ml/kg por % de superficie quemada en 24 horas.",
+      "Se da la mitad en las primeras 8 horas, con Ringer lactato.",
+      "La diuresis guía la reposición. En el adulto se busca unos 0,5 ml/kg/h.",
+      "No se dan antibióticos profilácticos sistémicos.",
+      "La quemadura circunferencial profunda requiere escarotomías longitudinales urgentes."
+     ]
+    },
+    {
+     "titulo": "Quemaduras especiales",
+     "puntos": [
+      "La quemadura eléctrica de alta tensión daña tejidos profundos. Se traslada a un centro de grandes quemados.",
+      "Puede dar arritmias, rabdomiólisis y síndrome compartimental.",
+      "El cemento produce una quemadura por álcali. Se lava con agua abundante y se controla el pH."
+     ]
+    },
+    {
+     "titulo": "Golpe de calor",
+     "puntos": [
+      "Es hipertermia con disfunción neurológica, por fallo de la termorregulación.",
+      "El cerebelo es muy sensible a la temperatura y puede quedar dañado.",
+      "Tratamiento: soporte, enfriamiento rápido e hidratación intravenosa.",
+      "Se evitan los vasoconstrictores porque dificultan la pérdida de calor.",
+      "Los antitérmicos no sirven, porque no hay alteración del punto de ajuste hipotalámico."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La American Burn Association propone empezar con 2 ml/kg por % de superficie quemada, no con 4, para limitar el edema.",
+     "fuente": "AAFP 2025 · Resumen de la guía de reanimación de quemados de la American Burn Association",
+     "url": "https://www.aafp.org/afp/2025/0800/practice-guidelines-resuscitation-patients-burns",
+     "anio": 2025
+    },
+    {
+     "texto": "El consenso del COI indica inmersión de cuerpo entero en agua fría para el golpe de calor por esfuerzo, antes del traslado.",
+     "fuente": "COI 2022 · Consenso sobre eventos deportivos con calor (Br J Sports Med)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9811094/",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué se hace primero ante un quemado?",
+     "r": "La valoración completa del paciente con ABCDE."
+    },
+    {
+     "p": "¿Qué requiere una quemadura circunferencial profunda?",
+     "r": "Escarotomías longitudinales urgentes."
+    },
+    {
+     "p": "¿Qué quemadura da dolor intenso, ampollas y exudado?",
+     "r": "La de segundo grado superficial."
+    },
+    {
+     "p": "¿Se dan antibióticos profilácticos al gran quemado?",
+     "r": "No."
+    },
+    {
+     "p": "¿Cómo se trata una quemadura por cemento?",
+     "r": "Lavado abundante con agua y control del pH, porque es un álcali."
+    },
+    {
+     "p": "¿Qué método de enfriamiento indica el COI en el golpe de calor por esfuerzo?",
+     "r": "Inmersión de cuerpo entero en agua fría antes del traslado."
+    }
+   ]
   },
   {
    "id": "anestesia-06",
    "nombre": "Intoxicaciones",
    "resumen": "Opioides, benzodiacepinas, paracetamol, humo y otros tóxicos. El MIR pregunta sobre todo la naloxona y la hidroxocobalamina.",
    "hechos": [
-    {"texto": "Coma con miosis y bradipnea indica opioides: se administra naloxona.", "preguntas": ["2009-253", "2026-196", "2021-103"], "nota": ""},
-    {"texto": "Inhalación de humo con lactato alto: oxígeno al 100 % e hidroxocobalamina por cianuro.", "preguntas": ["2019-225", "2020-173", "2023-199"], "nota": ""},
-    {"texto": "En el coma de origen desconocido sin desnutrición ni hipoglucemia se dan naloxona y flumazenilo.", "preguntas": ["2021-103", "2012-122"], "nota": ""},
-    {"texto": "Paracetamol: niveles a las 4 h y N-acetilcisteína según niveles y función hepática.", "preguntas": ["2012-201", "2023-195"], "nota": ""},
-    {"texto": "Tras revertir con naloxona, el paciente queda en observación de 4 a 6 horas.", "preguntas": ["2009-166"], "nota": ""},
-    {"texto": "En el alcohólico se da tiamina antes que glucosa.", "preguntas": ["2009-060"], "nota": ""},
-    {"texto": "La intoxicación grave por litio se trata con hemodiálisis.", "preguntas": ["2020-089"], "nota": ""},
-    {"texto": "Acidosis con anión gap y hiato osmolar elevados sugiere metanol.", "preguntas": ["2018-144"], "nota": ""},
-    {"texto": "Los organofosforados inhiben la colinesterasa. Los anticolinérgicos se tratan con carbón activado repetido y soporte.", "preguntas": ["2021-043", "2014-171"], "nota": ""},
-    {"texto": "La mejoría transitoria tras síntomas tardíos no descarta Amanita phalloides.", "preguntas": ["2019-222"], "nota": ""},
-    {"texto": "La mala combustión de propano o butano produce CO. La belladona se usa con fines recreativos.", "preguntas": ["2024-186", "2021-044"], "nota": ""}
+    {
+     "texto": "Coma con miosis y bradipnea indica opioides: se administra naloxona.",
+     "preguntas": [
+      "2009-253",
+      "2026-196",
+      "2021-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Inhalación de humo con lactato alto: oxígeno al 100 % e hidroxocobalamina por cianuro.",
+     "preguntas": [
+      "2019-225",
+      "2020-173",
+      "2023-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el coma de origen desconocido sin desnutrición ni hipoglucemia se dan naloxona y flumazenilo.",
+     "preguntas": [
+      "2021-103",
+      "2012-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Paracetamol: niveles a las 4 h y N-acetilcisteína según niveles y función hepática.",
+     "preguntas": [
+      "2012-201",
+      "2023-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras revertir con naloxona, el paciente queda en observación de 4 a 6 horas.",
+     "preguntas": [
+      "2009-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el alcohólico se da tiamina antes que glucosa.",
+     "preguntas": [
+      "2009-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La intoxicación grave por litio se trata con hemodiálisis.",
+     "preguntas": [
+      "2020-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Acidosis con anión gap y hiato osmolar elevados sugiere metanol.",
+     "preguntas": [
+      "2018-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los organofosforados inhiben la colinesterasa. Los anticolinérgicos se tratan con carbón activado repetido y soporte.",
+     "preguntas": [
+      "2021-043",
+      "2014-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mejoría transitoria tras síntomas tardíos no descarta Amanita phalloides.",
+     "preguntas": [
+      "2019-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mala combustión de propano o butano produce CO. La belladona se usa con fines recreativos.",
+     "preguntas": [
+      "2024-186",
+      "2021-044"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Coma de origen desconocido",
+     "puntos": [
+      "Primero se mide la glucemia capilar.",
+      "En el alcohólico o desnutrido se da tiamina antes que glucosa, para evitar la encefalopatía de Wernicke.",
+      "Sin desnutrición ni hipoglucemia, el MIR acepta naloxona y flumazenilo como prueba.",
+      "El flumazenilo puede causar convulsiones si hay antidepresivos tricíclicos o dependencia de benzodiacepinas."
+     ]
+    },
+    {
+     "titulo": "Opioides y benzodiacepinas",
+     "puntos": [
+      "Los opioides dan coma, miosis puntiforme y bradipnea.",
+      "El antídoto es la naloxona.",
+      "La naloxona dura menos que muchos opioides. Por eso el paciente queda en observación de 4 a 6 horas.",
+      "Las benzodiacepinas dan coma con respiración casi normal. El antídoto es el flumazenilo."
+     ]
+    },
+    {
+     "titulo": "Paracetamol",
+     "puntos": [
+      "La dosis tóxica produce necrosis hepática por acumulo de NAPQI.",
+      "Se mide el nivel a partir de las 4 horas y se lleva al nomograma.",
+      "La N-acetilcisteína repone glutatión. Se da según el nivel y la función hepática."
+     ]
+    },
+    {
+     "titulo": "Humo, CO y cianuro",
+     "puntos": [
+      "La mala combustión de propano o butano produce CO.",
+      "El CO se trata con oxígeno al 100 %. La pulsioximetría no detecta la carboxihemoglobina.",
+      "En el incendio, la acidosis láctica sugiere cianuro. Se da hidroxocobalamina."
+     ]
+    },
+    {
+     "titulo": "Otros tóxicos",
+     "puntos": [
+      "El metanol da acidosis con anión gap e hiato osmolar elevados.",
+      "La intoxicación grave por litio se trata con hemodiálisis.",
+      "Los organofosforados inhiben la colinesterasa. Dan síndrome colinérgico y se tratan con atropina y pralidoxima.",
+      "El carbón activado sirve en las primeras horas si la vía aérea está protegida. No adsorbe litio, hierro ni alcoholes.",
+      "Los anticolinérgicos, como la belladona, se tratan con carbón activado repetido y soporte.",
+      "En Amanita phalloides, la mejoría transitoria tras síntomas tardíos no descarta el daño hepático."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El consenso de 2023 inicia acetilcisteína si el nivel a las 4 horas alcanza 150 µg/ml en el nomograma revisado.",
+     "fuente": "JAMA Netw Open 2023 · Consenso sobre el manejo de la intoxicación por paracetamol",
+     "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062",
+     "anio": 2023
+    },
+    {
+     "texto": "El mismo consenso añade hemodiálisis con niveles de 900 µg/ml o más con acidosis o alteración de conciencia.",
+     "fuente": "JAMA Netw Open 2023 · Consenso sobre el manejo de la intoxicación por paracetamol",
+     "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2808062",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué indica coma con miosis y bradipnea?",
+     "r": "Intoxicación por opioides. Se da naloxona."
+    },
+    {
+     "p": "¿Qué antídoto se da en el humo con lactato alto?",
+     "r": "Hidroxocobalamina, por sospecha de cianuro."
+    },
+    {
+     "p": "¿Qué se da antes en el alcohólico, tiamina o glucosa?",
+     "r": "Tiamina."
+    },
+    {
+     "p": "¿Cómo se trata la intoxicación grave por litio?",
+     "r": "Con hemodiálisis."
+    },
+    {
+     "p": "¿Qué sugiere acidosis con anión gap e hiato osmolar elevados?",
+     "r": "Intoxicación por metanol."
+    },
+    {
+     "p": "¿Con qué nivel a las 4 horas se inicia acetilcisteína según el consenso 2023?",
+     "r": "150 µg/ml o más."
+    }
+   ]
   },
   {
    "id": "anestesia-07",
    "nombre": "Cuidados intensivos",
    "resumen": "Ventilación mecánica, SDRA, sedación, neurocrítico y escalas de gravedad. El MIR pregunta la ventilación protectora y el decúbito prono.",
    "hechos": [
-    {"texto": "Ventilación protectora en SDRA: volumen tidal bajo, no mayor de 10 ml/kg, y presión meseta menor de 30.", "preguntas": ["2019-149"], "nota": ""},
-    {"texto": "El decúbito prono se indica con PaO2/FiO2 bajo, no por debajo de 300.", "preguntas": ["2023-106"], "nota": "Las guías usan un umbral de 150 mmHg."},
-    {"texto": "En la PSV el ventilador asiste solo cuando detecta esfuerzo inspiratorio.", "preguntas": ["2017-148"], "nota": ""},
-    {"texto": "La presión positiva no invasiva aumenta la capacidad residual funcional.", "preguntas": ["2022-200"], "nota": ""},
-    {"texto": "El volet costal con hipoxemia grave requiere intubación y ventilación mecánica.", "preguntas": ["2019-148"], "nota": ""},
-    {"texto": "Se prefieren sedantes no benzodiacepínicos. La dexmedetomidina reduce el delirium.", "preguntas": ["2022-109", "2024-096"], "nota": ""},
-    {"texto": "La debilidad tetraparética tras ventilación prolongada es miopatía del enfermo crítico: rehabilitación intensiva.", "preguntas": ["2023-107"], "nota": ""},
-    {"texto": "El flujo cerebral aumenta con la hipercapnia y la acidosis.", "preguntas": ["2022-108"], "nota": ""},
-    {"texto": "La anisocoria impide diagnosticar muerte encefálica.", "preguntas": ["2022-057"], "nota": ""},
-    {"texto": "El APACHE II no incluye el lactato.", "preguntas": ["2025-086"], "nota": ""},
-    {"texto": "Estridor inspiratorio con tiraje indica obstrucción alta y vía aérea quirúrgica.", "preguntas": ["2019-113"], "nota": ""},
-    {"texto": "La quetiapina no se usa para intubar. Sí rocuronio, etomidato y fentanilo.", "preguntas": ["2023-105"], "nota": ""}
+    {
+     "texto": "Ventilación protectora en SDRA: volumen tidal bajo, no mayor de 10 ml/kg, y presión meseta menor de 30.",
+     "preguntas": [
+      "2019-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El decúbito prono se indica con PaO2/FiO2 bajo, no por debajo de 300.",
+     "preguntas": [
+      "2023-106"
+     ],
+     "nota": "Las guías usan un umbral de 150 mmHg."
+    },
+    {
+     "texto": "En la PSV el ventilador asiste solo cuando detecta esfuerzo inspiratorio.",
+     "preguntas": [
+      "2017-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La presión positiva no invasiva aumenta la capacidad residual funcional.",
+     "preguntas": [
+      "2022-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El volet costal con hipoxemia grave requiere intubación y ventilación mecánica.",
+     "preguntas": [
+      "2019-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se prefieren sedantes no benzodiacepínicos. La dexmedetomidina reduce el delirium.",
+     "preguntas": [
+      "2022-109",
+      "2024-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La debilidad tetraparética tras ventilación prolongada es miopatía del enfermo crítico: rehabilitación intensiva.",
+     "preguntas": [
+      "2023-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El flujo cerebral aumenta con la hipercapnia y la acidosis.",
+     "preguntas": [
+      "2022-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anisocoria impide diagnosticar muerte encefálica.",
+     "preguntas": [
+      "2022-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El APACHE II no incluye el lactato.",
+     "preguntas": [
+      "2025-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estridor inspiratorio con tiraje indica obstrucción alta y vía aérea quirúrgica.",
+     "preguntas": [
+      "2019-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La quetiapina no se usa para intubar. Sí rocuronio, etomidato y fentanilo.",
+     "preguntas": [
+      "2023-105"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ventilación protectora en el SDRA",
+     "puntos": [
+      "El SDRA es una lesión pulmonar aguda con hipoxemia grave e infiltrados bilaterales no cardiogénicos.",
+      "La ventilación protectora usa volumen tidal bajo, en torno a 6 ml/kg de peso ideal.",
+      "La presión meseta debe ser menor de 30 cmH2O.",
+      "Se acepta la hipercapnia permisiva para no dañar más el pulmón.",
+      "La PEEP evita el colapso alveolar al final de la espiración y mejora la oxigenación."
+     ]
+    },
+    {
+     "titulo": "Decúbito prono y modos ventilatorios",
+     "puntos": [
+      "El prono mejora la oxigenación y la mortalidad en el SDRA moderado-grave.",
+      "Se indica con PaO2/FiO2 bajo, no con valores próximos a 300.",
+      "En la presión de soporte, el ventilador asiste solo cuando detecta el esfuerzo inspiratorio.",
+      "La presión positiva no invasiva aumenta la capacidad residual funcional y recluta alvéolos.",
+      "El volet costal con hipoxemia grave requiere intubación y ventilación mecánica."
+     ]
+    },
+    {
+     "titulo": "Vía aérea en el crítico",
+     "puntos": [
+      "Estridor inspiratorio con tiraje indica obstrucción alta.",
+      "Si no se puede intubar, se necesita una vía aérea quirúrgica.",
+      "Para intubar se usan hipnótico, analgésico y relajante: etomidato, fentanilo y rocuronio.",
+      "La quetiapina es un antipsicótico y no se usa para intubar."
+     ]
+    },
+    {
+     "titulo": "Sedación, delirium y debilidad",
+     "puntos": [
+      "Se prefieren sedantes no benzodiacepínicos, como propofol o dexmedetomidina.",
+      "La dexmedetomidina reduce el delirium.",
+      "La debilidad tetraparética tras ventilación prolongada sugiere miopatía o polineuropatía del enfermo crítico.",
+      "Se trata con rehabilitación intensiva."
+     ]
+    },
+    {
+     "titulo": "Neurocrítico y escalas",
+     "puntos": [
+      "El flujo cerebral aumenta con la hipercapnia y la acidosis. La hiperventilación lo reduce.",
+      "La muerte encefálica exige coma, ausencia de reflejos de tronco y apnea.",
+      "La anisocoria orienta a lesión estructural focal e impide diagnosticar muerte encefálica.",
+      "El APACHE II no incluye el lactato."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESICM 2023 recomienda volumen tidal de 4-8 ml/kg de peso predicho y presión meseta menor de 30 cmH2O.",
+     "fuente": "ESICM 2023 · Guía de SDRA: definición, fenotipos y soporte respiratorio",
+     "url": "https://link.springer.com/doi/10.1007/s00134-023-07050-7",
+     "anio": 2023
+    },
+    {
+     "texto": "Esa guía indica prono si PaO2/FiO2 es menor de 150 con PEEP de 5 o más, en sesiones de al menos 16 horas.",
+     "fuente": "ESICM 2023 · Guía de SDRA: definición, fenotipos y soporte respiratorio",
+     "url": "https://link.springer.com/doi/10.1007/s00134-023-07050-7",
+     "anio": 2023
+    },
+    {
+     "texto": "La actualización PADIS 2025 sugiere dexmedetomidina frente a propofol cuando priman la sedación ligera o reducir el delirium.",
+     "fuente": "SCCM 2025 · Actualización focalizada de la guía PADIS",
+     "url": "https://sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué presión meseta se busca en la ventilación protectora del SDRA?",
+     "r": "Menor de 30 cmH2O."
+    },
+    {
+     "p": "¿Qué sedante reduce el delirium en la UCI?",
+     "r": "La dexmedetomidina."
+    },
+    {
+     "p": "¿Qué efecto tiene la hipercapnia sobre el flujo cerebral?",
+     "r": "Lo aumenta."
+    },
+    {
+     "p": "¿Permite la anisocoria diagnosticar muerte encefálica?",
+     "r": "No. Lo impide."
+    },
+    {
+     "p": "¿Incluye el APACHE II el lactato?",
+     "r": "No."
+    },
+    {
+     "p": "¿Con qué PaO2/FiO2 indica el prono la guía ESICM 2023?",
+     "r": "Menor de 150, en sesiones de al menos 16 horas."
+    }
+   ]
   },
   {
    "id": "anestesia-08",
    "nombre": "Urgencias generales y procedimientos",
    "resumen": "Dolor torácico en urgencias, catéteres, sondas y otros procedimientos. El MIR pregunta el ECG precoz en el dolor torácico.",
    "hechos": [
-    {"texto": "Ante dolor torácico en urgencias se hace un ECG de 12 derivaciones en menos de 10 minutos.", "preguntas": ["2012-130", "2019-207"], "nota": ""},
-    {"texto": "Un catéter central mal dirigido se retira unos 10 cm y se usa.", "preguntas": ["2014-023", "2014-024"], "nota": ""},
-    {"texto": "Una gasometría venosa por el catéter confirma la canalización venosa correcta.", "preguntas": ["2018-024"], "nota": ""},
-    {"texto": "Una SNG mal colocada en la radiografía se retira y se reintroduce.", "preguntas": ["2019-035"], "nota": ""},
-    {"texto": "El paciente pendiente de cardioversión eléctrica debe estar en dieta absoluta.", "preguntas": ["2013-131"], "nota": ""}
+    {
+     "texto": "Ante dolor torácico en urgencias se hace un ECG de 12 derivaciones en menos de 10 minutos.",
+     "preguntas": [
+      "2012-130",
+      "2019-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un catéter central mal dirigido se retira unos 10 cm y se usa.",
+     "preguntas": [
+      "2014-023",
+      "2014-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una gasometría venosa por el catéter confirma la canalización venosa correcta.",
+     "preguntas": [
+      "2018-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una SNG mal colocada en la radiografía se retira y se reintroduce.",
+     "preguntas": [
+      "2019-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El paciente pendiente de cardioversión eléctrica debe estar en dieta absoluta.",
+     "preguntas": [
+      "2013-131"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Dolor torácico en urgencias",
+     "puntos": [
+      "Ante dolor torácico se hace un ECG de 12 derivaciones en menos de 10 minutos.",
+      "El ECG separa el SCA con elevación del ST, que pide reperfusión inmediata.",
+      "Un ECG normal no descarta un SCA. Se repite y se piden troponinas seriadas.",
+      "El diagnóstico diferencial incluye disección aórtica, TEP, neumotórax y taponamiento.",
+      "La reperfusión del SCACEST se hace de elección con angioplastia primaria."
+     ]
+    },
+    {
+     "titulo": "Catéter venoso central",
+     "puntos": [
+      "La punta debe quedar en la vena cava superior, cerca de la aurícula derecha.",
+      "La ecografía guía la punción y reduce las complicaciones.",
+      "Las complicaciones inmediatas son neumotórax, punción arterial y arritmias.",
+      "Tras colocarlo se hace una radiografía para ver la posición y descartar neumotórax.",
+      "Si la punta está mal dirigida, se retira unos 10 cm y se puede usar.",
+      "Una gasometría venosa por el catéter confirma la canalización venosa y no arterial."
+     ]
+    },
+    {
+     "titulo": "Sonda nasogástrica",
+     "puntos": [
+      "La posición se comprueba con radiografía antes de usarla para nutrición o fármacos.",
+      "Si la radiografía muestra la sonda mal colocada, se retira y se reintroduce.",
+      "Una SNG en la vía aérea puede causar neumonía o neumotórax si se infunde algo."
+     ]
+    },
+    {
+     "titulo": "Cardioversión eléctrica programada",
+     "puntos": [
+      "Se hace bajo sedación profunda breve.",
+      "El paciente debe estar en dieta absoluta para evitar la aspiración.",
+      "El choque se sincroniza con la onda R para no inducir una FV.",
+      "En la FA de más de 48 horas se exige anticoagulación previa o descartar trombo con ecocardiograma transesofágico."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC 2023 de SCA unifica el SCACEST y el SCASEST y mantiene el ECG en menos de 10 minutos.",
+     "fuente": "ESC 2023 · Guía de síndromes coronarios agudos (resumen en MDedge)",
+     "url": "https://mdedge.com/content/new-esc-acs-guideline-combines-stemi-and-nste-acs",
+     "anio": 2023
+    },
+    {
+     "texto": "Esa guía describe patrones de ECG sin elevación del ST que se tratan como un SCACEST por oclusión aguda.",
+     "fuente": "ESC 2023 · Guía de síndromes coronarios agudos (resumen en MDedge)",
+     "url": "https://mdedge.com/content/new-esc-acs-guideline-combines-stemi-and-nste-acs",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿En cuánto tiempo se hace el ECG ante dolor torácico en urgencias?",
+     "r": "En menos de 10 minutos."
+    },
+    {
+     "p": "¿Qué se hace con un catéter central mal dirigido?",
+     "r": "Se retira unos 10 cm y se usa."
+    },
+    {
+     "p": "¿Cómo se confirma que el catéter está en una vena?",
+     "r": "Con una gasometría venosa por el catéter."
+    },
+    {
+     "p": "¿Qué se hace con una SNG mal colocada en la radiografía?",
+     "r": "Se retira y se reintroduce."
+    },
+    {
+     "p": "¿Qué preparación necesita una cardioversión eléctrica programada?",
+     "r": "Dieta absoluta, además de sedación."
+    },
+    {
+     "p": "¿Qué cambia en la estructura de la guía ESC 2023 de SCA?",
+     "r": "Unifica SCACEST y SCASEST en una sola guía."
+    }
+   ]
   }
  ],
  "asignacion": {
-  "2009-051": "anestesia-04", "2009-060": "anestesia-06", "2009-092": "anestesia-04", "2009-119": "anestesia-03",
-  "2009-132": "anestesia-05", "2009-166": "anestesia-06", "2009-167": "anestesia-01", "2009-253": "anestesia-06",
-  "2009-258": "anestesia-01", "2010-124": "anestesia-05", "2010-130": "anestesia-06", "2010-232": "anestesia-03",
-  "2011-128": "anestesia-01", "2011-130": "anestesia-05", "2011-229": "anestesia-02", "2012-122": "anestesia-06",
-  "2012-130": "anestesia-08", "2012-201": "anestesia-06", "2013-131": "anestesia-08", "2013-132": "anestesia-02",
-  "2013-133": "anestesia-02", "2013-136": "anestesia-05", "2013-138": "anestesia-01", "2014-023": "anestesia-08",
-  "2014-024": "anestesia-08", "2014-088": "anestesia-03", "2014-162": "anestesia-01", "2014-171": "anestesia-06",
-  "2014-172": "anestesia-05", "2014-226": "anestesia-03", "2014-227": "anestesia-04", "2015-030": "anestesia-04",
-  "2015-052": "anestesia-02", "2015-125": "anestesia-03", "2015-130": "anestesia-01", "2015-134": "anestesia-03",
-  "2016-063": "anestesia-02", "2016-145": "anestesia-04", "2016-170": "anestesia-01", "2017-065": "anestesia-05",
-  "2017-148": "anestesia-07", "2017-204": "anestesia-01", "2017-207": "anestesia-05", "2017-208": "anestesia-05",
-  "2017-225": "anestesia-04", "2018-003": "anestesia-03", "2018-024": "anestesia-08", "2018-030": "anestesia-02",
-  "2018-144": "anestesia-06", "2018-179": "anestesia-04", "2018-180": "anestesia-04", "2018-192": "anestesia-04",
-  "2019-035": "anestesia-08", "2019-113": "anestesia-07", "2019-148": "anestesia-07", "2019-149": "anestesia-07",
-  "2019-203": "anestesia-01", "2019-204": "anestesia-01", "2019-207": "anestesia-08", "2019-208": "anestesia-05",
-  "2019-222": "anestesia-06", "2019-224": "anestesia-02", "2019-225": "anestesia-06", "2020-014": "anestesia-04",
-  "2020-051": "anestesia-03", "2020-052": "anestesia-01", "2020-089": "anestesia-06", "2020-134": "anestesia-04",
-  "2020-171": "anestesia-03", "2020-172": "anestesia-02", "2020-173": "anestesia-06", "2020-175": "anestesia-04",
-  "2021-043": "anestesia-06", "2021-044": "anestesia-06", "2021-097": "anestesia-04", "2021-101": "anestesia-04",
-  "2021-102": "anestesia-03", "2021-103": "anestesia-06", "2021-104": "anestesia-04", "2021-105": "anestesia-03",
-  "2022-057": "anestesia-07", "2022-059": "anestesia-01", "2022-108": "anestesia-07", "2022-109": "anestesia-07",
-  "2022-199": "anestesia-03", "2022-200": "anestesia-07", "2023-105": "anestesia-07", "2023-106": "anestesia-07",
-  "2023-107": "anestesia-07", "2023-163": "anestesia-01", "2023-195": "anestesia-06", "2023-196": "anestesia-03",
-  "2023-197": "anestesia-05", "2023-198": "anestesia-03", "2023-199": "anestesia-06", "2024-053": "anestesia-01",
-  "2024-054": "anestesia-01", "2024-096": "anestesia-07", "2024-186": "anestesia-06", "2025-048": "anestesia-01",
-  "2025-086": "anestesia-07", "2025-087": "anestesia-03", "2025-185": "anestesia-01", "2025-193": "anestesia-04",
-  "2026-025": "anestesia-02", "2026-037": "anestesia-03", "2026-096": "anestesia-04", "2026-196": "anestesia-06",
-  "2026-198": "anestesia-04", "2026-199": "anestesia-04"
+  "2009-051": "anestesia-04",
+  "2009-060": "anestesia-06",
+  "2009-092": "anestesia-04",
+  "2009-119": "anestesia-03",
+  "2009-132": "anestesia-05",
+  "2009-166": "anestesia-06",
+  "2009-167": "anestesia-01",
+  "2009-253": "anestesia-06",
+  "2009-258": "anestesia-01",
+  "2010-124": "anestesia-05",
+  "2010-130": "anestesia-06",
+  "2010-232": "anestesia-03",
+  "2011-128": "anestesia-01",
+  "2011-130": "anestesia-05",
+  "2011-229": "anestesia-02",
+  "2012-122": "anestesia-06",
+  "2012-130": "anestesia-08",
+  "2012-201": "anestesia-06",
+  "2013-131": "anestesia-08",
+  "2013-132": "anestesia-02",
+  "2013-133": "anestesia-02",
+  "2013-136": "anestesia-05",
+  "2013-138": "anestesia-01",
+  "2014-023": "anestesia-08",
+  "2014-024": "anestesia-08",
+  "2014-088": "anestesia-03",
+  "2014-162": "anestesia-01",
+  "2014-171": "anestesia-06",
+  "2014-172": "anestesia-05",
+  "2014-226": "anestesia-03",
+  "2014-227": "anestesia-04",
+  "2015-030": "anestesia-04",
+  "2015-052": "anestesia-02",
+  "2015-125": "anestesia-03",
+  "2015-130": "anestesia-01",
+  "2015-134": "anestesia-03",
+  "2016-063": "anestesia-02",
+  "2016-145": "anestesia-04",
+  "2016-170": "anestesia-01",
+  "2017-065": "anestesia-05",
+  "2017-148": "anestesia-07",
+  "2017-204": "anestesia-01",
+  "2017-207": "anestesia-05",
+  "2017-208": "anestesia-05",
+  "2017-225": "anestesia-04",
+  "2018-003": "anestesia-03",
+  "2018-024": "anestesia-08",
+  "2018-030": "anestesia-02",
+  "2018-144": "anestesia-06",
+  "2018-179": "anestesia-04",
+  "2018-180": "anestesia-04",
+  "2018-192": "anestesia-04",
+  "2019-035": "anestesia-08",
+  "2019-113": "anestesia-07",
+  "2019-148": "anestesia-07",
+  "2019-149": "anestesia-07",
+  "2019-203": "anestesia-01",
+  "2019-204": "anestesia-01",
+  "2019-207": "anestesia-08",
+  "2019-208": "anestesia-05",
+  "2019-222": "anestesia-06",
+  "2019-224": "anestesia-02",
+  "2019-225": "anestesia-06",
+  "2020-014": "anestesia-04",
+  "2020-051": "anestesia-03",
+  "2020-052": "anestesia-01",
+  "2020-089": "anestesia-06",
+  "2020-134": "anestesia-04",
+  "2020-171": "anestesia-03",
+  "2020-172": "anestesia-02",
+  "2020-173": "anestesia-06",
+  "2020-175": "anestesia-04",
+  "2021-043": "anestesia-06",
+  "2021-044": "anestesia-06",
+  "2021-097": "anestesia-04",
+  "2021-101": "anestesia-04",
+  "2021-102": "anestesia-03",
+  "2021-103": "anestesia-06",
+  "2021-104": "anestesia-04",
+  "2021-105": "anestesia-03",
+  "2022-057": "anestesia-07",
+  "2022-059": "anestesia-01",
+  "2022-108": "anestesia-07",
+  "2022-109": "anestesia-07",
+  "2022-199": "anestesia-03",
+  "2022-200": "anestesia-07",
+  "2023-105": "anestesia-07",
+  "2023-106": "anestesia-07",
+  "2023-107": "anestesia-07",
+  "2023-163": "anestesia-01",
+  "2023-195": "anestesia-06",
+  "2023-196": "anestesia-03",
+  "2023-197": "anestesia-05",
+  "2023-198": "anestesia-03",
+  "2023-199": "anestesia-06",
+  "2024-053": "anestesia-01",
+  "2024-054": "anestesia-01",
+  "2024-096": "anestesia-07",
+  "2024-186": "anestesia-06",
+  "2025-048": "anestesia-01",
+  "2025-086": "anestesia-07",
+  "2025-087": "anestesia-03",
+  "2025-185": "anestesia-01",
+  "2025-193": "anestesia-04",
+  "2026-025": "anestesia-02",
+  "2026-037": "anestesia-03",
+  "2026-096": "anestesia-04",
+  "2026-196": "anestesia-06",
+  "2026-198": "anestesia-04",
+  "2026-199": "anestesia-04"
  }
 }
