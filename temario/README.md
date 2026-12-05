@@ -208,6 +208,15 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Trasplante renal](nefro/nefro-13.md) · 7 preguntas · 0.2 previstas
 - [Nefropatías hereditarias y pediátricas](nefro/nefro-14.md) · 5 preguntas · 0.2 previstas
 
+## Geriatría · 6.6 preguntas previstas en 2027
+
+- [Envejecimiento y valoración geriátrica integral](geriatria/geriatria-01.md) · 15 preguntas · 1.6 previstas
+- [Fragilidad, sarcopenia e inmovilidad](geriatria/geriatria-02.md) · 15 preguntas · 1.8 previstas
+- [Farmacología geriátrica y polifarmacia](geriatria/geriatria-03.md) · 12 preguntas · 1.1 previstas
+- [Delirium, sueño y demencia](geriatria/geriatria-04.md) · 11 preguntas · 0.8 previstas
+- [Caídas, incontinencia, úlceras y fractura de cadera](geriatria/geriatria-05.md) · 10 preguntas · 0.7 previstas
+- [Decisiones clínicas y final de vida](geriatria/geriatria-06.md) · 7 preguntas · 0.7 previstas
+
 ## Psiquiatría · 6.5 preguntas previstas en 2027
 
 - [Psicopatología, entrevista y evaluación](psiq/psiq-01.md) · 10 preguntas · 0.3 previstas
