@@ -376,3 +376,9 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Cromosomopatías y pruebas genéticas](genetica/genetica-04.md) · 6 preguntas · 0.3 previstas
 - [Cáncer hereditario](genetica/genetica-05.md) · 8 preguntas · 0.4 previstas
 - [Enfermedades metabólicas y otras monogénicas](genetica/genetica-06.md) · 8 preguntas · 0.2 previstas
+
+## Anatomía patológica · 1.7 preguntas previstas en 2027
+
+- [Patología general, inflamación y técnicas](patologia/patologia-01.md) · 15 preguntas · 0.5 previstas
+- [Patología digestiva, hepática y pancreática](patologia/patologia-02.md) · 12 preguntas · 0.6 previstas
+- [Tumores, linfomas y patología tiroidea](patologia/patologia-03.md) · 15 preguntas · 0.6 previstas
