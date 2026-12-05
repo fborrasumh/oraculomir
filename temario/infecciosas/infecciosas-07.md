@@ -31,5 +31,68 @@ flowchart TD
   E --> F["Ampicilina cubre Listeria"]
 ```
 
+## Desarrollo
+
+### Etiología de la meningitis bacteriana
+
+- En niños y adultos predominan neumococo y meningococo.
+- En el neonato predominan S. agalactiae, E. coli y Listeria.
+- Listeria afecta a mayores de 50 años, alcohólicos, gestantes, inmunodeprimidos y trasplantados.
+- Tras una otitis o sinusitis, el germen más probable es el neumococo.
+
+### Tratamiento empírico
+
+- La base es una cefalosporina de 3.ª generación más vancomicina por el neumococo resistente.
+- Si hay riesgo de Listeria, se añade ampicilina.
+- Menos del 50 % de los neumococos son resistentes a penicilina.
+- La dexametasona antes o con el antibiótico mejora el pronóstico de la meningitis neumocócica.
+- La meningitis meningocócica exige quimioprofilaxis de los contactos íntimos.
+
+### Listeria
+
+- Es un bacilo grampositivo pequeño, móvil y catalasa positivo.
+- Vive en el suelo y se adquiere con alimentos contaminados.
+- Es resistente de forma natural a las cefalosporinas.
+- Se trata con ampicilina, con o sin gentamicina.
+
+### Secuencia de actuación
+
+- Extrae hemocultivos y da dexametasona y antibiótico sin demora.
+- Haz TC antes de la punción solo si hay focalidad, papiledema, coma o inmunodepresión.
+- Con shock, primero se estabiliza con sueros y antibiótico. La TC y la punción esperan.
+
+### LCR y meningitis linfocitarias
+
+- Bacteriana: LCR turbio, neutrófilos, glucosa baja y proteínas altas.
+- Enterovirus: LCR claro, linfocitos, glucosa normal y ADA bajo.
+- Tuberculosa: linfocitos, glucosa baja, proteínas altas y ADA alto.
+- En el inmunocompetente, el antígeno de Cryptococcus en LCR es poco útil al inicio.
+
+### Encefalitis herpética
+
+- La causa el VHS-1 y afecta al lóbulo temporal.
+- Da fiebre, alteración de conducta, afasia y crisis.
+- El LCR es linfocitario con glucosa normal. La PCR de VHS confirma el diagnóstico.
+- Se trata con aciclovir IV en cuanto se sospecha.
+
+## Novedades que aún no han caído
+
+- La OMS publicó en abril de 2025 su primera guía de diagnóstico y tratamiento de la meningitis. Abarca niños mayores de un mes, adolescentes y adultos. <sub>([OMS 2025 · WHO guidelines on meningitis diagnosis, treatment and care](https://www.who.int/news/item/10-04-2025-who-launches-first-ever-guidelines-on-meningitis-diagnosis--treatment-and-care))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>Meningitis en mayor de 50 años: ¿tratamiento empírico?</summary>Cefalosporina de 3.ª generación, vancomicina y ampicilina.</details>
+
+<details><summary>¿Por qué se añade ampicilina en el mayor de 50 años?</summary>Para cubrir Listeria, resistente a cefalosporinas.</details>
+
+<details><summary>Meningitis con shock: ¿qué va primero?</summary>Hemocultivos, sueros, dexametasona y antibiótico, antes de la TC y la punción.</details>
+
+<details><summary>LCR linfocitario con glucosa baja y proteínas altas: ¿qué sospechas?</summary>Meningitis tuberculosa.</details>
+
+<details><summary>Afasia, fiebre y lesión temporal con LCR linfocitario: ¿tratamiento?</summary>Aciclovir IV por encefalitis herpética.</details>
+
+<details><summary>¿Qué publicó la OMS sobre meningitis en 2025?</summary>Su primera guía global de diagnóstico, tratamiento y cuidados.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

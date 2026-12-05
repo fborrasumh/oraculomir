@@ -20,5 +20,63 @@ Leishmaniasis visceral, Chagas, hidatidosis, toxoplasmosis y otras parasitosis. 
 - Ooquistes rojos de unas 9 micras con tinción de Kinyoun: Cyclospora. <sub>(1×: 2017·109)</sub>
 - En la toxoplasmosis gestacional, el riesgo de transmisión vertical aumenta con la edad gestacional. <sub>(1×: 2019·169)</sub>
 
+## Desarrollo
+
+### Leishmaniasis visceral
+
+- En España la causa Leishmania infantum. El perro es el reservorio y el flebotomo el vector.
+- Da fiebre prolongada, gran esplenomegalia, pancitopenia e hipergammaglobulinemia.
+- Se confirma con amastigotes en aspirado de médula ósea.
+- Se trata con anfotericina B liposomal.
+- En VIH con inmunodeficiencia grave también se usa anfotericina B liposomal.
+
+### Enfermedad de Chagas
+
+- La causa Trypanosoma cruzi. Es endémica en Latinoamérica, sobre todo en Bolivia.
+- Se transmite por triatominos, vía transplacentaria, transfusión y trasplante. No se transmite por vía sexual.
+- La fase crónica causa miocardiopatía, megaesófago y megacolon.
+- El benznidazol es útil en la fase aguda, congénita y en niños.
+- En la miocardiopatía chagásica establecida, el benznidazol no modifica la evolución.
+
+### Hidatidosis
+
+- La causa Echinococcus granulosus. El perro es el hospedador definitivo.
+- Afecta sobre todo al hígado y después al pulmón.
+- El quiste tiene membranas acelulares y cursa con eosinofilia.
+- Se confirma con imagen y serología de Echinococcus.
+- Un quiste inactivo no requiere tratamiento salvo complicación.
+
+### Toxoplasmosis gestacional
+
+- El riesgo de transmisión vertical aumenta con la edad gestacional.
+- La gravedad fetal es mayor cuanto más precoz es la infección.
+- La tríada clásica es coriorretinitis, hidrocefalia y calcificaciones intracraneales.
+
+### Otras parasitosis
+
+- Schistosoma haematobium vive en África y Oriente Medio. En Bolivia es improbable.
+- Cyclospora forma ooquistes de unos 9 micras que se tiñen de rojo con Kinyoun.
+- Cryptosporidium forma ooquistes más pequeños, de 4-6 micras.
+- Ante eosinofilia en un latinoamericano, descarta Strongyloides.
+
+## Novedades que aún no han caído
+
+- La OMS recomienda desde 2022 anfotericina B liposomal con miltefosina oral en la leishmaniasis visceral con VIH en África oriental y Asia sudoriental. <sub>([OMS 2022 · Guía de leishmaniasis visceral en coinfectados por VIH](https://www.who.int/news/item/08-06-2022-visceral-leishmaniasis-and-HIV-coinfection-WHO-publishes-new-guideline-with-region-specific-treatment-recommendations))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>Fiebre prolongada, gran esplenomegalia, pancitopenia e hipergammaglobulinemia: ¿diagnóstico?</summary>Leishmaniasis visceral.</details>
+
+<details><summary>¿Cómo se confirma la leishmaniasis visceral?</summary>Con amastigotes en médula ósea.</details>
+
+<details><summary>¿Se transmite la enfermedad de Chagas por vía sexual?</summary>No. Se transmite por vector, placenta, transfusión y trasplante.</details>
+
+<details><summary>¿Modifica el benznidazol la miocardiopatía chagásica establecida?</summary>No.</details>
+
+<details><summary>¿Cómo varía el riesgo de transmisión de la toxoplasmosis con la edad gestacional?</summary>Aumenta a medida que avanza la gestación.</details>
+
+<details><summary>¿Qué combinación recomienda la OMS 2022 en la leishmaniasis visceral con VIH en África oriental?</summary>Anfotericina B liposomal con miltefosina.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._
