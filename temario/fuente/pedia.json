@@ -6,209 +6,1922 @@
    "nombre": "Crecimiento, desarrollo y pubertad",
    "resumen": "Hitos del desarrollo psicomotor, crecimiento del primer año, pubertad y talla baja o alta. El MIR pregunta sobre todo los hitos psicomotores por edad.",
    "hechos": [
-    {"texto": "El 50 % de los lactantes se mantiene sentado sin ayuda a los 6-7 meses.", "preguntas": ["2009-181"], "nota": ""},
-    {"texto": "Un niño que dice varias palabras, señala partes del cuerpo y obedece órdenes simples tiene unos 18 meses.", "preguntas": ["2011-150"], "nota": ""},
-    {"texto": "Entre los 3 y 4 meses la ganancia ponderal no sube a 40 g al día. El peso al nacer se duplica a los 4 meses.", "preguntas": ["2014-174"], "nota": ""},
-    {"texto": "En las niñas el brote de crecimiento puberal precede a menudo al desarrollo mamario.", "preguntas": ["2011-158"], "nota": ""},
-    {"texto": "El retraso constitucional del crecimiento no cursa con longitud pequeña al nacer. La talla final es acorde a la talla diana.", "preguntas": ["2017-176"], "nota": ""},
-    {"texto": "Talla baja, cuello ancho, pezones separados y amenorrea primaria sugieren síndrome de Turner. El cariotipo confirma el diagnóstico.", "preguntas": ["2011-170"], "nota": ""},
-    {"texto": "El síndrome de Turner cursa con talla baja. Klinefelter, Marfan y homocistinuria cursan con talla alta.", "preguntas": ["2017-179"], "nota": ""},
-    {"texto": "La telarquia prematura aislada con edad ósea normal se controla cada 3-4 meses. A menudo se resuelve sola.", "preguntas": ["2016-151"], "nota": ""},
-    {"texto": "La erupción dental tardía a los 15 meses suele ser idiopática.", "preguntas": ["2019-177"], "nota": ""}
+    {
+     "texto": "El 50 % de los lactantes se mantiene sentado sin ayuda a los 6-7 meses.",
+     "preguntas": [
+      "2009-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un niño que dice varias palabras, señala partes del cuerpo y obedece órdenes simples tiene unos 18 meses.",
+     "preguntas": [
+      "2011-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre los 3 y 4 meses la ganancia ponderal no sube a 40 g al día. El peso al nacer se duplica a los 4 meses.",
+     "preguntas": [
+      "2014-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las niñas el brote de crecimiento puberal precede a menudo al desarrollo mamario.",
+     "preguntas": [
+      "2011-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El retraso constitucional del crecimiento no cursa con longitud pequeña al nacer. La talla final es acorde a la talla diana.",
+     "preguntas": [
+      "2017-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Talla baja, cuello ancho, pezones separados y amenorrea primaria sugieren síndrome de Turner. El cariotipo confirma el diagnóstico.",
+     "preguntas": [
+      "2011-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Turner cursa con talla baja. Klinefelter, Marfan y homocistinuria cursan con talla alta.",
+     "preguntas": [
+      "2017-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La telarquia prematura aislada con edad ósea normal se controla cada 3-4 meses. A menudo se resuelve sola.",
+     "preguntas": [
+      "2016-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La erupción dental tardía a los 15 meses suele ser idiopática.",
+     "preguntas": [
+      "2019-177"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hitos psicomotores clave",
+     "puntos": [
+      "A los 2-3 meses aparece la sonrisa social y el sostén cefálico.",
+      "Hacia los 6-7 meses la mitad de los lactantes se sienta sin ayuda.",
+      "A los 9-10 meses hace pinza y dice bisílabos sin significado.",
+      "A los 12 meses camina con apoyo o solo y dice alguna palabra con sentido.",
+      "A los 18 meses dice varias palabras, señala partes del cuerpo y obedece órdenes simples.",
+      "A los 2 años une dos palabras en frases simples."
+     ]
+    },
+    {
+     "titulo": "Crecimiento del primer año",
+     "puntos": [
+      "El peso al nacer se duplica hacia los 4-5 meses y se triplica al año.",
+      "La ganancia ponderal es máxima en el primer trimestre, unos 25-30 g al día.",
+      "Entre los 3 y 4 meses la ganancia baja a unos 20 g al día. No sube a 40 g.",
+      "La talla aumenta unos 25 cm el primer año.",
+      "La primera erupción dental ocurre hacia los 6 meses. Un retraso aislado a los 15 meses suele ser idiopático."
+     ]
+    },
+    {
+     "titulo": "Pubertad",
+     "puntos": [
+      "En la niña el primer signo puberal suele ser la telarquia.",
+      "El brote de crecimiento femenino es precoz y a menudo precede al desarrollo mamario.",
+      "En el varón el primer signo es el aumento del volumen testicular a 4 ml.",
+      "La telarquia prematura aislada con edad ósea normal se vigila cada 3-4 meses. Suele regresar sola.",
+      "La pubertad precoz exige edad ósea adelantada y aceleración de la velocidad de crecimiento."
+     ]
+    },
+    {
+     "titulo": "Talla baja: variantes normales",
+     "puntos": [
+      "El retraso constitucional tiene talla normal al nacer y desaceleración en los primeros años.",
+      "Cursa con edad ósea retrasada y pubertad tardía.",
+      "La talla final es acorde a la talla diana.",
+      "La talla baja familiar tiene edad ósea acorde a la cronológica y padres bajos."
+     ]
+    },
+    {
+     "titulo": "Talla baja y alta patológicas",
+     "puntos": [
+      "El síndrome de Turner (45,X0) cursa con talla baja, cuello alado y tórax ancho con pezones separados.",
+      "Asocia disgenesia gonadal con amenorrea primaria. El cariotipo confirma el diagnóstico.",
+      "La hormona de crecimiento mejora la talla final en el Turner.",
+      "Klinefelter, Marfan y homocistinuria cursan con talla alta.",
+      "Trampa MIR: el Turner nunca cursa con talla alta."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿A qué edad se sienta sin ayuda el 50 % de los lactantes?",
+     "r": "A los 6-7 meses."
+    },
+    {
+     "p": "Niño que dice varias palabras, señala partes del cuerpo y obedece órdenes simples: ¿qué edad tiene?",
+     "r": "Unos 18 meses."
+    },
+    {
+     "p": "¿Cuándo se duplica el peso al nacer?",
+     "r": "Hacia los 4 meses."
+    },
+    {
+     "p": "¿Qué precede a menudo al desarrollo mamario en la niña?",
+     "r": "El brote de crecimiento puberal."
+    },
+    {
+     "p": "Retraso constitucional del crecimiento: ¿talla al nacer y talla final?",
+     "r": "Talla normal al nacer. Talla final acorde a la talla diana."
+    },
+    {
+     "p": "¿Qué síndrome cursa con talla baja: Turner, Klinefelter o Marfan?",
+     "r": "Turner. Klinefelter y Marfan dan talla alta."
+    }
+   ]
   },
   {
    "id": "pedia-02",
    "nombre": "Nutrición, lactancia y fluidos",
    "resumen": "Lactancia materna, alimentación complementaria, raquitismo, obesidad y fluidoterapia. El MIR pregunta sobre todo las recomendaciones de lactancia materna.",
    "hechos": [
-    {"texto": "La OMS recomienda lactancia materna exclusiva hasta los 6 meses.", "preguntas": ["2014-179"], "nota": ""},
-    {"texto": "El VIH se transmite por la leche materna.", "preguntas": ["2013-159"], "nota": ""},
-    {"texto": "El lactante con lactancia materna exclusiva recibe suplemento de vitamina D.", "preguntas": ["2026-043"], "nota": ""},
-    {"texto": "La yema de huevo no se introduce a los 4 meses en la alimentación complementaria.", "preguntas": ["2018-157"], "nota": "Las guías actuales permiten introducir el huevo desde los 4-6 meses."},
-    {"texto": "Raquitismo por déficit de vitamina D: calcio y fosfato normales, FA y PTH elevadas, 25-OH vitamina D baja.", "preguntas": ["2018-159"], "nota": ""},
-    {"texto": "El déficit de vitamina D causa fontanela persistente, ensanchamiento de muñecas y genu valgo. No causa hepatomegalia.", "preguntas": ["2024-078"], "nota": ""},
-    {"texto": "El aumento rápido de la obesidad infantil no se debe a causas genéticas.", "preguntas": ["2013-157"], "nota": ""},
-    {"texto": "El síndrome de realimentación causa hipofosfatemia, no hiperfosfatemia.", "preguntas": ["2020-083"], "nota": ""},
-    {"texto": "Los líquidos de mantenimiento en un lactante de 1 mes son 100 ml/kg/día.", "preguntas": ["2021-082"], "nota": ""}
+    {
+     "texto": "La OMS recomienda lactancia materna exclusiva hasta los 6 meses.",
+     "preguntas": [
+      "2014-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El VIH se transmite por la leche materna.",
+     "preguntas": [
+      "2013-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El lactante con lactancia materna exclusiva recibe suplemento de vitamina D.",
+     "preguntas": [
+      "2026-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La yema de huevo no se introduce a los 4 meses en la alimentación complementaria.",
+     "preguntas": [
+      "2018-157"
+     ],
+     "nota": "Las guías actuales permiten introducir el huevo desde los 4-6 meses."
+    },
+    {
+     "texto": "Raquitismo por déficit de vitamina D: calcio y fosfato normales, FA y PTH elevadas, 25-OH vitamina D baja.",
+     "preguntas": [
+      "2018-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de vitamina D causa fontanela persistente, ensanchamiento de muñecas y genu valgo. No causa hepatomegalia.",
+     "preguntas": [
+      "2024-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aumento rápido de la obesidad infantil no se debe a causas genéticas.",
+     "preguntas": [
+      "2013-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de realimentación causa hipofosfatemia, no hiperfosfatemia.",
+     "preguntas": [
+      "2020-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los líquidos de mantenimiento en un lactante de 1 mes son 100 ml/kg/día.",
+     "preguntas": [
+      "2021-082"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Lactancia materna",
+     "puntos": [
+      "La OMS recomienda lactancia materna exclusiva hasta los 6 meses.",
+      "Después se mantiene junto a la alimentación complementaria hasta los 2 años o más.",
+      "La leche materna aporta IgA secretora y protege frente a infecciones.",
+      "El VIH se transmite por la leche. En países con fórmula segura, la madre con VIH no amamanta.",
+      "La hepatitis B materna no contraindica la lactancia si el niño recibe vacuna e inmunoglobulina."
+     ]
+    },
+    {
+     "titulo": "Vitamina D y raquitismo",
+     "puntos": [
+      "La leche materna tiene poca vitamina D. Se suplementa con 400 UI al día el primer año.",
+      "En el raquitismo carencial la 25-OH vitamina D está baja.",
+      "La PTH sube y mantiene el calcio normal. El fósforo baja o es normal y la FA sube.",
+      "Clínica: fontanela persistente, rosario costal, ensanchamiento de muñecas y deformidad en piernas.",
+      "El raquitismo no causa hepatomegalia."
+     ]
+    },
+    {
+     "titulo": "Alimentación complementaria",
+     "puntos": [
+      "Se inicia hacia los 6 meses, nunca antes de los 4 meses.",
+      "Los alimentos alergénicos, como el huevo, se introducen sin retraso desde los 4-6 meses.",
+      "Retrasar el huevo o el pescado no previene la alergia.",
+      "La leche de vaca entera no se da como bebida principal antes de los 12 meses."
+     ]
+    },
+    {
+     "titulo": "Obesidad y realimentación",
+     "puntos": [
+      "El aumento rápido de la obesidad infantil se debe a factores ambientales, no genéticos.",
+      "Influyen la dieta hipercalórica y el sedentarismo.",
+      "En la desnutrición grave la realimentación rápida causa síndrome de realimentación.",
+      "La insulina mete fósforo, potasio y magnesio en la célula. Aparece hipofosfatemia."
+     ]
+    },
+    {
+     "titulo": "Fluidoterapia de mantenimiento",
+     "puntos": [
+      "La regla de Holliday-Segar da 100 ml/kg/día para los primeros 10 kg.",
+      "Añade 50 ml/kg/día entre 10 y 20 kg y 20 ml/kg/día por encima de 20 kg.",
+      "Un lactante de 1 mes recibe unos 100 ml/kg/día.",
+      "Hoy se prefieren sueros isotónicos para evitar la hiponatremia."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Hasta qué edad recomienda la OMS lactancia materna exclusiva?",
+     "r": "Hasta los 6 meses."
+    },
+    {
+     "p": "¿Qué infección materna se transmite por la leche y la contraindica en países desarrollados?",
+     "r": "El VIH."
+    },
+    {
+     "p": "Raquitismo carencial: ¿PTH, FA y 25-OH vitamina D?",
+     "r": "PTH y FA elevadas. 25-OH vitamina D baja."
+    },
+    {
+     "p": "¿Qué alteración iónica define el síndrome de realimentación?",
+     "r": "La hipofosfatemia."
+    },
+    {
+     "p": "Líquidos de mantenimiento de un lactante de 1 mes.",
+     "r": "100 ml/kg/día."
+    },
+    {
+     "p": "¿Qué suplemento recibe el lactante con lactancia materna exclusiva?",
+     "r": "Vitamina D, 400 UI al día."
+    }
+   ]
   },
   {
    "id": "pedia-03",
    "nombre": "Recién nacido y reanimación neonatal",
    "resumen": "Exploración del recién nacido, test de Apgar, reanimación y alta de maternidad. El MIR pregunta sobre todo el cálculo del Apgar.",
    "hechos": [
-    {"texto": "El Apgar valora frecuencia cardiaca, esfuerzo respiratorio, tono, respuesta a estímulos y color. No valora la frecuencia respiratoria.", "preguntas": ["2024-079", "2018-164", "2025-068"], "nota": ""},
-    {"texto": "FC menor de 100, respiración irregular, flacidez, sin respuesta y acrocianosis suman un Apgar de 3.", "preguntas": ["2018-164"], "nota": ""},
-    {"texto": "La prematuridad es la causa más frecuente de reanimación en el paritorio.", "preguntas": ["2016-165"], "nota": ""},
-    {"texto": "Sin signos vitales tras reanimación completa a los 15 minutos, se interrumpe la reanimación.", "preguntas": ["2019-178"], "nota": "Las guías actuales hablan de valorar la suspensión hacia los 20 minutos."},
-    {"texto": "Pretérmino tardío con dificultad respiratoria tras VPPI y FC alta: pasar a CPAP con FiO2 del 21 %.", "preguntas": ["2025-206"], "nota": ""},
-    {"texto": "Un mechón de pelo lumbosacro obliga a estudiar al recién nacido.", "preguntas": ["2013-234"], "nota": ""},
-    {"texto": "Una pérdida de peso del 7 % no retrasa el alta. La ictericia del primer día, VDRL positivo o falta de meconio sí.", "preguntas": ["2015-171"], "nota": ""},
-    {"texto": "En la parálisis braquial obstétrica, un síndrome de Horner ipsilateral es signo de mal pronóstico.", "preguntas": ["2024-106"], "nota": ""}
+    {
+     "texto": "El Apgar valora frecuencia cardiaca, esfuerzo respiratorio, tono, respuesta a estímulos y color. No valora la frecuencia respiratoria.",
+     "preguntas": [
+      "2024-079",
+      "2018-164",
+      "2025-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "FC menor de 100, respiración irregular, flacidez, sin respuesta y acrocianosis suman un Apgar de 3.",
+     "preguntas": [
+      "2018-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prematuridad es la causa más frecuente de reanimación en el paritorio.",
+     "preguntas": [
+      "2016-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sin signos vitales tras reanimación completa a los 15 minutos, se interrumpe la reanimación.",
+     "preguntas": [
+      "2019-178"
+     ],
+     "nota": "Las guías actuales hablan de valorar la suspensión hacia los 20 minutos."
+    },
+    {
+     "texto": "Pretérmino tardío con dificultad respiratoria tras VPPI y FC alta: pasar a CPAP con FiO2 del 21 %.",
+     "preguntas": [
+      "2025-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un mechón de pelo lumbosacro obliga a estudiar al recién nacido.",
+     "preguntas": [
+      "2013-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una pérdida de peso del 7 % no retrasa el alta. La ictericia del primer día, VDRL positivo o falta de meconio sí.",
+     "preguntas": [
+      "2015-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la parálisis braquial obstétrica, un síndrome de Horner ipsilateral es signo de mal pronóstico.",
+     "preguntas": [
+      "2024-106"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Test de Apgar",
+     "puntos": [
+      "Valora cinco signos: frecuencia cardiaca, esfuerzo respiratorio, tono, respuesta a estímulos y color.",
+      "Cada signo puntúa de 0 a 2. Se calcula al minuto y a los 5 minutos.",
+      "No valora la frecuencia respiratoria, sino el esfuerzo respiratorio.",
+      "FC menor de 100 suma 1. Respiración irregular suma 1. Flacidez y ausencia de respuesta suman 0.",
+      "La acrocianosis suma 1. El total del caso típico es 3.",
+      "El Apgar no decide el inicio de la reanimación."
+     ]
+    },
+    {
+     "titulo": "Reanimación neonatal",
+     "puntos": [
+      "La prematuridad es la causa más frecuente de reanimación en el paritorio.",
+      "La ventilación eficaz es la medida más importante.",
+      "Si la FC sigue menor de 60 tras ventilar bien, se inician compresiones 3:1.",
+      "El pretérmino que respira con dificultad tras VPPI y FC alta pasa a CPAP.",
+      "En los de 32 semanas o más se empieza con aire ambiente (FiO2 21 %)."
+     ]
+    },
+    {
+     "titulo": "Cuándo parar",
+     "puntos": [
+      "Las fichas clásicas del MIR citaban 10-15 minutos sin signos vitales.",
+      "Las guías actuales valoran suspender si la FC sigue ausente tras unos 20 minutos.",
+      "La decisión exige haber hecho todas las maniobras y descartado causas reversibles."
+     ]
+    },
+    {
+     "titulo": "Exploración del recién nacido",
+     "puntos": [
+      "Un mechón de pelo, fosita o lipoma lumbosacro sugiere disrafia oculta. Se estudia con ecografía.",
+      "La parálisis de Erb (C5-C6) es la forma más frecuente de parálisis braquial.",
+      "Un síndrome de Horner ipsilateral indica lesión de la raíz T1. Es signo de mal pronóstico."
+     ]
+    },
+    {
+     "titulo": "Alta de maternidad",
+     "puntos": [
+      "Una pérdida de peso del 7 % es fisiológica y no retrasa el alta.",
+      "La ictericia del primer día es siempre patológica.",
+      "La falta de meconio en 48 horas obliga a descartar obstrucción o Hirschsprung.",
+      "Un VDRL materno positivo exige estudio del recién nacido."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La ERC 2025 propone valorar la suspensión si la FC sigue ausente más de 20 minutos tras el nacimiento, con todas las maniobras hechas.",
+     "fuente": "ERC 2025 · Newborn Resuscitation and Support of Transition of Infants at Birth (resumen Resus UK)",
+     "url": "https://www.resus.org.uk/node/36506",
+     "anio": 2025
+    },
+    {
+     "texto": "La ERC 2025 inicia el soporte con aire ambiente a partir de 32 semanas y con FiO2 de 30 % o más por debajo de 32 semanas.",
+     "fuente": "ERC 2025 · Newborn Resuscitation and Support of Transition of Infants at Birth (resumen Resus UK)",
+     "url": "https://www.resus.org.uk/node/36506",
+     "anio": 2025
+    },
+    {
+     "texto": "La ERC 2025 prefiere pinzar el cordón tras al menos 60 segundos en el recién nacido que no precisa soporte.",
+     "fuente": "ERC 2025 · Newborn Resuscitation and Support of Transition of Infants at Birth (resumen Resus UK)",
+     "url": "https://www.resus.org.uk/node/36506",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué parámetro no valora el Apgar?",
+     "r": "La frecuencia respiratoria."
+    },
+    {
+     "p": "FC menor de 100, respiración irregular, flacidez, sin respuesta y acrocianosis: ¿Apgar?",
+     "r": "3."
+    },
+    {
+     "p": "¿Causa más frecuente de reanimación en el paritorio?",
+     "r": "La prematuridad."
+    },
+    {
+     "p": "¿Qué signo da mal pronóstico en la parálisis braquial obstétrica?",
+     "r": "Un síndrome de Horner ipsilateral."
+    },
+    {
+     "p": "¿Retrasa el alta una pérdida de peso del 7 %?",
+     "r": "No. Sí la retrasan la ictericia del primer día o la falta de meconio."
+    },
+    {
+     "p": "Según la ERC 2025, ¿tras cuántos minutos sin FC se valora suspender la reanimación?",
+     "r": "Tras unos 20 minutos."
+    }
+   ]
   },
   {
    "id": "pedia-04",
    "nombre": "Patología neonatal",
    "resumen": "Enfermedad de membrana hialina, sepsis neonatal, infecciones congénitas y enfermedad hemolítica. El MIR pregunta sobre todo la membrana hialina.",
    "hechos": [
-    {"texto": "La enfermedad de membrana hialina se debe a déficit de surfactante por inmadurez.", "preguntas": ["2012-141", "2026-047", "2022-082", "2023-013"], "nota": ""},
-    {"texto": "La membrana hialina aparece en las primeras horas de vida. Los corticoides antenatales y la rotura prematura de membranas reducen su riesgo.", "preguntas": ["2022-082"], "nota": ""},
-    {"texto": "Prematuro con distrés, hipotensión, hipotonía y mal color terroso sugiere sepsis neonatal.", "preguntas": ["2009-180"], "nota": ""},
-    {"texto": "Sangrado, petequias, TP y TTPA alargados y trombopenia en un prematuro sugieren CID por sepsis.", "preguntas": ["2015-175"], "nota": ""},
-    {"texto": "CIR, microcefalia, petequias, esplenomegalia y calcificaciones periventriculares sugieren CMV congénito.", "preguntas": ["2019-230"], "nota": ""},
-    {"texto": "Dientes de Hutchinson, nariz en silla de montar y queratitis intersticial son sífilis congénita tardía. La cardiopatía no.", "preguntas": ["2025-071"], "nota": ""},
-    {"texto": "La exanguinotransfusión trata la enfermedad hemolítica del recién nacido.", "preguntas": ["2026-177"], "nota": ""}
+    {
+     "texto": "La enfermedad de membrana hialina se debe a déficit de surfactante por inmadurez.",
+     "preguntas": [
+      "2012-141",
+      "2026-047",
+      "2022-082",
+      "2023-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La membrana hialina aparece en las primeras horas de vida. Los corticoides antenatales y la rotura prematura de membranas reducen su riesgo.",
+     "preguntas": [
+      "2022-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Prematuro con distrés, hipotensión, hipotonía y mal color terroso sugiere sepsis neonatal.",
+     "preguntas": [
+      "2009-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sangrado, petequias, TP y TTPA alargados y trombopenia en un prematuro sugieren CID por sepsis.",
+     "preguntas": [
+      "2015-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CIR, microcefalia, petequias, esplenomegalia y calcificaciones periventriculares sugieren CMV congénito.",
+     "preguntas": [
+      "2019-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dientes de Hutchinson, nariz en silla de montar y queratitis intersticial son sífilis congénita tardía. La cardiopatía no.",
+     "preguntas": [
+      "2025-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exanguinotransfusión trata la enfermedad hemolítica del recién nacido.",
+     "preguntas": [
+      "2026-177"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Enfermedad de membrana hialina",
+     "puntos": [
+      "Se debe a déficit de surfactante por inmadurez pulmonar.",
+      "El déficit causa colapso alveolar y atelectasia difusa.",
+      "Aparece en las primeras horas de vida con distrés progresivo.",
+      "La radiografía muestra patrón reticulogranular y broncograma aéreo.",
+      "Los corticoides antenatales reducen su riesgo. La rotura prolongada de membranas también, por estrés fetal.",
+      "La diabetes materna y la cesárea sin trabajo de parto aumentan el riesgo."
+     ]
+    },
+    {
+     "titulo": "Tratamiento de la membrana hialina",
+     "puntos": [
+      "La CPAP desde el nacimiento es el soporte de primera línea.",
+      "El surfactante se da si empeora la necesidad de oxígeno en CPAP.",
+      "La técnica menos invasiva (LISA) evita intubar al niño que respira.",
+      "La cafeína reduce la necesidad de ventilación mecánica en el gran prematuro."
+     ]
+    },
+    {
+     "titulo": "Sepsis neonatal",
+     "puntos": [
+      "La clínica es inespecífica: distrés, hipotonía, hipotensión y color terroso.",
+      "La sepsis precoz se adquiere en el parto. Los gérmenes típicos son SGB y E. coli.",
+      "La sepsis tardía suele ser nosocomial, por estafilococo coagulasa negativo.",
+      "Sangrado con trombopenia y TP y TTPA alargados indica CID secundaria a sepsis.",
+      "El tratamiento empírico precoz es ampicilina más gentamicina."
+     ]
+    },
+    {
+     "titulo": "Infecciones congénitas",
+     "puntos": [
+      "El CMV es la infección congénita más frecuente.",
+      "Da CIR, microcefalia, petequias, hepatoesplenomegalia y calcificaciones periventriculares.",
+      "Es la primera causa no genética de hipoacusia neurosensorial.",
+      "La toxoplasmosis da calcificaciones difusas, hidrocefalia y coriorretinitis.",
+      "La sífilis congénita tardía da dientes de Hutchinson, nariz en silla de montar y queratitis intersticial. No da cardiopatía."
+     ]
+    },
+    {
+     "titulo": "Enfermedad hemolítica del recién nacido",
+     "puntos": [
+      "Se debe a anticuerpos maternos IgG contra antígenos eritrocitarios fetales.",
+      "La isoinmunización Rh es la forma más grave. La ABO es la más frecuente.",
+      "Causa ictericia precoz, anemia y riesgo de kernicterus.",
+      "La fototerapia es el primer escalón. La exanguinotransfusión trata los casos graves."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El consenso europeo de 2022 sobre distrés respiratorio recomienda CPAP desde el nacimiento y surfactante si la FiO2 supera 0,30 con CPAP de 6 cm H2O o más.",
+     "fuente": "European Consensus Guidelines 2022 · Management of Respiratory Distress Syndrome",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10064400",
+     "anio": 2022
+    },
+    {
+     "texto": "El mismo consenso prefiere la técnica LISA para dar surfactante al prematuro que respira en CPAP.",
+     "fuente": "European Consensus Guidelines 2022 · Management of Respiratory Distress Syndrome",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10064400",
+     "anio": 2022
+    },
+    {
+     "texto": "El consenso europeo ECCI de 2024 sobre CMV congénito plantea valaciclovir en la gestación para prevenir la transmisión vertical.",
+     "fuente": "ECCI 2024 · Consensus recommendation for management of congenital cytomegalovirus infection (Lancet Reg Health Eur)",
+     "url": "https://doaj.org/article/3d3e0584f9dd40aa946a4e4c0658a361",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Causa de la enfermedad de membrana hialina?",
+     "r": "Déficit de surfactante por inmadurez pulmonar."
+    },
+    {
+     "p": "¿Qué reduce el riesgo de membrana hialina?",
+     "r": "Los corticoides antenatales y la rotura prolongada de membranas."
+    },
+    {
+     "p": "CIR, microcefalia y calcificaciones periventriculares: ¿qué infección congénita?",
+     "r": "CMV."
+    },
+    {
+     "p": "¿Qué no forma parte de la sífilis congénita tardía: queratitis, dientes de Hutchinson o cardiopatía?",
+     "r": "La cardiopatía."
+    },
+    {
+     "p": "¿Tratamiento de la enfermedad hemolítica grave del recién nacido?",
+     "r": "La exanguinotransfusión."
+    },
+    {
+     "p": "Consenso europeo 2022: ¿umbral de FiO2 en CPAP para dar surfactante?",
+     "r": "FiO2 mayor de 0,30."
+    }
+   ]
   },
   {
    "id": "pedia-05",
    "nombre": "Cirugía pediátrica y malformaciones digestivas",
    "resumen": "Estenosis de píloro, invaginación, atresia de esófago, Hirschsprung, defectos de pared y escroto agudo. El MIR pregunta sobre todo la estenosis hipertrófica de píloro.",
    "hechos": [
-    {"texto": "La ecografía abdominal confirma la estenosis hipertrófica de píloro.", "preguntas": ["2009-182", "2011-151", "2014-173", "2018-158"], "nota": ""},
-    {"texto": "La estenosis de píloro da vómitos no biliosos y alcalosis metabólica hipoclorémica. Predomina en varones.", "preguntas": ["2015-172", "2023-082", "2011-151"], "nota": ""},
-    {"texto": "Llanto con encogimiento de piernas, heces con sangre y masa abdominal sugieren invaginación. Se confirma con ecografía.", "preguntas": ["2013-033", "2023-079"], "nota": ""},
-    {"texto": "La invaginación se reduce con enema hidrostático o neumático, o con cirugía. No se trata con dieta.", "preguntas": ["2013-034"], "nota": ""},
-    {"texto": "La invaginación infantil es casi siempre idiopática, no por adherencias. Se asocia a adenovirus y a la vacuna de rotavirus.", "preguntas": ["2025-070"], "nota": ""},
-    {"texto": "En la atresia de esófago tipo más frecuente, el aire intestinal confirma la fístula distal. Urge operar por riesgo de aspiración.", "preguntas": ["2015-170", "2012-135"], "nota": ""},
-    {"texto": "En el Hirschsprung la encopresis no es frecuente. Falta el reflejo recto-anal inhibitorio. La biopsia rectal confirma.", "preguntas": ["2021-073"], "nota": ""},
-    {"texto": "El Hirschsprung se asocia a carcinoma medular de tiroides familiar.", "preguntas": ["2018-156"], "nota": ""},
-    {"texto": "El onfalocele tiene saco peritoneal. La gastrosquisis no.", "preguntas": ["2014-079"], "nota": ""},
-    {"texto": "En la hernia diafragmática congénita lo grave es la hipoplasia pulmonar con hipertensión pulmonar.", "preguntas": ["2018-161"], "nota": ""},
-    {"texto": "Rectorragia abundante con anemia en un niño pequeño se estudia con gammagrafía con pertecnectato por divertículo de Meckel.", "preguntas": ["2017-177"], "nota": ""},
-    {"texto": "La hernia umbilical se opera a partir de los 3-4 años. Dolor testicular brusco e intenso sugiere torsión testicular. La fisura palatina no se cierra en los 3 primeros meses.", "preguntas": ["2013-165", "2018-162", "2019-182"], "nota": ""}
+    {
+     "texto": "La ecografía abdominal confirma la estenosis hipertrófica de píloro.",
+     "preguntas": [
+      "2009-182",
+      "2011-151",
+      "2014-173",
+      "2018-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estenosis de píloro da vómitos no biliosos y alcalosis metabólica hipoclorémica. Predomina en varones.",
+     "preguntas": [
+      "2015-172",
+      "2023-082",
+      "2011-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Llanto con encogimiento de piernas, heces con sangre y masa abdominal sugieren invaginación. Se confirma con ecografía.",
+     "preguntas": [
+      "2013-033",
+      "2023-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La invaginación se reduce con enema hidrostático o neumático, o con cirugía. No se trata con dieta.",
+     "preguntas": [
+      "2013-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La invaginación infantil es casi siempre idiopática, no por adherencias. Se asocia a adenovirus y a la vacuna de rotavirus.",
+     "preguntas": [
+      "2025-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la atresia de esófago tipo más frecuente, el aire intestinal confirma la fístula distal. Urge operar por riesgo de aspiración.",
+     "preguntas": [
+      "2015-170",
+      "2012-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el Hirschsprung la encopresis no es frecuente. Falta el reflejo recto-anal inhibitorio. La biopsia rectal confirma.",
+     "preguntas": [
+      "2021-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Hirschsprung se asocia a carcinoma medular de tiroides familiar.",
+     "preguntas": [
+      "2018-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El onfalocele tiene saco peritoneal. La gastrosquisis no.",
+     "preguntas": [
+      "2014-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la hernia diafragmática congénita lo grave es la hipoplasia pulmonar con hipertensión pulmonar.",
+     "preguntas": [
+      "2018-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Rectorragia abundante con anemia en un niño pequeño se estudia con gammagrafía con pertecnectato por divertículo de Meckel.",
+     "preguntas": [
+      "2017-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hernia umbilical se opera a partir de los 3-4 años. Dolor testicular brusco e intenso sugiere torsión testicular. La fisura palatina no se cierra en los 3 primeros meses.",
+     "preguntas": [
+      "2013-165",
+      "2018-162",
+      "2019-182"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estenosis hipertrófica de píloro",
+     "puntos": [
+      "Predomina en varones primogénitos entre la 2.ª y la 6.ª semana.",
+      "Da vómitos en escopetazo no biliosos, porque la obstrucción es proximal a la ampolla de Vater.",
+      "La pérdida de ácido gástrico causa alcalosis metabólica hipoclorémica e hipopotasémica.",
+      "La ecografía confirma el diagnóstico. El tratamiento es la piloromiotomía tras corregir la alcalosis."
+     ]
+    },
+    {
+     "titulo": "Invaginación intestinal",
+     "puntos": [
+      "Es la causa más frecuente de obstrucción entre los 3 meses y los 3 años.",
+      "Es casi siempre idiopática e ileocólica. La hiperplasia linfoide por adenovirus actúa de cabeza.",
+      "Se asocia también a la vacuna de rotavirus.",
+      "Clínica: llanto con encogimiento de piernas, heces en jalea de grosella y masa abdominal.",
+      "La ecografía confirma. Se reduce con enema hidrostático o neumático; si falla, cirugía."
+     ]
+    },
+    {
+     "titulo": "Atresia de esófago y Hirschsprung",
+     "puntos": [
+      "La atresia más frecuente es la tipo III, con fístula traqueoesofágica distal.",
+      "El aire en el intestino confirma la fístula distal. Se opera pronto por riesgo de aspiración.",
+      "El Hirschsprung se debe a falta de células ganglionares en el colon distal.",
+      "Falta el reflejo recto-anal inhibitorio. La biopsia rectal confirma.",
+      "La encopresis no es típica del Hirschsprung, sino del estreñimiento funcional.",
+      "Las mutaciones de RET lo asocian al carcinoma medular de tiroides familiar."
+     ]
+    },
+    {
+     "titulo": "Defectos de pared y diafragma",
+     "puntos": [
+      "El onfalocele tiene saco peritoneal y asocia cromosomopatías y Beckwith-Wiedemann.",
+      "La gastrosquisis no tiene saco y es paraumbilical derecha.",
+      "En la hernia diafragmática lo grave es la hipoplasia pulmonar con hipertensión pulmonar."
+     ]
+    },
+    {
+     "titulo": "Otros cuadros quirúrgicos",
+     "puntos": [
+      "El divertículo de Meckel da rectorragia indolora abundante por mucosa gástrica ectópica.",
+      "Se estudia con gammagrafía con pertecnectato de tecnecio.",
+      "La hernia umbilical se cierra sola a menudo. Se opera a partir de los 3-4 años.",
+      "El dolor testicular brusco e intenso sugiere torsión. Es una urgencia quirúrgica.",
+      "La fisura palatina se repara hacia los 6-12 meses, no en los 3 primeros meses."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Prueba que confirma la estenosis hipertrófica de píloro?",
+     "r": "La ecografía abdominal."
+    },
+    {
+     "p": "¿Trastorno ácido-base de la estenosis de píloro?",
+     "r": "Alcalosis metabólica hipoclorémica."
+    },
+    {
+     "p": "¿Se trata la invaginación con dieta?",
+     "r": "No. Con enema hidrostático o neumático, o cirugía."
+    },
+    {
+     "p": "¿Qué tumor se asocia al Hirschsprung?",
+     "r": "El carcinoma medular de tiroides familiar (RET)."
+    },
+    {
+     "p": "¿Cuál tiene saco: onfalocele o gastrosquisis?",
+     "r": "El onfalocele."
+    },
+    {
+     "p": "Rectorragia abundante con anemia en un niño pequeño: ¿prueba?",
+     "r": "Gammagrafía con pertecnectato (divertículo de Meckel)."
+    }
+   ]
   },
   {
    "id": "pedia-06",
    "nombre": "Gastroenterología pediátrica",
    "resumen": "Gastroenteritis aguda, alergia a proteínas de leche de vaca, celiaquía, fibrosis quística y colestasis. El MIR pregunta sobre todo la rehidratación oral en la gastroenteritis.",
    "hechos": [
-    {"texto": "La gastroenteritis con deshidratación leve se trata con solución de rehidratación oral y alimentación habitual.", "preguntas": ["2013-160", "2014-175", "2020-082"], "nota": ""},
-    {"texto": "El rotavirus es una causa frecuente de gastroenteritis infantil en el mundo.", "preguntas": ["2023-080"], "nota": ""},
-    {"texto": "Síntomas inmediatos tras la primera toma de fórmula sugieren alergia a proteínas de leche de vaca. Se trata con lactancia materna o fórmula hidrolizada.", "preguntas": ["2016-156", "2019-176"], "nota": ""},
-    {"texto": "Vómitos incoercibles, letargia y leucocitosis al reintroducir la fórmula sugieren enterocolitis inducida por proteínas de leche de vaca.", "preguntas": ["2018-163"], "nota": ""},
-    {"texto": "La fibrosis quística no cursa con deshidratación hipernatrémica. Puede dar alcalosis metabólica hipoclorémica.", "preguntas": ["2013-161", "2021-079"], "nota": ""},
-    {"texto": "La colonopatía fibrosante se debe a dosis excesivas de enzimas pancreáticos, no insuficientes.", "preguntas": ["2021-079"], "nota": ""},
-    {"texto": "La atresia biliar causa ictericia colestásica en el lactante y es la primera causa de trasplante hepático infantil.", "preguntas": ["2014-178", "2017-175"], "nota": ""},
-    {"texto": "Celiaquía diagnosticada antes de los 2 años: se pide biopsia de control y después dieta sin gluten indefinida.", "preguntas": ["2009-185"], "nota": "Las guías actuales no exigen biopsia de control."},
-    {"texto": "Ante pirosis y disfagia con atopia no se pide test de aliento para Helicobacter pylori.", "preguntas": ["2016-233"], "nota": ""}
+    {
+     "texto": "La gastroenteritis con deshidratación leve se trata con solución de rehidratación oral y alimentación habitual.",
+     "preguntas": [
+      "2013-160",
+      "2014-175",
+      "2020-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rotavirus es una causa frecuente de gastroenteritis infantil en el mundo.",
+     "preguntas": [
+      "2023-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Síntomas inmediatos tras la primera toma de fórmula sugieren alergia a proteínas de leche de vaca. Se trata con lactancia materna o fórmula hidrolizada.",
+     "preguntas": [
+      "2016-156",
+      "2019-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vómitos incoercibles, letargia y leucocitosis al reintroducir la fórmula sugieren enterocolitis inducida por proteínas de leche de vaca.",
+     "preguntas": [
+      "2018-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fibrosis quística no cursa con deshidratación hipernatrémica. Puede dar alcalosis metabólica hipoclorémica.",
+     "preguntas": [
+      "2013-161",
+      "2021-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La colonopatía fibrosante se debe a dosis excesivas de enzimas pancreáticos, no insuficientes.",
+     "preguntas": [
+      "2021-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La atresia biliar causa ictericia colestásica en el lactante y es la primera causa de trasplante hepático infantil.",
+     "preguntas": [
+      "2014-178",
+      "2017-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Celiaquía diagnosticada antes de los 2 años: se pide biopsia de control y después dieta sin gluten indefinida.",
+     "preguntas": [
+      "2009-185"
+     ],
+     "nota": "Las guías actuales no exigen biopsia de control."
+    },
+    {
+     "texto": "Ante pirosis y disfagia con atopia no se pide test de aliento para Helicobacter pylori.",
+     "preguntas": [
+      "2016-233"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Gastroenteritis aguda",
+     "puntos": [
+      "El rotavirus es causa frecuente de gastroenteritis infantil en el mundo.",
+      "La deshidratación leve o moderada se trata con solución de rehidratación oral hiposódica.",
+      "Se mantiene la alimentación habitual, sin ayunos ni dietas astringentes.",
+      "Los antibióticos no se usan de rutina.",
+      "La rehidratación intravenosa queda para la deshidratación grave o el fracaso oral."
+     ]
+    },
+    {
+     "titulo": "Alergia a proteínas de leche de vaca",
+     "puntos": [
+      "La forma IgE da síntomas inmediatos tras la toma, incluso en la primera.",
+      "Se trata con lactancia materna o fórmula extensamente hidrolizada.",
+      "La enterocolitis inducida por proteínas (FPIES) no es IgE.",
+      "La FPIES da vómitos incoercibles, letargia y leucocitosis horas después de la toma.",
+      "El diagnóstico se basa en dieta de exclusión y provocación oral."
+     ]
+    },
+    {
+     "titulo": "Fibrosis quística",
+     "puntos": [
+      "La pérdida de sal por el sudor causa deshidratación hiponatrémica, no hipernatrémica.",
+      "La depleción de cloro puede dar alcalosis metabólica hipoclorémica.",
+      "La insuficiencia pancreática se trata con enzimas pancreáticos.",
+      "La colonopatía fibrosante se debe a dosis excesivas de enzimas."
+     ]
+    },
+    {
+     "titulo": "Colestasis del lactante",
+     "puntos": [
+      "La atresia biliar da ictericia con bilirrubina directa alta, acolia y hepatomegalia.",
+      "Es la primera causa de trasplante hepático infantil.",
+      "La portoenterostomía de Kasai mejora el pronóstico si se hace antes de los 2 meses.",
+      "Toda ictericia más allá de las 2 semanas exige medir la bilirrubina directa."
+     ]
+    },
+    {
+     "titulo": "Celiaquía y otras trampas",
+     "puntos": [
+      "La ficha clásica pedía biopsia de control si el diagnóstico era antes de los 2 años.",
+      "Las guías ESPGHAN actuales no exigen biopsia de control. El tratamiento es dieta sin gluten de por vida.",
+      "Con anti-transglutaminasa IgA mayor de 10 veces el límite y EMA positivo, se puede evitar la biopsia.",
+      "Pirosis y disfagia en un niño atópico sugieren esofagitis eosinofílica. Se estudia con endoscopia y biopsia.",
+      "No se pide test de aliento para Helicobacter pylori en ese contexto."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La ESPGHAN 2023 recomienda, con evidencia débil, algunas cepas probióticas en la gastroenteritis, como L. rhamnosus GG o S. boulardii.",
+     "fuente": "ESPGHAN 2023 · Probiotics for the management of pediatric gastrointestinal disorders (resumido en revisión)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10796258",
+     "anio": 2023
+    },
+    {
+     "texto": "La ESPGHAN 2023 basa el diagnóstico de alergia a leche de vaca en exclusión de 2-4 semanas y provocación oral. Advierte del sobrediagnóstico.",
+     "fuente": "ESPGHAN 2023 · Position paper on the diagnosis, management and prevention of cow's milk allergy",
+     "url": "https://read.qxmd.com/read/37491714/an-espghan-position-paper-on-the-diagnosis-management-and-prevention-of-cow-s-milk-allergy",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Gastroenteritis con deshidratación leve: ¿tratamiento?",
+     "r": "Solución de rehidratación oral y alimentación habitual."
+    },
+    {
+     "p": "Vómitos incoercibles, letargia y leucocitosis al reintroducir fórmula: ¿diagnóstico?",
+     "r": "Enterocolitis inducida por proteínas de leche de vaca (FPIES)."
+    },
+    {
+     "p": "¿Qué deshidratación da la fibrosis quística?",
+     "r": "Hiponatrémica, no hipernatrémica."
+    },
+    {
+     "p": "¿Causa de la colonopatía fibrosante?",
+     "r": "Dosis excesivas de enzimas pancreáticos."
+    },
+    {
+     "p": "Primera causa de trasplante hepático infantil.",
+     "r": "La atresia biliar."
+    },
+    {
+     "p": "Según la ESPGHAN 2023, ¿cómo se confirma la alergia a leche de vaca?",
+     "r": "Dieta de exclusión de 2-4 semanas y provocación oral."
+    }
+   ]
   },
   {
    "id": "pedia-07",
    "nombre": "Infecciones respiratorias y bacterianas graves",
    "resumen": "Bronquiolitis, tosferina, tuberculosis, neumonía complicada, meningitis y artritis séptica. El MIR pregunta sobre todo el manejo de soporte de la bronquiolitis.",
    "hechos": [
-    {"texto": "La bronquiolitis se trata con medidas de soporte: oxígeno, hidratación y aspiración de secreciones. No con antibióticos.", "preguntas": ["2026-048", "2022-080", "2017-182"], "nota": ""},
-    {"texto": "Lactante con catarro, tos, tiraje y sibilancias tiene bronquiolitis. El VRS es el agente más frecuente.", "preguntas": ["2009-186", "2015-225"], "nota": ""},
-    {"texto": "La bronquiolitis no requiere pruebas complementarias.", "preguntas": ["2020-077"], "nota": ""},
-    {"texto": "El palivizumab protege a lactantes de alto riesgo frente al VRS. La fibrosis quística sola no es indicación.", "preguntas": ["2024-075", "2022-086"], "nota": ""},
-    {"texto": "La azitromicina trata la tosferina en todas las edades.", "preguntas": ["2024-073"], "nota": ""},
-    {"texto": "La inmunidad frente a la tosferina, natural o vacunal, no dura toda la vida.", "preguntas": ["2016-235"], "nota": ""},
-    {"texto": "Niño con madre bacilífera y tuberculina negativa: isoniacida 8-12 semanas y repetir tuberculina.", "preguntas": ["2011-152"], "nota": ""},
-    {"texto": "Empiema tabicado: drenaje con tubo de tórax y fibrinolíticos.", "preguntas": ["2023-085"], "nota": ""},
-    {"texto": "La hipoacusia es la secuela más frecuente de la meningitis bacteriana.", "preguntas": ["2015-174"], "nota": ""},
-    {"texto": "Sepsis meningocócica con coagulopatía e inestabilidad: no se hace punción lumbar.", "preguntas": ["2022-088"], "nota": ""},
-    {"texto": "Ante sospecha de artritis séptica de cadera, la primera prueba es la ecografía.", "preguntas": ["2023-109"], "nota": ""}
+    {
+     "texto": "La bronquiolitis se trata con medidas de soporte: oxígeno, hidratación y aspiración de secreciones. No con antibióticos.",
+     "preguntas": [
+      "2026-048",
+      "2022-080",
+      "2017-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lactante con catarro, tos, tiraje y sibilancias tiene bronquiolitis. El VRS es el agente más frecuente.",
+     "preguntas": [
+      "2009-186",
+      "2015-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bronquiolitis no requiere pruebas complementarias.",
+     "preguntas": [
+      "2020-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El palivizumab protege a lactantes de alto riesgo frente al VRS. La fibrosis quística sola no es indicación.",
+     "preguntas": [
+      "2024-075",
+      "2022-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La azitromicina trata la tosferina en todas las edades.",
+     "preguntas": [
+      "2024-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inmunidad frente a la tosferina, natural o vacunal, no dura toda la vida.",
+     "preguntas": [
+      "2016-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Niño con madre bacilífera y tuberculina negativa: isoniacida 8-12 semanas y repetir tuberculina.",
+     "preguntas": [
+      "2011-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Empiema tabicado: drenaje con tubo de tórax y fibrinolíticos.",
+     "preguntas": [
+      "2023-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipoacusia es la secuela más frecuente de la meningitis bacteriana.",
+     "preguntas": [
+      "2015-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sepsis meningocócica con coagulopatía e inestabilidad: no se hace punción lumbar.",
+     "preguntas": [
+      "2022-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante sospecha de artritis séptica de cadera, la primera prueba es la ecografía.",
+     "preguntas": [
+      "2023-109"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Bronquiolitis",
+     "puntos": [
+      "Es el primer episodio de sibilancias en menores de 2 años con catarro previo.",
+      "El VRS es el agente más frecuente.",
+      "El diagnóstico es clínico. No requiere pruebas complementarias.",
+      "El tratamiento es de soporte: oxígeno, hidratación y aspiración de secreciones.",
+      "No se usan antibióticos, corticoides ni broncodilatadores de rutina."
+     ]
+    },
+    {
+     "titulo": "Prevención del VRS",
+     "puntos": [
+      "El palivizumab protegía a lactantes de alto riesgo: prematuros, displasia broncopulmonar y cardiopatía significativa.",
+      "La fibrosis quística sola no era indicación de palivizumab.",
+      "El nirsevimab es un anticuerpo de vida larga. Una dosis cubre toda la temporada.",
+      "España lo usa en todos los menores de 6 meses desde 2023."
+     ]
+    },
+    {
+     "titulo": "Tosferina",
+     "puntos": [
+      "La causa Bordetella pertussis. El lactante pequeño tiene más riesgo de apneas y muerte.",
+      "La azitromicina es el tratamiento de elección en todas las edades.",
+      "La inmunidad natural o vacunal no dura toda la vida.",
+      "La vacuna dTpa en la embarazada protege al recién nacido."
+     ]
+    },
+    {
+     "titulo": "Tuberculosis infantil",
+     "puntos": [
+      "El niño expuesto a un bacilífero con tuberculina negativa recibe isoniacida.",
+      "Tras 8-12 semanas se repite la tuberculina para cubrir el periodo ventana.",
+      "Si sigue negativa se suspende. Si se positiviza se completa la infección latente."
+     ]
+    },
+    {
+     "titulo": "Infecciones bacterianas graves",
+     "puntos": [
+      "El empiema tabicado se trata con tubo de tórax y fibrinolíticos.",
+      "La hipoacusia neurosensorial es la secuela más frecuente de la meningitis bacteriana.",
+      "En la sepsis meningocócica con coagulopatía o inestabilidad no se hace punción lumbar.",
+      "Se da antibiótico empírico sin esperar la punción.",
+      "Ante sospecha de artritis séptica de cadera, la primera prueba es la ecografía. Detecta el derrame y guía la artrocentesis."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La inmunización con nirsevimab en España evitó unas 10.000 hospitalizaciones en menores de 1 año en 2023-2024. La cobertura superó el 90 %.",
+     "fuente": "Ministerio de Sanidad 2024 · nota de prensa sobre la inmunización frente al VRS",
+     "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6465",
+     "anio": 2024
+    },
+    {
+     "texto": "El ECDC alertó en 2024 de un gran aumento de tosferina en la UE. Los menores de 6 meses no vacunados tienen el mayor riesgo.",
+     "fuente": "ECDC 2024 · Increase in pertussis cases in EU/EEA",
+     "url": "https://www.ecdc.europa.eu/en/news-events/increase-pertussis-cases-eueea-infants-under-six-months-age-highest-risk",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Agente más frecuente de la bronquiolitis?",
+     "r": "El VRS."
+    },
+    {
+     "p": "¿Se usan antibióticos en la bronquiolitis?",
+     "r": "No. Solo soporte: oxígeno, hidratación y aspiración."
+    },
+    {
+     "p": "¿Fármaco de elección en la tosferina?",
+     "r": "La azitromicina, a cualquier edad."
+    },
+    {
+     "p": "Niño con madre bacilífera y tuberculina negativa: ¿qué hacer?",
+     "r": "Isoniacida 8-12 semanas y repetir la tuberculina."
+    },
+    {
+     "p": "¿Secuela más frecuente de la meningitis bacteriana?",
+     "r": "La hipoacusia."
+    },
+    {
+     "p": "¿Qué redujo el nirsevimab en España en 2023-2024?",
+     "r": "Unas 10.000 hospitalizaciones por VRS en menores de 1 año."
+    }
+   ]
   },
   {
    "id": "pedia-08",
    "nombre": "Exantemas, Kawasaki y Schönlein-Henoch",
    "resumen": "Enfermedades exantemáticas, parotiditis, enfermedad de Kawasaki y púrpura de Schönlein-Henoch. El MIR pregunta sobre todo el sarampión y el exantema súbito.",
    "hechos": [
-    {"texto": "Fiebre, tos, conjuntivitis y manchas de Koplik seguidas de exantema craneocaudal indican sarampión.", "preguntas": ["2012-231", "2024-077", "2025-065", "2014-177"], "nota": ""},
-    {"texto": "Fiebre alta 3-5 días que cede y da paso a exantema indica exantema súbito por herpes virus 6.", "preguntas": ["2016-154", "2023-078"], "nota": ""},
-    {"texto": "Kawasaki: fiebre 5 días o más con conjuntivitis bilateral no exudativa, labios rojos, exantema, edema de manos y adenopatía.", "preguntas": ["2022-089", "2023-083", "2026-042"], "nota": ""},
-    {"texto": "Púrpura palpable en piernas, dolor abdominal y artritis indican púrpura de Schönlein-Henoch. No cursa con plaquetopenia.", "preguntas": ["2013-164", "2024-080"], "nota": ""},
-    {"texto": "Mejillas en bofetón y exantema reticular indican eritema infeccioso.", "preguntas": ["2021-076"], "nota": ""},
-    {"texto": "La varicela no se asocia a adenopatías occipitales. Esa asociación es de la rubeola.", "preguntas": ["2014-177"], "nota": ""},
-    {"texto": "La orquitis por parotiditis no es más frecuente en la infancia temprana.", "preguntas": ["2021-078"], "nota": ""},
-    {"texto": "La primoinfección por VHS-1 en niños pequeños suele ser gingivoestomatitis.", "preguntas": ["2022-079"], "nota": ""}
+    {
+     "texto": "Fiebre, tos, conjuntivitis y manchas de Koplik seguidas de exantema craneocaudal indican sarampión.",
+     "preguntas": [
+      "2012-231",
+      "2024-077",
+      "2025-065",
+      "2014-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre alta 3-5 días que cede y da paso a exantema indica exantema súbito por herpes virus 6.",
+     "preguntas": [
+      "2016-154",
+      "2023-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Kawasaki: fiebre 5 días o más con conjuntivitis bilateral no exudativa, labios rojos, exantema, edema de manos y adenopatía.",
+     "preguntas": [
+      "2022-089",
+      "2023-083",
+      "2026-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Púrpura palpable en piernas, dolor abdominal y artritis indican púrpura de Schönlein-Henoch. No cursa con plaquetopenia.",
+     "preguntas": [
+      "2013-164",
+      "2024-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mejillas en bofetón y exantema reticular indican eritema infeccioso.",
+     "preguntas": [
+      "2021-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La varicela no se asocia a adenopatías occipitales. Esa asociación es de la rubeola.",
+     "preguntas": [
+      "2014-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La orquitis por parotiditis no es más frecuente en la infancia temprana.",
+     "preguntas": [
+      "2021-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La primoinfección por VHS-1 en niños pequeños suele ser gingivoestomatitis.",
+     "preguntas": [
+      "2022-079"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Fiebre y exantema\"] --> B[\"Koplik y exantema craneocaudal\"]\n  B --> C[\"Sarampión\"]\n  A --> D[\"Exantema al ceder la fiebre\"]\n  D --> E[\"Exantema súbito, VHH-6\"]\n  A --> F[\"Mejillas en bofetón\"]\n  F --> G[\"Eritema infeccioso\"]\n  A --> H[\"Fiebre 5 días, conjuntivitis, edema de manos\"]\n  H --> I[\"Kawasaki\"]"
+   "diagrama": "flowchart TD\n  A[\"Fiebre y exantema\"] --> B[\"Koplik y exantema craneocaudal\"]\n  B --> C[\"Sarampión\"]\n  A --> D[\"Exantema al ceder la fiebre\"]\n  D --> E[\"Exantema súbito, VHH-6\"]\n  A --> F[\"Mejillas en bofetón\"]\n  F --> G[\"Eritema infeccioso\"]\n  A --> H[\"Fiebre 5 días, conjuntivitis, edema de manos\"]\n  H --> I[\"Kawasaki\"]",
+   "desarrollo": [
+    {
+     "titulo": "Sarampión",
+     "puntos": [
+      "Empieza con fiebre, tos, coriza y conjuntivitis.",
+      "Las manchas de Koplik en la mucosa yugal preceden al exantema.",
+      "El exantema es maculopapuloso y de progresión craneocaudal.",
+      "Las complicaciones son neumonía, encefalitis y panencefalitis esclerosante subaguda tardía.",
+      "La vitamina A reduce la gravedad en niños desnutridos."
+     ]
+    },
+    {
+     "titulo": "Otros exantemas víricos",
+     "puntos": [
+      "El exantema súbito se debe al herpes virus 6. Da fiebre alta 3-5 días y el exantema sale al ceder la fiebre.",
+      "El eritema infeccioso se debe al parvovirus B19. Da mejillas en bofetón y exantema reticular.",
+      "La rubeola da adenopatías retroauriculares y occipitales.",
+      "La varicela da lesiones en distintos estadios. No se asocia a adenopatías occipitales.",
+      "La primoinfección por VHS-1 en niños pequeños suele ser gingivoestomatitis."
+     ]
+    },
+    {
+     "titulo": "Parotiditis",
+     "puntos": [
+      "La causa un paramixovirus. Da tumefacción parotídea dolorosa.",
+      "La orquitis aparece sobre todo tras la pubertad, no en la infancia temprana.",
+      "Otras complicaciones son meningitis aséptica y pancreatitis."
+     ]
+    },
+    {
+     "titulo": "Enfermedad de Kawasaki",
+     "puntos": [
+      "Exige fiebre de 5 días o más con cuatro de cinco criterios.",
+      "Criterios: conjuntivitis bilateral no exudativa, labios y lengua rojos, exantema, cambios en manos y pies y adenopatía cervical.",
+      "La complicación grave es el aneurisma coronario. Se vigila con ecocardiografía.",
+      "El tratamiento es inmunoglobulina intravenosa con ácido acetilsalicílico.",
+      "La inmunoglobulina precoz reduce los aneurismas."
+     ]
+    },
+    {
+     "titulo": "Púrpura de Schönlein-Henoch",
+     "puntos": [
+      "Es una vasculitis por IgA de pequeño vaso.",
+      "Da púrpura palpable en piernas y nalgas, dolor abdominal y artritis.",
+      "Las plaquetas son normales. La púrpura es vasculítica, no trombopénica.",
+      "La biopsia cutánea muestra depósitos de IgA.",
+      "El pronóstico depende de la afectación renal. Se vigila la orina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La OMS Europa notificó 127.350 casos de sarampión en 2024, la cifra más alta desde 1997. Más del 40 % eran menores de 5 años.",
+     "fuente": "OMS Europa y UNICEF 2025 · European Region reports highest number of measles cases in more than 25 years",
+     "url": "https://www.who.int/europe/news/item/13-03-2025-european-region-reports-highest-number-of-measles-cases-in-more-than-25-years---unicef--who-europe",
+     "anio": 2025
+    },
+    {
+     "texto": "Una declaración científica de la AHA de 2024 plantea añadir corticoides o infliximab a la inmunoglobulina en el Kawasaki de alto riesgo. No es una guía formal.",
+     "fuente": "AHA 2024 · Update on diagnosis and management of Kawasaki disease (nota de prensa)",
+     "url": "https://newsroom.heart.org/news/early-detection-intensive-treatment-critical-for-high-risk-patients-with-kawasaki-disease",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Fiebre, tos, conjuntivitis y manchas de Koplik: ¿diagnóstico?",
+     "r": "Sarampión."
+    },
+    {
+     "p": "Fiebre alta 3-5 días que cede y da paso a exantema: ¿agente?",
+     "r": "Herpes virus 6 (exantema súbito)."
+    },
+    {
+     "p": "¿Cursa la púrpura de Schönlein-Henoch con plaquetopenia?",
+     "r": "No. Las plaquetas son normales."
+    },
+    {
+     "p": "Mejillas en bofetón y exantema reticular: ¿diagnóstico?",
+     "r": "Eritema infeccioso (parvovirus B19)."
+    },
+    {
+     "p": "¿Qué exantema se asocia a adenopatías occipitales?",
+     "r": "La rubeola, no la varicela."
+    },
+    {
+     "p": "Según la AHA 2024, ¿qué se añade a la inmunoglobulina en el Kawasaki de alto riesgo?",
+     "r": "Corticoides o infliximab."
+    }
+   ]
   },
   {
    "id": "pedia-09",
    "nombre": "Vacunas",
    "resumen": "Calendario, vía de administración y contraindicaciones de las vacunas. El MIR pregunta sobre todo las vacunas vivas en inmunodeprimidos.",
    "hechos": [
-    {"texto": "Las vacunas vivas atenuadas están contraindicadas en niños inmunodeprimidos: triple vírica y rotavirus.", "preguntas": ["2016-199", "2011-197", "2023-077"], "nota": ""},
-    {"texto": "Las vacunas vivas se retrasan si el niño recibió inmunoglobulinas a dosis altas.", "preguntas": ["2026-044"], "nota": ""},
-    {"texto": "En menores de 12 meses la vacuna intramuscular va en el vasto externo del muslo.", "preguntas": ["2018-220"], "nota": ""},
-    {"texto": "La triple vírica se pone a los 12 meses con refuerzo a los 3-4 años.", "preguntas": ["2018-221"], "nota": ""},
-    {"texto": "Hijo de madre HBsAg positiva: vacuna e inmunoglobulina al nacer, con lactancia materna.", "preguntas": ["2011-230"], "nota": ""}
+    {
+     "texto": "Las vacunas vivas atenuadas están contraindicadas en niños inmunodeprimidos: triple vírica y rotavirus.",
+     "preguntas": [
+      "2016-199",
+      "2011-197",
+      "2023-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las vacunas vivas se retrasan si el niño recibió inmunoglobulinas a dosis altas.",
+     "preguntas": [
+      "2026-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En menores de 12 meses la vacuna intramuscular va en el vasto externo del muslo.",
+     "preguntas": [
+      "2018-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La triple vírica se pone a los 12 meses con refuerzo a los 3-4 años.",
+     "preguntas": [
+      "2018-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hijo de madre HBsAg positiva: vacuna e inmunoglobulina al nacer, con lactancia materna.",
+     "preguntas": [
+      "2011-230"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vacunas vivas atenuadas",
+     "puntos": [
+      "Son triple vírica, varicela, rotavirus y BCG.",
+      "Están contraindicadas en niños inmunodeprimidos por riesgo de enfermedad vacunal.",
+      "Las inmunoglobulinas a dosis altas neutralizan el virus vacunal. Por eso se retrasan las vacunas vivas parenterales.",
+      "Dos vacunas vivas parenterales se ponen el mismo día o separadas 4 semanas."
+     ]
+    },
+    {
+     "titulo": "Técnica de administración",
+     "puntos": [
+      "En menores de 12 meses la vía intramuscular va en el vasto externo del muslo.",
+      "En niños mayores se usa el deltoides.",
+      "No se usa el glúteo en lactantes por riesgo de lesión del ciático y peor respuesta."
+     ]
+    },
+    {
+     "titulo": "Calendario esencial",
+     "puntos": [
+      "La triple vírica se pone a los 12 meses con una segunda dosis a los 3-4 años en el calendario clásico.",
+      "La AEP adelanta la segunda dosis de triple vírica y varicela a los 2 años.",
+      "La vacuna frente a meningococo B se da a los 2, 4 y 12 meses en el calendario común.",
+      "La hexavalente se pone a los 2, 4 y 11 meses."
+     ]
+    },
+    {
+     "titulo": "Hepatitis B perinatal",
+     "puntos": [
+      "El hijo de madre HBsAg positiva recibe vacuna e inmunoglobulina en las primeras 12 horas.",
+      "La lactancia materna está permitida.",
+      "Después se comprueba la respuesta con HBsAg y anti-HBs.",
+      "Esta pauta evita la mayoría de infecciones crónicas por transmisión vertical."
+     ]
+    },
+    {
+     "titulo": "Falsas contraindicaciones",
+     "puntos": [
+      "Un catarro leve sin fiebre alta no impide vacunar.",
+      "La lactancia materna y la prematuridad no contraindican vacunar.",
+      "La alergia al huevo no contraindica la triple vírica.",
+      "Los antibióticos y los corticoides tópicos o inhalados tampoco impiden vacunar.",
+      "La anafilaxia a una dosis previa sí contraindica esa vacuna."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La Comisión de Salud Pública aprobó en 2022 incluir la vacuna frente a meningococo B en el calendario infantil, a los 2, 4 y 12 meses.",
+     "fuente": "Comisión de Salud Pública del CISNS 2022 · acuerdo sobre meningococo B (noticia en vacunas.org)",
+     "url": "https://vacunas.org/la-comision-de-salud-publica-aprueba-la-vacunacion-sistematica-frente-a-meningococo-b/?print=pdf",
+     "anio": 2022
+    },
+    {
+     "texto": "El calendario AEP 2026 añade hepatitis A a los 12-15 meses y gripe universal desde 6 meses hasta 17 años.",
+     "fuente": "AEP 2026 · Calendario de vacunaciones e inmunizaciones",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41577399/",
+     "anio": 2026
+    },
+    {
+     "texto": "La AEP mantiene el nirsevimab en menores de 6 meses y adelanta la segunda dosis de triple vírica y varicela a los 24 meses.",
+     "fuente": "AEP 2026 · Calendario de vacunaciones e inmunizaciones",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41577399/",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué vacunas están contraindicadas en el niño inmunodeprimido?",
+     "r": "Las vivas atenuadas: triple vírica, varicela y rotavirus."
+    },
+    {
+     "p": "¿Por qué se retrasan las vacunas vivas tras inmunoglobulinas a dosis altas?",
+     "r": "Porque los anticuerpos neutralizan el virus vacunal."
+    },
+    {
+     "p": "¿Lugar de la vacuna intramuscular en menores de 12 meses?",
+     "r": "El vasto externo del muslo."
+    },
+    {
+     "p": "Hijo de madre HBsAg positiva: ¿qué recibe al nacer?",
+     "r": "Vacuna e inmunoglobulina. Puede tomar lactancia materna."
+    },
+    {
+     "p": "¿Edad de la primera dosis de triple vírica?",
+     "r": "12 meses."
+    },
+    {
+     "p": "¿Pauta de la vacuna frente a meningococo B en el calendario común?",
+     "r": "2, 4 y 12 meses."
+    }
+   ]
   },
   {
    "id": "pedia-10",
    "nombre": "Maltrato, muerte súbita y neuropsiquiatría",
    "resumen": "Maltrato infantil, muerte súbita del lactante, autismo, TDAH, convulsiones febriles y neurocutáneos. El MIR pregunta sobre todo los signos de maltrato.",
    "hechos": [
-    {"texto": "Hemorragias retinianas, hematoma subdural, fracturas costales posteriores o lesiones de distinta evolución sugieren maltrato.", "preguntas": ["2021-077", "2016-216", "2026-046", "2009-259"], "nota": ""},
-    {"texto": "El molluscum genital en niñas pequeñas no tiene probablemente origen sexual.", "preguntas": ["2020-060"], "nota": ""},
-    {"texto": "La muerte súbita del lactante exige edad menor de 1 año. Se previene evitando el sobrecalentamiento y el humo del tabaco.", "preguntas": ["2022-087", "2026-041"], "nota": ""},
-    {"texto": "Ante sospecha de autismo no se tranquiliza a los padres. Se deriva a un equipo experto para intervención temprana.", "preguntas": ["2015-177"], "nota": ""},
-    {"texto": "En el autismo los síntomas empiezan pronto pero pueden manifestarse del todo cuando sube la demanda social.", "preguntas": ["2026-049"], "nota": ""},
-    {"texto": "El metilfenidato trata el TDAH.", "preguntas": ["2012-162"], "nota": ""},
-    {"texto": "La convulsión febril simple no recurre en las primeras 24 horas.", "preguntas": ["2021-075"], "nota": ""},
-    {"texto": "Espasmos en flexión, manchas hipopigmentadas y tumor cardiaco indican esclerosis tuberosa.", "preguntas": ["2018-160"], "nota": ""},
-    {"texto": "La distonía aguda por antieméticos se trata con un anticolinérgico intravenoso.", "preguntas": ["2011-154"], "nota": ""},
-    {"texto": "TOC súbito con tics y corea obliga a descartar estreptococo beta-hemolítico del grupo A.", "preguntas": ["2020-087"], "nota": ""},
-    {"texto": "El consumo de drogas se considera en el adolescente con crisis comicial en urgencias.", "preguntas": ["2015-168"], "nota": ""}
+    {
+     "texto": "Hemorragias retinianas, hematoma subdural, fracturas costales posteriores o lesiones de distinta evolución sugieren maltrato.",
+     "preguntas": [
+      "2021-077",
+      "2016-216",
+      "2026-046",
+      "2009-259"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El molluscum genital en niñas pequeñas no tiene probablemente origen sexual.",
+     "preguntas": [
+      "2020-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La muerte súbita del lactante exige edad menor de 1 año. Se previene evitando el sobrecalentamiento y el humo del tabaco.",
+     "preguntas": [
+      "2022-087",
+      "2026-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante sospecha de autismo no se tranquiliza a los padres. Se deriva a un equipo experto para intervención temprana.",
+     "preguntas": [
+      "2015-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el autismo los síntomas empiezan pronto pero pueden manifestarse del todo cuando sube la demanda social.",
+     "preguntas": [
+      "2026-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metilfenidato trata el TDAH.",
+     "preguntas": [
+      "2012-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La convulsión febril simple no recurre en las primeras 24 horas.",
+     "preguntas": [
+      "2021-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Espasmos en flexión, manchas hipopigmentadas y tumor cardiaco indican esclerosis tuberosa.",
+     "preguntas": [
+      "2018-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distonía aguda por antieméticos se trata con un anticolinérgico intravenoso.",
+     "preguntas": [
+      "2011-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "TOC súbito con tics y corea obliga a descartar estreptococo beta-hemolítico del grupo A.",
+     "preguntas": [
+      "2020-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El consumo de drogas se considera en el adolescente con crisis comicial en urgencias.",
+     "preguntas": [
+      "2015-168"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Maltrato infantil",
+     "puntos": [
+      "Sugieren maltrato las lesiones de distinta evolución y las que no encajan con el relato.",
+      "Las fracturas costales posteriores y las metafisarias son muy específicas.",
+      "Hemorragias retinianas con hematoma subdural sugieren el traumatismo craneal por zarandeo.",
+      "Ante la sospecha, se protege al niño y se comunica a las autoridades.",
+      "El molluscum genital en niñas pequeñas suele ser autoinoculación, no abuso sexual."
+     ]
+    },
+    {
+     "titulo": "Muerte súbita del lactante",
+     "puntos": [
+      "Exige edad menor de 1 año y autopsia sin causa.",
+      "El pico está entre los 2 y 4 meses.",
+      "La medida preventiva clave es dormir boca arriba.",
+      "Se previene evitando el sobrecalentamiento, el tabaco y el colecho.",
+      "La lactancia materna y el chupete reducen el riesgo."
+     ]
+    },
+    {
+     "titulo": "Autismo y TDAH",
+     "puntos": [
+      "El autismo afecta la comunicación social y da conductas repetitivas.",
+      "Los síntomas empiezan pronto, pero pueden hacerse evidentes al subir la demanda social.",
+      "Ante sospecha no se tranquiliza a los padres. Se deriva para intervención temprana.",
+      "El TDAH asocia inatención, hiperactividad e impulsividad.",
+      "El metilfenidato es el fármaco de primera línea del TDAH."
+     ]
+    },
+    {
+     "titulo": "Convulsiones febriles y neurocutáneos",
+     "puntos": [
+      "La convulsión febril simple es generalizada, dura menos de 15 minutos y no recurre en 24 horas.",
+      "Ocurre entre los 6 meses y los 5 años, con buen pronóstico.",
+      "La esclerosis tuberosa da espasmos infantiles, manchas hipomelanóticas y rabdomioma cardiaco.",
+      "El síndrome de West combina espasmos en flexión e hipsarritmia."
+     ]
+    },
+    {
+     "titulo": "Urgencias neuropsiquiátricas",
+     "puntos": [
+      "La metoclopramida puede causar distonía aguda.",
+      "Se trata con un anticolinérgico intravenoso, como biperideno.",
+      "TOC súbito con tics o corea sugiere PANDAS. Se descarta estreptococo del grupo A.",
+      "En el adolescente con crisis comicial en urgencias se considera el consumo de drogas."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La AAP 2022 recomienda dormir boca arriba en superficie firme y no inclinada, en la habitación de los padres sin compartir cama.",
+     "fuente": "AAP 2022 · Sleep-Related Infant Deaths: Updated 2022 Recommendations",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35726558/",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Cita tres signos que sugieren maltrato.",
+     "r": "Hemorragias retinianas, hematoma subdural y fracturas costales posteriores."
+    },
+    {
+     "p": "¿Edad límite para hablar de muerte súbita del lactante?",
+     "r": "Menor de 1 año."
+    },
+    {
+     "p": "¿Fármaco de primera línea en el TDAH?",
+     "r": "El metilfenidato."
+    },
+    {
+     "p": "Espasmos en flexión, manchas hipopigmentadas y tumor cardiaco: ¿diagnóstico?",
+     "r": "Esclerosis tuberosa."
+    },
+    {
+     "p": "¿Tratamiento de la distonía aguda por antieméticos?",
+     "r": "Un anticolinérgico intravenoso."
+    },
+    {
+     "p": "Según la AAP 2022, ¿superficie de sueño del lactante?",
+     "r": "Firme y no inclinada, boca arriba y sin compartir cama."
+    }
+   ]
   },
   {
    "id": "pedia-11",
    "nombre": "Cardiología, genética, endocrino, nefrología y oncología",
    "resumen": "Cardiopatías congénitas, síndromes genéticos, metabolopatías, endocrino, SHU, ITU y neuroblastoma. El MIR pregunta sobre todo el SHU y las cardiopatías.",
    "hechos": [
-    {"texto": "El SHU cursa con anemia microangiopática, trombopenia y FRA, con coagulación normal. Puede dar hiperpotasemia grave.", "preguntas": ["2024-081", "2026-045"], "nota": ""},
-    {"texto": "La atresia tricuspídea es cardiopatía sin plétora pulmonar. La tetralogía de Fallot tiene hipoaflujo pulmonar.", "preguntas": ["2016-149", "2022-090"], "nota": ""},
-    {"texto": "Las CIV musculares tienen más probabilidad de cierre espontáneo que las membranosas.", "preguntas": ["2022-081"], "nota": ""},
-    {"texto": "Microcefalia, CIR, pie en mecedora y dedos superpuestos indican trisomía 18.", "preguntas": ["2016-153"], "nota": ""},
-    {"texto": "El síndrome de Beckwith-Wiedemann no es teratogénico. Cursa con macroglosia, onfalocele e hipoglucemia.", "preguntas": ["2026-104"], "nota": ""},
-    {"texto": "En la fenilcetonuria la fenilalanina se restringe, no se suprime del todo.", "preguntas": ["2022-083"], "nota": ""},
-    {"texto": "La hiperplasia suprarrenal congénita clásica por déficit de 21-hidroxilasa da pérdida salina neonatal y virilización en niñas.", "preguntas": ["2021-080"], "nota": ""},
-    {"texto": "En la DM1 infantil los requerimientos nutricionales son iguales a los de la población general.", "preguntas": ["2016-152"], "nota": ""},
-    {"texto": "La ITU febril sin criterios de ingreso se trata con amoxicilina oral si el Gram lo permite.", "preguntas": ["2013-125"], "nota": ""},
-    {"texto": "Hematuria microscópica aislada en un niño sano: repetir el sedimento en 15 días.", "preguntas": ["2011-156"], "nota": ""},
-    {"texto": "En el neuroblastoma la gammagrafía útil es con MIBG, no con tecnecio.", "preguntas": ["2022-085"], "nota": ""},
-    {"texto": "La anafilaxia alimentaria se trata sin demora con adrenalina intramuscular.", "preguntas": ["2013-163"], "nota": ""}
+    {
+     "texto": "El SHU cursa con anemia microangiopática, trombopenia y FRA, con coagulación normal. Puede dar hiperpotasemia grave.",
+     "preguntas": [
+      "2024-081",
+      "2026-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La atresia tricuspídea es cardiopatía sin plétora pulmonar. La tetralogía de Fallot tiene hipoaflujo pulmonar.",
+     "preguntas": [
+      "2016-149",
+      "2022-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las CIV musculares tienen más probabilidad de cierre espontáneo que las membranosas.",
+     "preguntas": [
+      "2022-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Microcefalia, CIR, pie en mecedora y dedos superpuestos indican trisomía 18.",
+     "preguntas": [
+      "2016-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Beckwith-Wiedemann no es teratogénico. Cursa con macroglosia, onfalocele e hipoglucemia.",
+     "preguntas": [
+      "2026-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fenilcetonuria la fenilalanina se restringe, no se suprime del todo.",
+     "preguntas": [
+      "2022-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiperplasia suprarrenal congénita clásica por déficit de 21-hidroxilasa da pérdida salina neonatal y virilización en niñas.",
+     "preguntas": [
+      "2021-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la DM1 infantil los requerimientos nutricionales son iguales a los de la población general.",
+     "preguntas": [
+      "2016-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ITU febril sin criterios de ingreso se trata con amoxicilina oral si el Gram lo permite.",
+     "preguntas": [
+      "2013-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hematuria microscópica aislada en un niño sano: repetir el sedimento en 15 días.",
+     "preguntas": [
+      "2011-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el neuroblastoma la gammagrafía útil es con MIBG, no con tecnecio.",
+     "preguntas": [
+      "2022-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anafilaxia alimentaria se trata sin demora con adrenalina intramuscular.",
+     "preguntas": [
+      "2013-163"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Síndrome hemolítico urémico",
+     "puntos": [
+      "La forma típica sigue a una diarrea por E. coli productor de toxina Shiga.",
+      "Da anemia hemolítica microangiopática con esquistocitos, trombopenia y fracaso renal agudo.",
+      "La coagulación es normal, a diferencia de la CID.",
+      "Puede dar hiperpotasemia grave. El tratamiento es de soporte, con diálisis si hace falta.",
+      "No se dan antibióticos en la diarrea por E. coli O157."
+     ]
+    },
+    {
+     "titulo": "Cardiopatías congénitas",
+     "puntos": [
+      "La CIV es la cardiopatía congénita más frecuente.",
+      "Las CIV musculares se cierran solas con más frecuencia que las membranosas.",
+      "La tetralogía de Fallot y la atresia tricuspídea cursan con hipoaflujo pulmonar.",
+      "La transposición de grandes vasos es la cardiopatía cianosante más frecuente al nacer."
+     ]
+    },
+    {
+     "titulo": "Síndromes genéticos",
+     "puntos": [
+      "La trisomía 18 da CIR, microcefalia, dedos superpuestos y pie en mecedora.",
+      "La trisomía 13 da labio leporino, polidactilia y defectos de cuero cabelludo.",
+      "El Beckwith-Wiedemann es un trastorno de impronta, no teratogénico.",
+      "Da macroglosia, onfalocele, hipoglucemia neonatal y riesgo de tumor de Wilms."
+     ]
+    },
+    {
+     "titulo": "Metabolopatías y endocrino",
+     "puntos": [
+      "En la fenilcetonuria se restringe la fenilalanina, pero no se suprime. Es un aminoácido esencial.",
+      "La hiperplasia suprarrenal por déficit de 21-hidroxilasa da pérdida salina neonatal.",
+      "En la niña da virilización y genitales ambiguos. Se detecta con 17-OH-progesterona.",
+      "En la DM1 infantil los requerimientos nutricionales son los de la población general."
+     ]
+    },
+    {
+     "titulo": "Nefrourología y oncología",
+     "puntos": [
+      "La ITU febril sin criterios de ingreso se trata por vía oral, según Gram y sensibilidad local.",
+      "La hematuria microscópica aislada en un niño sano se confirma repitiendo el sedimento en 2 semanas.",
+      "El neuroblastoma secreta catecolaminas. Se estudia con gammagrafía con MIBG.",
+      "La anafilaxia se trata sin demora con adrenalina intramuscular en el muslo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía de anafilaxia de la EAACI de 2021 mantiene la adrenalina intramuscular precoz como primera línea. Pide autoinyectores en la comunidad.",
+     "fuente": "EAACI 2021 · Guidelines: Anaphylaxis (2021 update)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34343358/",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "SHU: ¿tríada y estado de la coagulación?",
+     "r": "Anemia microangiopática, trombopenia y FRA, con coagulación normal."
+    },
+    {
+     "p": "¿Qué CIV se cierran solas con más frecuencia?",
+     "r": "Las musculares."
+    },
+    {
+     "p": "Microcefalia, CIR, pie en mecedora y dedos superpuestos: ¿síndrome?",
+     "r": "Trisomía 18."
+    },
+    {
+     "p": "En la fenilcetonuria, ¿se suprime la fenilalanina de la dieta?",
+     "r": "No. Se restringe."
+    },
+    {
+     "p": "¿Qué gammagrafía se usa en el neuroblastoma?",
+     "r": "La gammagrafía con MIBG."
+    },
+    {
+     "p": "¿Primera línea en la anafilaxia según la EAACI 2021?",
+     "r": "Adrenalina intramuscular precoz."
+    }
+   ]
   }
  ],
  "asignacion": {
-  "2009-180": "pedia-04", "2009-181": "pedia-01", "2009-182": "pedia-05", "2009-185": "pedia-06", "2009-186": "pedia-07", "2009-259": "pedia-10",
-  "2010-166": "pedia-01", "2010-170": "pedia-06", "2010-172": "pedia-06",
-  "2011-150": "pedia-01", "2011-151": "pedia-05", "2011-152": "pedia-07", "2011-154": "pedia-10", "2011-156": "pedia-11", "2011-158": "pedia-01", "2011-170": "pedia-01", "2011-197": "pedia-09", "2011-230": "pedia-09",
-  "2012-135": "pedia-05", "2012-141": "pedia-04", "2012-162": "pedia-10", "2012-231": "pedia-08",
-  "2013-033": "pedia-05", "2013-034": "pedia-05", "2013-125": "pedia-11", "2013-157": "pedia-02", "2013-159": "pedia-02", "2013-160": "pedia-06", "2013-161": "pedia-06", "2013-163": "pedia-11", "2013-164": "pedia-08", "2013-165": "pedia-05", "2013-234": "pedia-03",
-  "2014-079": "pedia-05", "2014-173": "pedia-05", "2014-174": "pedia-01", "2014-175": "pedia-06", "2014-177": "pedia-08", "2014-178": "pedia-06", "2014-179": "pedia-02",
-  "2015-168": "pedia-10", "2015-170": "pedia-05", "2015-171": "pedia-03", "2015-172": "pedia-05", "2015-174": "pedia-07", "2015-175": "pedia-04", "2015-177": "pedia-10", "2015-225": "pedia-07",
-  "2016-149": "pedia-11", "2016-151": "pedia-01", "2016-152": "pedia-11", "2016-153": "pedia-11", "2016-154": "pedia-08", "2016-156": "pedia-06", "2016-165": "pedia-03", "2016-199": "pedia-09", "2016-216": "pedia-10", "2016-233": "pedia-06", "2016-235": "pedia-07",
-  "2017-175": "pedia-06", "2017-176": "pedia-01", "2017-177": "pedia-05", "2017-179": "pedia-01", "2017-182": "pedia-07",
-  "2018-156": "pedia-05", "2018-157": "pedia-02", "2018-158": "pedia-05", "2018-159": "pedia-02", "2018-160": "pedia-10", "2018-161": "pedia-05", "2018-162": "pedia-05", "2018-163": "pedia-06", "2018-164": "pedia-03", "2018-220": "pedia-09", "2018-221": "pedia-09",
-  "2019-176": "pedia-06", "2019-177": "pedia-01", "2019-178": "pedia-03", "2019-182": "pedia-05", "2019-230": "pedia-04",
-  "2020-060": "pedia-10", "2020-077": "pedia-07", "2020-082": "pedia-06", "2020-083": "pedia-02", "2020-087": "pedia-10",
-  "2021-073": "pedia-05", "2021-075": "pedia-10", "2021-076": "pedia-08", "2021-077": "pedia-10", "2021-078": "pedia-08", "2021-079": "pedia-06", "2021-080": "pedia-11", "2021-082": "pedia-02",
-  "2022-079": "pedia-08", "2022-080": "pedia-07", "2022-081": "pedia-11", "2022-082": "pedia-04", "2022-083": "pedia-11", "2022-085": "pedia-11", "2022-086": "pedia-07", "2022-087": "pedia-10", "2022-088": "pedia-07", "2022-089": "pedia-08", "2022-090": "pedia-11",
-  "2023-013": "pedia-04", "2023-077": "pedia-09", "2023-078": "pedia-08", "2023-079": "pedia-05", "2023-080": "pedia-06", "2023-082": "pedia-05", "2023-083": "pedia-08", "2023-085": "pedia-07", "2023-109": "pedia-07",
-  "2024-073": "pedia-07", "2024-075": "pedia-07", "2024-077": "pedia-08", "2024-078": "pedia-02", "2024-079": "pedia-03", "2024-080": "pedia-08", "2024-081": "pedia-11", "2024-106": "pedia-03",
-  "2025-065": "pedia-08", "2025-068": "pedia-03", "2025-070": "pedia-05", "2025-071": "pedia-04", "2025-206": "pedia-03",
-  "2026-041": "pedia-10", "2026-042": "pedia-08", "2026-043": "pedia-02", "2026-044": "pedia-09", "2026-045": "pedia-11", "2026-046": "pedia-10", "2026-047": "pedia-04", "2026-048": "pedia-07", "2026-049": "pedia-10", "2026-104": "pedia-11", "2026-177": "pedia-04"
+  "2009-180": "pedia-04",
+  "2009-181": "pedia-01",
+  "2009-182": "pedia-05",
+  "2009-185": "pedia-06",
+  "2009-186": "pedia-07",
+  "2009-259": "pedia-10",
+  "2010-166": "pedia-01",
+  "2010-170": "pedia-06",
+  "2010-172": "pedia-06",
+  "2011-150": "pedia-01",
+  "2011-151": "pedia-05",
+  "2011-152": "pedia-07",
+  "2011-154": "pedia-10",
+  "2011-156": "pedia-11",
+  "2011-158": "pedia-01",
+  "2011-170": "pedia-01",
+  "2011-197": "pedia-09",
+  "2011-230": "pedia-09",
+  "2012-135": "pedia-05",
+  "2012-141": "pedia-04",
+  "2012-162": "pedia-10",
+  "2012-231": "pedia-08",
+  "2013-033": "pedia-05",
+  "2013-034": "pedia-05",
+  "2013-125": "pedia-11",
+  "2013-157": "pedia-02",
+  "2013-159": "pedia-02",
+  "2013-160": "pedia-06",
+  "2013-161": "pedia-06",
+  "2013-163": "pedia-11",
+  "2013-164": "pedia-08",
+  "2013-165": "pedia-05",
+  "2013-234": "pedia-03",
+  "2014-079": "pedia-05",
+  "2014-173": "pedia-05",
+  "2014-174": "pedia-01",
+  "2014-175": "pedia-06",
+  "2014-177": "pedia-08",
+  "2014-178": "pedia-06",
+  "2014-179": "pedia-02",
+  "2015-168": "pedia-10",
+  "2015-170": "pedia-05",
+  "2015-171": "pedia-03",
+  "2015-172": "pedia-05",
+  "2015-174": "pedia-07",
+  "2015-175": "pedia-04",
+  "2015-177": "pedia-10",
+  "2015-225": "pedia-07",
+  "2016-149": "pedia-11",
+  "2016-151": "pedia-01",
+  "2016-152": "pedia-11",
+  "2016-153": "pedia-11",
+  "2016-154": "pedia-08",
+  "2016-156": "pedia-06",
+  "2016-165": "pedia-03",
+  "2016-199": "pedia-09",
+  "2016-216": "pedia-10",
+  "2016-233": "pedia-06",
+  "2016-235": "pedia-07",
+  "2017-175": "pedia-06",
+  "2017-176": "pedia-01",
+  "2017-177": "pedia-05",
+  "2017-179": "pedia-01",
+  "2017-182": "pedia-07",
+  "2018-156": "pedia-05",
+  "2018-157": "pedia-02",
+  "2018-158": "pedia-05",
+  "2018-159": "pedia-02",
+  "2018-160": "pedia-10",
+  "2018-161": "pedia-05",
+  "2018-162": "pedia-05",
+  "2018-163": "pedia-06",
+  "2018-164": "pedia-03",
+  "2018-220": "pedia-09",
+  "2018-221": "pedia-09",
+  "2019-176": "pedia-06",
+  "2019-177": "pedia-01",
+  "2019-178": "pedia-03",
+  "2019-182": "pedia-05",
+  "2019-230": "pedia-04",
+  "2020-060": "pedia-10",
+  "2020-077": "pedia-07",
+  "2020-082": "pedia-06",
+  "2020-083": "pedia-02",
+  "2020-087": "pedia-10",
+  "2021-073": "pedia-05",
+  "2021-075": "pedia-10",
+  "2021-076": "pedia-08",
+  "2021-077": "pedia-10",
+  "2021-078": "pedia-08",
+  "2021-079": "pedia-06",
+  "2021-080": "pedia-11",
+  "2021-082": "pedia-02",
+  "2022-079": "pedia-08",
+  "2022-080": "pedia-07",
+  "2022-081": "pedia-11",
+  "2022-082": "pedia-04",
+  "2022-083": "pedia-11",
+  "2022-085": "pedia-11",
+  "2022-086": "pedia-07",
+  "2022-087": "pedia-10",
+  "2022-088": "pedia-07",
+  "2022-089": "pedia-08",
+  "2022-090": "pedia-11",
+  "2023-013": "pedia-04",
+  "2023-077": "pedia-09",
+  "2023-078": "pedia-08",
+  "2023-079": "pedia-05",
+  "2023-080": "pedia-06",
+  "2023-082": "pedia-05",
+  "2023-083": "pedia-08",
+  "2023-085": "pedia-07",
+  "2023-109": "pedia-07",
+  "2024-073": "pedia-07",
+  "2024-075": "pedia-07",
+  "2024-077": "pedia-08",
+  "2024-078": "pedia-02",
+  "2024-079": "pedia-03",
+  "2024-080": "pedia-08",
+  "2024-081": "pedia-11",
+  "2024-106": "pedia-03",
+  "2025-065": "pedia-08",
+  "2025-068": "pedia-03",
+  "2025-070": "pedia-05",
+  "2025-071": "pedia-04",
+  "2025-206": "pedia-03",
+  "2026-041": "pedia-10",
+  "2026-042": "pedia-08",
+  "2026-043": "pedia-02",
+  "2026-044": "pedia-09",
+  "2026-045": "pedia-11",
+  "2026-046": "pedia-10",
+  "2026-047": "pedia-04",
+  "2026-048": "pedia-07",
+  "2026-049": "pedia-10",
+  "2026-104": "pedia-11",
+  "2026-177": "pedia-04"
  }
 }

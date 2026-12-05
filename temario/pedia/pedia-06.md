@@ -19,5 +19,65 @@ Gastroenteritis aguda, alergia a proteínas de leche de vaca, celiaquía, fibros
   - _Nota: Las guías actuales no exigen biopsia de control._
 - Ante pirosis y disfagia con atopia no se pide test de aliento para Helicobacter pylori. <sub>(1×: 2016·233)</sub>
 
+## Desarrollo
+
+### Gastroenteritis aguda
+
+- El rotavirus es causa frecuente de gastroenteritis infantil en el mundo.
+- La deshidratación leve o moderada se trata con solución de rehidratación oral hiposódica.
+- Se mantiene la alimentación habitual, sin ayunos ni dietas astringentes.
+- Los antibióticos no se usan de rutina.
+- La rehidratación intravenosa queda para la deshidratación grave o el fracaso oral.
+
+### Alergia a proteínas de leche de vaca
+
+- La forma IgE da síntomas inmediatos tras la toma, incluso en la primera.
+- Se trata con lactancia materna o fórmula extensamente hidrolizada.
+- La enterocolitis inducida por proteínas (FPIES) no es IgE.
+- La FPIES da vómitos incoercibles, letargia y leucocitosis horas después de la toma.
+- El diagnóstico se basa en dieta de exclusión y provocación oral.
+
+### Fibrosis quística
+
+- La pérdida de sal por el sudor causa deshidratación hiponatrémica, no hipernatrémica.
+- La depleción de cloro puede dar alcalosis metabólica hipoclorémica.
+- La insuficiencia pancreática se trata con enzimas pancreáticos.
+- La colonopatía fibrosante se debe a dosis excesivas de enzimas.
+
+### Colestasis del lactante
+
+- La atresia biliar da ictericia con bilirrubina directa alta, acolia y hepatomegalia.
+- Es la primera causa de trasplante hepático infantil.
+- La portoenterostomía de Kasai mejora el pronóstico si se hace antes de los 2 meses.
+- Toda ictericia más allá de las 2 semanas exige medir la bilirrubina directa.
+
+### Celiaquía y otras trampas
+
+- La ficha clásica pedía biopsia de control si el diagnóstico era antes de los 2 años.
+- Las guías ESPGHAN actuales no exigen biopsia de control. El tratamiento es dieta sin gluten de por vida.
+- Con anti-transglutaminasa IgA mayor de 10 veces el límite y EMA positivo, se puede evitar la biopsia.
+- Pirosis y disfagia en un niño atópico sugieren esofagitis eosinofílica. Se estudia con endoscopia y biopsia.
+- No se pide test de aliento para Helicobacter pylori en ese contexto.
+
+## Novedades que aún no han caído
+
+- La ESPGHAN 2023 recomienda, con evidencia débil, algunas cepas probióticas en la gastroenteritis, como L. rhamnosus GG o S. boulardii. <sub>([ESPGHAN 2023 · Probiotics for the management of pediatric gastrointestinal disorders (resumido en revisión)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10796258))</sub>
+- La ESPGHAN 2023 basa el diagnóstico de alergia a leche de vaca en exclusión de 2-4 semanas y provocación oral. Advierte del sobrediagnóstico. <sub>([ESPGHAN 2023 · Position paper on the diagnosis, management and prevention of cow's milk allergy](https://read.qxmd.com/read/37491714/an-espghan-position-paper-on-the-diagnosis-management-and-prevention-of-cow-s-milk-allergy))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>Gastroenteritis con deshidratación leve: ¿tratamiento?</summary>Solución de rehidratación oral y alimentación habitual.</details>
+
+<details><summary>Vómitos incoercibles, letargia y leucocitosis al reintroducir fórmula: ¿diagnóstico?</summary>Enterocolitis inducida por proteínas de leche de vaca (FPIES).</details>
+
+<details><summary>¿Qué deshidratación da la fibrosis quística?</summary>Hiponatrémica, no hipernatrémica.</details>
+
+<details><summary>¿Causa de la colonopatía fibrosante?</summary>Dosis excesivas de enzimas pancreáticos.</details>
+
+<details><summary>Primera causa de trasplante hepático infantil.</summary>La atresia biliar.</details>
+
+<details><summary>Según la ESPGHAN 2023, ¿cómo se confirma la alergia a leche de vaca?</summary>Dieta de exclusión de 2-4 semanas y provocación oral.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._
