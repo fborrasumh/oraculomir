@@ -70,7 +70,97 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Alteraciones del pensamiento",
+     "puntos": [
+      "La psicopatología divide el pensamiento en curso (forma) y contenido.",
+      "La desorganización es un discurso sin idea directriz, aunque los fragmentos sueltos se entienden.",
+      "Es típica de la esquizofrenia y forma parte de sus síntomas positivos de desorganización.",
+      "La fuga de ideas conserva cierta conexión entre ideas y es típica de la manía.",
+      "El delirio es una alteración del contenido: una creencia falsa, irreductible y fuera del contexto cultural."
+     ]
+    },
+    {
+     "titulo": "Alteraciones psicomotoras",
+     "puntos": [
+      "La estereotipia es la repetición reiterada e innecesaria de un acto, sin finalidad.",
+      "Aparece en la esquizofrenia catatónica, el autismo y la discapacidad intelectual.",
+      "El manierismo es un movimiento voluntario exagerado o extravagante, a diferencia de la estereotipia.",
+      "La catatonía incluye estupor, catalepsia, negativismo, ecolalia y ecopraxia."
+     ]
+    },
+    {
+     "titulo": "Estupor",
+     "puntos": [
+      "El estupor combina mutismo y poca actividad motora con alteración de la conciencia.",
+      "No revierte con estímulos moderados; solo responde a estímulos intensos.",
+      "En psiquiatría aparece en la melancolía, la catatonía y los cuadros disociativos.",
+      "En neurología es la fase previa al coma."
+     ]
+    },
+    {
+     "titulo": "Entrevista y paciente agitado",
+     "puntos": [
+      "Ante un paciente enfadado, la primera intervención es verbal: invitarle a sentarse y ofrecer ayuda.",
+      "Evita la confrontación, habla con calma y deja una vía de salida libre.",
+      "La contención farmacológica o mecánica queda para cuando fracasa la contención verbal."
+     ]
+    },
+    {
+     "titulo": "Neuroimagen y tratamiento combinado",
+     "puntos": [
+      "Una recaída psicótica al suspender el tratamiento no necesita neuroimagen.",
+      "La neuroimagen se pide ante un primer episodio atípico, inicio después de los 50 años o convulsiones.",
+      "También la indican la focalidad neurológica y el deterioro cognitivo brusco.",
+      "La terapia combinada con psicofármacos y psicoterapia supera a cada una por separado."
+     ]
+    },
+    {
+     "titulo": "Evaluación del TDAH",
+     "puntos": [
+      "Ante sospecha de TDAH, primero se entrevista al niño y se pide información escolar.",
+      "El diagnóstico exige síntomas en al menos dos ambientes, por ejemplo casa y colegio.",
+      "Antes de dar psicoestimulantes se registran exploración física, tensión arterial, pulso, peso y talla.",
+      "Los estimulantes elevan la tensión y la frecuencia cardiaca y pueden frenar el crecimiento."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Una síntesis de guías europeas sitúa el metilfenidato y la lisdexanfetamina como fármacos iniciales del TDAH infantil. La atomoxetina y la guanfacina son alternativas. Exige vigilar el crecimiento y la función cardiovascular.",
+     "fuente": "Eur J Pediatr 2024 · Pharmacotherapy for ADHD in children and adolescents: a summary of European guidelines",
+     "url": "https://link.springer.com/content/pdf/10.1007/s00431-023-05370-w.pdf",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué es la estereotipia?",
+     "r": "La repetición reiterada e innecesaria de un acto."
+    },
+    {
+     "p": "¿Qué define el estupor?",
+     "r": "Mutismo y poca actividad motora con alteración de la conciencia, que no revierte con estímulos moderados."
+    },
+    {
+     "p": "Discurso sin idea directriz con fragmentos comprensibles: ¿qué es y dónde es típico?",
+     "r": "Desorganización del pensamiento; típica de la esquizofrenia."
+    },
+    {
+     "p": "¿Indica neuroimagen una recaída psicótica por abandono del tratamiento?",
+     "r": "No. Sí la indican inicio después de los 50 años, convulsiones o síntomas atípicos."
+    },
+    {
+     "p": "¿Qué se registra antes de dar psicoestimulantes en el TDAH?",
+     "r": "Exploración física, tensión arterial, pulso, peso y talla."
+    },
+    {
+     "p": "¿Qué fármacos iniciales del TDAH infantil favorecen las guías europeas?",
+     "r": "Psicoestimulantes: metilfenidato y lisdexanfetamina."
+    }
+   ]
   },
   {
    "id": "psiq-02",
@@ -170,7 +260,95 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Crisis de angustia y trastorno de pánico",
+     "puntos": [
+      "La crisis de angustia es un episodio brusco de taquicardia, disnea, dolor torácico y miedo a morir.",
+      "Alcanza su máximo en minutos y se autolimita.",
+      "Las crisis recurrentes e inesperadas, con miedo a nuevas crisis, definen el trastorno de pánico.",
+      "El tratamiento de fondo son los ISRS y la terapia cognitivo-conductual. Las benzodiacepinas sirven para la crisis aguda."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico diferencial orgánico",
+     "puntos": [
+      "Descarta feocromocitoma, tirotoxicosis, hipoglucemia y taquiarritmias.",
+      "Descarta también tóxicos como anfetaminas y cocaína, y la abstinencia de alcohol o benzodiacepinas.",
+      "El TEPT no entra en este diagnóstico diferencial.",
+      "La agorafobia es el miedo a lugares donde una crisis no tendría ayuda y suele seguir a las crisis."
+     ]
+    },
+    {
+     "titulo": "TAG y fobias",
+     "puntos": [
+      "El TAG es una preocupación excesiva y persistente con inquietud, tensión muscular y agotamiento.",
+      "Sin tratamiento se complica con alcohol, depresión, trastornos psicosomáticos y suicidio. No evoluciona a psicosis.",
+      "El miedo a actuar en público por temor a la humillación es una fobia social de ejecución.",
+      "La fobia a la sangre es una fobia simple con respuesta vasovagal y desmayo.",
+      "Las fobias simples se tratan con terapia cognitivo-conductual, sobre todo exposición."
+     ]
+    },
+    {
+     "titulo": "Estrés agudo y TEPT",
+     "puntos": [
+      "Recuerdos vívidos, pesadillas e hiperactivación a los dos días del trauma indican reacción aguda de estrés.",
+      "El trastorno de estrés agudo dura de 3 días a 1 mes. Si persiste más de 1 mes, es TEPT.",
+      "El TEPT incluye reexperimentación, evitación, alteraciones cognitivas y del ánimo, e hiperactivación.",
+      "La disociación puede aparecer. La alteración del control de impulsos no es criterio."
+     ]
+    },
+    {
+     "titulo": "Trastorno adaptativo y duelo",
+     "puntos": [
+      "Síntomas ansiosodepresivos tras un estresante identificable, sin criterios de otro trastorno, indican trastorno adaptativo.",
+      "El duelo normal al mes de la pérdida no se trata con antidepresivos.",
+      "Se ofrece apoyo y se revisa al paciente en 1 o 2 meses.",
+      "Las ideas de culpa intensas, la inutilidad o la ideación suicida orientan a depresión sobreañadida."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El DSM-5-TR añade el trastorno de duelo prolongado. Exige anhelo o preocupación intensa por el fallecido al menos 12 meses después, con deterioro funcional.",
+     "fuente": "World Psychiatry 2022 · DSM-5-TR: overview of what's new and what's changed",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9077590",
+     "anio": 2022
+    },
+    {
+     "texto": "El DSM-5-TR recupera los especificadores de curso del trastorno adaptativo: agudo si dura menos de 6 meses y persistente si dura más.",
+     "fuente": "World Psychiatry 2022 · DSM-5-TR: overview of what's new and what's changed",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9077590",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué define el trastorno de pánico?",
+     "r": "Crisis de angustia recurrentes e inesperadas."
+    },
+    {
+     "p": "¿Entra el TEPT en el diagnóstico diferencial de la crisis de pánico?",
+     "r": "No. Sí entran feocromocitoma, tirotoxicosis, hipoglucemia, taquicardias, anfetaminas y abstinencias."
+    },
+    {
+     "p": "Pesadillas e hiperactivación a los dos días de un trauma: ¿diagnóstico?",
+     "r": "Reacción (trastorno) de estrés agudo."
+    },
+    {
+     "p": "¿Se dan antidepresivos en un duelo de un mes de evolución?",
+     "r": "No. Se revisa al paciente en 1 o 2 meses."
+    },
+    {
+     "p": "¿Con qué se complica el TAG no tratado?",
+     "r": "Alcohol, depresión, trastornos psicosomáticos y suicidio. No con psicosis."
+    },
+    {
+     "p": "¿Qué duración exige el trastorno de duelo prolongado del DSM-5-TR en adultos?",
+     "r": "Al menos 12 meses desde la muerte."
+    }
+   ]
   },
   {
    "id": "psiq-03",
@@ -237,7 +415,88 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Concepto",
+     "puntos": [
+      "Las obsesiones son ideas, imágenes o impulsos intrusos que generan ansiedad.",
+      "Las compulsiones son conductas o actos mentales incoercibles que alivian esa ansiedad.",
+      "El paciente conserva la introspección y reconoce sus ideas como absurdas y propias.",
+      "Esto distingue la obsesión del delirio y de la inserción del pensamiento."
+     ]
+    },
+    {
+     "titulo": "Clínica típica",
+     "puntos": [
+      "Las obsesiones más frecuentes son contaminación, duda patológica, simetría y pensamientos sexuales o agresivos.",
+      "Los fonemas son alucinaciones auditivas y no son obsesiones.",
+      "Las compulsiones típicas son lavado, comprobación, orden y recuento.",
+      "El curso suele ser crónico y fluctuante, con empeoramiento en épocas de estrés."
+     ]
+    },
+    {
+     "titulo": "Clasificación",
+     "puntos": [
+      "El DSM-5 saca el TOC de los trastornos de ansiedad.",
+      "Crea el grupo del TOC y trastornos relacionados.",
+      "Ese grupo incluye el trastorno dismórfico corporal, la acumulación, la tricotilomanía y la dermatilomanía.",
+      "El trastorno dismórfico corporal es la preocupación por un defecto físico inexistente o mínimo."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "El tratamiento combina ISRS o clomipramina con terapia conductual de exposición con prevención de respuesta.",
+      "Los ISRS se usan a dosis más altas y durante más tiempo que en la depresión.",
+      "La respuesta a ISRS no llega al 90 %; muchos pacientes responden solo de forma parcial.",
+      "En casos resistentes se potencia con antipsicóticos a dosis bajas."
+     ]
+    },
+    {
+     "titulo": "Síndrome de Gilles de la Tourette",
+     "puntos": [
+      "Combina tics motores múltiples y al menos un tic vocal durante más de un año.",
+      "Los tics bucofonatorios son patognomónicos del síndrome.",
+      "Se asocia con frecuencia a TOC y TDAH.",
+      "Compulsiones con tics motores y vocales en un adolescente orientan a Gilles de la Tourette."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Una revisión del BMJ de 2026 mantiene la exposición con prevención de respuesta y los ISRS como primera línea del TOC. Reserva la estimulación magnética y la estimulación cerebral profunda para casos refractarios.",
+     "fuente": "BMJ 2026 · Management of obsessive-compulsive disorder in adults (State of the Art Review)",
+     "url": "https://jonabram.web.unc.edu/wp-content/uploads/sites/2968/2026/02/Abramowitz-et-al.-2026-OCD-in-BMJ.pdf",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Conserva la introspección el paciente con TOC?",
+     "r": "Sí. Reconoce sus ideas como absurdas."
+    },
+    {
+     "p": "¿Son los fonemas obsesiones?",
+     "r": "No. Son alucinaciones auditivas."
+    },
+    {
+     "p": "¿Dónde clasifica el DSM-5 el TOC?",
+     "r": "En un grupo propio, fuera de los trastornos de ansiedad."
+    },
+    {
+     "p": "¿Qué tratamiento farmacológico tiene el TOC?",
+     "r": "ISRS o clomipramina, junto a terapia conductual."
+    },
+    {
+     "p": "¿Qué tics son patognomónicos del Gilles de la Tourette?",
+     "r": "Los tics bucofonatorios."
+    },
+    {
+     "p": "¿Qué lugar da la revisión BMJ 2026 a la estimulación cerebral profunda en el TOC?",
+     "r": "Tercera línea, para casos refractarios graves."
+    }
+   ]
   },
   {
    "id": "psiq-04",
@@ -273,7 +532,87 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Concepto",
+     "puntos": [
+      "Estos trastornos producen síntomas físicos que no explica una enfermedad médica.",
+      "El paciente no los finge: no son voluntarios.",
+      "Esto los separa de la simulación y del trastorno facticio.",
+      "El DSM-5 los agrupa como trastornos de síntomas somáticos y relacionados."
+     ]
+    },
+    {
+     "titulo": "Trastorno conversivo",
+     "puntos": [
+      "Produce síntomas neurológicos motores o sensitivos: parálisis, ceguera, afonía o crisis no epilépticas.",
+      "El inicio suele ser brusco tras un estrés.",
+      "Es típica la indiferencia afectiva ante el síntoma, la llamada belle indifférence.",
+      "La exploración muestra signos incongruentes con la anatomía, como el signo de Hoover."
+     ]
+    },
+    {
+     "titulo": "Pronóstico de la conversión",
+     "puntos": [
+      "Son de buen pronóstico el inicio agudo y un estresante claro.",
+      "También lo son un CI alto y la ausencia de otros trastornos psiquiátricos.",
+      "La ausencia de procesos legales o ganancia secundaria mejora el pronóstico.",
+      "Las convulsiones y los temblores no son factores de buen pronóstico. La parálisis, la afonía y la ceguera sí."
+     ]
+    },
+    {
+     "titulo": "Trastorno de somatización",
+     "puntos": [
+      "Múltiples síntomas físicos de larga evolución sin causa médica indican trastorno de somatización.",
+      "Afecta varios órganos y suele empezar antes de los 30 años.",
+      "Es más frecuente en mujeres y genera muchas consultas y pruebas.",
+      "El manejo se basa en un único médico de referencia, citas regulares y limitar las pruebas."
+     ]
+    },
+    {
+     "titulo": "Trampas del MIR",
+     "puntos": [
+      "La hipocondría es miedo a tener una enfermedad grave, no la queja de síntomas múltiples.",
+      "En la simulación hay intención consciente y un beneficio externo.",
+      "En el trastorno facticio el paciente produce síntomas para adoptar el papel de enfermo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El DSM-5-TR prioriza el término de trastorno de síntomas neurológicos funcionales frente a trastorno de conversión.",
+     "fuente": "World Psychiatry 2022 · DSM-5-TR: overview of what's new and what's changed",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9077590",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Parálisis brusca tras un estrés con indiferencia afectiva: ¿diagnóstico?",
+     "r": "Trastorno conversivo."
+    },
+    {
+     "p": "¿Son las convulsiones un factor de buen pronóstico en la conversión?",
+     "r": "No. Sí lo son el inicio agudo y el estresante claro."
+    },
+    {
+     "p": "Cita otros factores de buen pronóstico de la conversión.",
+     "r": "CI alto, ausencia de otros trastornos y ausencia de procesos legales."
+    },
+    {
+     "p": "Múltiples síntomas físicos de años sin causa médica: ¿diagnóstico?",
+     "r": "Trastorno de somatización."
+    },
+    {
+     "p": "¿Qué separa la conversión de la simulación?",
+     "r": "En la conversión el síntoma no es voluntario."
+    },
+    {
+     "p": "¿Qué término prioriza el DSM-5-TR para la conversión?",
+     "r": "Trastorno de síntomas neurológicos funcionales."
+    }
+   ]
   },
   {
    "id": "psiq-05",
@@ -378,7 +717,101 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diagnóstico del episodio depresivo mayor",
+     "puntos": [
+      "El DSM-5 exige al menos cinco síntomas durante dos semanas.",
+      "Uno debe ser ánimo deprimido o anhedonia, los dos síntomas principales.",
+      "Otros síntomas son cambios de peso, insomnio, culpa, fatiga, poca concentración e ideas de muerte.",
+      "Ideas delirantes de culpa o perjuicio indican episodio grave con síntomas psicóticos."
+     ]
+    },
+    {
+     "titulo": "Melancolía y depresión del anciano",
+     "puntos": [
+      "La depresión melancólica empeora por la mañana y causa despertar precoz.",
+      "El test de supresión con dexametasona se usó en la depresión endógena; la falta de supresión refleja hipercortisolismo.",
+      "En el anciano deprimido se descartan fármacos, enfermedad orgánica y pseudodemencia.",
+      "La desorientación no orienta a demencia en este contexto.",
+      "En el anciano se evita la amitriptilina por sus efectos anticolinérgicos. La pseudodemencia se trata con sertralina u otro ISRS."
+     ]
+    },
+    {
+     "titulo": "Tratamiento farmacológico",
+     "puntos": [
+      "Un ISRS como el citalopram es el tratamiento inicial adecuado.",
+      "Tras un primer episodio, el antidepresivo se mantiene al menos seis meses tras la remisión.",
+      "Con episodios recurrentes, el mantenimiento se prolonga años.",
+      "El metilfenidato no trata la depresión con ansiedad y astenia."
+     ]
+    },
+    {
+     "titulo": "TEC y estimulación magnética",
+     "puntos": [
+      "La TEC se indica en depresión grave del anciano, depresión psicótica y depresión en el embarazo.",
+      "También se usa en esquizofrenia aguda y catatonía. No se indica en la agorafobia.",
+      "Su efecto adverso típico es la amnesia transitoria.",
+      "La estimulación magnética transcraneal repetitiva está indicada en la depresión resistente."
+     ]
+    },
+    {
+     "titulo": "Riesgo suicida",
+     "puntos": [
+      "Preguntar directamente por el suicidio no aumenta el riesgo de intento.",
+      "Las autolesiones e intentos previos son el principal indicador de riesgo.",
+      "Elevan el riesgo las drogas, el pánico, la edad avanzada y el sexo masculino.",
+      "Un estresante de larga duración tiene menos riesgo que esos factores."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía CANMAT 2023 considera el ejercicio supervisado primera línea en monoterapia para la depresión leve. En episodios muy graves con riesgo vital, la TEC es la primera opción.",
+     "fuente": "CANMAT 2023 · Update on Clinical Guidelines for Management of Major Depressive Disorder in Adults",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11351064/",
+     "anio": 2024
+    },
+    {
+     "texto": "La FDA aprobó en 2023 la zuranolona, un neuroesteroide oral para la depresión posparto. Se toma una vez al día durante 14 días.",
+     "fuente": "NPR 2023 · The FDA approves the first pill specifically intended to treat postpartum depression",
+     "url": "https://www.npr.org/2023/08/05/1192346297/postpartum-depression-pill-fda",
+     "anio": 2023
+    },
+    {
+     "texto": "El DSM-5-TR añade códigos de síntoma propios para la conducta suicida y para la autolesión no suicida.",
+     "fuente": "World Psychiatry 2022 · DSM-5-TR: overview of what's new and what's changed",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9077590",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuáles son los dos síntomas principales de la depresión mayor en el DSM-5?",
+     "r": "Ánimo deprimido y anhedonia."
+    },
+    {
+     "p": "¿Cuánto se mantiene el antidepresivo tras un primer episodio?",
+     "r": "Al menos seis meses tras la remisión."
+    },
+    {
+     "p": "¿Qué antidepresivo se evita en el anciano?",
+     "r": "La amitriptilina, por sus efectos anticolinérgicos."
+    },
+    {
+     "p": "¿Aumenta el riesgo preguntar directamente por el suicidio?",
+     "r": "No."
+    },
+    {
+     "p": "¿Cuál es el principal indicador de riesgo suicida?",
+     "r": "Las autolesiones o intentos previos."
+    },
+    {
+     "p": "¿Qué fármaco oral aprobó la FDA en 2023 para la depresión posparto?",
+     "r": "La zuranolona, durante 14 días."
+    }
+   ]
   },
   {
    "id": "psiq-06",
@@ -475,7 +908,95 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Manía e hipomanía",
+     "puntos": [
+      "La manía dura al menos una semana o requiere ingreso, y deteriora el funcionamiento.",
+      "La hipomanía dura al menos cuatro días y no tiene síntomas psicóticos.",
+      "Se busca la hipomanía en la anamnesis del paciente deprimido para no pasar por alto un bipolar II.",
+      "Un antidepresivo puede inducir hipomanía o manía en un paciente bipolar."
+     ]
+    },
+    {
+     "titulo": "Comorbilidad y manejo agudo",
+     "puntos": [
+      "La comorbilidad más frecuente del trastorno bipolar es la dependencia de alcohol.",
+      "La manía sin conciencia de enfermedad requiere ingreso, involuntario si el paciente se niega.",
+      "En la manía aguda los antipsicóticos actúan más rápido que el litio.",
+      "La TEC sirve en manías graves o resistentes.",
+      "El bupropion no está indicado en la manía, y la FDA no aprueba la clozapina para la manía aguda."
+     ]
+    },
+    {
+     "titulo": "Mantenimiento",
+     "puntos": [
+      "Litio, valproato y carbamazepina son fármacos de mantenimiento.",
+      "El clorazepato es una benzodiacepina y no sirve de mantenimiento.",
+      "La lamotrigina previene sobre todo las recaídas depresivas.",
+      "El litio reduce mucho las tasas de suicidio."
+     ]
+    },
+    {
+     "titulo": "Litio: controles y toxicidad",
+     "puntos": [
+      "El litio tiene un margen terapéutico estrecho; se vigilan sus niveles en sangre.",
+      "Exige controlar la función tiroidea y renal porque causa hipotiroidismo y diabetes insípida nefrogénica.",
+      "Produce temblor postural fino como efecto adverso frecuente.",
+      "Los AINE, los IECA, los diuréticos tiacídicos y la deshidratación elevan su nivel.",
+      "La intoxicación causa temblor grosero, ataxia, confusión y convulsiones."
+     ]
+    },
+    {
+     "titulo": "Embarazo",
+     "puntos": [
+      "El litio en el primer trimestre se asocia a la anomalía de Ebstein.",
+      "El valproato es teratógeno, con riesgo de defectos del tubo neural.",
+      "Se consideran más seguras la olanzapina y la lamotrigina, junto a terapia cognitivo-conductual."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La actualización CANMAT/ISBD 2023 mantiene litio, quetiapina, valproato, lamotrigina, asenapina y aripiprazol como mantenimiento de primera línea. Desaconseja la monoterapia antidepresiva en la depresión bipolar I.",
+     "fuente": "CANMAT/ISBD 2023 · Guidelines for the Treatment of Bipolar Disorder: Summary and 2023 Update of Evidence",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11058959/",
+     "anio": 2023
+    },
+    {
+     "texto": "La misma actualización sube la cariprazina a primera línea en la depresión bipolar I, tras tres ensayos aleatorizados.",
+     "fuente": "CANMAT/ISBD 2023 · Guidelines for the Treatment of Bipolar Disorder: Summary and 2023 Update of Evidence",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11058959/",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué controles exige el litio?",
+     "r": "Niveles plasmáticos, función tiroidea y función renal."
+    },
+    {
+     "p": "¿Qué temblor produce el litio a dosis terapéuticas?",
+     "r": "Temblor postural fino."
+    },
+    {
+     "p": "¿Cuál es la comorbilidad más frecuente del trastorno bipolar?",
+     "r": "La dependencia de alcohol."
+    },
+    {
+     "p": "¿Tiene síntomas psicóticos la hipomanía?",
+     "r": "No."
+    },
+    {
+     "p": "¿Es el clorazepato un fármaco de mantenimiento bipolar?",
+     "r": "No. Sí lo son litio, valproato y carbamazepina."
+    },
+    {
+     "p": "¿Recomienda CANMAT/ISBD 2023 la monoterapia antidepresiva en la depresión bipolar I?",
+     "r": "No."
+    }
+   ]
   },
   {
    "id": "psiq-07",
@@ -575,7 +1096,88 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Síntomas",
+     "puntos": [
+      "Los síntomas positivos son delirios y alucinaciones, sobre todo auditivas.",
+      "La desorganización del pensamiento y de la conducta forma una dimensión propia.",
+      "Los síntomas negativos son alogia, abulia, anhedonia, aplanamiento afectivo y aislamiento social.",
+      "La desorganización conductual no es un síntoma negativo."
+     ]
+    },
+    {
+     "titulo": "Curso, formas y pronóstico",
+     "puntos": [
+      "El inicio precoz es más frecuente en varones. Son frecuentes los signos neurológicos menores.",
+      "Retraimiento de meses, delirio de conspiración y actitud de escucha indican esquizofrenia.",
+      "La forma paranoide predomina en delirios y alucinaciones. La simple tiene síntomas negativos sin psicosis previa.",
+      "Son de mal pronóstico el inicio temprano e insidioso, los síntomas negativos y la agresividad.",
+      "La ausencia de síntomas depresivos también empeora el pronóstico. El inicio agudo lo mejora."
+     ]
+    },
+    {
+     "titulo": "Trastorno delirante",
+     "puntos": [
+      "Tiene un delirio estructurado y creíble, sin alucinaciones relevantes ni desorganización.",
+      "Aparece más tarde que la esquizofrenia y conserva mejor el Yo.",
+      "Sus mecanismos de defensa son proyección, negación y formación reactiva. La regresión no.",
+      "El TOC no entra en el diagnóstico diferencial de un cuadro delirante agudo."
+     ]
+    },
+    {
+     "titulo": "Psicosis puerperal",
+     "puntos": [
+      "Suele empezar en las primeras semanas tras el parto, no a partir de la cuarta.",
+      "Se asocia con frecuencia al trastorno bipolar.",
+      "Exige ingreso por el riesgo para la madre y el recién nacido."
+     ]
+    },
+    {
+     "titulo": "Efectos de los antipsicóticos",
+     "puntos": [
+      "La acatisia es una inquietud motora que impide estar sentado.",
+      "Se trata reduciendo dosis y con betabloqueantes como el propranolol o benzodiacepinas.",
+      "La clozapina exige hemogramas por riesgo de agranulocitosis.",
+      "El síndrome metabólico es más frecuente con los atípicos, sobre todo clozapina y olanzapina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA aprobó en 2024 la xanomelina-trospio para la esquizofrenia del adulto. Actúa sobre receptores colinérgicos y no bloquea receptores dopaminérgicos.",
+     "fuente": "FDA 2024 · FDA approves drug with new mechanism of action for treatment of schizophrenia",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-drug-new-mechanism-action-treatment-schizophrenia",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Es la desorganización conductual un síntoma negativo?",
+     "r": "No. Son negativos la alogia, la abulia, la anhedonia y el aplanamiento afectivo."
+    },
+    {
+     "p": "¿Es el inicio agudo de mal pronóstico en la esquizofrenia?",
+     "r": "No. Es de buen pronóstico."
+    },
+    {
+     "p": "¿Qué es la acatisia y cómo se trata?",
+     "r": "Inquietud motora que impide estar sentado; betabloqueantes o benzodiacepinas."
+    },
+    {
+     "p": "¿Qué control exige la clozapina?",
+     "r": "Hemogramas por riesgo de agranulocitosis."
+    },
+    {
+     "p": "¿Cuándo empieza la psicosis puerperal?",
+     "r": "En las primeras semanas tras el parto. Exige ingreso."
+    },
+    {
+     "p": "¿Sobre qué receptores actúa la xanomelina-trospio aprobada en 2024?",
+     "r": "Sobre receptores colinérgicos (muscarínicos), no dopaminérgicos."
+    }
+   ]
   },
   {
    "id": "psiq-08",
@@ -614,7 +1216,96 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Concepto y grupos",
+     "puntos": [
+      "Un trastorno de personalidad es un patrón rígido y duradero de conducta que causa malestar o deterioro.",
+      "Empieza en la adolescencia o al inicio de la edad adulta.",
+      "El grupo A es raro o excéntrico: paranoide, esquizoide y esquizotípico.",
+      "El grupo B es dramático: antisocial, límite, histriónico y narcisista.",
+      "El grupo C es ansioso: evitativo, dependiente y obsesivo-compulsivo."
+     ]
+    },
+    {
+     "titulo": "Trastorno límite",
+     "puntos": [
+      "Impulsividad, autolesiones, relaciones inestables y gestos autolíticos repetidos indican trastorno límite.",
+      "Son típicos los cambios de humor marcados a lo largo del día.",
+      "Presenta sensación crónica de vacío, ira intensa y miedo al abandono.",
+      "Puede tener ideas paranoides transitorias o síntomas disociativos con el estrés."
+     ]
+    },
+    {
+     "titulo": "Trastorno antisocial",
+     "puntos": [
+      "Desprecia y viola los derechos de los demás desde la adolescencia.",
+      "Son propias la falta de remordimientos y la incapacidad de planificar.",
+      "El diagnóstico exige 18 años y trastorno de conducta antes de los 15."
+     ]
+    },
+    {
+     "titulo": "Personalidad obsesiva",
+     "puntos": [
+      "Es perfeccionista, rígida, escrupulosa y preocupada por el orden y las normas.",
+      "Suele ser tacaña y dedicada en exceso al trabajo. La generosidad no es típica.",
+      "Se diferencia del TOC porque no hay obsesiones ni compulsiones, y los rasgos son egosintónicos."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "El tratamiento principal es la psicoterapia estructurada.",
+      "En el trastorno límite destaca la terapia dialéctico-conductual.",
+      "Los fármacos solo tratan síntomas concretos y de forma temporal.",
+      "En el trastorno límite se evitan las benzodiacepinas por el riesgo de desinhibición y abuso.",
+      "Las comorbilidades frecuentes son depresión, consumo de sustancias y trastornos de la conducta alimentaria."
+     ]
+    },
+    {
+     "titulo": "Trampas del MIR",
+     "puntos": [
+      "El trastorno límite no es una forma de trastorno bipolar: sus cambios de humor duran horas, no semanas.",
+      "El trastorno esquizotípico tiene ideas extrañas y pensamiento mágico, pero sin psicosis franca.",
+      "El trastorno evitativo desea relacionarse pero teme el rechazo. El esquizoide no desea relacionarse."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía de la APA de 2024 recomienda una psicoterapia estructurada para el trastorno límite. Ningún fármaco trata sus síntomas nucleares, y la medicación debe ser limitada en el tiempo.",
+     "fuente": "APA 2024 · Updated Borderline Personality Disorder Guideline",
+     "url": "https://www.psychiatry.org/News-room/News-Releases/Updated-Borderline-Personality-Disorder-Guideline",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Impulsividad, autolesiones y relaciones inestables: ¿diagnóstico?",
+     "r": "Trastorno de personalidad límite."
+    },
+    {
+     "p": "¿Qué patrón de humor es típico del trastorno límite?",
+     "r": "Cambios de humor marcados a lo largo del día."
+    },
+    {
+     "p": "¿Es la generosidad típica de la personalidad obsesiva?",
+     "r": "No. Es perfeccionista, rígida y escrupulosa."
+    },
+    {
+     "p": "¿Qué rasgos son propios del trastorno antisocial?",
+     "r": "Falta de remordimientos e incapacidad de planificar."
+    },
+    {
+     "p": "¿A qué grupo pertenece el trastorno límite?",
+     "r": "Al grupo B (dramático)."
+    },
+    {
+     "p": "Según la APA 2024, ¿hay algún fármaco eficaz para los síntomas nucleares del trastorno límite?",
+     "r": "No. El tratamiento base es la psicoterapia estructurada."
+    }
+   ]
   },
   {
    "id": "psiq-09",
@@ -666,7 +1357,97 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Anorexia nerviosa",
+     "puntos": [
+      "Combina restricción de la ingesta, peso muy bajo, miedo a engordar y alteración de la imagen corporal.",
+      "Tiene un tipo restrictivo y otro con atracones y conductas purgativas.",
+      "Es más frecuente en mujeres adolescentes.",
+      "El paciente niega la gravedad del bajo peso y suele tener poca conciencia de enfermedad.",
+      "Tiene la mortalidad más alta de los trastornos psiquiátricos, por complicaciones médicas y suicidio."
+     ]
+    },
+    {
+     "titulo": "Hallazgos de la anorexia",
+     "puntos": [
+      "Cursa con bradicardia, hipotensión e hipotermia por adaptación al ayuno.",
+      "Aparece lanugo, piel seca y amenorrea.",
+      "Las gonadotropinas y los estrógenos están bajos por hipogonadismo hipotalámico.",
+      "El cortisol y la GH suelen estar altos, y la T3 baja."
+     ]
+    },
+    {
+     "titulo": "Bulimia nerviosa",
+     "puntos": [
+      "Combina atracones recurrentes con conductas compensatorias como vómitos o laxantes.",
+      "El peso suele ser normal, a diferencia de la anorexia.",
+      "Se basa en una disfunción serotoninérgica; por eso responde a ISRS como la fluoxetina.",
+      "Los vómitos producen hipertrofia parotídea, erosión dental y signo de Russell."
+     ]
+    },
+    {
+     "titulo": "Alteraciones analíticas",
+     "puntos": [
+      "Los vómitos causan alcalosis metabólica hipoclorémica.",
+      "También causan hipopotasemia, no hiperpotasemia.",
+      "No causan acidosis hiperclorémica; esta sugiere abuso de laxantes.",
+      "La amilasa sérica puede subir por la hipertrofia parotídea."
+     ]
+    },
+    {
+     "titulo": "Ingreso y tratamiento",
+     "puntos": [
+      "La anorexia se hospitaliza con más frecuencia que la bulimia.",
+      "La anorexia grave con IMC muy bajo se ingresa para recuperar peso primero.",
+      "La psicoterapia se hace después, cuando mejora el estado físico.",
+      "La realimentación debe ser gradual para evitar el síndrome de realimentación con hipofosfatemia.",
+      "En adolescentes con anorexia es útil la terapia familiar.",
+      "La bulimia se trata con TCC y fluoxetina, casi siempre de forma ambulatoria."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía de la APA de 2023 recomienda en la bulimia terapia cognitivo-conductual con fluoxetina a 60 mg/día. En la anorexia pide renutrición vigilada con psicoterapia.",
+     "fuente": "APA 2023 · Practice Guideline for the Treatment of Patients With Eating Disorders (resumen AFP 2024)",
+     "url": "https://www.aafp.org/afp/2024/0200/practice-guidelines-eating-disorders",
+     "anio": 2023
+    },
+    {
+     "texto": "Para el trastorno por atracón, la misma guía propone TCC o terapia interpersonal, y antidepresivos o lisdexanfetamina si se necesita fármaco.",
+     "fuente": "APA 2023 · Practice Guideline for the Treatment of Patients With Eating Disorders (resumen AFP 2024)",
+     "url": "https://www.aafp.org/afp/2024/0200/practice-guidelines-eating-disorders",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué alteración del potasio causan los vómitos de la bulimia?",
+     "r": "Hipopotasemia, con alcalosis metabólica hipoclorémica."
+    },
+    {
+     "p": "¿Taquicardia o bradicardia en la anorexia?",
+     "r": "Bradicardia."
+    },
+    {
+     "p": "¿Cómo están las gonadotropinas en la anorexia?",
+     "r": "Bajas."
+    },
+    {
+     "p": "Anorexia con IMC muy bajo: ¿qué va primero?",
+     "r": "Ingreso para recuperar peso; la psicoterapia va después."
+    },
+    {
+     "p": "¿En qué disfunción se basa la bulimia?",
+     "r": "Disfunción serotoninérgica."
+    },
+    {
+     "p": "¿Qué dosis de fluoxetina recomienda la APA 2023 en la bulimia?",
+     "r": "60 mg/día, junto a TCC."
+    }
+   ]
   },
   {
    "id": "psiq-10",
@@ -720,7 +1501,95 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fármacos aversivos y anticraving",
+     "puntos": [
+      "Disulfiram y cianamida inhiben la aldehído deshidrogenasa y acumulan acetaldehído.",
+      "Así aumentan el efecto tóxico del alcohol y desmotivan el consumo.",
+      "La reacción causa rubor, cefalea, náuseas, taquicardia e hipotensión.",
+      "El acamprosato ayuda a mantener la abstinencia en alcohólicos ya desintoxicados.",
+      "La naltrexona reduce el deseo y los días de consumo intenso."
+     ]
+    },
+    {
+     "titulo": "Abstinencia alcohólica",
+     "puntos": [
+      "Empieza a las 6-24 horas con temblor, sudoración, ansiedad y taquicardia.",
+      "Las convulsiones aparecen hacia las 12-48 horas.",
+      "El delirium tremens aparece a los 2-4 días con confusión, alucinaciones e hiperactividad autonómica.",
+      "Se trata con benzodiacepinas de vida media larga, como el diazepam, y clometiazol.",
+      "Se da tiamina antes de la glucosa para prevenir la encefalopatía de Wernicke."
+     ]
+    },
+    {
+     "titulo": "Comorbilidad del alcoholismo",
+     "puntos": [
+      "El trastorno por consumo de alcohol tiene mucha comorbilidad psiquiátrica: depresión, ansiedad y otras drogas.",
+      "El delirio celotípico obliga a sospechar alcoholismo.",
+      "La alucinosis alcohólica cursa con alucinaciones auditivas y conciencia clara."
+     ]
+    },
+    {
+     "titulo": "Cocaína",
+     "puntos": [
+      "La cocaína es un simpaticomimético que bloquea la recaptación de catecolaminas.",
+      "Produce taquicardia, midriasis, diaforesis, hipertensión e hipertermia, no hipotermia.",
+      "El dolor torácico se debe a vasoespasmo coronario y puede ser un infarto.",
+      "En el dolor torácico por cocaína se evitan los betabloqueantes y se usan benzodiacepinas."
+     ]
+    },
+    {
+     "titulo": "Opiáceos",
+     "puntos": [
+      "La intoxicación causa miosis, depresión respiratoria y coma; se revierte con naloxona.",
+      "La abstinencia causa bostezos, lagrimeo, rinorrea, midriasis, mialgias, náuseas y diarrea.",
+      "La abstinencia de opiáceos es muy molesta pero rara vez es grave.",
+      "El mantenimiento usa metadona o buprenorfina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Una revisión de 2024 en American Family Physician da evidencia fuerte a naltrexona y gabapentina para reducir el consumo intenso. Señala poca eficacia del disulfiram sin toma supervisada.",
+     "fuente": "AFP 2024 · Medications for Alcohol Use Disorder",
+     "url": "https://www.aafp.org/pubs/afp/issues/2024/0100/alcohol-use-disorder.html",
+     "anio": 2024
+    },
+    {
+     "texto": "La misma revisión da evidencia fuerte al acamprosato para evitar la recaída en pacientes ya abstinentes. Destaca que solo el 1,6 % de los afectados en EE. UU. recibió fármacos en 2019.",
+     "fuente": "AFP 2024 · Medications for Alcohol Use Disorder",
+     "url": "https://www.aafp.org/pubs/afp/issues/2024/0100/alcohol-use-disorder.html",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo actúan disulfiram y cianamida?",
+     "r": "Aumentan el efecto tóxico del alcohol (acúmulo de acetaldehído) y desmotivan el consumo."
+    },
+    {
+     "p": "¿Cómo se trata el delirium tremens?",
+     "r": "Benzodiacepinas de vida media larga y clometiazol."
+    },
+    {
+     "p": "¿Para qué sirve el acamprosato?",
+     "r": "Para mantener la abstinencia en alcohólicos desintoxicados."
+    },
+    {
+     "p": "¿Produce hipotermia la cocaína?",
+     "r": "No. Produce taquicardia, midriasis, diaforesis e hipertermia."
+    },
+    {
+     "p": "Bostezos, lagrimeo, midriasis y mialgias: ¿diagnóstico?",
+     "r": "Abstinencia de opiáceos."
+    },
+    {
+     "p": "¿Es eficaz el disulfiram sin supervisión, según la revisión AFP 2024?",
+     "r": "Hay poca evidencia de eficacia fuera de la toma supervisada."
+    }
+   ]
   },
   {
    "id": "psiq-11",
@@ -765,7 +1634,98 @@
      "nota": "El cuadro sugiere más demencia frontotemporal."
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Delirium",
+     "puntos": [
+      "El delirium es un síndrome confusional agudo de origen orgánico.",
+      "Cursa con alteración de la atención y del nivel de conciencia.",
+      "La fluctuación del nivel de alerta lo distingue de la demencia.",
+      "Empeora por la noche y suele ser reversible si se trata la causa."
+     ]
+    },
+    {
+     "titulo": "Clínica y causas del delirium",
+     "puntos": [
+      "Alucinaciones, sobre todo visuales, con alteración de la conciencia indican estado confusional.",
+      "Las causas frecuentes son infecciones, fármacos, alteraciones metabólicas y abstinencias.",
+      "El tratamiento es corregir la causa y aplicar medidas ambientales.",
+      "Si hay agitación peligrosa se usa haloperidol a dosis bajas. Las benzodiacepinas se reservan para abstinencias."
+     ]
+    },
+    {
+     "titulo": "Demencia",
+     "puntos": [
+      "La demencia es un deterioro cognitivo adquirido, crónico y progresivo.",
+      "Desorientación y amnesia con conciencia normal en un anciano orientan a demencia.",
+      "El inicio es insidioso y la atención se conserva en fases iniciales."
+     ]
+    },
+    {
+     "titulo": "Alzheimer frente a demencia frontotemporal",
+     "puntos": [
+      "El Alzheimer empieza con pérdida de memoria reciente.",
+      "La demencia frontotemporal empieza antes de los 65 años con cambios de conducta.",
+      "Son típicas la desinhibición, la apatía y la pérdida de empatía, con memoria inicial preservada.",
+      "El examen MIR dio Alzheimer ante desinhibición y apatía a los 59 años. El cuadro sugiere más demencia frontotemporal."
+     ]
+    },
+    {
+     "titulo": "Síntomas conductuales",
+     "puntos": [
+      "Primero se usan medidas no farmacológicas y se buscan causas tratables.",
+      "La risperidona está aprobada para la agitación y la psicosis grave en el Alzheimer.",
+      "Los antipsicóticos aumentan la mortalidad en ancianos con demencia; se usan a dosis bajas y poco tiempo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA aprobó en 2023 el brexpiprazol para la agitación asociada a demencia por Alzheimer. Mantiene la advertencia de mayor mortalidad con antipsicóticos en ancianos con demencia.",
+     "fuente": "FDA 2023 · FDA approves first drug to treat agitation symptoms associated with dementia due to Alzheimer's disease",
+     "url": "https://fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-agitation-symptoms-associated-dementia-due-alzheimers-disease",
+     "anio": 2023
+    },
+    {
+     "texto": "La EMA recomendó en 2024 el lecanemab para el Alzheimer precoz en pacientes con una o ninguna copia de ApoE4. Exige resonancias seriadas por riesgo de ARIA.",
+     "fuente": "EMA 2024 · Leqembi recommended for treatment of early Alzheimer's disease",
+     "url": "https://www.ema.europa.eu/en/news/leqembi-recommended-treatment-early-alzheimers-disease",
+     "anio": 2024
+    },
+    {
+     "texto": "El DSM-5-TR reformula el criterio A del delirium: cambia la orientación por la reducción de la conciencia del entorno.",
+     "fuente": "World Psychiatry 2022 · DSM-5-TR: overview of what's new and what's changed",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9077590",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué distingue el delirium de la demencia?",
+     "r": "La fluctuación del nivel de alerta."
+    },
+    {
+     "p": "Alucinaciones con alteración de la conciencia: ¿qué indican?",
+     "r": "Un estado confusional (delirium)."
+    },
+    {
+     "p": "¿Qué antipsicótico está aprobado para la agitación grave en el Alzheimer?",
+     "r": "La risperidona."
+    },
+    {
+     "p": "Desinhibición y apatía a los 59 años con memoria conservada: ¿qué demencia sugiere?",
+     "r": "Demencia frontotemporal."
+    },
+    {
+     "p": "Desorientación y amnesia con conciencia normal en un anciano: ¿qué orientan?",
+     "r": "Demencia."
+    },
+    {
+     "p": "¿Qué pacientes excluye la EMA del tratamiento con lecanemab?",
+     "r": "Los homocigotos ApoE4 (dos copias), por su mayor riesgo de ARIA."
+    }
+   ]
   }
  ],
  "asignacion": {
