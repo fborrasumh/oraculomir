@@ -208,6 +208,20 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Trasplante renal](nefro/nefro-13.md) · 7 preguntas · 0.2 previstas
 - [Nefropatías hereditarias y pediátricas](nefro/nefro-14.md) · 5 preguntas · 0.2 previstas
 
+## Psiquiatría · 6.5 preguntas previstas en 2027
+
+- [Psicopatología, entrevista y evaluación](psiq/psiq-01.md) · 10 preguntas · 0.3 previstas
+- [Trastornos de ansiedad, estrés y adaptación](psiq/psiq-02.md) · 16 preguntas · 0.7 previstas
+- [TOC y trastornos relacionados](psiq/psiq-03.md) · 10 preguntas · 0.3 previstas
+- [Trastornos somatomorfos y conversivos](psiq/psiq-04.md) · 4 preguntas · 0.1 previstas
+- [Trastornos depresivos y suicidio](psiq/psiq-05.md) · 20 preguntas · 1.1 previstas
+- [Trastorno bipolar y litio](psiq/psiq-06.md) · 20 preguntas · 1.1 previstas
+- [Esquizofrenia y otras psicosis](psiq/psiq-07.md) · 20 preguntas · 1.2 previstas
+- [Trastornos de la personalidad](psiq/psiq-08.md) · 9 preguntas · 0.4 previstas
+- [Trastornos de la conducta alimentaria](psiq/psiq-09.md) · 7 preguntas · 0.6 previstas
+- [Adicciones](psiq/psiq-10.md) · 8 preguntas · 0.5 previstas
+- [Delirium y demencia](psiq/psiq-11.md) · 7 preguntas · 0.3 previstas
+
 ## Hematología · 6.2 preguntas previstas en 2027
 
 - [Anemia ferropénica y metabolismo del hierro](hemato/hemato-01.md) · 10 preguntas · 0.6 previstas

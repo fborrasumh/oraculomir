@@ -1,0 +1,904 @@
+{
+ "asig": "psiq",
+ "temas": [
+  {
+   "id": "psiq-01",
+   "nombre": "Psicopatología, entrevista y evaluación",
+   "resumen": "Síntomas psicopatológicos básicos, entrevista clínica, neuroimagen, terapia combinada y evaluación del TDAH. El MIR pregunta definiciones de síntomas.",
+   "hechos": [
+    {
+     "texto": "La desorganización del pensamiento es un discurso sin idea directriz con fragmentos comprensibles. Es típica de la esquizofrenia.",
+     "preguntas": [
+      "2015-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estereotipia es la repetición reiterada e innecesaria de un acto.",
+     "preguntas": [
+      "2015-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estupor es una alteración de la conciencia con mutismo y poca actividad motora. No revierte con estímulos moderados.",
+     "preguntas": [
+      "2014-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estupor puede darse en la melancolía. En neurología precede al coma.",
+     "preguntas": [
+      "2014-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante un paciente enfadado, la mejor intervención es invitarle a sentarse y ofrecer ayuda.",
+     "preguntas": [
+      "2012-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La recaída psicótica al suspender el tratamiento no indica neuroimagen. Sí la indican el inicio después de los 50 años, las convulsiones y los síntomas atípicos.",
+     "preguntas": [
+      "2022-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La terapia combinada con psicofármacos y psicoterapia da mejores resultados que cada una por separado.",
+     "preguntas": [
+      "2023-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Antes de dar psicoestimulantes en el TDAH se hace exploración física, tensión arterial, pulso, peso y talla.",
+     "preguntas": [
+      "2011-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante sospecha de TDAH en un niño, primero se entrevista al niño y se pide información escolar.",
+     "preguntas": [
+      "2018-206"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "psiq-02",
+   "nombre": "Trastornos de ansiedad, estrés y adaptación",
+   "resumen": "Crisis de angustia, agorafobia, fobias, TAG, estrés agudo, TEPT, trastorno adaptativo y duelo. El MIR pregunta sobre todo el diagnóstico diferencial en casos clínicos.",
+   "hechos": [
+    {
+     "texto": "La crisis de angustia es un episodio brusco de taquicardia, disnea, dolor torácico y miedo a morir, que se autolimita.",
+     "preguntas": [
+      "2011-146",
+      "2013-170",
+      "2022-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las crisis de angustia recurrentes e inesperadas definen el trastorno de pánico, no el TAG.",
+     "preguntas": [
+      "2009-158",
+      "2022-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el diagnóstico diferencial de la crisis de pánico entran feocromocitoma, tirotoxicosis, hipoglucemia, taquicardias, anfetaminas y abstinencias. El TEPT no entra.",
+     "preguntas": [
+      "2013-170",
+      "2022-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La agorafobia es el miedo a lugares donde una crisis no tendría ayuda. Aparece a menudo tras crisis de angustia.",
+     "preguntas": [
+      "2018-204",
+      "2019-232",
+      "2022-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Síntomas ansiosodepresivos tras un estresante identificable, sin criterios de otro trastorno, indican trastorno adaptativo.",
+     "preguntas": [
+      "2011-144",
+      "2015-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El TAG es una preocupación excesiva y persistente con inquietud, tensión y agotamiento.",
+     "preguntas": [
+      "2024-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El TAG no tratado se complica con alcohol, depresión, trastornos psicosomáticos y suicidio. No con psicosis.",
+     "preguntas": [
+      "2014-222",
+      "2009-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Recuerdos vívidos, pesadillas e hiperactivación a los dos días del trauma indican reacción aguda de estrés.",
+     "preguntas": [
+      "2025-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los criterios del TEPT incluyen reexperimentación, evitación y disociación. No incluyen alteración del control de impulsos.",
+     "preguntas": [
+      "2019-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El miedo a actuar en público con temor a la humillación es una fobia social de ejecución.",
+     "preguntas": [
+      "2015-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fobia a la sangre con desmayo es una fobia simple y se trata con terapia cognitivo-conductual.",
+     "preguntas": [
+      "2018-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El duelo al mes de la pérdida no se trata con antidepresivos. Se revisa en 1 o 2 meses.",
+     "preguntas": [
+      "2022-094"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "psiq-03",
+   "nombre": "TOC y trastornos relacionados",
+   "resumen": "Clínica y tratamiento del TOC, trastorno dismórfico corporal y síndrome de Gilles de la Tourette. El MIR pregunta qué es y qué no es típico del TOC.",
+   "hechos": [
+    {
+     "texto": "En el TOC el paciente conserva la introspección y reconoce sus ideas como absurdas.",
+     "preguntas": [
+      "2009-157",
+      "2016-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La compulsión es una conducta incoercible que el paciente reconoce absurda y que alivia la ansiedad.",
+     "preguntas": [
+      "2016-225",
+      "2019-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las obsesiones típicas son contaminación, duda patológica, simetría y pensamientos sexuales. Los fonemas no son obsesiones.",
+     "preguntas": [
+      "2015-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El TOC se trata con ISRS o clomipramina y terapia conductual. La respuesta a ISRS no llega al 90 %.",
+     "preguntas": [
+      "2019-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DSM-5 saca el TOC de los trastornos de ansiedad.",
+     "preguntas": [
+      "2023-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno dismórfico corporal es la preocupación por un defecto físico inexistente. El DSM-5 lo incluye en el grupo del TOC.",
+     "preguntas": [
+      "2016-222",
+      "2021-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tics bucofonatorios son patognomónicos del síndrome de Gilles de la Tourette.",
+     "preguntas": [
+      "2012-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Compulsiones con tics motores y vocales múltiples en un adolescente orientan a síndrome de Gilles de la Tourette.",
+     "preguntas": [
+      "2017-189"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "psiq-04",
+   "nombre": "Trastornos somatomorfos y conversivos",
+   "resumen": "Conversión y somatización. El MIR pregunta el caso clínico y el pronóstico de la conversión.",
+   "hechos": [
+    {
+     "texto": "Una parálisis brusca tras un estrés, con indiferencia afectiva, indica trastorno conversivo.",
+     "preguntas": [
+      "2012-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las convulsiones y los temblores no son factores de buen pronóstico en la conversión. Sí lo son el inicio agudo y el estresante claro.",
+     "preguntas": [
+      "2014-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un CI alto y la ausencia de otros trastornos y procesos legales son de buen pronóstico en la conversión.",
+     "preguntas": [
+      "2014-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Múltiples síntomas físicos de larga evolución sin causa médica indican trastorno de somatización.",
+     "preguntas": [
+      "2016-224"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "psiq-05",
+   "nombre": "Trastornos depresivos y suicidio",
+   "resumen": "Diagnóstico de la depresión mayor, depresión del anciano, tratamiento antidepresivo, TEC y riesgo suicida. El MIR pregunta el diagnóstico en casos y la elección del fármaco.",
+   "hechos": [
+    {
+     "texto": "Ánimo deprimido, anhedonia, pérdida de peso, culpa y despertar precoz durante semanas indican episodio depresivo mayor.",
+     "preguntas": [
+      "2012-158",
+      "2014-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anhedonia es uno de los dos síntomas principales de la depresión mayor en el DSM-5.",
+     "preguntas": [
+      "2024-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Depresión con ideas delirantes de culpa o perjuicio indica episodio depresivo grave con síntomas psicóticos.",
+     "preguntas": [
+      "2013-169",
+      "2023-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La depresión melancólica empeora por la mañana. El test de supresión con dexametasona se usa en la depresión endógena.",
+     "preguntas": [
+      "2023-090",
+      "2009-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el anciano se evita la amitriptilina. La pseudodemencia depresiva se trata con un ISRS como la sertralina.",
+     "preguntas": [
+      "2021-085",
+      "2015-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el anciano deprimido se descartan fármacos, enfermedad orgánica y pseudodemencia. La desorientación no orienta a demencia.",
+     "preguntas": [
+      "2017-186",
+      "2022-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un ISRS como el citalopram es el tratamiento adecuado de la depresión.",
+     "preguntas": [
+      "2011-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras un primer episodio depresivo, el antidepresivo se mantiene al menos seis meses tras la remisión.",
+     "preguntas": [
+      "2023-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metilfenidato no trata la depresión con ansiedad y astenia.",
+     "preguntas": [
+      "2019-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La TEC se indica en depresión grave del anciano, depresión en el embarazo y esquizofrenia aguda. No en la agorafobia.",
+     "preguntas": [
+      "2020-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estimulación magnética transcraneal repetitiva está indicada en la depresión resistente.",
+     "preguntas": [
+      "2022-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Preguntar directamente por el suicidio no influye en el riesgo de intento. Las autolesiones son el principal indicador de riesgo.",
+     "preguntas": [
+      "2013-172",
+      "2025-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un estresante de larga duración tiene menos riesgo suicida que las drogas, el pánico o la edad avanzada.",
+     "preguntas": [
+      "2022-096"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "psiq-06",
+   "nombre": "Trastorno bipolar y litio",
+   "resumen": "Manía, hipomanía, comorbilidad, tratamiento agudo y de mantenimiento, litio y embarazo. El MIR pregunta sobre todo los controles y efectos del litio.",
+   "hechos": [
+    {
+     "texto": "El litio exige controlar la función tiroidea y renal.",
+     "preguntas": [
+      "2009-161",
+      "2015-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El litio tiene un margen terapéutico estrecho y produce temblor postural fino.",
+     "preguntas": [
+      "2021-083",
+      "2012-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El litio reduce mucho las tasas de suicidio.",
+     "preguntas": [
+      "2026-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipomanía no tiene síntomas psicóticos. Se busca en la anamnesis del paciente deprimido.",
+     "preguntas": [
+      "2021-086",
+      "2009-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un antidepresivo puede inducir hipomanía en un paciente con depresión.",
+     "preguntas": [
+      "2016-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La comorbilidad más frecuente del trastorno bipolar es la dependencia de alcohol.",
+     "preguntas": [
+      "2019-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La manía sin conciencia de enfermedad requiere ingreso, involuntario si el paciente se niega.",
+     "preguntas": [
+      "2017-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la manía el bupropion no está indicado.",
+     "preguntas": [
+      "2014-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la manía aguda el litio actúa más despacio que los antipsicóticos. La TEC sirve en casos graves o resistentes.",
+     "preguntas": [
+      "2024-082",
+      "2022-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clozapina no está aprobada por la FDA para la manía aguda.",
+     "preguntas": [
+      "2018-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Litio, valproato y carbamazepina son de mantenimiento. El clorazepato no.",
+     "preguntas": [
+      "2023-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el embarazo se consideran más seguros la olanzapina y la lamotrigina con terapia cognitivo-conductual.",
+     "preguntas": [
+      "2023-053",
+      "2025-076"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "psiq-07",
+   "nombre": "Esquizofrenia y otras psicosis",
+   "resumen": "Síntomas, formas clínicas, pronóstico, trastorno delirante, psicosis puerperal y efectos de los antipsicóticos. El MIR pregunta síntomas negativos, pronóstico y acatisia.",
+   "hechos": [
+    {
+     "texto": "La desorganización conductual no es un síntoma negativo. Son negativos la alogia, la abulia, la anhedonia y el aplanamiento afectivo.",
+     "preguntas": [
+      "2009-164",
+      "2019-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Son de mal pronóstico el inicio temprano, los síntomas negativos, la agresividad y la ausencia de síntomas depresivos. El inicio agudo no.",
+     "preguntas": [
+      "2016-220",
+      "2025-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acatisia es una inquietud motora que impide estar sentado. Se trata con betabloqueantes o benzodiacepinas.",
+     "preguntas": [
+      "2018-201",
+      "2021-087",
+      "2023-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno delirante tiene un delirio estructurado y creíble, sin alucinaciones ni desorganización.",
+     "preguntas": [
+      "2012-160",
+      "2018-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La paranoia aparece más tarde que la esquizofrenia. En la esquizofrenia el Yo está más desestructurado.",
+     "preguntas": [
+      "2013-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los mecanismos de defensa del trastorno delirante son proyección, negación y formación reactiva. No regresión.",
+     "preguntas": [
+      "2025-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La forma paranoide predomina en trastornos del pensamiento y sensoperceptivos. La simple tiene síntomas negativos sin psicosis previa.",
+     "preguntas": [
+      "2012-155",
+      "2017-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Retraimiento de meses, delirio de conspiración y actitud de escucha indican esquizofrenia.",
+     "preguntas": [
+      "2026-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El inicio precoz de la esquizofrenia es más frecuente en varones. Son frecuentes los signos neurológicos menores.",
+     "preguntas": [
+      "2024-083",
+      "2009-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clozapina exige hemogramas por riesgo de agranulocitosis. El síndrome metabólico es más frecuente con atípicos.",
+     "preguntas": [
+      "2021-084",
+      "2023-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La psicosis puerperal suele empezar en las primeras semanas tras el parto, no a partir de la cuarta. Exige ingreso.",
+     "preguntas": [
+      "2026-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El TOC no entra en el diagnóstico diferencial de un cuadro delirante agudo.",
+     "preguntas": [
+      "2014-225"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "psiq-08",
+   "nombre": "Trastornos de la personalidad",
+   "resumen": "Personalidad límite, antisocial y obsesiva. El MIR pregunta sobre todo el caso clínico del trastorno límite.",
+   "hechos": [
+    {
+     "texto": "Impulsividad, autolesiones, relaciones inestables y gestos autolíticos repetidos indican trastorno de personalidad límite.",
+     "preguntas": [
+      "2009-159",
+      "2012-156",
+      "2014-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el trastorno límite son típicos los cambios de humor marcados a lo largo del día.",
+     "preguntas": [
+      "2026-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La personalidad obsesiva es perfeccionista, rígida y escrupulosa. No es típica la generosidad.",
+     "preguntas": [
+      "2016-218",
+      "2024-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La falta de remordimientos y la incapacidad de planificar son propias del trastorno antisocial.",
+     "preguntas": [
+      "2016-221"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "psiq-09",
+   "nombre": "Trastornos de la conducta alimentaria",
+   "resumen": "Anorexia y bulimia nerviosa: clínica, analítica y tratamiento. El MIR pregunta los hallazgos analíticos y el ingreso.",
+   "hechos": [
+    {
+     "texto": "Los vómitos de la bulimia causan hipopotasemia, no hiperpotasemia, ni acidosis hiperclorémica.",
+     "preguntas": [
+      "2013-168",
+      "2018-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anorexia grave con IMC muy bajo se ingresa para recuperar peso primero y hacer psicoterapia después.",
+     "preguntas": [
+      "2026-063",
+      "2017-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anorexia se hospitaliza con más frecuencia que la bulimia.",
+     "preguntas": [
+      "2017-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anorexia cursa con bradicardia, no taquicardia, lanugo y gonadotropinas bajas.",
+     "preguntas": [
+      "2025-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una forma de anorexia cursa con atracones y conductas purgativas.",
+     "preguntas": [
+      "2023-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bulimia se basa en una disfunción serotoninérgica.",
+     "preguntas": [
+      "2024-085"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "psiq-10",
+   "nombre": "Adicciones",
+   "resumen": "Alcohol, cocaína y opiáceos: intoxicación, abstinencia y tratamiento. El MIR pregunta el disulfiram y la abstinencia alcohólica.",
+   "hechos": [
+    {
+     "texto": "Disulfiram y cianamida aumentan el efecto tóxico del alcohol y desmotivan el consumo.",
+     "preguntas": [
+      "2012-234",
+      "2013-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La abstinencia alcohólica con delirium se trata con benzodiacepinas de vida media larga y clometiazol.",
+     "preguntas": [
+      "2022-093",
+      "2026-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acamprosato ayuda a mantener la abstinencia en alcohólicos desintoxicados.",
+     "preguntas": [
+      "2024-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trastorno por consumo de alcohol tiene mucha comorbilidad psiquiátrica. El delirio celotípico obliga a sospechar alcoholismo.",
+     "preguntas": [
+      "2026-060",
+      "2016-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cocaína produce taquicardia, midriasis, diaforesis y dolor torácico, no hipotermia.",
+     "preguntas": [
+      "2015-154",
+      "2026-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bostezos, lagrimeo, midriasis, mialgias y náuseas indican abstinencia de opiáceos.",
+     "preguntas": [
+      "2024-087"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "psiq-11",
+   "nombre": "Delirium y demencia",
+   "resumen": "Diferencia entre delirium y demencia y manejo de síntomas conductuales. El MIR pregunta la fluctuación del nivel de alerta.",
+   "hechos": [
+    {
+     "texto": "La fluctuación del nivel de alerta distingue el delirium de la demencia.",
+     "preguntas": [
+      "2019-189",
+      "2020-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Alucinaciones con alteración de la conciencia indican un estado confusional.",
+     "preguntas": [
+      "2012-157",
+      "2013-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La risperidona está aprobada para la agitación y psicosis grave en el Alzheimer.",
+     "preguntas": [
+      "2020-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Desorientación y amnesia con conciencia normal en un anciano orientan a demencia.",
+     "preguntas": [
+      "2009-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen dio enfermedad de Alzheimer ante cambios de conducta, desinhibición y apatía a los 59 años.",
+     "preguntas": [
+      "2021-090"
+     ],
+     "nota": "El cuadro sugiere más demencia frontotemporal."
+    }
+   ],
+   "diagrama": ""
+  }
+ ],
+ "asignacion": {
+  "2009-157": "psiq-03",
+  "2009-158": "psiq-02",
+  "2009-159": "psiq-08",
+  "2009-160": "psiq-06",
+  "2009-161": "psiq-06",
+  "2009-162": "psiq-05",
+  "2009-163": "psiq-07",
+  "2009-164": "psiq-07",
+  "2009-165": "psiq-11",
+  "2010-145": "psiq-08",
+  "2010-146": "psiq-05",
+  "2010-147": "psiq-06",
+  "2010-148": "psiq-04",
+  "2010-149": "psiq-07",
+  "2010-150": "psiq-08",
+  "2010-151": "psiq-03",
+  "2010-152": "psiq-01",
+  "2010-153": "psiq-01",
+  "2010-235": "psiq-06",
+  "2011-144": "psiq-02",
+  "2011-145": "psiq-01",
+  "2011-146": "psiq-02",
+  "2011-147": "psiq-05",
+  "2012-078": "psiq-03",
+  "2012-131": "psiq-01",
+  "2012-155": "psiq-07",
+  "2012-156": "psiq-08",
+  "2012-157": "psiq-11",
+  "2012-158": "psiq-05",
+  "2012-159": "psiq-04",
+  "2012-160": "psiq-07",
+  "2012-161": "psiq-06",
+  "2012-234": "psiq-10",
+  "2013-167": "psiq-11",
+  "2013-168": "psiq-09",
+  "2013-169": "psiq-05",
+  "2013-170": "psiq-02",
+  "2013-171": "psiq-10",
+  "2013-172": "psiq-05",
+  "2013-173": "psiq-07",
+  "2014-219": "psiq-08",
+  "2014-220": "psiq-05",
+  "2014-221": "psiq-06",
+  "2014-222": "psiq-02",
+  "2014-223": "psiq-04",
+  "2014-224": "psiq-01",
+  "2014-225": "psiq-07",
+  "2015-150": "psiq-06",
+  "2015-151": "psiq-03",
+  "2015-152": "psiq-02",
+  "2015-153": "psiq-01",
+  "2015-154": "psiq-10",
+  "2015-155": "psiq-05",
+  "2015-156": "psiq-01",
+  "2015-157": "psiq-02",
+  "2016-218": "psiq-08",
+  "2016-219": "psiq-10",
+  "2016-220": "psiq-07",
+  "2016-221": "psiq-08",
+  "2016-222": "psiq-03",
+  "2016-223": "psiq-06",
+  "2016-224": "psiq-04",
+  "2016-225": "psiq-03",
+  "2017-183": "psiq-09",
+  "2017-184": "psiq-07",
+  "2017-186": "psiq-05",
+  "2017-187": "psiq-02",
+  "2017-188": "psiq-06",
+  "2017-189": "psiq-03",
+  "2017-190": "psiq-06",
+  "2018-201": "psiq-07",
+  "2018-202": "psiq-06",
+  "2018-203": "psiq-07",
+  "2018-204": "psiq-02",
+  "2018-205": "psiq-02",
+  "2018-206": "psiq-01",
+  "2018-207": "psiq-09",
+  "2019-184": "psiq-03",
+  "2019-185": "psiq-06",
+  "2019-186": "psiq-07",
+  "2019-188": "psiq-05",
+  "2019-189": "psiq-11",
+  "2019-190": "psiq-02",
+  "2019-232": "psiq-02",
+  "2020-084": "psiq-11",
+  "2020-085": "psiq-11",
+  "2020-086": "psiq-05",
+  "2021-083": "psiq-06",
+  "2021-084": "psiq-07",
+  "2021-085": "psiq-05",
+  "2021-086": "psiq-06",
+  "2021-087": "psiq-07",
+  "2021-088": "psiq-03",
+  "2021-090": "psiq-11",
+  "2022-091": "psiq-01",
+  "2022-093": "psiq-10",
+  "2022-094": "psiq-02",
+  "2022-095": "psiq-02",
+  "2022-096": "psiq-05",
+  "2022-097": "psiq-06",
+  "2022-098": "psiq-05",
+  "2022-099": "psiq-05",
+  "2023-053": "psiq-06",
+  "2023-081": "psiq-09",
+  "2023-087": "psiq-06",
+  "2023-088": "psiq-05",
+  "2023-089": "psiq-05",
+  "2023-090": "psiq-05",
+  "2023-091": "psiq-03",
+  "2023-093": "psiq-07",
+  "2023-094": "psiq-01",
+  "2024-048": "psiq-10",
+  "2024-082": "psiq-06",
+  "2024-083": "psiq-07",
+  "2024-084": "psiq-08",
+  "2024-085": "psiq-09",
+  "2024-087": "psiq-10",
+  "2024-088": "psiq-05",
+  "2024-089": "psiq-02",
+  "2025-072": "psiq-02",
+  "2025-073": "psiq-07",
+  "2025-074": "psiq-07",
+  "2025-075": "psiq-05",
+  "2025-076": "psiq-06",
+  "2025-210": "psiq-09",
+  "2026-058": "psiq-06",
+  "2026-059": "psiq-07",
+  "2026-060": "psiq-10",
+  "2026-061": "psiq-07",
+  "2026-062": "psiq-08",
+  "2026-063": "psiq-09"
+ }
+}
