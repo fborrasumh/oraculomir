@@ -6,135 +6,1093 @@
    "nombre": "Envejecimiento y valoración geriátrica integral",
    "resumen": "Cambios fisiológicos del envejecimiento, síndromes geriátricos y valoración geriátrica integral con sus escalas. El MIR pregunta sobre todo el índice de Barthel y los cambios por órganos.",
    "hechos": [
-    {"texto": "El índice de Barthel mide las ABVD: comer, vestirse, ir al retrete, continencia, deambular y escaleras. No incluye el manejo de la medicación.", "preguntas": ["2017-210", "2026-127"], "nota": ""},
-    {"texto": "Incontinencia urinaria ocasional y supervisión para deambular y subir escaleras dan un Barthel de 85.", "preguntas": ["2026-127"], "nota": ""},
-    {"texto": "Para valorar la dependencia se usan el Barthel para las ABVD y el test de Pfeiffer para el área cognitiva.", "preguntas": ["2026-113"], "nota": ""},
-    {"texto": "La esclerosis de los miocitos cardiacos favorece la insuficiencia cardiaca diastólica, no la sistólica.", "preguntas": ["2018-182"], "nota": ""},
-    {"texto": "Con la edad bajan las nefronas, aumenta la grasa corporal y aparece inmunosenescencia.", "preguntas": ["2018-182"], "nota": ""},
-    {"texto": "La inmunosenescencia reduce el número de linfocitos T.", "preguntas": ["2024-162"], "nota": ""},
-    {"texto": "El envejecimiento renal no reduce el tejido mesangial. Hay calcificación traqueal, atrofia cerebral y menos células marcapaso.", "preguntas": ["2025-029"], "nota": ""},
-    {"texto": "El acortamiento de los telómeros es un hallmark primario del envejecimiento.", "preguntas": ["2026-126"], "nota": ""},
-    {"texto": "La capacidad intrínseca es el conjunto de capacidades físicas y mentales. Su fallo origina discapacidad.", "preguntas": ["2024-157"], "nota": ""},
-    {"texto": "Los síndromes geriátricos son más prevalentes en mayores dependientes e institucionalizados que en hospitalizados. Son multifactoriales.", "preguntas": ["2020-145"], "nota": ""},
-    {"texto": "La valoración funcional no sigue una jerarquía obligada de AVD. En el hospitalizado se usa el estado funcional previo al ingreso.", "preguntas": ["2023-155"], "nota": ""},
-    {"texto": "La VGI eficaz exige liderazgo clínico, escalas estandarizadas y plan interdisciplinar por objetivos. No basta una intervención intensa temporal.", "preguntas": ["2022-167"], "nota": ""}
+    {
+     "texto": "El índice de Barthel mide las ABVD: comer, vestirse, ir al retrete, continencia, deambular y escaleras. No incluye el manejo de la medicación.",
+     "preguntas": [
+      "2017-210",
+      "2026-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Incontinencia urinaria ocasional y supervisión para deambular y subir escaleras dan un Barthel de 85.",
+     "preguntas": [
+      "2026-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para valorar la dependencia se usan el Barthel para las ABVD y el test de Pfeiffer para el área cognitiva.",
+     "preguntas": [
+      "2026-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La esclerosis de los miocitos cardiacos favorece la insuficiencia cardiaca diastólica, no la sistólica.",
+     "preguntas": [
+      "2018-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con la edad bajan las nefronas, aumenta la grasa corporal y aparece inmunosenescencia.",
+     "preguntas": [
+      "2018-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inmunosenescencia reduce el número de linfocitos T.",
+     "preguntas": [
+      "2024-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El envejecimiento renal no reduce el tejido mesangial. Hay calcificación traqueal, atrofia cerebral y menos células marcapaso.",
+     "preguntas": [
+      "2025-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acortamiento de los telómeros es un hallmark primario del envejecimiento.",
+     "preguntas": [
+      "2026-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La capacidad intrínseca es el conjunto de capacidades físicas y mentales. Su fallo origina discapacidad.",
+     "preguntas": [
+      "2024-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los síndromes geriátricos son más prevalentes en mayores dependientes e institucionalizados que en hospitalizados. Son multifactoriales.",
+     "preguntas": [
+      "2020-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La valoración funcional no sigue una jerarquía obligada de AVD. En el hospitalizado se usa el estado funcional previo al ingreso.",
+     "preguntas": [
+      "2023-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La VGI eficaz exige liderazgo clínico, escalas estandarizadas y plan interdisciplinar por objetivos. No basta una intervención intensa temporal.",
+     "preguntas": [
+      "2022-167"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Biología del envejecimiento",
+     "puntos": [
+      "El envejecimiento es la pérdida progresiva de la reserva fisiológica. Reduce la capacidad de respuesta al estrés.",
+      "Los hallmarks primarios causan el daño: inestabilidad genómica, acortamiento de los telómeros, alteraciones epigénicas y pérdida de proteostasis.",
+      "El acortamiento telomérico limita las divisiones celulares y lleva a la senescencia.",
+      "La actualización de 2023 añade autofagia alterada, inflamación crónica y disbiosis intestinal."
+     ]
+    },
+    {
+     "titulo": "Cambios por órganos",
+     "puntos": [
+      "Corazón: la rigidez y la fibrosis del miocardio alteran la relajación. Favorecen la insuficiencia cardiaca diastólica.",
+      "El nodo sinusal pierde células marcapaso. Por eso aumenta la disfunción sinusal.",
+      "Riñón: bajan las nefronas y el filtrado glomerular. El tejido mesangial no disminuye.",
+      "Pulmón: se calcifican los cartílagos traqueales y costales. Aumenta el volumen residual.",
+      "Composición corporal: aumenta la grasa y bajan el agua corporal y la masa magra.",
+      "Inmunosenescencia: el timo involuciona y bajan los linfocitos T, sobre todo los vírgenes."
+     ]
+    },
+    {
+     "titulo": "Capacidad intrínseca y síndromes geriátricos",
+     "puntos": [
+      "La OMS define la capacidad intrínseca como el conjunto de capacidades físicas y mentales de la persona.",
+      "La capacidad funcional resulta de la capacidad intrínseca y del entorno. Su fallo origina discapacidad.",
+      "Los síndromes geriátricos son multifactoriales: caídas, delirium, incontinencia, inmovilidad, úlceras y desnutrición.",
+      "Son más prevalentes en mayores dependientes e institucionalizados que en hospitalizados."
+     ]
+    },
+    {
+     "titulo": "Valoración funcional",
+     "puntos": [
+      "El índice de Barthel mide las ABVD. Puntúa de 0 a 100.",
+      "Incluye comer, lavarse, vestirse, arreglarse, deposición, micción, retrete, traslado, deambulación y escaleras.",
+      "Ejemplo MIR: incontinencia urinaria ocasional y supervisión para deambular y para escaleras restan 15 puntos. Barthel 85.",
+      "El índice de Lawton mide las AIVD: teléfono, dinero, compras y manejo de la medicación.",
+      "La valoración no sigue una jerarquía obligada de AVD. En el hospitalizado se usa el estado funcional previo al ingreso."
+     ]
+    },
+    {
+     "titulo": "Valoración geriátrica integral",
+     "puntos": [
+      "La VGI explora las áreas clínica, funcional, mental y social.",
+      "El test de Pfeiffer cribra el área cognitiva. La escala de Yesavage cribra la depresión.",
+      "La VGI eficaz exige liderazgo clínico, escalas estandarizadas y un plan interdisciplinar por objetivos.",
+      "Trampa MIR: una intervención intensa y temporal sin seguimiento no basta."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La revisión de los hallmarks del envejecimiento en Cell 2023 amplía la lista de nueve a doce.",
+     "fuente": "CNIO 2023 · Hallmarks of aging: an expanding universe (Cell)",
+     "url": "https://www.cnio.es/en/news/the-spectacular-progress-in-research-into-slowing-down-aging-analyzed-in-cell-by-maria-a-blasco-and-other-leading-researchers-in-the-field/",
+     "anio": 2023
+    },
+    {
+     "texto": "La segunda edición del manual ICOPE de la OMS sustituye a la primera. Guía la detección del declive de la capacidad intrínseca en atención primaria.",
+     "fuente": "OMS 2025 · ICOPE: guidance for person-centred assessment and pathways in primary care, 2.ª ed.",
+     "url": "https://www.who.int/publications/i/item/9789240103726",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Incluye el Barthel el manejo de la medicación?",
+     "r": "No. Es una AIVD y la mide el índice de Lawton."
+    },
+    {
+     "p": "Incontinencia urinaria ocasional y supervisión para caminar y escaleras: ¿Barthel?",
+     "r": "85 puntos."
+    },
+    {
+     "p": "¿Qué escalas valoran la dependencia física y el área cognitiva?",
+     "r": "Barthel para las ABVD y Pfeiffer para la cognición."
+    },
+    {
+     "p": "¿Qué tipo de insuficiencia cardiaca favorece el envejecimiento miocárdico?",
+     "r": "La diastólica, por rigidez y fibrosis del miocardio."
+    },
+    {
+     "p": "¿El acortamiento telomérico es un hallmark primario o integrador?",
+     "r": "Primario."
+    },
+    {
+     "p": "¿Cuántos hallmarks del envejecimiento recoge la revisión de 2023?",
+     "r": "Doce."
+    }
+   ]
   },
   {
    "id": "geriatria-02",
    "nombre": "Fragilidad, sarcopenia e inmovilidad",
    "resumen": "Fenotipo de Fried, escalas de fragilidad, SPPB, sarcopenia, malnutrición y síndrome de inmovilidad. El MIR pregunta sobre todo los criterios de Fried y las pruebas de ejecución.",
    "hechos": [
-    {"texto": "Fenotipo de Fried: pérdida de peso, poca energía, poca fuerza, lentitud y baja actividad. Tres o más criterios indican fragilidad.", "preguntas": ["2020-155", "2019-211", "2026-134"], "nota": ""},
-    {"texto": "Con uno o dos criterios de Fried el paciente es prefrágil.", "preguntas": ["2026-134"], "nota": ""},
-    {"texto": "El SPPB evalúa equilibrio, velocidad de la marcha y levantarse de la silla. Requiere pruebas de ejecución.", "preguntas": ["2023-152", "2024-158"], "nota": ""},
-    {"texto": "La puntuación máxima del SPPB es 12 puntos.", "preguntas": ["2026-207"], "nota": ""},
-    {"texto": "La prevalencia de fragilidad aumenta con la edad. La velocidad de la marcha y el Timed Up and Go la detectan.", "preguntas": ["2020-146", "2026-109"], "nota": ""},
-    {"texto": "La Clinical Frailty Scale se basa en el juicio clínico y es la más subjetiva.", "preguntas": ["2022-162"], "nota": ""},
-    {"texto": "La escala FRAIL evalúa fatiga, resistencia, deambulación, enfermedades y pérdida de peso, no aumento de peso.", "preguntas": ["2026-109"], "nota": ""},
-    {"texto": "La sarcopenia es la pérdida de masa y fuerza muscular esquelética.", "preguntas": ["2022-163"], "nota": ""},
-    {"texto": "Masa muscular baja, fuerza baja y marcha lenta definen sarcopenia grave.", "preguntas": ["2024-161", "2023-156"], "nota": ""},
-    {"texto": "Un MNA menor de 17 es un marcador fiable de malnutrición.", "preguntas": ["2014-166"], "nota": ""},
-    {"texto": "La inmovilidad causa hipotensión ortostática, taquicardia, resistencia a insulina, impactación fecal y neumonía aspirativa. No causa insuficiencia cardiaca.", "preguntas": ["2021-174", "2025-150"], "nota": ""},
-    {"texto": "La inmovilidad produce balance nitrogenado negativo.", "preguntas": ["2025-150"], "nota": ""}
+    {
+     "texto": "Fenotipo de Fried: pérdida de peso, poca energía, poca fuerza, lentitud y baja actividad. Tres o más criterios indican fragilidad.",
+     "preguntas": [
+      "2020-155",
+      "2019-211",
+      "2026-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con uno o dos criterios de Fried el paciente es prefrágil.",
+     "preguntas": [
+      "2026-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El SPPB evalúa equilibrio, velocidad de la marcha y levantarse de la silla. Requiere pruebas de ejecución.",
+     "preguntas": [
+      "2023-152",
+      "2024-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La puntuación máxima del SPPB es 12 puntos.",
+     "preguntas": [
+      "2026-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prevalencia de fragilidad aumenta con la edad. La velocidad de la marcha y el Timed Up and Go la detectan.",
+     "preguntas": [
+      "2020-146",
+      "2026-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La Clinical Frailty Scale se basa en el juicio clínico y es la más subjetiva.",
+     "preguntas": [
+      "2022-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La escala FRAIL evalúa fatiga, resistencia, deambulación, enfermedades y pérdida de peso, no aumento de peso.",
+     "preguntas": [
+      "2026-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sarcopenia es la pérdida de masa y fuerza muscular esquelética.",
+     "preguntas": [
+      "2022-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa muscular baja, fuerza baja y marcha lenta definen sarcopenia grave.",
+     "preguntas": [
+      "2024-161",
+      "2023-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un MNA menor de 17 es un marcador fiable de malnutrición.",
+     "preguntas": [
+      "2014-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inmovilidad causa hipotensión ortostática, taquicardia, resistencia a insulina, impactación fecal y neumonía aspirativa. No causa insuficiencia cardiaca.",
+     "preguntas": [
+      "2021-174",
+      "2025-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inmovilidad produce balance nitrogenado negativo.",
+     "preguntas": [
+      "2025-150"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Criterios de Fried\"] --> B[\"Ninguno: robusto\"]\n  A --> C[\"Uno o dos: prefrágil\"]\n  A --> D[\"Tres o más: frágil\"]"
+   "diagrama": "flowchart TD\n  A[\"Criterios de Fried\"] --> B[\"Ninguno: robusto\"]\n  A --> C[\"Uno o dos: prefrágil\"]\n  A --> D[\"Tres o más: frágil\"]",
+   "desarrollo": [
+    {
+     "titulo": "Concepto de fragilidad",
+     "puntos": [
+      "La fragilidad es un estado de vulnerabilidad por baja reserva fisiológica.",
+      "Predice caídas, discapacidad, hospitalización, institucionalización y muerte.",
+      "Es potencialmente reversible. Por eso se busca de forma activa.",
+      "Su prevalencia aumenta con la edad."
+     ]
+    },
+    {
+     "titulo": "Fenotipo de Fried",
+     "puntos": [
+      "Tiene cinco criterios: pérdida de peso no intencionada, agotamiento, poca fuerza de prensión, marcha lenta y baja actividad física.",
+      "Tres o más criterios indican fragilidad. Uno o dos indican prefragilidad. Ninguno indica robustez.",
+      "La escala FRAIL evalúa fatiga, resistencia, deambulación, enfermedades y pérdida de peso.",
+      "Trampa MIR: FRAIL valora la pérdida de peso, no el aumento de peso.",
+      "La Clinical Frailty Scale se basa en el juicio clínico. Es la más subjetiva."
+     ]
+    },
+    {
+     "titulo": "Pruebas de ejecución",
+     "puntos": [
+      "El SPPB evalúa equilibrio, velocidad de la marcha y levantarse cinco veces de la silla.",
+      "Puntúa de 0 a 12. Una puntuación menor de 10 indica fragilidad y riesgo de discapacidad.",
+      "Una velocidad de la marcha menor de 0,8 m/s detecta fragilidad.",
+      "El Timed Up and Go mide el tiempo para levantarse, caminar 3 metros, volver y sentarse."
+     ]
+    },
+    {
+     "titulo": "Sarcopenia",
+     "puntos": [
+      "La sarcopenia es la pérdida de masa y fuerza muscular esquelética.",
+      "Según EWGSOP2, la fuerza baja indica sarcopenia probable. La masa baja la confirma.",
+      "Masa baja, fuerza baja y marcha lenta definen sarcopenia grave.",
+      "La fuerza se mide con dinamómetro de prensión o con la prueba de la silla.",
+      "El tratamiento básico es el ejercicio de resistencia con aporte proteico suficiente."
+     ]
+    },
+    {
+     "titulo": "Malnutrición",
+     "puntos": [
+      "El MNA cribra el estado nutricional del anciano.",
+      "Un MNA menor de 17 indica malnutrición. Entre 17 y 23,5 indica riesgo."
+     ]
+    },
+    {
+     "titulo": "Síndrome de inmovilidad",
+     "puntos": [
+      "El reposo prolongado produce pérdida rápida de masa y fuerza muscular.",
+      "Causa hipotensión ortostática, taquicardia, resistencia a la insulina y balance nitrogenado negativo.",
+      "También causa impactación fecal, neumonía aspirativa, trombosis venosa y úlceras por presión.",
+      "Trampa MIR: la inmovilidad no causa insuficiencia cardiaca.",
+      "La prevención es la movilización precoz durante el ingreso."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El consenso GLIS 2024 define la sarcopenia como masa y fuerza muscular reducidas a la vez. El rendimiento físico bajo es una consecuencia, no un componente.",
+     "fuente": "GLIS 2024 · Conceptual definition of sarcopenia, Delphi consensus (Age and Ageing)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10960072/",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuáles son los cinco criterios de Fried?",
+     "r": "Pérdida de peso, agotamiento, poca fuerza, marcha lenta y baja actividad física."
+    },
+    {
+     "p": "¿Cuántos criterios de Fried definen prefragilidad?",
+     "r": "Uno o dos."
+    },
+    {
+     "p": "¿Qué puntuación máxima tiene el SPPB?",
+     "r": "12 puntos."
+    },
+    {
+     "p": "¿Qué escala de fragilidad es la más subjetiva?",
+     "r": "La Clinical Frailty Scale, basada en el juicio clínico."
+    },
+    {
+     "p": "¿Qué define la sarcopenia grave?",
+     "r": "Masa muscular baja, fuerza baja y rendimiento físico bajo."
+    },
+    {
+     "p": "¿Forma parte el rendimiento físico de la definición GLIS de sarcopenia?",
+     "r": "No. Es una consecuencia de la sarcopenia."
+    }
+   ]
   },
   {
    "id": "geriatria-03",
    "nombre": "Farmacología geriátrica y polifarmacia",
    "resumen": "Cambios farmacocinéticos y farmacodinámicos, criterios STOPP/START y desprescripción. El MIR pregunta los criterios STOPP/START y los efectos adversos de psicofármacos.",
    "hechos": [
-    {"texto": "Los estrógenos tópicos vaginales en la vaginitis atrófica sintomática son un criterio START.", "preguntas": ["2025-152", "2023-154"], "nota": ""},
-    {"texto": "Criterios STOPP: benzodiacepinas de vida media larga, tricíclicos en prostatismo y neurolépticos en parkinsonismo. Los antihistamínicos de segunda generación no son STOPP.", "preguntas": ["2019-210"], "nota": ""},
-    {"texto": "En el anciano polimedicado con caídas se revisa el tratamiento y se desprescribe.", "preguntas": ["2022-166"], "nota": ""},
-    {"texto": "La disminución de la albúmina sérica modifica la farmacocinética en el anciano.", "preguntas": ["2013-223"], "nota": ""},
-    {"texto": "En el anciano aumenta la sensibilidad a antimuscarínicos, anticoagulantes anti vitamina K y barbitúricos. Los diuréticos no pierden efecto.", "preguntas": ["2019-044"], "nota": ""},
-    {"texto": "Los anticolinérgicos como la oxibutinina desencadenan delirium en la demencia.", "preguntas": ["2024-086"], "nota": ""},
-    {"texto": "Enlentecimiento y pérdida funcional tras iniciar risperidona sugieren efecto adverso. Se retira el fármaco.", "preguntas": ["2025-151"], "nota": ""},
-    {"texto": "Los ISRS como la paroxetina contribuyen a las caídas.", "preguntas": ["2016-175"], "nota": ""},
-    {"texto": "En el insomnio de conciliación del anciano se elige una benzodiacepina de vida media corta como lormetazepam.", "preguntas": ["2012-198"], "nota": "Las guías actuales desaconsejan las benzodiacepinas en el anciano."},
-    {"texto": "Si el insomnio se debe a dolor nocturno, se trata primero el dolor con paracetamol.", "preguntas": ["2025-149"], "nota": ""},
-    {"texto": "La hidroclorotiazida aumenta la masa ósea y reduce el riesgo de fractura.", "preguntas": ["2013-135"], "nota": ""}
+    {
+     "texto": "Los estrógenos tópicos vaginales en la vaginitis atrófica sintomática son un criterio START.",
+     "preguntas": [
+      "2025-152",
+      "2023-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Criterios STOPP: benzodiacepinas de vida media larga, tricíclicos en prostatismo y neurolépticos en parkinsonismo. Los antihistamínicos de segunda generación no son STOPP.",
+     "preguntas": [
+      "2019-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el anciano polimedicado con caídas se revisa el tratamiento y se desprescribe.",
+     "preguntas": [
+      "2022-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disminución de la albúmina sérica modifica la farmacocinética en el anciano.",
+     "preguntas": [
+      "2013-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el anciano aumenta la sensibilidad a antimuscarínicos, anticoagulantes anti vitamina K y barbitúricos. Los diuréticos no pierden efecto.",
+     "preguntas": [
+      "2019-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anticolinérgicos como la oxibutinina desencadenan delirium en la demencia.",
+     "preguntas": [
+      "2024-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Enlentecimiento y pérdida funcional tras iniciar risperidona sugieren efecto adverso. Se retira el fármaco.",
+     "preguntas": [
+      "2025-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ISRS como la paroxetina contribuyen a las caídas.",
+     "preguntas": [
+      "2016-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el insomnio de conciliación del anciano se elige una benzodiacepina de vida media corta como lormetazepam.",
+     "preguntas": [
+      "2012-198"
+     ],
+     "nota": "Las guías actuales desaconsejan las benzodiacepinas en el anciano."
+    },
+    {
+     "texto": "Si el insomnio se debe a dolor nocturno, se trata primero el dolor con paracetamol.",
+     "preguntas": [
+      "2025-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hidroclorotiazida aumenta la masa ósea y reduce el riesgo de fractura.",
+     "preguntas": [
+      "2013-135"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Farmacocinética en el anciano",
+     "puntos": [
+      "La absorción apenas cambia con la edad.",
+      "Aumenta la grasa corporal. Los fármacos liposolubles como el diazepam prolongan su vida media.",
+      "Baja el agua corporal. Los hidrosolubles como digoxina y litio alcanzan más concentración.",
+      "Baja la albúmina sérica. Sube la fracción libre de fármacos como fenitoína y warfarina.",
+      "Bajan el metabolismo hepático de fase I y la excreción renal. Se ajusta la dosis al filtrado."
+     ]
+    },
+    {
+     "titulo": "Farmacodinámica",
+     "puntos": [
+      "Aumenta la sensibilidad a benzodiacepinas, opioides, antimuscarínicos, barbitúricos y anticoagulantes anti vitamina K.",
+      "Los anticolinérgicos como la oxibutinina desencadenan delirium, sobre todo en la demencia.",
+      "Trampa MIR: los diuréticos no pierden efecto con la edad.",
+      "La hidroclorotiazida reduce la excreción urinaria de calcio. Aumenta la masa ósea y reduce las fracturas."
+     ]
+    },
+    {
+     "titulo": "Criterios STOPP/START",
+     "puntos": [
+      "STOPP detecta prescripciones inapropiadas. START detecta omisiones de tratamientos indicados.",
+      "Son STOPP las benzodiacepinas de vida media larga, los tricíclicos en prostatismo y los neurolépticos en parkinsonismo.",
+      "Los antihistamínicos de segunda generación no son STOPP. Los de primera sí, por su efecto anticolinérgico.",
+      "Los estrógenos vaginales tópicos en la vaginitis atrófica sintomática son un criterio START.",
+      "Los criterios de Beers de la AGS son la herramienta equivalente en Estados Unidos."
+     ]
+    },
+    {
+     "titulo": "Psicofármacos y caídas",
+     "puntos": [
+      "Los ISRS como la paroxetina contribuyen a las caídas.",
+      "Benzodiacepinas, hipnóticos, antipsicóticos y antihipertensivos también aumentan el riesgo.",
+      "Enlentecimiento y pérdida funcional tras iniciar risperidona sugieren efecto adverso. Se retira el fármaco.",
+      "En el anciano polimedicado con caídas se revisa el tratamiento y se desprescribe."
+     ]
+    },
+    {
+     "titulo": "Insomnio en el anciano",
+     "puntos": [
+      "Primero se busca la causa. Si el insomnio se debe a dolor nocturno, se trata el dolor con paracetamol.",
+      "La primera línea es la higiene del sueño y la terapia cognitivo-conductual.",
+      "El MIR antiguo eligió una benzodiacepina de vida media corta como lormetazepam.",
+      "Las guías actuales desaconsejan las benzodiacepinas en el anciano por caídas, sedación y deterioro cognitivo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La versión 3 de STOPP/START (2023) tiene 190 criterios: 133 STOPP y 57 START. Amplía mucho los fármacos que aumentan las caídas.",
+     "fuente": "European Geriatric Medicine 2023 · STOPP/START criteria, version 3",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10447584",
+     "anio": 2023
+    },
+    {
+     "texto": "La AGS actualizó los criterios de Beers en 2023 tras revisar la evidencia de 2017 a 2022. Cambió la categoría de varios fármacos.",
+     "fuente": "AGS 2023 · Updated AGS Beers Criteria (nota de prensa)",
+     "url": "https://www.eurekalert.org/news-releases/988313",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Los estrógenos vaginales en la vaginitis atrófica son STOPP o START?",
+     "r": "START."
+    },
+    {
+     "p": "¿Son STOPP los antihistamínicos de segunda generación?",
+     "r": "No. Sí lo son las benzodiacepinas de vida media larga."
+    },
+    {
+     "p": "¿Qué cambio de la composición corporal prolonga la vida media del diazepam?",
+     "r": "El aumento de la grasa corporal."
+    },
+    {
+     "p": "¿Qué antidepresivo de la ficha contribuye a las caídas?",
+     "r": "La paroxetina, un ISRS."
+    },
+    {
+     "p": "¿Qué diurético aumenta la masa ósea?",
+     "r": "La hidroclorotiazida, porque reduce la calciuria."
+    },
+    {
+     "p": "¿Cuántos criterios tiene STOPP/START versión 3?",
+     "r": "190: 133 STOPP y 57 START."
+    }
+   ]
   },
   {
    "id": "geriatria-04",
    "nombre": "Delirium, sueño y demencia",
    "resumen": "Factores de riesgo, prevención, patogenia y manejo del delirium, más sueño y demencia. El MIR pregunta sobre todo la prevención y el manejo no farmacológico del delirium.",
    "hechos": [
-    {"texto": "El delirium se previene con movilización precoz, respeto del sueño, hidratación y mínimo uso de sondas. Aumentar sedantes no lo previene.", "preguntas": ["2009-137", "2018-183"], "nota": ""},
-    {"texto": "Retirar las sujeciones mecánicas reduce la agitación del delirium.", "preguntas": ["2012-128", "2022-165"], "nota": ""},
-    {"texto": "Ante delirium tras alta hospitalaria, primero se valora el dolor y se descarta impactación fecal.", "preguntas": ["2022-165"], "nota": ""},
-    {"texto": "La infección grave en el anciano puede presentarse como delirium.", "preguntas": ["2020-144", "2013-134"], "nota": ""},
-    {"texto": "Los corticoides son una causa potencial de delirium.", "preguntas": ["2018-183"], "nota": ""},
-    {"texto": "Demencia, institucionalización y déficit visual o auditivo son factores de riesgo de delirium postoperatorio. Las caídas previas no.", "preguntas": ["2022-058"], "nota": ""},
-    {"texto": "En la patogenia del delirium hay déficit colinérgico, no exceso. Intervienen neuroinflamación, estrés oxidativo y exceso de dopamina.", "preguntas": ["2023-153"], "nota": ""},
-    {"texto": "Ante confusión aguda en una anciana, la demencia inicial es la causa menos probable. Se buscan infección, deshidratación y fármacos.", "preguntas": ["2024-193"], "nota": ""},
-    {"texto": "Menos horas de sueño y despertares nocturnos con actividad diurna normal son variación fisiológica del envejecimiento.", "preguntas": ["2017-209"], "nota": ""},
-    {"texto": "En el Alzheimer aparecen cambios de humor, después déficit cognitivo y después pérdida de independencia funcional.", "preguntas": ["2022-092"], "nota": ""}
+    {
+     "texto": "El delirium se previene con movilización precoz, respeto del sueño, hidratación y mínimo uso de sondas. Aumentar sedantes no lo previene.",
+     "preguntas": [
+      "2009-137",
+      "2018-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Retirar las sujeciones mecánicas reduce la agitación del delirium.",
+     "preguntas": [
+      "2012-128",
+      "2022-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante delirium tras alta hospitalaria, primero se valora el dolor y se descarta impactación fecal.",
+     "preguntas": [
+      "2022-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La infección grave en el anciano puede presentarse como delirium.",
+     "preguntas": [
+      "2020-144",
+      "2013-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los corticoides son una causa potencial de delirium.",
+     "preguntas": [
+      "2018-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Demencia, institucionalización y déficit visual o auditivo son factores de riesgo de delirium postoperatorio. Las caídas previas no.",
+     "preguntas": [
+      "2022-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la patogenia del delirium hay déficit colinérgico, no exceso. Intervienen neuroinflamación, estrés oxidativo y exceso de dopamina.",
+     "preguntas": [
+      "2023-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante confusión aguda en una anciana, la demencia inicial es la causa menos probable. Se buscan infección, deshidratación y fármacos.",
+     "preguntas": [
+      "2024-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Menos horas de sueño y despertares nocturnos con actividad diurna normal son variación fisiológica del envejecimiento.",
+     "preguntas": [
+      "2017-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el Alzheimer aparecen cambios de humor, después déficit cognitivo y después pérdida de independencia funcional.",
+     "preguntas": [
+      "2022-092"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Concepto y diagnóstico del delirium",
+     "puntos": [
+      "El delirium es un síndrome confusional agudo y fluctuante. Su núcleo es la inatención.",
+      "El CAM exige inicio agudo con curso fluctuante e inatención. Añade pensamiento desorganizado o nivel de conciencia alterado.",
+      "La forma hipoactiva es la más frecuente y la que más se pasa por alto.",
+      "El delirium es una urgencia médica. Aumenta la mortalidad y la institucionalización."
+     ]
+    },
+    {
+     "titulo": "Patogenia y factores de riesgo",
+     "puntos": [
+      "Hay déficit colinérgico y exceso de dopamina.",
+      "Intervienen la neuroinflamación y el estrés oxidativo.",
+      "Factores predisponentes: demencia, edad avanzada, institucionalización y déficit visual o auditivo.",
+      "Trampa MIR: las caídas previas no son factor de riesgo de delirium postoperatorio."
+     ]
+    },
+    {
+     "titulo": "Causas que hay que buscar",
+     "puntos": [
+      "La infección grave del anciano puede presentarse solo como delirium.",
+      "Se buscan infección, deshidratación, fármacos, dolor, retención urinaria e impactación fecal.",
+      "Los corticoides y los anticolinérgicos son causas farmacológicas frecuentes.",
+      "Ante confusión aguda, la demencia inicial es la causa menos probable.",
+      "Tras el alta hospitalaria, primero se valora el dolor y se descarta impactación fecal."
+     ]
+    },
+    {
+     "titulo": "Prevención y manejo",
+     "puntos": [
+      "La prevención es no farmacológica: movilización precoz, respeto del sueño, hidratación y reorientación.",
+      "Se corrigen gafas y audífonos. Se usan sondas y vías el mínimo tiempo posible.",
+      "Aumentar los sedantes no previene el delirium.",
+      "Retirar las sujeciones mecánicas reduce la agitación.",
+      "Los antipsicóticos a dosis bajas se reservan para la agitación peligrosa."
+     ]
+    },
+    {
+     "titulo": "Sueño y demencia",
+     "puntos": [
+      "Con la edad baja el sueño profundo y aumentan los despertares nocturnos.",
+      "Menos horas de sueño con actividad diurna normal es una variación fisiológica.",
+      "En el Alzheimer aparecen primero cambios de humor, después déficit cognitivo y después pérdida funcional."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "NICE modificó en 2022 su guía de delirium para destacar los riesgos del haloperidol en el anciano.",
+     "fuente": "NICE 2022 · Delirium: prevention, diagnosis and management (CG103), información de actualización",
+     "url": "https://www.nice.org.uk/guidance/cg103/chapter/Update-information",
+     "anio": 2022
+    },
+    {
+     "texto": "La Comisión Lancet 2024 eleva a 14 los factores de riesgo modificables de demencia. Añade el LDL alto y la pérdida visual no tratada.",
+     "fuente": "Comisión Lancet 2024 · Prevención de la demencia (Universidad de Cambridge)",
+     "url": "https://www.cph.cam.ac.uk/news/preventing-dementia-new-risks-identified-cholesterol-and-vision-loss",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Previene el delirium aumentar los sedantes?",
+     "r": "No. Se previene con movilización, sueño, hidratación y mínimas sondas."
+    },
+    {
+     "p": "¿Qué hacer con las sujeciones en el paciente agitado con delirium?",
+     "r": "Retirarlas. Reducen la agitación."
+    },
+    {
+     "p": "¿Déficit o exceso colinérgico en el delirium?",
+     "r": "Déficit colinérgico, con exceso de dopamina."
+    },
+    {
+     "p": "¿Son las caídas previas factor de riesgo de delirium postoperatorio?",
+     "r": "No. Sí lo son demencia, institucionalización y déficit sensorial."
+    },
+    {
+     "p": "¿Qué es lo primero ante delirium tras el alta hospitalaria?",
+     "r": "Valorar el dolor y descartar impactación fecal."
+    },
+    {
+     "p": "¿Qué dos factores de riesgo de demencia añadió la Comisión Lancet 2024?",
+     "r": "El LDL alto y la pérdida visual no tratada."
+    }
+   ]
   },
   {
    "id": "geriatria-05",
    "nombre": "Caídas, incontinencia, úlceras y fractura de cadera",
    "resumen": "Riesgo y valoración de caídas, incontinencia urinaria, úlceras por presión y manejo de la fractura de cadera. El MIR pregunta la valoración de caídas y el cuidado de las úlceras.",
    "hechos": [
-    {"texto": "Un Get Up and Go de 21 segundos indica riesgo alto de caídas. Requiere valoración multifactorial e intervención individualizada.", "preguntas": ["2024-159"], "nota": ""},
-    {"texto": "Déficit visual, artrosis y polifarmacia aumentan el riesgo de caídas. La osteoporosis no.", "preguntas": ["2023-151"], "nota": ""},
-    {"texto": "Inestabilidad con diuréticos y antihipertensivos obliga a medir la tensión arterial tumbado y de pie.", "preguntas": ["2011-123"], "nota": ""},
-    {"texto": "En la úlcera por presión la primera prioridad son los cambios posturales y las medidas antipresión.", "preguntas": ["2014-165", "2009-136"], "nota": ""},
-    {"texto": "Una úlcera sin signos sistémicos de infección no requiere antibióticos sistémicos. Se desbrida y se cuida la nutrición.", "preguntas": ["2009-136"], "nota": ""},
-    {"texto": "Estadio II de úlcera por presión: pérdida de epidermis con exposición de la dermis.", "preguntas": ["2023-060"], "nota": ""},
-    {"texto": "Los antimuscarínicos no están recomendados en la incontinencia de urgencia con demencia grave.", "preguntas": ["2020-147"], "nota": ""},
-    {"texto": "La incontinencia de urgencia se trata primero con medidas higiénicas y terapia conductual vesical.", "preguntas": ["2022-164"], "nota": ""},
-    {"texto": "En la fractura de cadera no se retrasa la cirugía por confusión o HTA. Se inicia betabloqueante y se opera.", "preguntas": ["2011-122"], "nota": "Las guías actuales no recomiendan iniciar betabloqueante de rutina antes de la cirugía."},
-    {"texto": "No se inician bifosfonatos si hay hipocalcemia.", "preguntas": ["2024-160"], "nota": ""}
+    {
+     "texto": "Un Get Up and Go de 21 segundos indica riesgo alto de caídas. Requiere valoración multifactorial e intervención individualizada.",
+     "preguntas": [
+      "2024-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Déficit visual, artrosis y polifarmacia aumentan el riesgo de caídas. La osteoporosis no.",
+     "preguntas": [
+      "2023-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Inestabilidad con diuréticos y antihipertensivos obliga a medir la tensión arterial tumbado y de pie.",
+     "preguntas": [
+      "2011-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la úlcera por presión la primera prioridad son los cambios posturales y las medidas antipresión.",
+     "preguntas": [
+      "2014-165",
+      "2009-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una úlcera sin signos sistémicos de infección no requiere antibióticos sistémicos. Se desbrida y se cuida la nutrición.",
+     "preguntas": [
+      "2009-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estadio II de úlcera por presión: pérdida de epidermis con exposición de la dermis.",
+     "preguntas": [
+      "2023-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los antimuscarínicos no están recomendados en la incontinencia de urgencia con demencia grave.",
+     "preguntas": [
+      "2020-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La incontinencia de urgencia se trata primero con medidas higiénicas y terapia conductual vesical.",
+     "preguntas": [
+      "2022-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fractura de cadera no se retrasa la cirugía por confusión o HTA. Se inicia betabloqueante y se opera.",
+     "preguntas": [
+      "2011-122"
+     ],
+     "nota": "Las guías actuales no recomiendan iniciar betabloqueante de rutina antes de la cirugía."
+    },
+    {
+     "texto": "No se inician bifosfonatos si hay hipocalcemia.",
+     "preguntas": [
+      "2024-160"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Valoración de las caídas",
+     "puntos": [
+      "Se pregunta a todo anciano si se ha caído en el último año.",
+      "El Get Up and Go cronometrado detecta riesgo. Un tiempo de 21 segundos indica riesgo alto.",
+      "El riesgo alto exige valoración multifactorial e intervención individualizada.",
+      "La intervención incluye ejercicio de fuerza y equilibrio, revisión de fármacos y adaptación del hogar."
+     ]
+    },
+    {
+     "titulo": "Factores de riesgo de caída",
+     "puntos": [
+      "Aumentan el riesgo el déficit visual, la artrosis, la polifarmacia y los psicofármacos.",
+      "Trampa MIR: la osteoporosis aumenta el riesgo de fractura, no el de caída.",
+      "La inestabilidad con diuréticos o antihipertensivos obliga a medir la tensión tumbado y de pie.",
+      "La hipotensión ortostática es una caída de 20 mmHg de sistólica o 10 de diastólica."
+     ]
+    },
+    {
+     "titulo": "Úlceras por presión",
+     "puntos": [
+      "Estadio I: eritema que no blanquea con piel intacta.",
+      "Estadio II: pérdida de epidermis con exposición de la dermis.",
+      "Estadio III: pérdida de todo el espesor de la piel con grasa visible. Estadio IV: expone músculo, tendón o hueso.",
+      "La primera prioridad son los cambios posturales y las superficies antipresión.",
+      "Sin signos sistémicos de infección no se dan antibióticos sistémicos. Se desbrida y se cuida la nutrición."
+     ]
+    },
+    {
+     "titulo": "Incontinencia urinaria",
+     "puntos": [
+      "La incontinencia de urgencia se debe sobre todo a hiperactividad del detrusor.",
+      "Se trata primero con medidas higiénicas y terapia conductual: micción programada y entrenamiento vesical.",
+      "Los antimuscarínicos no se recomiendan en la demencia grave. Empeoran la cognición y causan delirium."
+     ]
+    },
+    {
+     "titulo": "Fractura de cadera",
+     "puntos": [
+      "La cirugía precoz reduce complicaciones y mortalidad.",
+      "No se retrasa la cirugía por confusión o hipertensión controlable.",
+      "El modelo ortogeriátrico mejora la evolución funcional.",
+      "La prevención secundaria incluye calcio, vitamina D y antirresortivos.",
+      "No se inician bifosfonatos si hay hipocalcemia. Primero se corrigen el calcio y la vitamina D.",
+      "El MIR antiguo daba betabloqueante antes de operar. Hoy no se inicia de rutina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Las guías mundiales de caídas 2022 estratifican el riesgo. El riesgo alto recibe valoración multifactorial e intervenciones individualizadas.",
+     "fuente": "World Falls Guidelines 2022 · Prevención y manejo de caídas en mayores (Age and Ageing)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9523684/",
+     "anio": 2022
+    },
+    {
+     "texto": "Las mismas guías proponen una velocidad de marcha menor de 0,8 m/s como punto de corte de riesgo de caída.",
+     "fuente": "World Falls Guidelines 2022 · Prevención y manejo de caídas en mayores (Age and Ageing)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9523684/",
+     "anio": 2022
+    },
+    {
+     "texto": "La guía ESC 2022 de cirugía no cardiaca desaconseja dar betabloqueantes antes de operar para prevenir la FA perioperatoria.",
+     "fuente": "ESC 2022 · Guía de valoración cardiovascular en cirugía no cardiaca",
+     "url": "https://www.pcronline.com/News/Congress-coverages/ESC/2022/2022-ESC-Guidelines-on-cardiovascular-assessment-and-management-of-patients-undergoing-non-cardiac-surgery",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Get Up and Go de 21 segundos: ¿qué indica y qué se hace?",
+     "r": "Riesgo alto de caídas. Valoración multifactorial e intervención individualizada."
+    },
+    {
+     "p": "¿Aumenta la osteoporosis el riesgo de caídas?",
+     "r": "No. Aumenta el riesgo de fractura."
+    },
+    {
+     "p": "¿Qué es lo primero en una úlcera por presión?",
+     "r": "Cambios posturales y medidas antipresión."
+    },
+    {
+     "p": "¿Qué define el estadio II de úlcera por presión?",
+     "r": "Pérdida de epidermis con exposición de la dermis."
+    },
+    {
+     "p": "¿Cuál es el primer tratamiento de la incontinencia de urgencia?",
+     "r": "Medidas higiénicas y terapia conductual vesical."
+    },
+    {
+     "p": "¿Qué punto de corte de velocidad de marcha predice caídas según las guías mundiales 2022?",
+     "r": "Menos de 0,8 m/s."
+    }
+   ]
   },
   {
    "id": "geriatria-06",
    "nombre": "Decisiones clínicas y final de vida",
    "resumen": "Adecuación diagnóstica y terapéutica, capacidad de decisión, interconsulta y demencia avanzada. El MIR pregunta sobre todo evitar sondas en la demencia terminal.",
    "hechos": [
-    {"texto": "En la demencia avanzada con disfagia y aspiraciones no se indica sonda. Se ofrecen cuidados paliativos y de confort.", "preguntas": ["2011-121", "2025-182", "2026-125"], "nota": ""},
-    {"texto": "El rechazo de alimentos en la demencia terminal forma parte del proceso natural.", "preguntas": ["2026-125"], "nota": ""},
-    {"texto": "Antes de tratar al anciano se priorizan comorbilidad, estado funcional y expectativa de vida, no la edad cronológica.", "preguntas": ["2026-130"], "nota": ""},
-    {"texto": "En el anciano no se piden todas las pruebas posibles. Se adapta el estudio al paciente y se piensa primero en lo frecuente.", "preguntas": ["2015-136"], "nota": ""},
-    {"texto": "Si el paciente rechaza ayudas con riesgo para su seguridad, se evalúa formalmente su capacidad de decisión.", "preguntas": ["2016-188"], "nota": ""},
-    {"texto": "La asistencia compartida tiene responsabilidad compartida y atención integral. No es atención a demanda.", "preguntas": ["2022-185"], "nota": ""}
+    {
+     "texto": "En la demencia avanzada con disfagia y aspiraciones no se indica sonda. Se ofrecen cuidados paliativos y de confort.",
+     "preguntas": [
+      "2011-121",
+      "2025-182",
+      "2026-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rechazo de alimentos en la demencia terminal forma parte del proceso natural.",
+     "preguntas": [
+      "2026-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Antes de tratar al anciano se priorizan comorbilidad, estado funcional y expectativa de vida, no la edad cronológica.",
+     "preguntas": [
+      "2026-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el anciano no se piden todas las pruebas posibles. Se adapta el estudio al paciente y se piensa primero en lo frecuente.",
+     "preguntas": [
+      "2015-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el paciente rechaza ayudas con riesgo para su seguridad, se evalúa formalmente su capacidad de decisión.",
+     "preguntas": [
+      "2016-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La asistencia compartida tiene responsabilidad compartida y atención integral. No es atención a demanda.",
+     "preguntas": [
+      "2022-185"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Decidir según el paciente, no según la edad",
+     "puntos": [
+      "Antes de tratar se valoran comorbilidad, estado funcional y expectativa de vida.",
+      "La edad cronológica sola no decide el tratamiento.",
+      "En el anciano no se piden todas las pruebas posibles. Se adapta el estudio a su situación.",
+      "Se piensa primero en lo frecuente y en lo que cambia el manejo."
+     ]
+    },
+    {
+     "titulo": "Capacidad de decisión",
+     "puntos": [
+      "Se presume la capacidad del adulto mientras no se demuestre lo contrario.",
+      "La capacidad se valora para cada decisión concreta.",
+      "Exige comprender, apreciar la situación, razonar y expresar una elección.",
+      "Si el paciente rechaza ayudas con riesgo para su seguridad, se evalúa formalmente su capacidad."
+     ]
+    },
+    {
+     "titulo": "Demencia avanzada y alimentación",
+     "puntos": [
+      "En la demencia avanzada con disfagia y aspiraciones no se indica sonda.",
+      "La sonda no reduce las neumonías aspirativas ni alarga la supervivencia.",
+      "Se ofrece alimentación oral de confort y cuidados paliativos.",
+      "El rechazo de alimentos en la demencia terminal forma parte del proceso natural."
+     ]
+    },
+    {
+     "titulo": "Planificación y adecuación del esfuerzo",
+     "puntos": [
+      "La planificación anticipada recoge los valores del paciente antes de perder la capacidad.",
+      "La adecuación del esfuerzo terapéutico ajusta las medidas al pronóstico y a los objetivos.",
+      "El objetivo pasa a ser el confort cuando el tratamiento curativo no aporta beneficio."
+     ]
+    },
+    {
+     "titulo": "Interconsulta y asistencia compartida",
+     "puntos": [
+      "La asistencia compartida implica responsabilidad compartida y atención integral.",
+      "Trampa MIR: no es atención a demanda.",
+      "El geriatra participa en el plan desde el inicio, no solo cuando surgen complicaciones."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESPEN 2024 limita la nutrición artificial a opciones temporales en demencia leve o moderada. No la recomienda en demencia grave ni al final de la vida.",
+     "fuente": "ESPEN 2024 · Guideline on nutrition and hydration in dementia, update 2024 (Clinical Nutrition)",
+     "url": "https://research-portal.uea.ac.uk/en/publications/espen-guideline-on-nutrition-and-hydration-in-dementia-update-202/",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Demencia avanzada con disfagia y aspiraciones: ¿sonda?",
+     "r": "No. Cuidados paliativos y alimentación oral de confort."
+    },
+    {
+     "p": "¿Cómo se interpreta el rechazo de alimentos en la demencia terminal?",
+     "r": "Como parte del proceso natural."
+    },
+    {
+     "p": "¿Qué se prioriza antes de tratar a un anciano?",
+     "r": "Comorbilidad, estado funcional y expectativa de vida, no la edad."
+    },
+    {
+     "p": "Paciente que rechaza ayudas con riesgo para su seguridad: ¿qué hacer?",
+     "r": "Evaluar formalmente su capacidad de decisión."
+    },
+    {
+     "p": "¿Es la asistencia compartida una atención a demanda?",
+     "r": "No. Implica responsabilidad compartida y atención integral."
+    },
+    {
+     "p": "¿Recomienda ESPEN 2024 nutrición artificial en demencia grave?",
+     "r": "No. Solo como opción temporal en demencia leve o moderada."
+    }
+   ]
   }
  ],
  "asignacion": {
-  "2009-136": "geriatria-05", "2009-137": "geriatria-04", "2010-132": "geriatria-01",
-  "2011-121": "geriatria-06", "2011-122": "geriatria-05", "2011-123": "geriatria-05",
-  "2012-128": "geriatria-04", "2012-198": "geriatria-03", "2013-134": "geriatria-04",
-  "2013-135": "geriatria-03", "2013-223": "geriatria-03", "2014-164": "geriatria-01",
-  "2014-165": "geriatria-05", "2014-166": "geriatria-02", "2015-136": "geriatria-06",
-  "2016-175": "geriatria-03", "2016-188": "geriatria-06", "2017-209": "geriatria-04",
-  "2017-210": "geriatria-01", "2018-182": "geriatria-01", "2018-183": "geriatria-04",
-  "2019-044": "geriatria-03", "2019-210": "geriatria-03", "2019-211": "geriatria-02",
-  "2019-212": "geriatria-01", "2020-144": "geriatria-04", "2020-145": "geriatria-01",
-  "2020-146": "geriatria-02", "2020-147": "geriatria-05", "2020-155": "geriatria-02",
-  "2021-174": "geriatria-02", "2021-175": "geriatria-01", "2022-058": "geriatria-04",
-  "2022-092": "geriatria-04", "2022-162": "geriatria-02", "2022-163": "geriatria-02",
-  "2022-164": "geriatria-05", "2022-165": "geriatria-04", "2022-166": "geriatria-03",
-  "2022-167": "geriatria-01", "2022-185": "geriatria-06", "2023-060": "geriatria-05",
-  "2023-151": "geriatria-05", "2023-152": "geriatria-02", "2023-153": "geriatria-04",
-  "2023-154": "geriatria-03", "2023-155": "geriatria-01", "2023-156": "geriatria-02",
-  "2024-086": "geriatria-03", "2024-157": "geriatria-01", "2024-158": "geriatria-02",
-  "2024-159": "geriatria-05", "2024-160": "geriatria-05", "2024-161": "geriatria-02",
-  "2024-162": "geriatria-01", "2024-193": "geriatria-04", "2025-029": "geriatria-01",
-  "2025-149": "geriatria-03", "2025-150": "geriatria-02", "2025-151": "geriatria-03",
-  "2025-152": "geriatria-03", "2025-182": "geriatria-06", "2026-109": "geriatria-02",
-  "2026-113": "geriatria-01", "2026-125": "geriatria-06", "2026-126": "geriatria-01",
-  "2026-127": "geriatria-01", "2026-130": "geriatria-06", "2026-134": "geriatria-02",
+  "2009-136": "geriatria-05",
+  "2009-137": "geriatria-04",
+  "2010-132": "geriatria-01",
+  "2011-121": "geriatria-06",
+  "2011-122": "geriatria-05",
+  "2011-123": "geriatria-05",
+  "2012-128": "geriatria-04",
+  "2012-198": "geriatria-03",
+  "2013-134": "geriatria-04",
+  "2013-135": "geriatria-03",
+  "2013-223": "geriatria-03",
+  "2014-164": "geriatria-01",
+  "2014-165": "geriatria-05",
+  "2014-166": "geriatria-02",
+  "2015-136": "geriatria-06",
+  "2016-175": "geriatria-03",
+  "2016-188": "geriatria-06",
+  "2017-209": "geriatria-04",
+  "2017-210": "geriatria-01",
+  "2018-182": "geriatria-01",
+  "2018-183": "geriatria-04",
+  "2019-044": "geriatria-03",
+  "2019-210": "geriatria-03",
+  "2019-211": "geriatria-02",
+  "2019-212": "geriatria-01",
+  "2020-144": "geriatria-04",
+  "2020-145": "geriatria-01",
+  "2020-146": "geriatria-02",
+  "2020-147": "geriatria-05",
+  "2020-155": "geriatria-02",
+  "2021-174": "geriatria-02",
+  "2021-175": "geriatria-01",
+  "2022-058": "geriatria-04",
+  "2022-092": "geriatria-04",
+  "2022-162": "geriatria-02",
+  "2022-163": "geriatria-02",
+  "2022-164": "geriatria-05",
+  "2022-165": "geriatria-04",
+  "2022-166": "geriatria-03",
+  "2022-167": "geriatria-01",
+  "2022-185": "geriatria-06",
+  "2023-060": "geriatria-05",
+  "2023-151": "geriatria-05",
+  "2023-152": "geriatria-02",
+  "2023-153": "geriatria-04",
+  "2023-154": "geriatria-03",
+  "2023-155": "geriatria-01",
+  "2023-156": "geriatria-02",
+  "2024-086": "geriatria-03",
+  "2024-157": "geriatria-01",
+  "2024-158": "geriatria-02",
+  "2024-159": "geriatria-05",
+  "2024-160": "geriatria-05",
+  "2024-161": "geriatria-02",
+  "2024-162": "geriatria-01",
+  "2024-193": "geriatria-04",
+  "2025-029": "geriatria-01",
+  "2025-149": "geriatria-03",
+  "2025-150": "geriatria-02",
+  "2025-151": "geriatria-03",
+  "2025-152": "geriatria-03",
+  "2025-182": "geriatria-06",
+  "2026-109": "geriatria-02",
+  "2026-113": "geriatria-01",
+  "2026-125": "geriatria-06",
+  "2026-126": "geriatria-01",
+  "2026-127": "geriatria-01",
+  "2026-130": "geriatria-06",
+  "2026-134": "geriatria-02",
   "2026-207": "geriatria-02"
  }
 }

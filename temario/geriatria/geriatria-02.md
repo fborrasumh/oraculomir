@@ -30,5 +30,69 @@ flowchart TD
   A --> D["Tres o más: frágil"]
 ```
 
+## Desarrollo
+
+### Concepto de fragilidad
+
+- La fragilidad es un estado de vulnerabilidad por baja reserva fisiológica.
+- Predice caídas, discapacidad, hospitalización, institucionalización y muerte.
+- Es potencialmente reversible. Por eso se busca de forma activa.
+- Su prevalencia aumenta con la edad.
+
+### Fenotipo de Fried
+
+- Tiene cinco criterios: pérdida de peso no intencionada, agotamiento, poca fuerza de prensión, marcha lenta y baja actividad física.
+- Tres o más criterios indican fragilidad. Uno o dos indican prefragilidad. Ninguno indica robustez.
+- La escala FRAIL evalúa fatiga, resistencia, deambulación, enfermedades y pérdida de peso.
+- Trampa MIR: FRAIL valora la pérdida de peso, no el aumento de peso.
+- La Clinical Frailty Scale se basa en el juicio clínico. Es la más subjetiva.
+
+### Pruebas de ejecución
+
+- El SPPB evalúa equilibrio, velocidad de la marcha y levantarse cinco veces de la silla.
+- Puntúa de 0 a 12. Una puntuación menor de 10 indica fragilidad y riesgo de discapacidad.
+- Una velocidad de la marcha menor de 0,8 m/s detecta fragilidad.
+- El Timed Up and Go mide el tiempo para levantarse, caminar 3 metros, volver y sentarse.
+
+### Sarcopenia
+
+- La sarcopenia es la pérdida de masa y fuerza muscular esquelética.
+- Según EWGSOP2, la fuerza baja indica sarcopenia probable. La masa baja la confirma.
+- Masa baja, fuerza baja y marcha lenta definen sarcopenia grave.
+- La fuerza se mide con dinamómetro de prensión o con la prueba de la silla.
+- El tratamiento básico es el ejercicio de resistencia con aporte proteico suficiente.
+
+### Malnutrición
+
+- El MNA cribra el estado nutricional del anciano.
+- Un MNA menor de 17 indica malnutrición. Entre 17 y 23,5 indica riesgo.
+
+### Síndrome de inmovilidad
+
+- El reposo prolongado produce pérdida rápida de masa y fuerza muscular.
+- Causa hipotensión ortostática, taquicardia, resistencia a la insulina y balance nitrogenado negativo.
+- También causa impactación fecal, neumonía aspirativa, trombosis venosa y úlceras por presión.
+- Trampa MIR: la inmovilidad no causa insuficiencia cardiaca.
+- La prevención es la movilización precoz durante el ingreso.
+
+## Novedades que aún no han caído
+
+- El consenso GLIS 2024 define la sarcopenia como masa y fuerza muscular reducidas a la vez. El rendimiento físico bajo es una consecuencia, no un componente. <sub>([GLIS 2024 · Conceptual definition of sarcopenia, Delphi consensus (Age and Ageing)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10960072/))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>¿Cuáles son los cinco criterios de Fried?</summary>Pérdida de peso, agotamiento, poca fuerza, marcha lenta y baja actividad física.</details>
+
+<details><summary>¿Cuántos criterios de Fried definen prefragilidad?</summary>Uno o dos.</details>
+
+<details><summary>¿Qué puntuación máxima tiene el SPPB?</summary>12 puntos.</details>
+
+<details><summary>¿Qué escala de fragilidad es la más subjetiva?</summary>La Clinical Frailty Scale, basada en el juicio clínico.</details>
+
+<details><summary>¿Qué define la sarcopenia grave?</summary>Masa muscular baja, fuerza baja y rendimiento físico bajo.</details>
+
+<details><summary>¿Forma parte el rendimiento físico de la definición GLIS de sarcopenia?</summary>No. Es una consecuencia de la sarcopenia.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._
