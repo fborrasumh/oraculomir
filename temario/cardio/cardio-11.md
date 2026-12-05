@@ -21,5 +21,55 @@ Fármacos que cambian el pronóstico y dispositivos en la IC con FE reducida. El
 - En IC con FA se usan carvedilol y anticoagulación; se evitan los AINE. <sub>(2×: 2012·46, 2012·48)</sub>
 - El BRI con QRS ancho implica asincronía ventricular. <sub>(1×: 2025·99)</sub>
 
+## Desarrollo
+
+### Pilares en la FE reducida
+
+- El tratamiento combina betabloqueante, antialdosterónico, ARNI e iSGLT2.
+- Los cuatro reducen la mortalidad y los ingresos.
+- IECA y betabloqueantes juntos reducen la mortalidad.
+- Si persisten síntomas con IECA y betabloqueante, se añade espironolactona.
+- Si sigue sintomático con IECA, se cambia el IECA por sacubitrilo-valsartán. Se dejan 36 horas entre ambos.
+
+### Betabloqueantes
+
+- Los betabloqueantes reducen la mortalidad en la IC con FE reducida.
+- Los indicados son bisoprolol, carvedilol, metoprolol succinato y nebivolol.
+- Se inician a dosis bajas en el paciente estable y se suben despacio.
+- En IC con FA se usan carvedilol y anticoagulación. Se evitan los AINE.
+
+### Vigilancia y fármacos sin beneficio pronóstico
+
+- IECA más antialdosterónico obliga a vigilar la hiperpotasemia.
+- La digoxina mejora síntomas e ingresos, pero no aumenta la supervivencia.
+- Náuseas, anorexia y pulso lento con digoxina sugieren intoxicación digitálica.
+- La ivabradina actúa sobre el nodo sinusal. No aporta beneficio en FA.
+
+### Dispositivos
+
+- El BRI con QRS ancho implica asincronía ventricular.
+- La resincronización se indica con FE baja, BRI con QRS ancho y síntomas pese a tratamiento óptimo.
+- El DAI se valora en prevención primaria con FE de 35 % o menos pese a tratamiento óptimo.
+
+## Novedades que aún no han caído
+
+- La ESC 2023 recomienda hierro IV en la IC sintomática con FE reducida o levemente reducida y ferropenia. Mejora síntomas y calidad de vida. <sub>([ESC 2023 · Actualización focalizada de la guía de IC (resumen ACC)](https://acc.org/Latest-in-Cardiology/ten-points-to-remember/2023/08/29/14/58/2023-focused-update-esc-guidelines-hf-esc-2023))</sub>
+- En diabetes tipo 2 con ERC, la ESC 2023 recomienda finerenona para reducir los ingresos por IC. <sub>([ESC 2023 · Actualización focalizada de la guía de IC (resumen ACC)](https://acc.org/Latest-in-Cardiology/ten-points-to-remember/2023/08/29/14/58/2023-focused-update-esc-guidelines-hf-esc-2023))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>¿Qué cuatro grupos forman el tratamiento de la IC con FE reducida?</summary>Betabloqueante, antialdosterónico, ARNI e iSGLT2.</details>
+
+<details><summary>¿Qué se hace si sigue sintomático con IECA?</summary>Cambiar el IECA por sacubitrilo-valsartán.</details>
+
+<details><summary>¿Aumenta la digoxina la supervivencia?</summary>No.</details>
+
+<details><summary>¿Cuándo se indica la resincronización?</summary>FE baja, BRI con QRS ancho y síntomas pese a tratamiento óptimo.</details>
+
+<details><summary>¿Qué sugiere náuseas, anorexia y pulso lento con digoxina?</summary>Intoxicación digitálica.</details>
+
+<details><summary>¿Qué tratamiento recomienda la ESC 2023 ante ferropenia en la IC con FE reducida?</summary>Hierro IV.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

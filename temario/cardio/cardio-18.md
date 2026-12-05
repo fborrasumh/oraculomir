@@ -31,5 +31,62 @@ flowchart TD
  D --> E["Taponamiento"]
 ```
 
+## Desarrollo
+
+### Pericarditis aguda
+
+- Da dolor pleurítico que mejora al sentarse e inclinarse hacia delante.
+- Puede haber roce pericárdico. No se oye mejor en decúbito.
+- El ECG muestra ascenso difuso y cóncavo del ST con descenso del PR.
+- Ese ECG obliga al diagnóstico diferencial con el infarto.
+- Se trata con AINE y colchicina.
+- Fiebre mayor de 38 ºC, derrame grande o fallo del tratamiento obligan a ingresar.
+
+### Recurrencias
+
+- La pericarditis recurre en una minoría de pacientes, muy por debajo del 75 %.
+- La colchicina reduce las recurrencias.
+- Los corticoides favorecen la recurrencia. Se reservan para casos concretos.
+
+### Taponamiento
+
+- Da hipotensión, PVY alta con seno x profundo y pulso paradójico.
+- Ante la sospecha se mide la presión en inspiración y espiración.
+- La prueba de elección es el ecocardiograma urgente. La radiografía no sirve para diagnosticarlo.
+- El colapso diastólico de cavidades derechas sugiere taponamiento.
+- Los cambios del eco y hemodinámicos preceden a la clínica.
+
+### Tratamiento del derrame
+
+- El taponamiento se trata con pericardiocentesis.
+- Los diuréticos no tratan el derrame grave. Bajan la precarga y empeoran el gasto.
+
+### Pericarditis constrictiva
+
+- Da Kussmaul y ascitis desproporcionada respecto a los edemas.
+- Son típicos el seno y profundo y el knock pericárdico.
+- El tratamiento definitivo es la pericardiectomía.
+
+## Novedades que aún no han caído
+
+- La guía clínica ACC 2025 propone colchicina más AINE con restricción del ejercicio como primera línea en la pericarditis aguda y la primera recurrencia. <sub>([ACC 2025 · Guía clínica concisa de pericarditis](https://www.acc.org/latest-in-cardiology/journal-scans/2025/08/05/19/05/new-concise-clinical))</sub>
+- Si falla la primera línea, la ACC 2025 propone antagonistas de la IL-1, como anakinra o rilonacept, en el fenotipo inflamatorio. <sub>([ACC 2025 · Guía clínica concisa de pericarditis](https://www.acc.org/latest-in-cardiology/journal-scans/2025/08/05/19/05/new-concise-clinical))</sub>
+- La guía ESC 2025 agrupa miocarditis y pericarditis como síndromes inflamatorios miocárdicos y pericárdicos. <sub>([ESC 2025 · Guía de miocarditis y pericarditis](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/myocarditis-and-pericarditis/))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>¿Qué exploración da el taponamiento?</summary>Hipotensión, PVY alta con seno x profundo y pulso paradójico.</details>
+
+<details><summary>¿Qué hallazgo ecocardiográfico sugiere taponamiento?</summary>Colapso diastólico de cavidades derechas.</details>
+
+<details><summary>¿Cuál es la prueba de elección ante sospecha de taponamiento?</summary>Ecocardiograma urgente.</details>
+
+<details><summary>¿Cómo se trata la pericarditis aguda?</summary>Con AINE y colchicina.</details>
+
+<details><summary>¿Qué sugiere una ascitis desproporcionada a los edemas?</summary>Pericarditis constrictiva.</details>
+
+<details><summary>¿Qué fármacos propone la ACC 2025 en la pericarditis recurrente inflamatoria refractaria?</summary>Antagonistas de la IL-1: anakinra o rilonacept.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

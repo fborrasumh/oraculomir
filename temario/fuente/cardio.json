@@ -6,469 +6,4435 @@
    "nombre": "Fisiología cardiaca y ECG normal",
    "resumen": "Ciclo cardiaco, precarga, flujo coronario, potencial de acción y ondas del ECG. El MIR pregunta qué ocurre en cada fase del ciclo.",
    "hechos": [
-    {"texto": "La presión arterial es máxima durante la fase de eyección ventricular.", "preguntas": ["2009-250"], "nota": ""},
-    {"texto": "Una disminución de la complianza venosa aumenta la precarga.", "preguntas": ["2012-222"], "nota": ""},
-    {"texto": "El flujo coronario del VI es máximo al comienzo de la diástole.", "preguntas": ["2017-044"], "nota": ""},
-    {"texto": "Cuando sube la frecuencia cardiaca, la fase que más se acorta es la diástasis o llenado lento.", "preguntas": ["2019-046"], "nota": ""},
-    {"texto": "Las células automáticas tienen un potencial de acción lento y dependiente de calcio.", "preguntas": ["2024-032"], "nota": ""},
-    {"texto": "La onda P corresponde a la despolarización auricular y precede a la contracción auricular.", "preguntas": ["2026-067"], "nota": ""}
+    {
+     "texto": "La presión arterial es máxima durante la fase de eyección ventricular.",
+     "preguntas": [
+      "2009-250"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una disminución de la complianza venosa aumenta la precarga.",
+     "preguntas": [
+      "2012-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El flujo coronario del VI es máximo al comienzo de la diástole.",
+     "preguntas": [
+      "2017-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuando sube la frecuencia cardiaca, la fase que más se acorta es la diástasis o llenado lento.",
+     "preguntas": [
+      "2019-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células automáticas tienen un potencial de acción lento y dependiente de calcio.",
+     "preguntas": [
+      "2024-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La onda P corresponde a la despolarización auricular y precede a la contracción auricular.",
+     "preguntas": [
+      "2026-067"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases del ciclo cardiaco",
+     "puntos": [
+      "La sístole empieza con la contracción isovolumétrica. Todas las válvulas están cerradas.",
+      "La eyección empieza cuando la presión del VI supera la aórtica. En esta fase la presión arterial es máxima.",
+      "La relajación isovolumétrica sigue al cierre aórtico y termina con la apertura mitral.",
+      "La diástole tiene tres fases: llenado rápido, diástasis o llenado lento y contracción auricular.",
+      "Si sube la frecuencia cardiaca, se acorta sobre todo la diástasis. La sístole cambia poco."
+     ]
+    },
+    {
+     "titulo": "Precarga, poscarga y contractilidad",
+     "puntos": [
+      "La precarga es el estiramiento de la fibra al final de la diástole. Depende del retorno venoso.",
+      "Si baja la complianza venosa, la sangre pasa de las venas al corazón y sube la precarga.",
+      "Según la ley de Frank-Starling, más precarga aumenta el volumen sistólico hasta un límite.",
+      "La poscarga es la resistencia a la eyección. La contractilidad es la fuerza intrínseca del miocardio."
+     ]
+    },
+    {
+     "titulo": "Flujo coronario",
+     "puntos": [
+      "El VI se perfunde sobre todo en diástole. La sístole comprime los vasos intramiocárdicos.",
+      "El flujo coronario del VI es máximo al comienzo de la diástole.",
+      "La taquicardia acorta la diástole y reduce la perfusión. Por eso empeora la isquemia.",
+      "El subendocardio es la zona más vulnerable a la isquemia."
+     ]
+    },
+    {
+     "titulo": "Potencial de acción",
+     "puntos": [
+      "Las células de trabajo tienen un potencial rápido. Su fase 0 depende de la entrada de sodio.",
+      "La meseta o fase 2 depende de la entrada de calcio por canales L.",
+      "Las células automáticas de los nodos sinusal y AV tienen un potencial lento, dependiente de calcio.",
+      "Su fase 4 tiene despolarización espontánea por la corriente If. Así generan el automatismo."
+     ]
+    },
+    {
+     "titulo": "ECG normal",
+     "puntos": [
+      "La onda P es la despolarización auricular y precede a la contracción auricular.",
+      "El PR normal mide 120-200 ms. Refleja sobre todo el retraso en el nodo AV.",
+      "El QRS es la despolarización ventricular y mide menos de 120 ms.",
+      "La onda T es la repolarización ventricular. La repolarización auricular queda oculta en el QRS."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿En qué fase del ciclo es máxima la presión arterial?",
+     "r": "En la fase de eyección ventricular."
+    },
+    {
+     "p": "¿Cuándo es máximo el flujo coronario del VI?",
+     "r": "Al comienzo de la diástole."
+    },
+    {
+     "p": "¿Qué fase se acorta más al subir la frecuencia cardiaca?",
+     "r": "La diástasis o llenado lento."
+    },
+    {
+     "p": "¿De qué ion depende el potencial de acción de las células automáticas?",
+     "r": "Del calcio. Es un potencial lento."
+    },
+    {
+     "p": "¿Qué efecto tiene bajar la complianza venosa sobre la precarga?",
+     "r": "La aumenta, porque desplaza sangre venosa hacia el corazón."
+    },
+    {
+     "p": "¿Qué representa la onda P?",
+     "r": "La despolarización auricular. Precede a la contracción auricular."
+    }
+   ]
   },
   {
    "id": "cardio-02",
    "nombre": "Semiología cardiovascular",
    "resumen": "Exploración física: ruidos, soplos, pulso venoso y signos clásicos. El MIR pregunta sobre todo el tercer ruido y el signo de Kussmaul.",
    "hechos": [
-    {"texto": "El tercer ruido es de baja frecuencia y coincide con el llenado rápido, al inicio de la diástole.", "preguntas": ["2014-073", "2016-064"], "nota": ""},
-    {"texto": "El tercer ruido aparece en la IM grave, en niños sanos y con gasto cardiaco elevado.", "preguntas": ["2014-073"], "nota": ""},
-    {"texto": "El cuarto ruido no es un signo de estenosis valvular.", "preguntas": ["2016-064"], "nota": ""},
-    {"texto": "El signo de Kussmaul es un aumento de la presión venosa central en la inspiración.", "preguntas": ["2009-023"], "nota": ""},
-    {"texto": "En la estenosis aórtica grave puede oírse un desdoblamiento paradójico del segundo ruido.", "preguntas": ["2019-070"], "nota": ""},
-    {"texto": "En la insuficiencia aórtica grave puede oírse un soplo mesodiastólico grave en foco mitral.", "preguntas": ["2019-070"], "nota": ""},
-    {"texto": "El roce pericárdico no se oye mejor en decúbito.", "preguntas": ["2019-070"], "nota": ""},
-    {"texto": "La percusión cardiaca es la maniobra exploratoria de menor rentabilidad diagnóstica.", "preguntas": ["2021-136"], "nota": ""},
-    {"texto": "El síndrome de vena cava superior puede dar ausencia de pulso venoso yugular.", "preguntas": ["2017-064"], "nota": ""},
-    {"texto": "Las insuficiencias valvulares producen sobrecarga de volumen del VI.", "preguntas": ["2015-056"], "nota": ""}
+    {
+     "texto": "El tercer ruido es de baja frecuencia y coincide con el llenado rápido, al inicio de la diástole.",
+     "preguntas": [
+      "2014-073",
+      "2016-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tercer ruido aparece en la IM grave, en niños sanos y con gasto cardiaco elevado.",
+     "preguntas": [
+      "2014-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cuarto ruido no es un signo de estenosis valvular.",
+     "preguntas": [
+      "2016-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El signo de Kussmaul es un aumento de la presión venosa central en la inspiración.",
+     "preguntas": [
+      "2009-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la estenosis aórtica grave puede oírse un desdoblamiento paradójico del segundo ruido.",
+     "preguntas": [
+      "2019-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la insuficiencia aórtica grave puede oírse un soplo mesodiastólico grave en foco mitral.",
+     "preguntas": [
+      "2019-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El roce pericárdico no se oye mejor en decúbito.",
+     "preguntas": [
+      "2019-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La percusión cardiaca es la maniobra exploratoria de menor rentabilidad diagnóstica.",
+     "preguntas": [
+      "2021-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de vena cava superior puede dar ausencia de pulso venoso yugular.",
+     "preguntas": [
+      "2017-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las insuficiencias valvulares producen sobrecarga de volumen del VI.",
+     "preguntas": [
+      "2015-056"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Primer y segundo ruido",
+     "puntos": [
+      "El primer ruido es el cierre mitral y tricuspídeo. El segundo es el cierre aórtico y pulmonar.",
+      "El segundo ruido se desdobla en inspiración porque se retrasa el cierre pulmonar.",
+      "En la estenosis aórtica grave o el BRI se retrasa el cierre aórtico. Aparece desdoblamiento paradójico.",
+      "En la CIA el desdoblamiento es amplio y fijo."
+     ]
+    },
+    {
+     "titulo": "Tercer y cuarto ruido",
+     "puntos": [
+      "El tercer ruido es de baja frecuencia y coincide con el llenado rápido, al inicio de la diástole.",
+      "Es normal en niños y en estados de gasto elevado. Es patológico en la IC y en la IM grave.",
+      "El cuarto ruido coincide con la contracción auricular contra un ventrículo rígido.",
+      "Aparece en la HTA, la MCH y la cardiopatía isquémica. No es un signo de estenosis valvular.",
+      "El cuarto ruido desaparece en la FA, porque no hay contracción auricular eficaz."
+     ]
+    },
+    {
+     "titulo": "Soplos clave",
+     "puntos": [
+      "Las insuficiencias valvulares producen sobrecarga de volumen del VI. Las estenosis producen sobrecarga de presión.",
+      "En la insuficiencia aórtica grave puede oírse un soplo mesodiastólico grave en foco mitral: el soplo de Austin Flint.",
+      "El soplo de la insuficiencia tricuspídea aumenta con la inspiración. Es el signo de Rivero-Carvallo.",
+      "El soplo de la MCH aumenta con Valsalva y con la bipedestación."
+     ]
+    },
+    {
+     "titulo": "Pulso venoso yugular",
+     "puntos": [
+      "La onda a es la contracción auricular. La onda v es el llenado auricular con la tricúspide cerrada.",
+      "El signo de Kussmaul es un aumento de la PVC en la inspiración.",
+      "Aparece en la pericarditis constrictiva, la miocardiopatía restrictiva y el infarto de VD.",
+      "El síndrome de vena cava superior da ingurgitación yugular sin pulso venoso visible.",
+      "Las ondas a en cañón aparecen en la disociación AV."
+     ]
+    },
+    {
+     "titulo": "Otros signos y trampas",
+     "puntos": [
+      "El roce pericárdico se oye mejor sentado e inclinado hacia delante, no en decúbito.",
+      "La percusión cardiaca es la maniobra exploratoria de menor rentabilidad diagnóstica.",
+      "El pulso paradójico es una caída de la sistólica mayor de 10 mmHg en inspiración. Sugiere taponamiento."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Con qué fase coincide el tercer ruido?",
+     "r": "Con el llenado ventricular rápido, al inicio de la diástole."
+    },
+    {
+     "p": "¿En qué situaciones aparece un tercer ruido?",
+     "r": "En la IM grave, en niños sanos y con gasto cardiaco elevado."
+    },
+    {
+     "p": "¿Qué es el signo de Kussmaul?",
+     "r": "Un aumento de la presión venosa central en la inspiración."
+    },
+    {
+     "p": "¿Qué desdoblamiento del segundo ruido da la estenosis aórtica grave?",
+     "r": "Un desdoblamiento paradójico."
+    },
+    {
+     "p": "¿Cómo se llama el soplo mesodiastólico mitral de la insuficiencia aórtica grave?",
+     "r": "Soplo de Austin Flint."
+    },
+    {
+     "p": "¿Por qué no hay cuarto ruido en la fibrilación auricular?",
+     "r": "Porque falta la contracción auricular eficaz."
+    }
+   ]
   },
   {
    "id": "cardio-03",
    "nombre": "Factores de riesgo y prevención cardiovascular",
    "resumen": "Factores de riesgo, cálculo del riesgo y medidas de prevención. El MIR pregunta qué intervención reduce más los eventos.",
    "hechos": [
-    {"texto": "Dejar de fumar es la intervención más eficaz en prevención secundaria coronaria.", "preguntas": ["2022-127", "2023-210"], "nota": ""},
-    {"texto": "El control óptimo de la presión arterial es la medida que más reduce el riesgo de ictus.", "preguntas": ["2013-061"], "nota": ""},
-    {"texto": "El HDL bajo es un factor de riesgo cardiovascular.", "preguntas": ["2015-089"], "nota": ""},
-    {"texto": "El objetivo de LDL depende del riesgo cardiovascular global.", "preguntas": ["2015-089"], "nota": ""},
-    {"texto": "El beneficio de bajar la presión arterial no depende del fármaco usado.", "preguntas": ["2015-089"], "nota": ""},
-    {"texto": "SCORE2 usa edad, sexo, tabaco, presión sistólica, colesterol total y HDL.", "preguntas": ["2026-110"], "nota": ""},
-    {"texto": "El examen no considera el alcohol un factor de riesgo coronario clásico.", "preguntas": ["2009-076"], "nota": "Pregunta de 2009; el consumo elevado de alcohol sí aumenta el riesgo cardiovascular."},
-    {"texto": "La placa vulnerable tiene muchos macrófagos cargados de lípidos.", "preguntas": ["2017-042"], "nota": ""}
+    {
+     "texto": "Dejar de fumar es la intervención más eficaz en prevención secundaria coronaria.",
+     "preguntas": [
+      "2022-127",
+      "2023-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El control óptimo de la presión arterial es la medida que más reduce el riesgo de ictus.",
+     "preguntas": [
+      "2013-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El HDL bajo es un factor de riesgo cardiovascular.",
+     "preguntas": [
+      "2015-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El objetivo de LDL depende del riesgo cardiovascular global.",
+     "preguntas": [
+      "2015-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El beneficio de bajar la presión arterial no depende del fármaco usado.",
+     "preguntas": [
+      "2015-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "SCORE2 usa edad, sexo, tabaco, presión sistólica, colesterol total y HDL.",
+     "preguntas": [
+      "2026-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El examen no considera el alcohol un factor de riesgo coronario clásico.",
+     "preguntas": [
+      "2009-076"
+     ],
+     "nota": "Pregunta de 2009; el consumo elevado de alcohol sí aumenta el riesgo cardiovascular."
+    },
+    {
+     "texto": "La placa vulnerable tiene muchos macrófagos cargados de lípidos.",
+     "preguntas": [
+      "2017-042"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Factores de riesgo",
+     "puntos": [
+      "Los factores mayores son tabaco, HTA, dislipemia, diabetes, edad, sexo masculino y antecedentes familiares precoces.",
+      "El LDL es el factor causal principal de la aterosclerosis. El HDL bajo también es un factor de riesgo.",
+      "Una pregunta de 2009 no consideró el alcohol un factor coronario clásico.",
+      "Hoy se sabe que el consumo elevado de alcohol sí aumenta el riesgo cardiovascular."
+     ]
+    },
+    {
+     "titulo": "La placa de ateroma",
+     "puntos": [
+      "El LDL entra en la íntima, se oxida y atrae monocitos.",
+      "Los macrófagos captan lípidos y se convierten en células espumosas.",
+      "La placa vulnerable tiene un núcleo lipídico grande, muchos macrófagos y una capa fibrosa fina.",
+      "Su rotura o erosión produce trombosis y síndrome coronario agudo."
+     ]
+    },
+    {
+     "titulo": "Cálculo del riesgo",
+     "puntos": [
+      "SCORE2 estima el riesgo a 10 años de eventos cardiovasculares mortales y no mortales.",
+      "Usa edad, sexo, tabaco, presión sistólica, colesterol total y HDL.",
+      "No se aplica con enfermedad cardiovascular establecida, diabetes o ERC: ya tienen riesgo alto o muy alto.",
+      "El objetivo de LDL depende del riesgo cardiovascular global."
+     ]
+    },
+    {
+     "titulo": "Intervenciones más eficaces",
+     "puntos": [
+      "Dejar de fumar es la intervención más eficaz en prevención secundaria coronaria.",
+      "El control óptimo de la presión arterial es la medida que más reduce el riesgo de ictus.",
+      "El beneficio de bajar la presión depende de la cifra alcanzada, no del fármaco usado.",
+      "Se recomiendan ejercicio aeróbico regular, dieta mediterránea y control del peso."
+     ]
+    },
+    {
+     "titulo": "Trampas del MIR",
+     "puntos": [
+      "En prevención secundaria, dejar el tabaco pesa más que cualquier fármaco aislado.",
+      "El ictus depende sobre todo de la presión arterial, no del colesterol.",
+      "Un HDL alto no compensa un LDL alto."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La actualización ESC/EAS de 2025 respalda SCORE2 y SCORE2-OP para estimar el riesgo a 10 años entre los 40 y 89 años sin enfermedad cardiovascular ni diabetes.",
+     "fuente": "ESC/EAS 2025 · Actualización focalizada de la guía de dislipemias",
+     "url": "https://www.escardio.org/news/news-room/congress-news/2025-focused-update-dyslipidaemias/",
+     "anio": 2025
+    },
+    {
+     "texto": "La guía ESC 2021 considera dejar de fumar la estrategia de prevención más coste-efectiva. Recomienda combinar fármacos y seguimiento.",
+     "fuente": "ESC 2021 · Guía de prevención cardiovascular (resumen ACC)",
+     "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2021/08/30/17/25/2021-ESC-Guidelines-on-Prevention-ESC-2021",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la intervención más eficaz en prevención secundaria coronaria?",
+     "r": "Dejar de fumar."
+    },
+    {
+     "p": "¿Qué medida reduce más el riesgo de ictus?",
+     "r": "El control óptimo de la presión arterial."
+    },
+    {
+     "p": "¿Qué variables usa SCORE2?",
+     "r": "Edad, sexo, tabaco, presión sistólica, colesterol total y HDL."
+    },
+    {
+     "p": "¿Qué célula abunda en la placa vulnerable?",
+     "r": "Macrófagos cargados de lípidos (células espumosas)."
+    },
+    {
+     "p": "¿Depende el beneficio antihipertensivo del fármaco usado?",
+     "r": "No. Depende de la reducción de presión alcanzada."
+    },
+    {
+     "p": "¿Hasta qué edad se aplica SCORE2-OP según la actualización ESC/EAS 2025?",
+     "r": "Hasta los 89 años."
+    }
+   ]
   },
   {
    "id": "cardio-04",
    "nombre": "Dislipemias",
    "resumen": "Hipercolesterolemia familiar, objetivos de LDL, Lp(a) e hipertrigliceridemia. El MIR pregunta la hipercolesterolemia familiar y el objetivo de LDL tras un infarto.",
    "hechos": [
-    {"texto": "La hipercolesterolemia familiar es autosómica codominante y afecta al gen del receptor de LDL.", "preguntas": ["2012-089"], "nota": ""},
-    {"texto": "La hipercolesterolemia familiar no eleva los triglicéridos.", "preguntas": ["2012-089"], "nota": ""},
-    {"texto": "La hipercolesterolemia familiar puede confirmarse con análisis genético y tratarse con iPCSK9.", "preguntas": ["2021-140", "2023-006"], "nota": ""},
-    {"texto": "Tras un infarto se intensifica el tratamiento hasta LDL menor de 55 mg/dl.", "preguntas": ["2024-175", "2026-140"], "nota": ""},
-    {"texto": "Tras un infarto con LDL alto se usa una estatina, no un fibrato.", "preguntas": ["2017-089", "2013-230"], "nota": ""},
-    {"texto": "Ante una hipercolesterolemia grave se descarta causa secundaria y se estudia a la familia.", "preguntas": ["2013-230"], "nota": ""},
-    {"texto": "La Lp(a) es un factor de riesgo independiente, genético, y basta medirla una vez.", "preguntas": ["2024-176"], "nota": ""},
-    {"texto": "La dieta y el ejercicio no reducen la Lp(a).", "preguntas": ["2024-176"], "nota": ""},
-    {"texto": "En infartos recurrentes con LDL controlado se determina la Lp(a).", "preguntas": ["2025-167"], "nota": ""},
-    {"texto": "Hipercolesterolemia sin historia familiar de enfermedad cardiovascular orienta a hipercolesterolemia poligénica.", "preguntas": ["2022-191"], "nota": ""},
-    {"texto": "El hipotiroidismo por amiodarona eleva la CK y empeora el control del LDL.", "preguntas": ["2024-178"], "nota": ""},
-    {"texto": "En hipertrigliceridemia con diabetes mal controlada, primero se controla la diabetes y se añade estatina.", "preguntas": ["2024-207"], "nota": ""}
+    {
+     "texto": "La hipercolesterolemia familiar es autosómica codominante y afecta al gen del receptor de LDL.",
+     "preguntas": [
+      "2012-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipercolesterolemia familiar no eleva los triglicéridos.",
+     "preguntas": [
+      "2012-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipercolesterolemia familiar puede confirmarse con análisis genético y tratarse con iPCSK9.",
+     "preguntas": [
+      "2021-140",
+      "2023-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras un infarto se intensifica el tratamiento hasta LDL menor de 55 mg/dl.",
+     "preguntas": [
+      "2024-175",
+      "2026-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras un infarto con LDL alto se usa una estatina, no un fibrato.",
+     "preguntas": [
+      "2017-089",
+      "2013-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante una hipercolesterolemia grave se descarta causa secundaria y se estudia a la familia.",
+     "preguntas": [
+      "2013-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La Lp(a) es un factor de riesgo independiente, genético, y basta medirla una vez.",
+     "preguntas": [
+      "2024-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dieta y el ejercicio no reducen la Lp(a).",
+     "preguntas": [
+      "2024-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En infartos recurrentes con LDL controlado se determina la Lp(a).",
+     "preguntas": [
+      "2025-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hipercolesterolemia sin historia familiar de enfermedad cardiovascular orienta a hipercolesterolemia poligénica.",
+     "preguntas": [
+      "2022-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hipotiroidismo por amiodarona eleva la CK y empeora el control del LDL.",
+     "preguntas": [
+      "2024-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En hipertrigliceridemia con diabetes mal controlada, primero se controla la diabetes y se añade estatina.",
+     "preguntas": [
+      "2024-207"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hipercolesterolemia familiar",
+     "puntos": [
+      "Es autosómica codominante. La causa más frecuente son mutaciones del gen del receptor de LDL.",
+      "Eleva el LDL desde el nacimiento. Los triglicéridos son normales.",
+      "Da xantomas tendinosos, arco corneal precoz y cardiopatía isquémica prematura.",
+      "Se confirma con análisis genético. Se trata con estatina potente, ezetimiba e iPCSK9 si hace falta.",
+      "Obliga al cribado en cascada de los familiares."
+     ]
+    },
+    {
+     "titulo": "Formas poligénicas y secundarias",
+     "puntos": [
+      "Una hipercolesterolemia sin historia familiar cardiovascular orienta a la forma poligénica.",
+      "Ante una hipercolesterolemia grave se descartan causas secundarias y se estudia a la familia.",
+      "Las causas secundarias principales son hipotiroidismo, síndrome nefrótico, colestasis y fármacos.",
+      "La amiodarona puede causar hipotiroidismo. Este eleva la CK y empeora el control del LDL."
+     ]
+    },
+    {
+     "titulo": "Objetivos de LDL",
+     "puntos": [
+      "El objetivo depende del riesgo cardiovascular global.",
+      "Tras un infarto el riesgo es muy alto. Se intensifica el tratamiento hasta LDL menor de 55 mg/dl.",
+      "Se usa una estatina de alta intensidad. El fibrato no es el tratamiento del LDL alto.",
+      "Si no se alcanza el objetivo, se añade ezetimiba y después un iPCSK9."
+     ]
+    },
+    {
+     "titulo": "Lipoproteína (a)",
+     "puntos": [
+      "La Lp(a) es un factor de riesgo independiente y de origen genético.",
+      "Su valor apenas cambia durante la vida. Basta medirla una vez.",
+      "La dieta y el ejercicio no la reducen.",
+      "Se determina en infartos recurrentes con LDL controlado y en enfermedad prematura."
+     ]
+    },
+    {
+     "titulo": "Hipertrigliceridemia",
+     "puntos": [
+      "En la diabetes mal controlada, primero se controla la diabetes. Así bajan mucho los triglicéridos.",
+      "Después se añade estatina para reducir el riesgo cardiovascular.",
+      "Con triglicéridos muy altos, el riesgo principal es la pancreatitis aguda."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La actualización ESC/EAS 2025 propone medir la Lp(a) para afinar el riesgo. Un valor mayor de 50 mg/dl (105 nmol/l) puede reclasificarlo.",
+     "fuente": "ESC/EAS 2025 · Actualización focalizada de la guía de dislipemias",
+     "url": "https://www.escardio.org/news/news-room/congress-news/2025-focused-update-dyslipidaemias/",
+     "anio": 2025
+    },
+    {
+     "texto": "El ácido bempedoico se recomienda si el paciente no tolera estatinas y no alcanza su objetivo de LDL.",
+     "fuente": "ESC/EAS 2025 · Actualización focalizada de la guía de dislipemias",
+     "url": "https://www.escardio.org/news/news-room/congress-news/2025-focused-update-dyslipidaemias/",
+     "anio": 2025
+    },
+    {
+     "texto": "En todo SCA se debe considerar iniciar la estatina de inmediato y añadir otros hipolipemiantes si hace falta.",
+     "fuente": "ESC/EAS 2025 · Actualización focalizada de la guía de dislipemias",
+     "url": "https://www.escardio.org/news/news-room/congress-news/2025-focused-update-dyslipidaemias/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué herencia tiene la hipercolesterolemia familiar?",
+     "r": "Autosómica codominante. Suele afectar al gen del receptor de LDL."
+    },
+    {
+     "p": "¿Cuál es el objetivo de LDL tras un infarto?",
+     "r": "Menor de 55 mg/dl."
+    },
+    {
+     "p": "¿Cuántas veces hay que medir la Lp(a)?",
+     "r": "Basta una vez. Es genética y estable."
+    },
+    {
+     "p": "¿Reducen la dieta y el ejercicio la Lp(a)?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué fármaco se usa tras un infarto con LDL alto: estatina o fibrato?",
+     "r": "Estatina de alta intensidad."
+    },
+    {
+     "p": "¿Qué valor de Lp(a) puede reclasificar el riesgo según la ESC/EAS 2025?",
+     "r": "Más de 50 mg/dl (más de 105 nmol/l)."
+    }
+   ]
   },
   {
    "id": "cardio-05",
    "nombre": "Hipertensión arterial",
    "resumen": "Diagnóstico con MAPA, HTA secundaria y resistente, tratamiento y cardiopatía hipertensiva. El MIR pregunta sobre todo el uso de la MAPA.",
    "hechos": [
-    {"texto": "Ante una HTA aparentemente resistente, el primer paso es una MAPA.", "preguntas": ["2017-062"], "nota": ""},
-    {"texto": "Si la MAPA confirma HTA resistente, se estudia HTA secundaria y se añade un cuarto fármaco.", "preguntas": ["2018-002"], "nota": ""},
-    {"texto": "HTA enmascarada: presión normal en consulta y alta en domicilio.", "preguntas": ["2021-134"], "nota": ""},
-    {"texto": "Un descenso nocturno de la presión mayor del 10 % define el patrón dipper.", "preguntas": ["2020-024"], "nota": ""},
-    {"texto": "Se sospecha HTA secundaria ante soplo abdominal, hipopotasemia, mal control con 3 fármacos o roncopatía.", "preguntas": ["2014-070"], "nota": ""},
-    {"texto": "La HTA esencial suele ser asintomática.", "preguntas": ["2012-227"], "nota": ""},
-    {"texto": "En la gestante con HTA se cambia el IECA por alfametildopa.", "preguntas": ["2011-052"], "nota": ""},
-    {"texto": "Los AINE dificultan el control de la presión; se cambian por paracetamol.", "preguntas": ["2016-174"], "nota": ""},
-    {"texto": "Reducir el alcohol por debajo de 25 a 30 g diarios mejora la presión arterial.", "preguntas": ["2009-034"], "nota": ""},
-    {"texto": "La HTA produce hipertrofia de la media de las arterias de resistencia y rigidez de las grandes arterias.", "preguntas": ["2019-068"], "nota": ""},
-    {"texto": "Los IECA reducen la morbimortalidad en hipertensos mayores de 55 años con eventos previos o diabetes.", "preguntas": ["2020-152"], "nota": ""},
-    {"texto": "En la cardiopatía hipertensiva la fracción de eyección suele estar conservada.", "preguntas": ["2009-025", "2011-050"], "nota": ""}
+    {
+     "texto": "Ante una HTA aparentemente resistente, el primer paso es una MAPA.",
+     "preguntas": [
+      "2017-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la MAPA confirma HTA resistente, se estudia HTA secundaria y se añade un cuarto fármaco.",
+     "preguntas": [
+      "2018-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "HTA enmascarada: presión normal en consulta y alta en domicilio.",
+     "preguntas": [
+      "2021-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un descenso nocturno de la presión mayor del 10 % define el patrón dipper.",
+     "preguntas": [
+      "2020-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se sospecha HTA secundaria ante soplo abdominal, hipopotasemia, mal control con 3 fármacos o roncopatía.",
+     "preguntas": [
+      "2014-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La HTA esencial suele ser asintomática.",
+     "preguntas": [
+      "2012-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la gestante con HTA se cambia el IECA por alfametildopa.",
+     "preguntas": [
+      "2011-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los AINE dificultan el control de la presión; se cambian por paracetamol.",
+     "preguntas": [
+      "2016-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reducir el alcohol por debajo de 25 a 30 g diarios mejora la presión arterial.",
+     "preguntas": [
+      "2009-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La HTA produce hipertrofia de la media de las arterias de resistencia y rigidez de las grandes arterias.",
+     "preguntas": [
+      "2019-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los IECA reducen la morbimortalidad en hipertensos mayores de 55 años con eventos previos o diabetes.",
+     "preguntas": [
+      "2020-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la cardiopatía hipertensiva la fracción de eyección suele estar conservada.",
+     "preguntas": [
+      "2009-025",
+      "2011-050"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diagnóstico y MAPA",
+     "puntos": [
+      "La medida de consulta puede sobrestimar o infraestimar la presión real.",
+      "HTA de bata blanca: alta en consulta y normal fuera. HTA enmascarada: normal en consulta y alta en domicilio.",
+      "Ante una HTA aparentemente resistente, el primer paso es una MAPA.",
+      "El patrón dipper es un descenso nocturno mayor del 10 %. Su ausencia indica más riesgo."
+     ]
+    },
+    {
+     "titulo": "HTA resistente y secundaria",
+     "puntos": [
+      "HTA resistente: mal control con tres fármacos a dosis plenas, uno de ellos diurético.",
+      "Si la MAPA la confirma, se estudia HTA secundaria y se añade un cuarto fármaco, habitualmente espironolactona.",
+      "Sugieren HTA secundaria el soplo abdominal, la hipopotasemia, el mal control con tres fármacos y la roncopatía.",
+      "Causas frecuentes: hiperaldosteronismo primario, enfermedad renal, estenosis de arteria renal y apnea del sueño."
+     ]
+    },
+    {
+     "titulo": "Medidas generales y fármacos",
+     "puntos": [
+      "La HTA esencial suele ser asintomática.",
+      "Reducir el alcohol por debajo de 25-30 g diarios mejora la presión.",
+      "Los AINE dificultan el control. Se cambian por paracetamol.",
+      "Los IECA reducen la morbimortalidad en hipertensos mayores de 55 años con eventos previos o diabetes.",
+      "En la gestante, IECA y ARA II están contraindicados. Se cambian por alfametildopa, labetalol o nifedipino."
+     ]
+    },
+    {
+     "titulo": "Daño vascular y cardiaco",
+     "puntos": [
+      "La HTA produce hipertrofia de la media de las arterias de resistencia.",
+      "Las grandes arterias se vuelven rígidas. Sube la presión de pulso.",
+      "El VI desarrolla hipertrofia concéntrica.",
+      "En la cardiopatía hipertensiva la FE suele estar conservada. Predomina la disfunción diastólica."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC 2024 crea la categoría de presión elevada: 120-139/70-89 mmHg. La HTA sigue definida desde 140/90 mmHg.",
+     "fuente": "ESC 2024 · Guía de presión arterial elevada e hipertensión",
+     "url": "https://www.escardio.org/news/press/press-releases/New-ESC-Hypertension-Guidelines-recommend-intensified-BP-targets-and-introduce-a-novel-elevated-blood-pressure-category-to-better-identify-people-at-risk-for-heart-attack-and-stroke/",
+     "anio": 2024
+    },
+    {
+     "texto": "El objetivo sistólico pasa a 120-129 mmHg en la mayoría de tratados, si lo toleran. En frágiles se busca la cifra más baja razonable.",
+     "fuente": "ESC 2024 · Guía de presión arterial elevada e hipertensión",
+     "url": "https://www.escardio.org/news/press/press-releases/New-ESC-Hypertension-Guidelines-recommend-intensified-BP-targets-and-introduce-a-novel-elevated-blood-pressure-category-to-better-identify-people-at-risk-for-heart-attack-and-stroke/",
+     "anio": 2024
+    },
+    {
+     "texto": "La denervación renal entra por primera vez en la guía para la HTA resistente, pero no como primera línea.",
+     "fuente": "ESC 2024 · Guía de presión arterial elevada e hipertensión",
+     "url": "https://www.escardio.org/news/press/press-releases/New-ESC-Hypertension-Guidelines-recommend-intensified-BP-targets-and-introduce-a-novel-elevated-blood-pressure-category-to-better-identify-people-at-risk-for-heart-attack-and-stroke/",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el primer paso ante una HTA aparentemente resistente?",
+     "r": "Hacer una MAPA."
+    },
+    {
+     "p": "¿Qué es la HTA enmascarada?",
+     "r": "Presión normal en consulta y alta en domicilio."
+    },
+    {
+     "p": "¿Qué define el patrón dipper?",
+     "r": "Un descenso nocturno de la presión mayor del 10 %."
+    },
+    {
+     "p": "¿Por qué fármaco se cambia el IECA en la gestante hipertensa?",
+     "r": "Por alfametildopa (o labetalol o nifedipino)."
+    },
+    {
+     "p": "¿Cómo suele estar la FE en la cardiopatía hipertensiva?",
+     "r": "Conservada."
+    },
+    {
+     "p": "¿Qué objetivo sistólico propone la guía ESC 2024 en la mayoría de tratados?",
+     "r": "120-129 mmHg, si se tolera."
+    }
+   ]
   },
   {
    "id": "cardio-06",
    "nombre": "Cardiopatía isquémica crónica y revascularización",
    "resumen": "Pruebas de isquemia, indicación de coronariografía, ICP frente a cirugía y antiagregación. El MIR pregunta cuándo elegir cirugía de revascularización.",
    "hechos": [
-    {"texto": "Con enfermedad de tres vasos y disfunción del VI, se elige cirugía de revascularización.", "preguntas": ["2012-054", "2013-090"], "nota": ""},
-    {"texto": "El injerto de arteria mamaria interna tiene la mayor permeabilidad a largo plazo.", "preguntas": ["2017-059", "2013-090"], "nota": ""},
-    {"texto": "En diabéticos multivaso la cirugía es preferible a la ICP.", "preguntas": ["2013-090"], "nota": ""},
-    {"texto": "Con BRI basal, la isquemia se detecta con gammagrafía con dipiridamol, no con ergometría.", "preguntas": ["2009-029"], "nota": ""},
-    {"texto": "La coronariografía aporta menos beneficio en angina ocasional de grandes esfuerzos con FEVI conservada.", "preguntas": ["2009-030"], "nota": ""},
-    {"texto": "Una lesión única de la DA en angina estable se trata con ICP y stent.", "preguntas": ["2014-065"], "nota": ""},
-    {"texto": "El AAS mejora la supervivencia en el síndrome coronario crónico.", "preguntas": ["2026-065"], "nota": ""},
-    {"texto": "Tras un stent farmacoactivo se mantiene doble antiagregación durante meses.", "preguntas": ["2013-014"], "nota": ""},
-    {"texto": "Las lesiones responsables del SCA son placas que sufren rotura o erosión.", "preguntas": ["2013-014"], "nota": ""},
-    {"texto": "Antes de cirugía con stents, se suspende el clopidogrel 7 días y se mantiene el AAS.", "preguntas": ["2013-137"], "nota": ""},
-    {"texto": "El riesgo de reinfarto perioperatorio es máximo en el primer mes tras el infarto.", "preguntas": ["2009-142"], "nota": ""},
-    {"texto": "Estenosis aórtica grave con enfermedad de tres vasos: recambio valvular y bypass en el mismo acto.", "preguntas": ["2023-123"], "nota": ""}
+    {
+     "texto": "Con enfermedad de tres vasos y disfunción del VI, se elige cirugía de revascularización.",
+     "preguntas": [
+      "2012-054",
+      "2013-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El injerto de arteria mamaria interna tiene la mayor permeabilidad a largo plazo.",
+     "preguntas": [
+      "2017-059",
+      "2013-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En diabéticos multivaso la cirugía es preferible a la ICP.",
+     "preguntas": [
+      "2013-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con BRI basal, la isquemia se detecta con gammagrafía con dipiridamol, no con ergometría.",
+     "preguntas": [
+      "2009-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coronariografía aporta menos beneficio en angina ocasional de grandes esfuerzos con FEVI conservada.",
+     "preguntas": [
+      "2009-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una lesión única de la DA en angina estable se trata con ICP y stent.",
+     "preguntas": [
+      "2014-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El AAS mejora la supervivencia en el síndrome coronario crónico.",
+     "preguntas": [
+      "2026-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras un stent farmacoactivo se mantiene doble antiagregación durante meses.",
+     "preguntas": [
+      "2013-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las lesiones responsables del SCA son placas que sufren rotura o erosión.",
+     "preguntas": [
+      "2013-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Antes de cirugía con stents, se suspende el clopidogrel 7 días y se mantiene el AAS.",
+     "preguntas": [
+      "2013-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El riesgo de reinfarto perioperatorio es máximo en el primer mes tras el infarto.",
+     "preguntas": [
+      "2009-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estenosis aórtica grave con enfermedad de tres vasos: recambio valvular y bypass en el mismo acto.",
+     "preguntas": [
+      "2023-123"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fisiopatología",
+     "puntos": [
+      "La angina estable se debe a placas fijas que limitan el flujo cuando sube la demanda.",
+      "Las lesiones responsables del SCA son placas que sufren rotura o erosión, con trombo encima.",
+      "La placa culpable del SCA no suele ser la más estenótica."
+     ]
+    },
+    {
+     "titulo": "Pruebas de isquemia",
+     "puntos": [
+      "La ergometría necesita un ECG basal interpretable.",
+      "Con BRI basal, el ECG de esfuerzo no es valorable. Se usa gammagrafía con dipiridamol.",
+      "Con BRI se prefiere el estrés con vasodilatador, porque el ejercicio da falsos defectos septales.",
+      "La coronariografía aporta poco en angina ocasional de grandes esfuerzos con FEVI conservada."
+     ]
+    },
+    {
+     "titulo": "Tratamiento médico",
+     "puntos": [
+      "El AAS mejora la supervivencia en el síndrome coronario crónico.",
+      "Se añaden estatina de alta intensidad y control de los factores de riesgo.",
+      "Los betabloqueantes y los nitratos controlan la angina.",
+      "Tras un stent farmacoactivo se mantiene doble antiagregación durante meses."
+     ]
+    },
+    {
+     "titulo": "ICP o cirugía",
+     "puntos": [
+      "Una lesión única de la DA en angina estable se trata con ICP y stent.",
+      "Con enfermedad de tres vasos y disfunción del VI se elige cirugía de revascularización.",
+      "En diabéticos multivaso la cirugía es preferible a la ICP.",
+      "El injerto de arteria mamaria interna tiene la mayor permeabilidad a largo plazo.",
+      "Estenosis aórtica grave con enfermedad de tres vasos: recambio valvular y bypass en el mismo acto."
+     ]
+    },
+    {
+     "titulo": "Cirugía no cardiaca en el coronario",
+     "puntos": [
+      "El riesgo de reinfarto perioperatorio es máximo en el primer mes tras el infarto.",
+      "Con stents, se suspende el clopidogrel 7 días antes y se mantiene el AAS.",
+      "Suspender toda la antiagregación aumenta el riesgo de trombosis del stent."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC 2024 prefiere la TC coronaria para descartar enfermedad coronaria obstructiva. La imagen funcional sirve para relacionar síntomas e isquemia.",
+     "fuente": "ESC 2024 · Guía de síndromes coronarios crónicos (resumen ACC)",
+     "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/09/01/15/01/2024-esc-guidelines-for-ccs-esc-2024",
+     "anio": 2024
+    },
+    {
+     "texto": "En enfermedad multivaso compleja sin tronco, sobre todo en diabéticos, la cirugía se asocia a más supervivencia que la ICP.",
+     "fuente": "ESC 2024 · Guía de síndromes coronarios crónicos (resumen ACC)",
+     "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/09/01/15/01/2024-esc-guidelines-for-ccs-esc-2024",
+     "anio": 2024
+    },
+    {
+     "texto": "A largo plazo se recomienda un solo antiagregante, AAS o clopidogrel, en la enfermedad coronaria obstructiva.",
+     "fuente": "ESC 2024 · Guía de síndromes coronarios crónicos (resumen ACC)",
+     "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/09/01/15/01/2024-esc-guidelines-for-ccs-esc-2024",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué revascularización se elige con enfermedad de tres vasos y disfunción del VI?",
+     "r": "Cirugía de revascularización coronaria."
+    },
+    {
+     "p": "¿Qué injerto tiene mayor permeabilidad a largo plazo?",
+     "r": "La arteria mamaria interna."
+    },
+    {
+     "p": "¿Qué prueba de isquemia se usa con BRI basal?",
+     "r": "Gammagrafía con dipiridamol, no ergometría."
+    },
+    {
+     "p": "¿Qué se hace con la antiagregación antes de cirugía en un paciente con stents?",
+     "r": "Suspender el clopidogrel 7 días y mantener el AAS."
+    },
+    {
+     "p": "¿Cuándo es máximo el riesgo de reinfarto perioperatorio?",
+     "r": "En el primer mes tras el infarto."
+    },
+    {
+     "p": "¿Qué prueba prefiere la guía ESC 2024 para descartar enfermedad coronaria obstructiva?",
+     "r": "La TC coronaria."
+    }
+   ]
   },
   {
    "id": "cardio-07",
    "nombre": "Síndrome coronario agudo sin elevación del ST",
    "resumen": "Diagnóstico, estratificación y tratamiento del SCASEST. El MIR pregunta cuándo hacer coronariografía urgente o temprana.",
    "hechos": [
-    {"texto": "El tratamiento inicial incluye AAS, clopidogrel, heparina y betabloqueante.", "preguntas": ["2011-226"], "nota": ""},
-    {"texto": "La coronariografía urgente se indica ante inestabilidad o isquemia refractaria a nitroglicerina.", "preguntas": ["2014-066"], "nota": ""},
-    {"texto": "El SCASEST de alto riesgo ingresa con monitorización y coronariografía en 48 horas o menos.", "preguntas": ["2023-004"], "nota": ""},
-    {"texto": "Dolor en reposo con descenso transitorio del ST sin marcadores es angina inestable de riesgo intermedio o alto.", "preguntas": ["2013-013"], "nota": ""},
-    {"texto": "La depresión rectilínea del ST indica lesión subendocárdica.", "preguntas": ["2014-067"], "nota": ""},
-    {"texto": "Un aumento de la demanda de oxígeno puede causar isquemia sin rotura de placa.", "preguntas": ["2017-007"], "nota": ""},
-    {"texto": "En el anciano con IAMSEST no revascularizable se da AAS indefinido y clopidogrel un año.", "preguntas": ["2025-208"], "nota": ""}
+    {
+     "texto": "El tratamiento inicial incluye AAS, clopidogrel, heparina y betabloqueante.",
+     "preguntas": [
+      "2011-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coronariografía urgente se indica ante inestabilidad o isquemia refractaria a nitroglicerina.",
+     "preguntas": [
+      "2014-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El SCASEST de alto riesgo ingresa con monitorización y coronariografía en 48 horas o menos.",
+     "preguntas": [
+      "2023-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor en reposo con descenso transitorio del ST sin marcadores es angina inestable de riesgo intermedio o alto.",
+     "preguntas": [
+      "2013-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La depresión rectilínea del ST indica lesión subendocárdica.",
+     "preguntas": [
+      "2014-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un aumento de la demanda de oxígeno puede causar isquemia sin rotura de placa.",
+     "preguntas": [
+      "2017-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el anciano con IAMSEST no revascularizable se da AAS indefinido y clopidogrel un año.",
+     "preguntas": [
+      "2025-208"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Concepto",
+     "puntos": [
+      "El SCASEST incluye la angina inestable y el IAMSEST.",
+      "La diferencia es la troponina: elevada en el IAMSEST y normal en la angina inestable.",
+      "Dolor en reposo con descenso transitorio del ST sin marcadores es angina inestable de riesgo intermedio o alto.",
+      "Un aumento de la demanda de oxígeno puede causar isquemia sin rotura de placa. Es el infarto tipo 2."
+     ]
+    },
+    {
+     "titulo": "ECG",
+     "puntos": [
+      "La depresión rectilínea del ST indica lesión subendocárdica.",
+      "La T negativa simétrica indica isquemia subepicárdica.",
+      "Un ECG normal no descarta un SCA. Se repiten el ECG y la troponina."
+     ]
+    },
+    {
+     "titulo": "Tratamiento inicial",
+     "puntos": [
+      "Incluye AAS, clopidogrel u otro inhibidor P2Y12, heparina y betabloqueante si no hay contraindicación.",
+      "La nitroglicerina alivia el dolor. Se evita con hipotensión o infarto de VD.",
+      "Se inicia estatina de alta intensidad desde el ingreso."
+     ]
+    },
+    {
+     "titulo": "Momento de la coronariografía",
+     "puntos": [
+      "Es urgente ante inestabilidad hemodinámica, arritmias graves o isquemia refractaria a nitroglicerina.",
+      "El SCASEST de alto riesgo ingresa con monitorización y coronariografía temprana.",
+      "La ficha recoge 48 horas o menos. La guía ESC 2023 propone menos de 24 horas en alto riesgo.",
+      "En bajo riesgo se usa una estrategia selectiva, guiada por pruebas no invasivas."
+     ]
+    },
+    {
+     "titulo": "Casos especiales",
+     "puntos": [
+      "En el anciano con IAMSEST no revascularizable se dan AAS indefinido y clopidogrel un año.",
+      "La duración de la doble antiagregación se ajusta al riesgo hemorrágico."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC 2023 trata el SCA como un espectro único con IAMCEST y SCASEST. La diferencia principal es el momento de la coronariografía.",
+     "fuente": "ESC 2023 · Guía de síndromes coronarios agudos",
+     "url": "https://www.escardio.org/Congresses-Events/ESC-Congress/Congress-resources/Congress-news/2023-esc-clinical-practice-guidelines-for-the-management-of-acute-coronary-syndromes",
+     "anio": 2023
+    },
+    {
+     "texto": "La ESC 2023 indica coronariografía inmediata en el SCASEST de muy alto riesgo. En alto riesgo debe considerarse en las primeras 24 horas.",
+     "fuente": "ESC 2023 · Guía de síndromes coronarios agudos",
+     "url": "https://www.escardio.org/Congresses-Events/ESC-Congress/Congress-resources/Congress-news/2023-esc-clinical-practice-guidelines-for-the-management-of-acute-coronary-syndromes",
+     "anio": 2023
+    },
+    {
+     "texto": "La ESC 2023 desaconseja desescalar la antiagregación en los primeros 30 días tras el SCA.",
+     "fuente": "ESC 2023 · Guía de síndromes coronarios agudos (resumen ACC)",
+     "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2023/08/29/14/01/2023-esc-guidelines-acs-esc-2023",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuándo se indica coronariografía urgente en el SCASEST?",
+     "r": "Ante inestabilidad o isquemia refractaria a nitroglicerina."
+    },
+    {
+     "p": "¿Qué indica una depresión rectilínea del ST?",
+     "r": "Lesión subendocárdica."
+    },
+    {
+     "p": "¿Qué tratamiento inicial recibe un SCASEST?",
+     "r": "AAS, clopidogrel (u otro P2Y12), heparina y betabloqueante."
+    },
+    {
+     "p": "¿Qué antiagregación recibe un anciano con IAMSEST no revascularizable?",
+     "r": "AAS indefinido y clopidogrel un año."
+    },
+    {
+     "p": "¿Puede haber isquemia sin rotura de placa?",
+     "r": "Sí, por aumento de la demanda de oxígeno (infarto tipo 2)."
+    },
+    {
+     "p": "¿En qué plazo propone la ESC 2023 la coronariografía en el SCASEST de alto riesgo?",
+     "r": "En las primeras 24 horas."
+    }
+   ]
   },
   {
    "id": "cardio-08",
    "nombre": "Infarto con elevación del ST",
    "resumen": "Diagnóstico ECG y reperfusión del IAMCEST. El MIR pregunta que no se espera la troponina y cuándo elegir angioplastia primaria.",
    "hechos": [
-    {"texto": "No se espera la troponina para decidir la reperfusión.", "preguntas": ["2019-066", "2026-115"], "nota": ""},
-    {"texto": "Se da dosis de carga de AAS lo antes posible.", "preguntas": ["2026-115", "2019-066"], "nota": ""},
-    {"texto": "Con shock cardiogénico, se elige angioplastia primaria urgente.", "preguntas": ["2012-050", "2016-057"], "nota": ""},
-    {"texto": "Dolor típico con BRI se trata como IAMCEST y se reperfunde cuanto antes.", "preguntas": ["2015-050"], "nota": ""},
-    {"texto": "Una hemorragia craneal previa contraindica la fibrinólisis.", "preguntas": ["2024-111"], "nota": ""},
-    {"texto": "El oxígeno solo se da si hay hipoxemia.", "preguntas": ["2019-066"], "nota": ""},
-    {"texto": "La oclusión de la DA eleva el ST de V2 a V5.", "preguntas": ["2016-008"], "nota": ""},
-    {"texto": "Ondas Q y T negativas anteriores días después indican necrosis e isquemia subepicárdica anterior.", "preguntas": ["2020-018"], "nota": ""},
-    {"texto": "El ascenso del ST en cara inferior y lateral indica infarto inferolateral.", "preguntas": ["2017-009"], "nota": ""}
+    {
+     "texto": "No se espera la troponina para decidir la reperfusión.",
+     "preguntas": [
+      "2019-066",
+      "2026-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se da dosis de carga de AAS lo antes posible.",
+     "preguntas": [
+      "2026-115",
+      "2019-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con shock cardiogénico, se elige angioplastia primaria urgente.",
+     "preguntas": [
+      "2012-050",
+      "2016-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor típico con BRI se trata como IAMCEST y se reperfunde cuanto antes.",
+     "preguntas": [
+      "2015-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una hemorragia craneal previa contraindica la fibrinólisis.",
+     "preguntas": [
+      "2024-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El oxígeno solo se da si hay hipoxemia.",
+     "preguntas": [
+      "2019-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La oclusión de la DA eleva el ST de V2 a V5.",
+     "preguntas": [
+      "2016-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ondas Q y T negativas anteriores días después indican necrosis e isquemia subepicárdica anterior.",
+     "preguntas": [
+      "2020-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ascenso del ST en cara inferior y lateral indica infarto inferolateral.",
+     "preguntas": [
+      "2017-009"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n A[\"Dolor torácico con ascenso ST o BRI\"] --> B[\"AAS de carga sin esperar troponina\"]\n B --> C[\"Reperfusión urgente\"]\n C --> D[\"Shock o contraindicación de fibrinólisis\"]\n D --> E[\"Angioplastia primaria\"]"
+   "diagrama": "flowchart TD\n A[\"Dolor torácico con ascenso ST o BRI\"] --> B[\"AAS de carga sin esperar troponina\"]\n B --> C[\"Reperfusión urgente\"]\n C --> D[\"Shock o contraindicación de fibrinólisis\"]\n D --> E[\"Angioplastia primaria\"]",
+   "desarrollo": [
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Dolor típico con elevación persistente del ST en dos derivaciones contiguas define el IAMCEST.",
+      "Dolor típico con BRI se trata como IAMCEST y se reperfunde cuanto antes.",
+      "No se espera la troponina para decidir la reperfusión. Tarda horas en elevarse."
+     ]
+    },
+    {
+     "titulo": "Localización en el ECG",
+     "puntos": [
+      "La oclusión de la DA eleva el ST de V2 a V5: infarto anterior.",
+      "El ascenso en II, III y aVF indica cara inferior. Si se suma V5-V6, es inferolateral.",
+      "Ondas Q y T negativas anteriores días después indican necrosis e isquemia subepicárdica anterior.",
+      "En el infarto inferior se registran V3R y V4R para buscar afectación del VD."
+     ]
+    },
+    {
+     "titulo": "Reperfusión",
+     "puntos": [
+      "La reperfusión está indicada en las primeras 12 horas de síntomas.",
+      "La angioplastia primaria es de elección si se hace en menos de 120 minutos desde el diagnóstico.",
+      "Si no es posible, se da fibrinólisis y se traslada al paciente a un centro con hemodinámica.",
+      "Con shock cardiogénico se elige angioplastia primaria urgente."
+     ]
+    },
+    {
+     "titulo": "Contraindicaciones de la fibrinólisis",
+     "puntos": [
+      "Una hemorragia craneal previa la contraindica siempre.",
+      "También el ictus isquémico en los últimos 6 meses y la lesión estructural del SNC.",
+      "Otras contraindicaciones son el traumatismo grave reciente, la hemorragia digestiva reciente y la disección aórtica."
+     ]
+    },
+    {
+     "titulo": "Tratamiento médico inicial",
+     "puntos": [
+      "Se da dosis de carga de AAS lo antes posible.",
+      "Se añaden un inhibidor P2Y12 y anticoagulación durante el procedimiento.",
+      "El oxígeno solo se da si hay hipoxemia.",
+      "La morfina se reserva para el dolor intenso."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC 2023 indica coronariografía inmediata en el IAMCEST. Une en un solo documento el IAMCEST y el SCASEST.",
+     "fuente": "ESC 2023 · Guía de síndromes coronarios agudos",
+     "url": "https://www.escardio.org/Congresses-Events/ESC-Congress/Congress-resources/Congress-news/2023-esc-clinical-practice-guidelines-for-the-management-of-acute-coronary-syndromes",
+     "anio": 2023
+    },
+    {
+     "texto": "La ESC 2023 pide intensificar el tratamiento hipolipemiante durante el ingreso. Propone valorar colchicina a dosis baja para el riesgo residual.",
+     "fuente": "ESC 2023 · Guía de síndromes coronarios agudos (resumen ACC)",
+     "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2023/08/29/14/01/2023-esc-guidelines-acs-esc-2023",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Se espera la troponina para reperfundir un IAMCEST?",
+     "r": "No."
+    },
+    {
+     "p": "¿Cómo se trata un dolor típico con BRI?",
+     "r": "Como un IAMCEST: reperfusión cuanto antes."
+    },
+    {
+     "p": "¿Qué reperfusión se elige con shock cardiogénico?",
+     "r": "Angioplastia primaria urgente."
+    },
+    {
+     "p": "¿Qué antecedente contraindica siempre la fibrinólisis?",
+     "r": "Una hemorragia craneal previa."
+    },
+    {
+     "p": "¿Qué derivaciones eleva la oclusión de la DA?",
+     "r": "De V2 a V5."
+    },
+    {
+     "p": "¿Qué fármaco antiinflamatorio puede valorarse tras un SCA según la ESC 2023?",
+     "r": "Colchicina a dosis baja."
+    }
+   ]
   },
   {
    "id": "cardio-09",
    "nombre": "Complicaciones del infarto y prevención secundaria",
    "resumen": "Complicaciones mecánicas, infarto de VD y medidas tras el alta. El MIR pregunta sobre todo la rotura del tabique interventricular.",
    "hechos": [
-    {"texto": "Un soplo pansistólico brusco con edema pulmonar días tras el infarto sugiere CIV postinfarto.", "preguntas": ["2011-054", "2013-089", "2018-068"], "nota": ""},
-    {"texto": "El infarto de VD da hipotensión, ingurgitación yugular y Kussmaul sin edema pulmonar.", "preguntas": ["2021-138", "2022-022", "2026-121"], "nota": ""},
-    {"texto": "El infarto de VD se trata con expansión de volumen.", "preguntas": ["2021-138"], "nota": ""},
-    {"texto": "Hipotensión con soplo sistólico nuevo en un IAMCEST sugiere rotura de músculo papilar.", "preguntas": ["2015-051"], "nota": ""},
-    {"texto": "En la rotura de pared libre no hay frémito palpable.", "preguntas": ["2016-055"], "nota": ""},
-    {"texto": "El 90 % de los aneurismas de VI se deben a oclusión de la DA.", "preguntas": ["2013-080"], "nota": ""},
-    {"texto": "La endocarditis no es una complicación del infarto.", "preguntas": ["2012-049"], "nota": ""},
-    {"texto": "Edad avanzada, HTA, diabetes e infarto previo predisponen al shock cardiogénico.", "preguntas": ["2017-061"], "nota": ""},
-    {"texto": "Tras el infarto se indican betabloqueantes, antiagregantes, control del LDL y dejar el tabaco, no reposo.", "preguntas": ["2011-048", "2009-028"], "nota": ""},
-    {"texto": "Los antagonistas del calcio no han demostrado beneficio en prevención secundaria.", "preguntas": ["2018-227"], "nota": ""}
+    {
+     "texto": "Un soplo pansistólico brusco con edema pulmonar días tras el infarto sugiere CIV postinfarto.",
+     "preguntas": [
+      "2011-054",
+      "2013-089",
+      "2018-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El infarto de VD da hipotensión, ingurgitación yugular y Kussmaul sin edema pulmonar.",
+     "preguntas": [
+      "2021-138",
+      "2022-022",
+      "2026-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El infarto de VD se trata con expansión de volumen.",
+     "preguntas": [
+      "2021-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hipotensión con soplo sistólico nuevo en un IAMCEST sugiere rotura de músculo papilar.",
+     "preguntas": [
+      "2015-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la rotura de pared libre no hay frémito palpable.",
+     "preguntas": [
+      "2016-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 90 % de los aneurismas de VI se deben a oclusión de la DA.",
+     "preguntas": [
+      "2013-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La endocarditis no es una complicación del infarto.",
+     "preguntas": [
+      "2012-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Edad avanzada, HTA, diabetes e infarto previo predisponen al shock cardiogénico.",
+     "preguntas": [
+      "2017-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras el infarto se indican betabloqueantes, antiagregantes, control del LDL y dejar el tabaco, no reposo.",
+     "preguntas": [
+      "2011-048",
+      "2009-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los antagonistas del calcio no han demostrado beneficio en prevención secundaria.",
+     "preguntas": [
+      "2018-227"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Complicaciones mecánicas",
+     "puntos": [
+      "Aparecen en los primeros días, sobre todo en infartos sin reperfusión.",
+      "La CIV postinfarto da soplo pansistólico brusco, frémito y edema pulmonar.",
+      "En la CIV hay salto oximétrico en el VD.",
+      "Hipotensión con soplo sistólico nuevo sugiere rotura de músculo papilar con IM aguda.",
+      "La rotura de pared libre da taponamiento y disociación electromecánica. No hay frémito palpable.",
+      "El eco confirma el diagnóstico. Todas necesitan cirugía urgente."
+     ]
+    },
+    {
+     "titulo": "Infarto de VD",
+     "puntos": [
+      "Acompaña al infarto inferior por oclusión proximal de la coronaria derecha.",
+      "Da hipotensión, ingurgitación yugular y Kussmaul sin edema pulmonar.",
+      "Se trata con expansión de volumen. Se evitan nitratos y diuréticos."
+     ]
+    },
+    {
+     "titulo": "Aneurisma de VI",
+     "puntos": [
+      "El 90 % de los aneurismas de VI se deben a oclusión de la DA.",
+      "Son anteriores o apicales.",
+      "Dan elevación persistente del ST, IC, arritmias y trombo mural."
+     ]
+    },
+    {
+     "titulo": "Shock y otras trampas",
+     "puntos": [
+      "Edad avanzada, HTA, diabetes e infarto previo predisponen al shock cardiogénico.",
+      "La endocarditis no es una complicación del infarto.",
+      "La pericarditis precoz y el síndrome de Dressler sí lo son."
+     ]
+    },
+    {
+     "titulo": "Prevención secundaria",
+     "puntos": [
+      "Se indican antiagregantes, betabloqueantes, control del LDL y abandono del tabaco.",
+      "Los IECA se añaden si hay disfunción del VI, HTA o diabetes.",
+      "No se recomienda reposo. La rehabilitación cardiaca con ejercicio mejora el pronóstico.",
+      "Los antagonistas del calcio no han demostrado beneficio en prevención secundaria."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ensayo REDUCE-AMI (2024) no halló menos muerte ni reinfarto con betabloqueante a largo plazo tras infarto con FEVI de 50 % o más.",
+     "fuente": "ACC 2024 · Ensayo REDUCE-AMI",
+     "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2024/04/02/17/02/sun-945am-reduce-ami-acc-2024",
+     "anio": 2024
+    },
+    {
+     "texto": "Un metaanálisis de cinco ensayos (2025) confirma que el betabloqueante no reduce muerte, reinfarto ni IC con FEVI de 50 % o más.",
+     "fuente": "N Engl J Med 2025 · Metaanálisis de betabloqueantes tras infarto con FE normal",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41211954/",
+     "anio": 2025
+    },
+    {
+     "texto": "La ESC 2023 indica marcapasos definitivo en el bloqueo AV de alto grado tras el infarto si no se resuelve tras esperar 5 días.",
+     "fuente": "ESC 2023 · Guía de síndromes coronarios agudos (resumen ACC)",
+     "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2023/08/29/14/01/2023-esc-guidelines-acs-esc-2023",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué sugiere un soplo pansistólico brusco con edema pulmonar días tras un infarto?",
+     "r": "Una CIV postinfarto."
+    },
+    {
+     "p": "¿Cómo se trata el infarto de VD?",
+     "r": "Con expansión de volumen."
+    },
+    {
+     "p": "¿Hay frémito en la rotura de pared libre?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué arteria causa la mayoría de los aneurismas de VI?",
+     "r": "La DA (90 %)."
+    },
+    {
+     "p": "¿Han demostrado beneficio los antagonistas del calcio tras un infarto?",
+     "r": "No."
+    },
+    {
+     "p": "¿Reduce eventos el betabloqueante tras un infarto con FEVI de 50 % o más?",
+     "r": "No, según REDUCE-AMI y un metaanálisis de 2025."
+    }
+   ]
   },
   {
    "id": "cardio-10",
    "nombre": "Insuficiencia cardiaca: fisiopatología, diagnóstico e IC aguda",
    "resumen": "Mecanismos, IC con FE conservada, edema agudo de pulmón y descompensación. El MIR pregunta el tratamiento inicial del edema agudo de pulmón.",
    "hechos": [
-    {"texto": "El edema agudo de pulmón se trata con oxígeno, diuréticos IV y nitroglicerina IV.", "preguntas": ["2026-197", "2013-083", "2015-055"], "nota": ""},
-    {"texto": "La morfina no está indicada de inicio en el edema agudo de pulmón.", "preguntas": ["2026-197"], "nota": "En 2013 se aceptó la morfina como medida correcta."},
-    {"texto": "El nitroprusiato no es el vasodilatador recomendado en el edema agudo de pulmón.", "preguntas": ["2013-083"], "nota": ""},
-    {"texto": "La HTA es la patología más asociada a la IC con FE conservada.", "preguntas": ["2021-128", "2011-049", "2015-054"], "nota": ""},
-    {"texto": "La prevalencia de la IC no está bajando.", "preguntas": ["2015-054"], "nota": ""},
-    {"texto": "En la IC se activa el sistema arginina-vasopresina.", "preguntas": ["2018-070"], "nota": ""},
-    {"texto": "La IC aguda por FA se trata con oxígeno, furosemida y digoxina IV, vasodilatadores y heparina.", "preguntas": ["2011-007", "2011-008"], "nota": ""},
-    {"texto": "En la descompensación se da furosemida IV y se sube el IECA según tolerancia.", "preguntas": ["2016-059"], "nota": ""},
-    {"texto": "En la IC con FE conservada los diuréticos no se inician a dosis altas.", "preguntas": ["2016-060"], "nota": ""},
-    {"texto": "Las acropaquias no son un signo de IC.", "preguntas": ["2009-027"], "nota": ""},
-    {"texto": "La función renal tiene valor pronóstico en la IC aguda.", "preguntas": ["2019-069", "2022-194"], "nota": ""},
-    {"texto": "Una subida de 2 kg de peso en una semana obliga a revisar al paciente con IC.", "preguntas": ["2025-183"], "nota": ""}
+    {
+     "texto": "El edema agudo de pulmón se trata con oxígeno, diuréticos IV y nitroglicerina IV.",
+     "preguntas": [
+      "2026-197",
+      "2013-083",
+      "2015-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La morfina no está indicada de inicio en el edema agudo de pulmón.",
+     "preguntas": [
+      "2026-197"
+     ],
+     "nota": "En 2013 se aceptó la morfina como medida correcta."
+    },
+    {
+     "texto": "El nitroprusiato no es el vasodilatador recomendado en el edema agudo de pulmón.",
+     "preguntas": [
+      "2013-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La HTA es la patología más asociada a la IC con FE conservada.",
+     "preguntas": [
+      "2021-128",
+      "2011-049",
+      "2015-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prevalencia de la IC no está bajando.",
+     "preguntas": [
+      "2015-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la IC se activa el sistema arginina-vasopresina.",
+     "preguntas": [
+      "2018-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La IC aguda por FA se trata con oxígeno, furosemida y digoxina IV, vasodilatadores y heparina.",
+     "preguntas": [
+      "2011-007",
+      "2011-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la descompensación se da furosemida IV y se sube el IECA según tolerancia.",
+     "preguntas": [
+      "2016-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la IC con FE conservada los diuréticos no se inician a dosis altas.",
+     "preguntas": [
+      "2016-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las acropaquias no son un signo de IC.",
+     "preguntas": [
+      "2009-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La función renal tiene valor pronóstico en la IC aguda.",
+     "preguntas": [
+      "2019-069",
+      "2022-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una subida de 2 kg de peso en una semana obliga a revisar al paciente con IC.",
+     "preguntas": [
+      "2025-183"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fisiopatología",
+     "puntos": [
+      "La caída del gasto activa el sistema simpático, el SRAA y el sistema arginina-vasopresina.",
+      "Estos sistemas retienen sodio y agua y aumentan la poscarga. A largo plazo dañan el miocardio.",
+      "Los péptidos natriuréticos son la respuesta compensadora. Su elevación ayuda al diagnóstico.",
+      "La prevalencia de la IC no baja. Aumenta con el envejecimiento y la mejor supervivencia cardiaca."
+     ]
+    },
+    {
+     "titulo": "IC con FE conservada",
+     "puntos": [
+      "La HTA es la patología más asociada. Le siguen la edad, la obesidad, la diabetes y la FA.",
+      "El problema principal es la rigidez ventricular con mal llenado.",
+      "Los diuréticos no se inician a dosis altas. Bajan la precarga y el gasto."
+     ]
+    },
+    {
+     "titulo": "Edema agudo de pulmón",
+     "puntos": [
+      "Se trata con oxígeno, diuréticos IV y nitroglicerina IV.",
+      "La morfina no está indicada de inicio. En 2013 el MIR la aceptó, pero hoy no se usa de rutina.",
+      "El nitroprusiato no es el vasodilatador recomendado.",
+      "Si la causa es una FA rápida, se añaden digoxina IV y heparina."
+     ]
+    },
+    {
+     "titulo": "Descompensación de la IC crónica",
+     "puntos": [
+      "Se da furosemida IV y se sube el IECA según tolerancia.",
+      "La función renal tiene valor pronóstico en la IC aguda.",
+      "Una subida de 2 kg en una semana obliga a revisar al paciente."
+     ]
+    },
+    {
+     "titulo": "Trampas",
+     "puntos": [
+      "Las acropaquias no son un signo de IC.",
+      "Orientan a enfermedad pulmonar, cardiopatía cianótica o endocarditis.",
+      "Un péptido natriurético normal hace muy improbable la IC."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La actualización ESC 2023 recomienda iniciar y subir rápido el tratamiento antes del alta tras un ingreso por IC. Pide seguimiento estrecho las 6 semanas siguientes.",
+     "fuente": "ESC 2023 · Actualización focalizada de la guía de IC (resumen ACC)",
+     "url": "https://acc.org/Latest-in-Cardiology/ten-points-to-remember/2023/08/29/14/58/2023-focused-update-esc-guidelines-hf-esc-2023",
+     "anio": 2023
+    },
+    {
+     "texto": "La ESC 2023 recomienda dapagliflozina o empagliflozina en la IC con FE levemente reducida o conservada para reducir ingresos y muerte cardiovascular.",
+     "fuente": "ESC 2023 · Actualización focalizada de la guía de IC (resumen ACC)",
+     "url": "https://acc.org/Latest-in-Cardiology/ten-points-to-remember/2023/08/29/14/58/2023-focused-update-esc-guidelines-hf-esc-2023",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el tratamiento inicial del edema agudo de pulmón?",
+     "r": "Oxígeno, diuréticos IV y nitroglicerina IV."
+    },
+    {
+     "p": "¿Se da morfina de inicio en el edema agudo de pulmón?",
+     "r": "No de rutina."
+    },
+    {
+     "p": "¿Qué patología se asocia más a la IC con FE conservada?",
+     "r": "La HTA."
+    },
+    {
+     "p": "¿Qué ganancia de peso obliga a revisar al paciente con IC?",
+     "r": "2 kg en una semana."
+    },
+    {
+     "p": "¿Son las acropaquias un signo de IC?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué grupo farmacológico recomienda la ESC 2023 en la IC con FE conservada?",
+     "r": "Los iSGLT2: dapagliflozina o empagliflozina."
+    }
+   ]
   },
   {
    "id": "cardio-11",
    "nombre": "Tratamiento de la insuficiencia cardiaca crónica",
    "resumen": "Fármacos que cambian el pronóstico y dispositivos en la IC con FE reducida. El MIR pregunta sobre todo betabloqueantes, antialdosterónicos y resincronización.",
    "hechos": [
-    {"texto": "Los betabloqueantes reducen la mortalidad en la IC con FE reducida.", "preguntas": ["2014-071", "2020-094", "2009-024", "2012-052", "2023-192"], "nota": ""},
-    {"texto": "La resincronización se indica con FE baja, BRI con QRS ancho y síntomas pese a tratamiento óptimo.", "preguntas": ["2012-047", "2013-091", "2021-130", "2025-104"], "nota": ""},
-    {"texto": "Si persisten síntomas con IECA y betabloqueante, se añade espironolactona.", "preguntas": ["2017-063", "2019-228"], "nota": ""},
-    {"texto": "IECA y betabloqueantes juntos reducen la mortalidad.", "preguntas": ["2020-094", "2012-051"], "nota": ""},
-    {"texto": "El tratamiento recomendado combina betabloqueante, antialdosterónico, ARNI e iSGLT2.", "preguntas": ["2024-117", "2022-128"], "nota": ""},
-    {"texto": "Si sigue sintomático con IECA, se cambia el IECA por sacubitrilo-valsartán.", "preguntas": ["2022-128"], "nota": ""},
-    {"texto": "IECA más antialdosterónico obliga a vigilar la hiperpotasemia.", "preguntas": ["2020-179"], "nota": ""},
-    {"texto": "La digoxina no aumenta la supervivencia.", "preguntas": ["2021-137"], "nota": ""},
-    {"texto": "La ivabradina no aporta beneficio en fibrilación auricular.", "preguntas": ["2018-071"], "nota": ""},
-    {"texto": "Náuseas, anorexia y pulso lento con digoxina sugieren intoxicación digitálica.", "preguntas": ["2017-205"], "nota": ""},
-    {"texto": "En IC con FA se usan carvedilol y anticoagulación; se evitan los AINE.", "preguntas": ["2012-048", "2012-046"], "nota": ""},
-    {"texto": "El BRI con QRS ancho implica asincronía ventricular.", "preguntas": ["2025-099"], "nota": ""}
+    {
+     "texto": "Los betabloqueantes reducen la mortalidad en la IC con FE reducida.",
+     "preguntas": [
+      "2014-071",
+      "2020-094",
+      "2009-024",
+      "2012-052",
+      "2023-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La resincronización se indica con FE baja, BRI con QRS ancho y síntomas pese a tratamiento óptimo.",
+     "preguntas": [
+      "2012-047",
+      "2013-091",
+      "2021-130",
+      "2025-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si persisten síntomas con IECA y betabloqueante, se añade espironolactona.",
+     "preguntas": [
+      "2017-063",
+      "2019-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "IECA y betabloqueantes juntos reducen la mortalidad.",
+     "preguntas": [
+      "2020-094",
+      "2012-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tratamiento recomendado combina betabloqueante, antialdosterónico, ARNI e iSGLT2.",
+     "preguntas": [
+      "2024-117",
+      "2022-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si sigue sintomático con IECA, se cambia el IECA por sacubitrilo-valsartán.",
+     "preguntas": [
+      "2022-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "IECA más antialdosterónico obliga a vigilar la hiperpotasemia.",
+     "preguntas": [
+      "2020-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La digoxina no aumenta la supervivencia.",
+     "preguntas": [
+      "2021-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ivabradina no aporta beneficio en fibrilación auricular.",
+     "preguntas": [
+      "2018-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Náuseas, anorexia y pulso lento con digoxina sugieren intoxicación digitálica.",
+     "preguntas": [
+      "2017-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En IC con FA se usan carvedilol y anticoagulación; se evitan los AINE.",
+     "preguntas": [
+      "2012-048",
+      "2012-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El BRI con QRS ancho implica asincronía ventricular.",
+     "preguntas": [
+      "2025-099"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pilares en la FE reducida",
+     "puntos": [
+      "El tratamiento combina betabloqueante, antialdosterónico, ARNI e iSGLT2.",
+      "Los cuatro reducen la mortalidad y los ingresos.",
+      "IECA y betabloqueantes juntos reducen la mortalidad.",
+      "Si persisten síntomas con IECA y betabloqueante, se añade espironolactona.",
+      "Si sigue sintomático con IECA, se cambia el IECA por sacubitrilo-valsartán. Se dejan 36 horas entre ambos."
+     ]
+    },
+    {
+     "titulo": "Betabloqueantes",
+     "puntos": [
+      "Los betabloqueantes reducen la mortalidad en la IC con FE reducida.",
+      "Los indicados son bisoprolol, carvedilol, metoprolol succinato y nebivolol.",
+      "Se inician a dosis bajas en el paciente estable y se suben despacio.",
+      "En IC con FA se usan carvedilol y anticoagulación. Se evitan los AINE."
+     ]
+    },
+    {
+     "titulo": "Vigilancia y fármacos sin beneficio pronóstico",
+     "puntos": [
+      "IECA más antialdosterónico obliga a vigilar la hiperpotasemia.",
+      "La digoxina mejora síntomas e ingresos, pero no aumenta la supervivencia.",
+      "Náuseas, anorexia y pulso lento con digoxina sugieren intoxicación digitálica.",
+      "La ivabradina actúa sobre el nodo sinusal. No aporta beneficio en FA."
+     ]
+    },
+    {
+     "titulo": "Dispositivos",
+     "puntos": [
+      "El BRI con QRS ancho implica asincronía ventricular.",
+      "La resincronización se indica con FE baja, BRI con QRS ancho y síntomas pese a tratamiento óptimo.",
+      "El DAI se valora en prevención primaria con FE de 35 % o menos pese a tratamiento óptimo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La ESC 2023 recomienda hierro IV en la IC sintomática con FE reducida o levemente reducida y ferropenia. Mejora síntomas y calidad de vida.",
+     "fuente": "ESC 2023 · Actualización focalizada de la guía de IC (resumen ACC)",
+     "url": "https://acc.org/Latest-in-Cardiology/ten-points-to-remember/2023/08/29/14/58/2023-focused-update-esc-guidelines-hf-esc-2023",
+     "anio": 2023
+    },
+    {
+     "texto": "En diabetes tipo 2 con ERC, la ESC 2023 recomienda finerenona para reducir los ingresos por IC.",
+     "fuente": "ESC 2023 · Actualización focalizada de la guía de IC (resumen ACC)",
+     "url": "https://acc.org/Latest-in-Cardiology/ten-points-to-remember/2023/08/29/14/58/2023-focused-update-esc-guidelines-hf-esc-2023",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué cuatro grupos forman el tratamiento de la IC con FE reducida?",
+     "r": "Betabloqueante, antialdosterónico, ARNI e iSGLT2."
+    },
+    {
+     "p": "¿Qué se hace si sigue sintomático con IECA?",
+     "r": "Cambiar el IECA por sacubitrilo-valsartán."
+    },
+    {
+     "p": "¿Aumenta la digoxina la supervivencia?",
+     "r": "No."
+    },
+    {
+     "p": "¿Cuándo se indica la resincronización?",
+     "r": "FE baja, BRI con QRS ancho y síntomas pese a tratamiento óptimo."
+    },
+    {
+     "p": "¿Qué sugiere náuseas, anorexia y pulso lento con digoxina?",
+     "r": "Intoxicación digitálica."
+    },
+    {
+     "p": "¿Qué tratamiento recomienda la ESC 2023 ante ferropenia en la IC con FE reducida?",
+     "r": "Hierro IV."
+    }
+   ]
   },
   {
    "id": "cardio-12",
    "nombre": "Shock cardiogénico y asistencia circulatoria",
    "resumen": "Perfil hemodinámico, fármacos y dispositivos del shock cardiogénico. El MIR pregunta qué fármacos se usan y cuándo se contraindica el balón.",
    "hechos": [
-    {"texto": "El shock cardiogénico se trata con inotropos o vasopresores como dobutamina y noradrenalina.", "preguntas": ["2009-224", "2026-010"], "nota": ""},
-    {"texto": "El verapamilo no se usa en el shock cardiogénico.", "preguntas": ["2009-224"], "nota": ""},
-    {"texto": "Índice cardiaco bajo, presión capilar alta y resistencias altas definen el shock cardiogénico.", "preguntas": ["2019-071"], "nota": ""},
-    {"texto": "La medicación antiinflamatoria no mejora la supervivencia del shock cardiogénico.", "preguntas": ["2012-057"], "nota": ""},
-    {"texto": "La insuficiencia aórtica grave contraindica el balón de contrapulsación.", "preguntas": ["2019-067"], "nota": ""},
-    {"texto": "En la miocarditis con shock refractario se coloca una asistencia ventricular de corta duración.", "preguntas": ["2024-114"], "nota": ""}
+    {
+     "texto": "El shock cardiogénico se trata con inotropos o vasopresores como dobutamina y noradrenalina.",
+     "preguntas": [
+      "2009-224",
+      "2026-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El verapamilo no se usa en el shock cardiogénico.",
+     "preguntas": [
+      "2009-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Índice cardiaco bajo, presión capilar alta y resistencias altas definen el shock cardiogénico.",
+     "preguntas": [
+      "2019-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La medicación antiinflamatoria no mejora la supervivencia del shock cardiogénico.",
+     "preguntas": [
+      "2012-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insuficiencia aórtica grave contraindica el balón de contrapulsación.",
+     "preguntas": [
+      "2019-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la miocarditis con shock refractario se coloca una asistencia ventricular de corta duración.",
+     "preguntas": [
+      "2024-114"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Perfil hemodinámico",
+     "puntos": [
+      "Índice cardiaco bajo, presión capilar alta y resistencias altas definen el shock cardiogénico.",
+      "Hay hipotensión mantenida e hipoperfusión: oliguria, confusión, piel fría y lactato alto.",
+      "La causa más frecuente es el infarto extenso del VI."
+     ]
+    },
+    {
+     "titulo": "Fármacos",
+     "puntos": [
+      "Se usan inotropos o vasopresores como dobutamina y noradrenalina.",
+      "La noradrenalina es el vasopresor de elección si hay hipotensión grave.",
+      "El verapamilo no se usa: es inotropo negativo.",
+      "La medicación antiinflamatoria no mejora la supervivencia."
+     ]
+    },
+    {
+     "titulo": "Revascularización",
+     "puntos": [
+      "En el shock por infarto, la revascularización urgente de la arteria culpable es la medida clave.",
+      "En el procedimiento inicial se trata solo la lesión culpable."
+     ]
+    },
+    {
+     "titulo": "Balón de contrapulsación",
+     "puntos": [
+      "El balón se infla en diástole y se desinfla antes de la sístole.",
+      "Así mejora la perfusión coronaria y reduce la poscarga.",
+      "La insuficiencia aórtica grave lo contraindica. También la disección aórtica.",
+      "No se usa de rutina en el shock por infarto."
+     ]
+    },
+    {
+     "titulo": "Asistencias circulatorias",
+     "puntos": [
+      "En la miocarditis con shock refractario se coloca una asistencia ventricular de corta duración.",
+      "La ECMO venoarterial sirve de puente a la recuperación, al trasplante o a otra asistencia.",
+      "Las asistencias tienen complicaciones: hemorragia, isquemia de la extremidad y hemólisis."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "En el ensayo DanGer Shock (2024), una bomba microaxial Impella CP redujo la mortalidad a 6 meses en el shock por IAMCEST.",
+     "fuente": "ACC 2024 · Ensayo DanGer Shock",
+     "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2024/04/02/17/02/sun-945am-danger-shock-acc-2024",
+     "anio": 2024
+    },
+    {
+     "texto": "En DanGer Shock la bomba aumentó las complicaciones: hemorragia, isquemia de la extremidad y necesidad de diálisis.",
+     "fuente": "ACC 2024 · Ensayo DanGer Shock",
+     "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2024/04/02/17/02/sun-945am-danger-shock-acc-2024",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué perfil hemodinámico define el shock cardiogénico?",
+     "r": "Índice cardiaco bajo, presión capilar alta y resistencias altas."
+    },
+    {
+     "p": "¿Qué fármacos se usan en el shock cardiogénico?",
+     "r": "Inotropos y vasopresores, como dobutamina y noradrenalina."
+    },
+    {
+     "p": "¿Se usa verapamilo en el shock cardiogénico?",
+     "r": "No. Es inotropo negativo."
+    },
+    {
+     "p": "¿Qué valvulopatía contraindica el balón de contrapulsación?",
+     "r": "La insuficiencia aórtica grave."
+    },
+    {
+     "p": "¿Qué se coloca en la miocarditis con shock refractario?",
+     "r": "Una asistencia ventricular de corta duración."
+    },
+    {
+     "p": "¿Qué demostró DanGer Shock?",
+     "r": "La bomba Impella CP redujo la mortalidad a 6 meses en el shock por IAMCEST, con más complicaciones."
+    }
+   ]
   },
   {
    "id": "cardio-13",
    "nombre": "Miocardiopatías y tumores cardiacos",
    "resumen": "Miocardiopatía hipertrófica, restrictiva, tako-tsubo y mixoma. El MIR pregunta sobre todo el soplo de la MCH y que la digoxina está contraindicada.",
    "hechos": [
-    {"texto": "En la MCH el soplo sistólico aumenta con la maniobra de Valsalva.", "preguntas": ["2012-044", "2023-005"], "nota": ""},
-    {"texto": "La digoxina está contraindicada en la MCH obstructiva.", "preguntas": ["2013-226", "2015-049"], "nota": ""},
-    {"texto": "La MCH obstructiva es una hipertrofia septal con obstrucción dinámica del TSVI.", "preguntas": ["2022-023", "2017-058"], "nota": ""},
-    {"texto": "La MCH es hereditaria y se asocia a muerte súbita y FA.", "preguntas": ["2016-009", "2013-226"], "nota": ""},
-    {"texto": "En la MCH la disnea aparece sin disfunción sistólica.", "preguntas": ["2016-009"], "nota": ""},
-    {"texto": "La obstrucción del TSVI también aparece en otras hipertrofias con deshidratación o estados hiperdinámicos.", "preguntas": ["2026-124"], "nota": ""},
-    {"texto": "En la MCH se dan betabloqueantes, se evitan diuréticos y se deja el deporte de competición.", "preguntas": ["2013-226"], "nota": ""},
-    {"texto": "La miocardiopatía restrictiva no tiene movimiento sistólico anterior mitral.", "preguntas": ["2018-067"], "nota": ""},
-    {"texto": "El alcoholismo no produce miocardiopatía restrictiva.", "preguntas": ["2019-065"], "nota": ""},
-    {"texto": "La gammagrafía con pirofosfatos positiva sugiere amiloidosis por transtiretina.", "preguntas": ["2022-008"], "nota": ""},
-    {"texto": "El tako-tsubo no tiene enfermedad coronaria obstructiva y da discinesia apical con bases conservadas.", "preguntas": ["2022-201", "2026-122"], "nota": ""},
-    {"texto": "Embolias sistémicas múltiples en un joven sugieren mixoma auricular izquierdo.", "preguntas": ["2025-098"], "nota": ""}
+    {
+     "texto": "En la MCH el soplo sistólico aumenta con la maniobra de Valsalva.",
+     "preguntas": [
+      "2012-044",
+      "2023-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La digoxina está contraindicada en la MCH obstructiva.",
+     "preguntas": [
+      "2013-226",
+      "2015-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La MCH obstructiva es una hipertrofia septal con obstrucción dinámica del TSVI.",
+     "preguntas": [
+      "2022-023",
+      "2017-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La MCH es hereditaria y se asocia a muerte súbita y FA.",
+     "preguntas": [
+      "2016-009",
+      "2013-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la MCH la disnea aparece sin disfunción sistólica.",
+     "preguntas": [
+      "2016-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La obstrucción del TSVI también aparece en otras hipertrofias con deshidratación o estados hiperdinámicos.",
+     "preguntas": [
+      "2026-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la MCH se dan betabloqueantes, se evitan diuréticos y se deja el deporte de competición.",
+     "preguntas": [
+      "2013-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La miocardiopatía restrictiva no tiene movimiento sistólico anterior mitral.",
+     "preguntas": [
+      "2018-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El alcoholismo no produce miocardiopatía restrictiva.",
+     "preguntas": [
+      "2019-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La gammagrafía con pirofosfatos positiva sugiere amiloidosis por transtiretina.",
+     "preguntas": [
+      "2022-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tako-tsubo no tiene enfermedad coronaria obstructiva y da discinesia apical con bases conservadas.",
+     "preguntas": [
+      "2022-201",
+      "2026-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Embolias sistémicas múltiples en un joven sugieren mixoma auricular izquierdo.",
+     "preguntas": [
+      "2025-098"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "MCH: concepto",
+     "puntos": [
+      "Es hereditaria, casi siempre autosómica dominante, por mutaciones de proteínas del sarcómero.",
+      "La forma obstructiva es una hipertrofia septal con obstrucción dinámica del TSVI.",
+      "El movimiento sistólico anterior mitral agrava la obstrucción.",
+      "La disnea aparece sin disfunción sistólica. El problema es diastólico.",
+      "Se asocia a muerte súbita y FA. La muerte súbita no aparece solo en reposo."
+     ]
+    },
+    {
+     "titulo": "Soplo y maniobras",
+     "puntos": [
+      "El soplo sistólico aumenta con Valsalva y bipedestación, porque baja la precarga.",
+      "Disminuye en cuclillas y al elevar las piernas.",
+      "La obstrucción del TSVI también aparece en otras hipertrofias con deshidratación o estados hiperdinámicos."
+     ]
+    },
+    {
+     "titulo": "Tratamiento de la MCH",
+     "puntos": [
+      "Se dan betabloqueantes. El verapamilo es la alternativa.",
+      "La digoxina está contraindicada en la forma obstructiva. También los nitratos y vasodilatadores.",
+      "Se evitan los diuréticos y el deporte de competición.",
+      "Si persisten síntomas, se hace miectomía o ablación septal con alcohol."
+     ]
+    },
+    {
+     "titulo": "Restrictiva y amiloidosis",
+     "puntos": [
+      "La miocardiopatía restrictiva no tiene movimiento sistólico anterior mitral.",
+      "El alcoholismo produce miocardiopatía dilatada, no restrictiva.",
+      "La gammagrafía con pirofosfatos positiva sugiere amiloidosis por transtiretina."
+     ]
+    },
+    {
+     "titulo": "Tako-tsubo y mixoma",
+     "puntos": [
+      "El tako-tsubo aparece tras estrés, sobre todo en mujeres posmenopáusicas.",
+      "No tiene enfermedad coronaria obstructiva. Da discinesia apical con bases conservadas.",
+      "El mixoma es el tumor cardiaco primario más frecuente. Suele estar en la aurícula izquierda.",
+      "Embolias sistémicas múltiples en un joven sugieren mixoma auricular izquierdo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC 2023 propone considerar un inhibidor de la miosina, como mavacamten, en la MCH obstructiva sintomática pese al tratamiento óptimo.",
+     "fuente": "ESC 2023 · Guía de miocardiopatías (resumen ACC)",
+     "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2023/08/30/02/53/2023-esc-guidelines-for-cardiomyopathies-esc-2023",
+     "anio": 2023
+    },
+    {
+     "texto": "La ESC 2023 recomienda estudio genético en las miocardiopatías. Considera la gammagrafía ósea el patrón de referencia para la amiloidosis por transtiretina.",
+     "fuente": "ESC 2023 · Guía de miocardiopatías (resumen ACC)",
+     "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2023/08/30/02/53/2023-esc-guidelines-for-cardiomyopathies-esc-2023",
+     "anio": 2023
+    },
+    {
+     "texto": "En el ensayo SEQUOIA-HCM (2024), el aficamten mejoró la capacidad de esfuerzo y el gradiente en la MCH obstructiva. Es un ensayo, aún sin guía.",
+     "fuente": "ACC 2024 · Ensayo SEQUOIA-HCM",
+     "url": "https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2024/05/23/14/16/sequoia-hcm",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué maniobra aumenta el soplo de la MCH?",
+     "r": "La maniobra de Valsalva."
+    },
+    {
+     "p": "¿Qué fármaco está contraindicado en la MCH obstructiva?",
+     "r": "La digoxina."
+    },
+    {
+     "p": "¿Qué sugiere una gammagrafía con pirofosfatos positiva?",
+     "r": "Amiloidosis cardiaca por transtiretina."
+    },
+    {
+     "p": "¿Qué alteración da el tako-tsubo?",
+     "r": "Discinesia apical con bases conservadas, sin coronarias obstructivas."
+    },
+    {
+     "p": "¿Qué sugieren embolias sistémicas múltiples en un joven?",
+     "r": "Un mixoma auricular izquierdo."
+    },
+    {
+     "p": "¿Qué grupo de fármacos propone la ESC 2023 en la MCH obstructiva refractaria?",
+     "r": "Inhibidores de la miosina cardiaca, como mavacamten."
+    }
+   ]
   },
   {
    "id": "cardio-14",
    "nombre": "Valvulopatía aórtica",
    "resumen": "Estenosis e insuficiencia aórtica: etiología, clínica, diagnóstico y TAVI. El MIR pregunta sobre todo la indicación de recambio en la estenosis aórtica sintomática.",
    "hechos": [
-    {"texto": "La estenosis aórtica grave sintomática tiene indicación de recambio valvular.", "preguntas": ["2026-083", "2014-068", "2024-012", "2009-036"], "nota": ""},
-    {"texto": "La estenosis aórtica da soplo sistólico rudo en 2º espacio derecho irradiado a carótidas.", "preguntas": ["2012-045", "2022-122", "2024-012"], "nota": ""},
-    {"texto": "Clínica de la estenosis aórtica: disnea, angina y síncope de esfuerzo.", "preguntas": ["2012-045", "2020-093", "2022-122"], "nota": ""},
-    {"texto": "La causa más frecuente de estenosis aórtica en el adulto es degenerativa calcificada.", "preguntas": ["2015-057", "2012-045"], "nota": ""},
-    {"texto": "En jóvenes la causa más frecuente es la válvula bicúspide, no la unicúspide.", "preguntas": ["2026-118", "2021-129"], "nota": ""},
-    {"texto": "La primera prueba ante un soplo sistólico eyectivo es el ecocardiograma-Doppler.", "preguntas": ["2013-086", "2011-047"], "nota": ""},
-    {"texto": "La edad avanzada no contraindica la cirugía.", "preguntas": ["2011-047"], "nota": ""},
-    {"texto": "La TAVI se indica en mayores de 70 años sintomáticos o con riesgo quirúrgico intermedio.", "preguntas": ["2023-124", "2026-118"], "nota": ""},
-    {"texto": "La TAVI produce más bloqueo AV completo que la cirugía.", "preguntas": ["2025-101"], "nota": ""},
-    {"texto": "La ergometría no es obligatoria en sintomáticos; la eco de estrés con dobutamina sirve en bajo flujo con FEVI baja.", "preguntas": ["2026-120"], "nota": ""},
-    {"texto": "Bicúspide con raíz aórtica de 6 cm: cirugía de válvula y raíz.", "preguntas": ["2025-108"], "nota": ""},
-    {"texto": "Latido cervical prominente con soplo diastólico de alta frecuencia sugiere insuficiencia aórtica.", "preguntas": ["2016-062"], "nota": ""}
+    {
+     "texto": "La estenosis aórtica grave sintomática tiene indicación de recambio valvular.",
+     "preguntas": [
+      "2026-083",
+      "2014-068",
+      "2024-012",
+      "2009-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estenosis aórtica da soplo sistólico rudo en 2º espacio derecho irradiado a carótidas.",
+     "preguntas": [
+      "2012-045",
+      "2022-122",
+      "2024-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clínica de la estenosis aórtica: disnea, angina y síncope de esfuerzo.",
+     "preguntas": [
+      "2012-045",
+      "2020-093",
+      "2022-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La causa más frecuente de estenosis aórtica en el adulto es degenerativa calcificada.",
+     "preguntas": [
+      "2015-057",
+      "2012-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En jóvenes la causa más frecuente es la válvula bicúspide, no la unicúspide.",
+     "preguntas": [
+      "2026-118",
+      "2021-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La primera prueba ante un soplo sistólico eyectivo es el ecocardiograma-Doppler.",
+     "preguntas": [
+      "2013-086",
+      "2011-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La edad avanzada no contraindica la cirugía.",
+     "preguntas": [
+      "2011-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La TAVI se indica en mayores de 70 años sintomáticos o con riesgo quirúrgico intermedio.",
+     "preguntas": [
+      "2023-124",
+      "2026-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La TAVI produce más bloqueo AV completo que la cirugía.",
+     "preguntas": [
+      "2025-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ergometría no es obligatoria en sintomáticos; la eco de estrés con dobutamina sirve en bajo flujo con FEVI baja.",
+     "preguntas": [
+      "2026-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bicúspide con raíz aórtica de 6 cm: cirugía de válvula y raíz.",
+     "preguntas": [
+      "2025-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Latido cervical prominente con soplo diastólico de alta frecuencia sugiere insuficiencia aórtica.",
+     "preguntas": [
+      "2016-062"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Etiología",
+     "puntos": [
+      "La causa más frecuente de estenosis aórtica en el adulto es degenerativa calcificada.",
+      "En jóvenes la causa más frecuente es la válvula bicúspide, no la unicúspide.",
+      "La afectación reumática casi siempre se acompaña de valvulopatía mitral."
+     ]
+    },
+    {
+     "titulo": "Clínica y exploración",
+     "puntos": [
+      "Los síntomas clásicos son disnea, angina y síncope de esfuerzo.",
+      "El soplo es sistólico rudo en 2.º espacio derecho, irradiado a carótidas.",
+      "El pulso es pequeño y tardío.",
+      "En la forma grave el segundo ruido se apaga o se desdobla de forma paradójica."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "La primera prueba ante un soplo sistólico eyectivo es el ecocardiograma-Doppler.",
+      "Es grave con área menor de 1 cm², gradiente medio mayor de 40 mmHg o velocidad mayor de 4 m/s.",
+      "La ergometría no es obligatoria en sintomáticos. En ellos está contraindicada.",
+      "En bajo flujo con FEVI baja, la eco de estrés con dobutamina distingue la estenosis grave de la seudograve."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "La estenosis aórtica grave sintomática tiene indicación de recambio valvular.",
+      "La edad avanzada no contraindica la cirugía.",
+      "La TAVI se indica en mayores de 70 años sintomáticos o con riesgo quirúrgico intermedio.",
+      "La TAVI produce más bloqueo AV completo que la cirugía. Más pacientes necesitan marcapasos."
+     ]
+    },
+    {
+     "titulo": "Insuficiencia aórtica y aorta",
+     "puntos": [
+      "Latido cervical prominente con soplo diastólico de alta frecuencia sugiere insuficiencia aórtica.",
+      "El pulso es saltón, con presión diferencial amplia.",
+      "Una bicúspide con raíz aórtica de 6 cm se opera: cirugía de válvula y raíz."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC/EACTS 2025 recomienda TAVI desde los 70 años. Antes el umbral era 75. Por debajo de 70 y con bajo riesgo se prefiere la cirugía.",
+     "fuente": "ESC/EACTS 2025 · Guía de valvulopatías (resumen PCRonline)",
+     "url": "https://www.pcronline.com/News/Congress-coverages/ESC/2025/Key-updates-in-valvular-heart-disease-management-insights-from-the-2025-ESC-EACTS-Guidelines",
+     "anio": 2025
+    },
+    {
+     "texto": "La guía 2025 respalda intervenir la estenosis aórtica grave asintomática de alto gradiente con FEVI conservada si el riesgo es bajo.",
+     "fuente": "ESC/EACTS 2025 · Guía de valvulopatías (resumen PCRonline)",
+     "url": "https://www.pcronline.com/News/Congress-coverages/ESC/2025/Key-updates-in-valvular-heart-disease-management-insights-from-the-2025-ESC-EACTS-Guidelines",
+     "anio": 2025
+    },
+    {
+     "texto": "Tras la TAVI se prefiere un solo antiagregante, el AAS, en lugar de doble antiagregación.",
+     "fuente": "ESC/EACTS 2025 · Guía de valvulopatías (resumen PCRonline)",
+     "url": "https://www.pcronline.com/News/Congress-coverages/ESC/2025/Key-updates-in-valvular-heart-disease-management-insights-from-the-2025-ESC-EACTS-Guidelines",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué indica una estenosis aórtica grave sintomática?",
+     "r": "Recambio valvular."
+    },
+    {
+     "p": "¿Cuál es la causa más frecuente de estenosis aórtica en el adulto?",
+     "r": "La degenerativa calcificada."
+    },
+    {
+     "p": "¿Y en el joven?",
+     "r": "La válvula aórtica bicúspide."
+    },
+    {
+     "p": "¿Cuál es la primera prueba ante un soplo sistólico eyectivo?",
+     "r": "El ecocardiograma-Doppler."
+    },
+    {
+     "p": "¿Qué complicación es más frecuente con TAVI que con cirugía?",
+     "r": "El bloqueo AV completo."
+    },
+    {
+     "p": "¿Desde qué edad recomienda TAVI la guía ESC/EACTS 2025?",
+     "r": "Desde los 70 años."
+    }
+   ]
   },
   {
    "id": "cardio-15",
    "nombre": "Valvulopatía mitral y tricuspídea",
    "resumen": "Estenosis e insuficiencia mitral, prolapso e insuficiencia tricuspídea. El MIR pregunta la exploración de la insuficiencia tricuspídea y la cirugía de la IM.",
    "hechos": [
-    {"texto": "La insuficiencia tricuspídea da ondas v grandes y soplo holosistólico xifoideo que aumenta con la inspiración.", "preguntas": ["2013-085", "2020-156"], "nota": ""},
-    {"texto": "En la IM grave la reparación conserva mejor el VI y no tiene más riesgo que la sustitución.", "preguntas": ["2017-060", "2017-008"], "nota": ""},
-    {"texto": "La IM grave asintomática se opera con FEVI menor del 60 % o diámetro telesistólico mayor de 40 mm.", "preguntas": ["2017-060"], "nota": ""},
-    {"texto": "La estenosis mitral da soplo mesodiastólico con chasquido de apertura.", "preguntas": ["2011-046"], "nota": ""},
-    {"texto": "Soplo diastólico con FA y disnea orienta a estenosis mitral.", "preguntas": ["2018-004"], "nota": ""},
-    {"texto": "Estenosis mitral con eje derecho y R alta en V1 indica hipertensión pulmonar grave.", "preguntas": ["2009-026"], "nota": ""},
-    {"texto": "La degeneración mixomatosa del prolapso mitral también afecta a tricúspide y aórtica.", "preguntas": ["2024-116"], "nota": ""}
+    {
+     "texto": "La insuficiencia tricuspídea da ondas v grandes y soplo holosistólico xifoideo que aumenta con la inspiración.",
+     "preguntas": [
+      "2013-085",
+      "2020-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la IM grave la reparación conserva mejor el VI y no tiene más riesgo que la sustitución.",
+     "preguntas": [
+      "2017-060",
+      "2017-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La IM grave asintomática se opera con FEVI menor del 60 % o diámetro telesistólico mayor de 40 mm.",
+     "preguntas": [
+      "2017-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estenosis mitral da soplo mesodiastólico con chasquido de apertura.",
+     "preguntas": [
+      "2011-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Soplo diastólico con FA y disnea orienta a estenosis mitral.",
+     "preguntas": [
+      "2018-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estenosis mitral con eje derecho y R alta en V1 indica hipertensión pulmonar grave.",
+     "preguntas": [
+      "2009-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La degeneración mixomatosa del prolapso mitral también afecta a tricúspide y aórtica.",
+     "preguntas": [
+      "2024-116"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estenosis mitral",
+     "puntos": [
+      "Casi siempre es reumática.",
+      "Da soplo mesodiastólico con chasquido de apertura y primer ruido fuerte.",
+      "Un soplo diastólico con FA y disnea orienta a estenosis mitral.",
+      "Eje derecho y R alta en V1 indican hipertensión pulmonar grave con sobrecarga del VD.",
+      "Si la anatomía es favorable, se trata con valvuloplastia mitral percutánea."
+     ]
+    },
+    {
+     "titulo": "Insuficiencia mitral",
+     "puntos": [
+      "Produce sobrecarga de volumen del VI y soplo holosistólico apical irradiado a la axila.",
+      "La IM grave sintomática tiene indicación quirúrgica.",
+      "La IM grave asintomática se opera con FEVI menor del 60 % o diámetro telesistólico mayor de 40 mm.",
+      "La reparación conserva mejor el VI y no tiene más riesgo que la sustitución."
+     ]
+    },
+    {
+     "titulo": "Prolapso mitral",
+     "puntos": [
+      "Se debe a degeneración mixomatosa de los velos.",
+      "Da clic mesosistólico y soplo telesistólico.",
+      "La degeneración mixomatosa también afecta a la tricúspide y a la aórtica."
+     ]
+    },
+    {
+     "titulo": "Insuficiencia tricuspídea",
+     "puntos": [
+      "Suele ser funcional, por dilatación del VD.",
+      "Da ondas v grandes en el pulso yugular y hepatomegalia pulsátil.",
+      "El soplo es holosistólico xifoideo y aumenta con la inspiración."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC/EACTS 2025 adelanta la reparación de la IM primaria asintomática de bajo riesgo con tres factores de riesgo adicionales, como FA o HP.",
+     "fuente": "ESC/EACTS 2025 · Guía de valvulopatías (resumen PCRonline)",
+     "url": "https://www.pcronline.com/News/Congress-coverages/ESC/2025/Key-updates-in-valvular-heart-disease-management-insights-from-the-2025-ESC-EACTS-Guidelines",
+     "anio": 2025
+    },
+    {
+     "texto": "La reparación percutánea borde a borde es clase I en la IM secundaria grave sintomática con FEVI menor del 50 % pese a tratamiento óptimo.",
+     "fuente": "ESC/EACTS 2025 · Guía de valvulopatías (resumen PCRonline)",
+     "url": "https://www.pcronline.com/News/Congress-coverages/ESC/2025/Key-updates-in-valvular-heart-disease-management-insights-from-the-2025-ESC-EACTS-Guidelines",
+     "anio": 2025
+    },
+    {
+     "texto": "La guía 2025 aconseja reparar la IT grave durante la cirugía valvular izquierda. Respalda las terapias percutáneas tricuspídeas.",
+     "fuente": "ESC/EACTS 2025 · Guía de valvulopatías (resumen PCRonline)",
+     "url": "https://www.pcronline.com/News/Congress-coverages/ESC/2025/Key-updates-in-valvular-heart-disease-management-insights-from-the-2025-ESC-EACTS-Guidelines",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué exploración da la insuficiencia tricuspídea?",
+     "r": "Ondas v grandes y soplo holosistólico xifoideo que aumenta con la inspiración."
+    },
+    {
+     "p": "¿Reparación o sustitución en la IM grave?",
+     "r": "Reparación: conserva mejor el VI sin más riesgo."
+    },
+    {
+     "p": "¿Cuándo se opera la IM grave asintomática?",
+     "r": "Con FEVI menor del 60 % o diámetro telesistólico mayor de 40 mm."
+    },
+    {
+     "p": "¿Qué soplo da la estenosis mitral?",
+     "r": "Mesodiastólico con chasquido de apertura."
+    },
+    {
+     "p": "¿Qué indica eje derecho con R alta en V1 en una estenosis mitral?",
+     "r": "Hipertensión pulmonar grave."
+    },
+    {
+     "p": "¿Qué técnica es clase I en la IM secundaria grave sintomática según la guía 2025?",
+     "r": "La reparación percutánea borde a borde."
+    }
+   ]
   },
   {
    "id": "cardio-16",
    "nombre": "Prótesis valvulares y anticoagulación",
    "resumen": "Elección de prótesis, anticoagulantes y manejo perioperatorio. El MIR pregunta que los ACOD no sirven en prótesis mecánicas.",
    "hechos": [
-    {"texto": "Los ACOD no se usan en portadores de prótesis mecánica.", "preguntas": ["2021-057", "2026-117"], "nota": ""},
-    {"texto": "Las prótesis mecánicas necesitan anticoagulación permanente.", "preguntas": ["2014-074", "2019-072"], "nota": ""},
-    {"texto": "Las prótesis biológicas se indican en mayores, no en jóvenes con larga esperanza de vida.", "preguntas": ["2014-074", "2019-072"], "nota": ""},
-    {"texto": "Las biológicas duran menos y son menos trombogénicas que las mecánicas.", "preguntas": ["2019-072"], "nota": ""},
-    {"texto": "Los ACOD tienen menos hemorragia intracraneal que los antivitamina K.", "preguntas": ["2026-117"], "nota": ""},
-    {"texto": "La cirugía de cataratas se hace sin suspender el acenocumarol.", "preguntas": ["2015-080"], "nota": ""},
-    {"texto": "INR de 9 sin sangrado: se suspende temporalmente y se reanuda con nueva dosis.", "preguntas": ["2023-121"], "nota": ""}
+    {
+     "texto": "Los ACOD no se usan en portadores de prótesis mecánica.",
+     "preguntas": [
+      "2021-057",
+      "2026-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las prótesis mecánicas necesitan anticoagulación permanente.",
+     "preguntas": [
+      "2014-074",
+      "2019-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las prótesis biológicas se indican en mayores, no en jóvenes con larga esperanza de vida.",
+     "preguntas": [
+      "2014-074",
+      "2019-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las biológicas duran menos y son menos trombogénicas que las mecánicas.",
+     "preguntas": [
+      "2019-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ACOD tienen menos hemorragia intracraneal que los antivitamina K.",
+     "preguntas": [
+      "2026-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cirugía de cataratas se hace sin suspender el acenocumarol.",
+     "preguntas": [
+      "2015-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "INR de 9 sin sangrado: se suspende temporalmente y se reanuda con nueva dosis.",
+     "preguntas": [
+      "2023-121"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mecánica o biológica",
+     "puntos": [
+      "Las prótesis mecánicas duran más, pero necesitan anticoagulación permanente.",
+      "Las biológicas duran menos y son menos trombogénicas que las mecánicas.",
+      "Las biológicas se indican en mayores y en quien no puede anticoagularse.",
+      "En jóvenes con larga esperanza de vida se prefiere la mecánica."
+     ]
+    },
+    {
+     "titulo": "ACOD y prótesis",
+     "puntos": [
+      "Los ACOD no se usan en portadores de prótesis mecánica.",
+      "En ese contexto aumentaron las trombosis y las hemorragias frente a la warfarina.",
+      "Tampoco se usan en la estenosis mitral reumática moderada o grave.",
+      "Los ACOD tienen menos hemorragia intracraneal que los antivitamina K."
+     ]
+    },
+    {
+     "titulo": "INR y sobredosificación",
+     "puntos": [
+      "El INR objetivo depende del tipo de prótesis, su posición y los factores de riesgo.",
+      "INR de 9 sin sangrado: se suspende temporalmente y se reanuda con nueva dosis.",
+      "Con sangrado grave se dan vitamina K IV y concentrado de complejo protrombínico."
+     ]
+    },
+    {
+     "titulo": "Manejo perioperatorio",
+     "puntos": [
+      "La cirugía de cataratas se hace sin suspender el acenocumarol.",
+      "Las extracciones dentarias simples tampoco obligan a suspenderlo.",
+      "En cirugía mayor con prótesis mecánica se suspende el antivitamina K y se puentea con heparina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC/EACTS 2025 mantiene contraindicados los ACOD en prótesis mecánicas y en la estenosis mitral reumática.",
+     "fuente": "ESC/EACTS 2025 · Guía de valvulopatías (resumen PCRonline)",
+     "url": "https://www.pcronline.com/News/Congress-coverages/ESC/2025/Key-updates-in-valvular-heart-disease-management-insights-from-the-2025-ESC-EACTS-Guidelines",
+     "anio": 2025
+    },
+    {
+     "texto": "La guía 2025 permite seguir con un ACOD en algunos portadores de bioprótesis que ya lo necesitaban.",
+     "fuente": "ESC/EACTS 2025 · Guía de valvulopatías (resumen PCRonline)",
+     "url": "https://www.pcronline.com/News/Congress-coverages/ESC/2025/Key-updates-in-valvular-heart-disease-management-insights-from-the-2025-ESC-EACTS-Guidelines",
+     "anio": 2025
+    },
+    {
+     "texto": "En prótesis mecánicas recomienda antivitamina K de por vida y fomenta el autocontrol del INR.",
+     "fuente": "ESC/EACTS 2025 · Guía de valvulopatías (resumen PCRonline)",
+     "url": "https://www.pcronline.com/News/Congress-coverages/ESC/2025/Key-updates-in-valvular-heart-disease-management-insights-from-the-2025-ESC-EACTS-Guidelines",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Se usan ACOD en prótesis mecánicas?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué prótesis necesita anticoagulación permanente?",
+     "r": "La mecánica."
+    },
+    {
+     "p": "¿En quién se prefiere la prótesis biológica?",
+     "r": "En pacientes mayores."
+    },
+    {
+     "p": "¿Hay que suspender el acenocumarol para operar cataratas?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué se hace con INR de 9 sin sangrado?",
+     "r": "Suspender temporalmente y reanudar con nueva dosis."
+    },
+    {
+     "p": "¿Puede mantenerse un ACOD con bioprótesis según la guía 2025?",
+     "r": "Sí, en pacientes seleccionados que ya lo necesitaban."
+    }
+   ]
   },
   {
    "id": "cardio-17",
    "nombre": "Endocarditis infecciosa",
    "resumen": "Diagnóstico, indicaciones de cirugía y profilaxis. El MIR pregunta sobre todo la cirugía urgente por insuficiencia cardiaca.",
    "hechos": [
-    {"texto": "La endocarditis con insuficiencia valvular e insuficiencia cardiaca indica cirugía urgente.", "preguntas": ["2016-056", "2022-020", "2023-169", "2024-115"], "nota": ""},
-    {"texto": "Los hemocultivos positivos persistentes 7 a 10 días indican cirugía.", "preguntas": ["2025-102"], "nota": ""},
-    {"texto": "Fiebre prolongada en un portador de prótesis o valvulopatía obliga a hacer ecocardiograma.", "preguntas": ["2019-019", "2018-013"], "nota": ""},
-    {"texto": "La anemia hemolítica no es criterio de endocarditis.", "preguntas": ["2023-118"], "nota": ""},
-    {"texto": "Un solo hemocultivo positivo para Coxiella es criterio diagnóstico.", "preguntas": ["2023-118"], "nota": ""},
-    {"texto": "La válvula aórtica bicúspide no indica profilaxis antibiótica.", "preguntas": ["2024-112"], "nota": ""},
-    {"texto": "Prótesis, incluida TAVI, cardiopatía cianótica no tratada y endocarditis previa indican profilaxis.", "preguntas": ["2024-112"], "nota": ""}
+    {
+     "texto": "La endocarditis con insuficiencia valvular e insuficiencia cardiaca indica cirugía urgente.",
+     "preguntas": [
+      "2016-056",
+      "2022-020",
+      "2023-169",
+      "2024-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los hemocultivos positivos persistentes 7 a 10 días indican cirugía.",
+     "preguntas": [
+      "2025-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre prolongada en un portador de prótesis o valvulopatía obliga a hacer ecocardiograma.",
+     "preguntas": [
+      "2019-019",
+      "2018-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anemia hemolítica no es criterio de endocarditis.",
+     "preguntas": [
+      "2023-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un solo hemocultivo positivo para Coxiella es criterio diagnóstico.",
+     "preguntas": [
+      "2023-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La válvula aórtica bicúspide no indica profilaxis antibiótica.",
+     "preguntas": [
+      "2024-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Prótesis, incluida TAVI, cardiopatía cianótica no tratada y endocarditis previa indican profilaxis.",
+     "preguntas": [
+      "2024-112"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Microbiología",
+     "puntos": [
+      "S. aureus es la causa más frecuente en la mayoría de series.",
+      "Los estreptococos orales se asocian a manipulación dental.",
+      "S. gallolyticus obliga a hacer colonoscopia.",
+      "Los estafilococos coagulasa negativos predominan en la endocarditis protésica precoz.",
+      "Coxiella y Bartonella dan hemocultivos negativos."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Fiebre prolongada en un portador de prótesis o valvulopatía obliga a hacer ecocardiograma.",
+      "Los criterios de Duke combinan hemocultivos, imagen y criterios menores.",
+      "Un solo hemocultivo positivo para Coxiella es criterio diagnóstico mayor.",
+      "La anemia hemolítica no es criterio de endocarditis.",
+      "El ETE es más sensible que el ETT, sobre todo en prótesis."
+     ]
+    },
+    {
+     "titulo": "Indicaciones de cirugía",
+     "puntos": [
+      "La insuficiencia valvular con IC indica cirugía urgente. Es la indicación más frecuente.",
+      "La infección no controlada también la indica: absceso, fístula o bloqueo AV nuevo.",
+      "Los hemocultivos positivos persistentes 7-10 días pese a antibiótico indican cirugía.",
+      "Las vegetaciones grandes, sobre todo tras una embolia, también la indican."
+     ]
+    },
+    {
+     "titulo": "Profilaxis",
+     "puntos": [
+      "Se da antes de procedimientos dentales de riesgo.",
+      "La indican las prótesis, incluida la TAVI, la cardiopatía cianótica no tratada y la endocarditis previa.",
+      "La válvula aórtica bicúspide no indica profilaxis.",
+      "La higiene oral es la medida preventiva básica."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La ESC 2023 recomienda angio-TC cardiaca si el eco no es concluyente. Recomienda PET-TC con FDG ante sospecha de endocarditis protésica.",
+     "fuente": "ESC 2023 · Guía de endocarditis (resumen ACC)",
+     "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2023/08/29/20/49/2023-esc-guidelines-for-endocarditis-esc-2023",
+     "anio": 2023
+    },
+    {
+     "texto": "La ESC 2023 indica cirugía emergente en 24 horas con edema pulmonar refractario o shock. Con IC sin shock, la cirugía es urgente en 3-5 días.",
+     "fuente": "ESC 2023 · Guía de endocarditis (resumen ACC)",
+     "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2023/08/29/20/49/2023-esc-guidelines-for-endocarditis-esc-2023",
+     "anio": 2023
+    },
+    {
+     "texto": "Tras unas 2 semanas de antibiótico IV, pacientes seleccionados pueden pasar a tratamiento oral si el ETE no muestra complicaciones.",
+     "fuente": "ESC 2023 · Guía de endocarditis (resumen ACC)",
+     "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2023/08/29/20/49/2023-esc-guidelines-for-endocarditis-esc-2023",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué indica una endocarditis con insuficiencia valvular e IC?",
+     "r": "Cirugía urgente."
+    },
+    {
+     "p": "¿Qué indican hemocultivos positivos persistentes 7-10 días?",
+     "r": "Cirugía."
+    },
+    {
+     "p": "¿Basta un hemocultivo positivo para Coxiella como criterio?",
+     "r": "Sí, es criterio mayor."
+    },
+    {
+     "p": "¿Indica profilaxis la válvula aórtica bicúspide?",
+     "r": "No."
+    },
+    {
+     "p": "¿Indica profilaxis una TAVI?",
+     "r": "Sí, como cualquier prótesis valvular."
+    },
+    {
+     "p": "¿Qué prueba recomienda la ESC 2023 ante sospecha de endocarditis protésica con eco dudoso?",
+     "r": "PET-TC con FDG."
+    }
+   ]
   },
   {
    "id": "cardio-18",
    "nombre": "Enfermedades del pericardio",
    "resumen": "Pericarditis aguda, derrame, taponamiento y constricción. El MIR pregunta sobre todo la clínica y el ecocardiograma del taponamiento.",
    "hechos": [
-    {"texto": "El taponamiento da hipotensión, PVY alta con seno x profundo y pulso paradójico.", "preguntas": ["2012-053", "2018-072", "2014-069"], "nota": ""},
-    {"texto": "El colapso diastólico de cavidades derechas en el eco sugiere taponamiento.", "preguntas": ["2013-084", "2014-069", "2026-123"], "nota": ""},
-    {"texto": "La pericarditis aguda se trata con AINE.", "preguntas": ["2015-008", "2021-023", "2020-096"], "nota": ""},
-    {"texto": "El ECG de la pericarditis obliga al diagnóstico diferencial con el infarto.", "preguntas": ["2009-033", "2015-007"], "nota": ""},
-    {"texto": "La radiografía de tórax no es útil para diagnosticar taponamiento.", "preguntas": ["2014-069"], "nota": ""},
-    {"texto": "Ante sospecha de taponamiento la prueba de elección es el ecocardiograma urgente.", "preguntas": ["2019-009"], "nota": ""},
-    {"texto": "Los cambios ecocardiográficos y hemodinámicos preceden a la clínica del taponamiento.", "preguntas": ["2023-122"], "nota": ""},
-    {"texto": "Ante sospecha de taponamiento se mide la presión arterial en inspiración y espiración.", "preguntas": ["2011-006"], "nota": ""},
-    {"texto": "El derrame pericárdico grave no se trata con diuréticos.", "preguntas": ["2020-096"], "nota": ""},
-    {"texto": "La fiebre mayor de 38 ºC es criterio de mal pronóstico e ingreso.", "preguntas": ["2020-165"], "nota": ""},
-    {"texto": "La pericarditis recurre en menos del 75 % de los pacientes.", "preguntas": ["2017-227"], "nota": ""},
-    {"texto": "Una ascitis desproporcionada respecto a los edemas sugiere pericarditis constrictiva.", "preguntas": ["2014-072"], "nota": ""}
+    {
+     "texto": "El taponamiento da hipotensión, PVY alta con seno x profundo y pulso paradójico.",
+     "preguntas": [
+      "2012-053",
+      "2018-072",
+      "2014-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El colapso diastólico de cavidades derechas en el eco sugiere taponamiento.",
+     "preguntas": [
+      "2013-084",
+      "2014-069",
+      "2026-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pericarditis aguda se trata con AINE.",
+     "preguntas": [
+      "2015-008",
+      "2021-023",
+      "2020-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ECG de la pericarditis obliga al diagnóstico diferencial con el infarto.",
+     "preguntas": [
+      "2009-033",
+      "2015-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La radiografía de tórax no es útil para diagnosticar taponamiento.",
+     "preguntas": [
+      "2014-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante sospecha de taponamiento la prueba de elección es el ecocardiograma urgente.",
+     "preguntas": [
+      "2019-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cambios ecocardiográficos y hemodinámicos preceden a la clínica del taponamiento.",
+     "preguntas": [
+      "2023-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante sospecha de taponamiento se mide la presión arterial en inspiración y espiración.",
+     "preguntas": [
+      "2011-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El derrame pericárdico grave no se trata con diuréticos.",
+     "preguntas": [
+      "2020-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fiebre mayor de 38 ºC es criterio de mal pronóstico e ingreso.",
+     "preguntas": [
+      "2020-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pericarditis recurre en menos del 75 % de los pacientes.",
+     "preguntas": [
+      "2017-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una ascitis desproporcionada respecto a los edemas sugiere pericarditis constrictiva.",
+     "preguntas": [
+      "2014-072"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n A[\"Derrame pericárdico\"] --> B[\"Hipotensión y pulso paradójico\"]\n B --> C[\"Ecocardiograma urgente\"]\n C --> D[\"Colapso diastólico derecho\"]\n D --> E[\"Taponamiento\"]"
+   "diagrama": "flowchart TD\n A[\"Derrame pericárdico\"] --> B[\"Hipotensión y pulso paradójico\"]\n B --> C[\"Ecocardiograma urgente\"]\n C --> D[\"Colapso diastólico derecho\"]\n D --> E[\"Taponamiento\"]",
+   "desarrollo": [
+    {
+     "titulo": "Pericarditis aguda",
+     "puntos": [
+      "Da dolor pleurítico que mejora al sentarse e inclinarse hacia delante.",
+      "Puede haber roce pericárdico. No se oye mejor en decúbito.",
+      "El ECG muestra ascenso difuso y cóncavo del ST con descenso del PR.",
+      "Ese ECG obliga al diagnóstico diferencial con el infarto.",
+      "Se trata con AINE y colchicina.",
+      "Fiebre mayor de 38 ºC, derrame grande o fallo del tratamiento obligan a ingresar."
+     ]
+    },
+    {
+     "titulo": "Recurrencias",
+     "puntos": [
+      "La pericarditis recurre en una minoría de pacientes, muy por debajo del 75 %.",
+      "La colchicina reduce las recurrencias.",
+      "Los corticoides favorecen la recurrencia. Se reservan para casos concretos."
+     ]
+    },
+    {
+     "titulo": "Taponamiento",
+     "puntos": [
+      "Da hipotensión, PVY alta con seno x profundo y pulso paradójico.",
+      "Ante la sospecha se mide la presión en inspiración y espiración.",
+      "La prueba de elección es el ecocardiograma urgente. La radiografía no sirve para diagnosticarlo.",
+      "El colapso diastólico de cavidades derechas sugiere taponamiento.",
+      "Los cambios del eco y hemodinámicos preceden a la clínica."
+     ]
+    },
+    {
+     "titulo": "Tratamiento del derrame",
+     "puntos": [
+      "El taponamiento se trata con pericardiocentesis.",
+      "Los diuréticos no tratan el derrame grave. Bajan la precarga y empeoran el gasto."
+     ]
+    },
+    {
+     "titulo": "Pericarditis constrictiva",
+     "puntos": [
+      "Da Kussmaul y ascitis desproporcionada respecto a los edemas.",
+      "Son típicos el seno y profundo y el knock pericárdico.",
+      "El tratamiento definitivo es la pericardiectomía."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía clínica ACC 2025 propone colchicina más AINE con restricción del ejercicio como primera línea en la pericarditis aguda y la primera recurrencia.",
+     "fuente": "ACC 2025 · Guía clínica concisa de pericarditis",
+     "url": "https://www.acc.org/latest-in-cardiology/journal-scans/2025/08/05/19/05/new-concise-clinical",
+     "anio": 2025
+    },
+    {
+     "texto": "Si falla la primera línea, la ACC 2025 propone antagonistas de la IL-1, como anakinra o rilonacept, en el fenotipo inflamatorio.",
+     "fuente": "ACC 2025 · Guía clínica concisa de pericarditis",
+     "url": "https://www.acc.org/latest-in-cardiology/journal-scans/2025/08/05/19/05/new-concise-clinical",
+     "anio": 2025
+    },
+    {
+     "texto": "La guía ESC 2025 agrupa miocarditis y pericarditis como síndromes inflamatorios miocárdicos y pericárdicos.",
+     "fuente": "ESC 2025 · Guía de miocarditis y pericarditis",
+     "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/myocarditis-and-pericarditis/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué exploración da el taponamiento?",
+     "r": "Hipotensión, PVY alta con seno x profundo y pulso paradójico."
+    },
+    {
+     "p": "¿Qué hallazgo ecocardiográfico sugiere taponamiento?",
+     "r": "Colapso diastólico de cavidades derechas."
+    },
+    {
+     "p": "¿Cuál es la prueba de elección ante sospecha de taponamiento?",
+     "r": "Ecocardiograma urgente."
+    },
+    {
+     "p": "¿Cómo se trata la pericarditis aguda?",
+     "r": "Con AINE y colchicina."
+    },
+    {
+     "p": "¿Qué sugiere una ascitis desproporcionada a los edemas?",
+     "r": "Pericarditis constrictiva."
+    },
+    {
+     "p": "¿Qué fármacos propone la ACC 2025 en la pericarditis recurrente inflamatoria refractaria?",
+     "r": "Antagonistas de la IL-1: anakinra o rilonacept."
+    }
+   ]
   },
   {
    "id": "cardio-19",
    "nombre": "Bradiarritmias y marcapasos",
    "resumen": "Bloqueos AV, disfunción sinusal, trastornos de conducción y elección de marcapasos. El MIR pregunta cuándo implantar marcapasos definitivo.",
    "hechos": [
-    {"texto": "El bloqueo AV de tercer grado con síncope requiere marcapasos definitivo.", "preguntas": ["2012-005", "2012-006", "2025-012"], "nota": ""},
-    {"texto": "El síncope con bloqueo Mobitz II indica marcapasos sin más estudios.", "preguntas": ["2019-064"], "nota": ""},
-    {"texto": "La disfunción sinusal sintomática requiere marcapasos.", "preguntas": ["2014-062"], "nota": ""},
-    {"texto": "El bloqueo AV completo en un joven sugiere enfermedad infiltrativa o inflamatoria.", "preguntas": ["2021-131"], "nota": ""},
-    {"texto": "Con FA permanente y bloqueo AV se implanta un marcapasos VVI.", "preguntas": ["2022-124"], "nota": ""},
-    {"texto": "El bloqueo bifascicular es BRD con hemibloqueo anterior.", "preguntas": ["2018-001", "2024-013"], "nota": ""},
-    {"texto": "El corazón de deportista da bradicardia, bloqueos AV leves y BRD, pero no BRI.", "preguntas": ["2025-100"], "nota": ""}
+    {
+     "texto": "El bloqueo AV de tercer grado con síncope requiere marcapasos definitivo.",
+     "preguntas": [
+      "2012-005",
+      "2012-006",
+      "2025-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síncope con bloqueo Mobitz II indica marcapasos sin más estudios.",
+     "preguntas": [
+      "2019-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disfunción sinusal sintomática requiere marcapasos.",
+     "preguntas": [
+      "2014-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bloqueo AV completo en un joven sugiere enfermedad infiltrativa o inflamatoria.",
+     "preguntas": [
+      "2021-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con FA permanente y bloqueo AV se implanta un marcapasos VVI.",
+     "preguntas": [
+      "2022-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bloqueo bifascicular es BRD con hemibloqueo anterior.",
+     "preguntas": [
+      "2018-001",
+      "2024-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El corazón de deportista da bradicardia, bloqueos AV leves y BRD, pero no BRI.",
+     "preguntas": [
+      "2025-100"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Bloqueos AV",
+     "puntos": [
+      "Primer grado: PR largo sin ondas P bloqueadas.",
+      "Mobitz I: el PR se alarga hasta que una P se bloquea. Suele ser nodal y benigno.",
+      "Mobitz II: ondas P bloqueadas sin alargamiento previo del PR. Suele ser infrahisiano.",
+      "Tercer grado: disociación AV completa."
+     ]
+    },
+    {
+     "titulo": "Indicación de marcapasos",
+     "puntos": [
+      "El bloqueo AV de tercer grado con síncope requiere marcapasos definitivo.",
+      "El síncope con bloqueo Mobitz II indica marcapasos sin más estudios.",
+      "La disfunción sinusal requiere marcapasos si da síntomas.",
+      "Antes se descartan causas reversibles: fármacos, hiperpotasemia e isquemia aguda."
+     ]
+    },
+    {
+     "titulo": "Bloqueo AV en el joven y el deportista",
+     "puntos": [
+      "El bloqueo AV completo en un joven sugiere enfermedad infiltrativa o inflamatoria.",
+      "Ejemplos: sarcoidosis, enfermedad de Lyme y miocarditis.",
+      "El corazón de deportista da bradicardia, bloqueos AV leves y BRD, pero no BRI."
+     ]
+    },
+    {
+     "titulo": "Conducción intraventricular",
+     "puntos": [
+      "El bloqueo bifascicular es BRD con hemibloqueo anterior.",
+      "El BRI casi siempre indica cardiopatía estructural."
+     ]
+    },
+    {
+     "titulo": "Elección del marcapasos",
+     "puntos": [
+      "Con FA permanente y bloqueo AV se implanta un marcapasos VVI.",
+      "La aurícula no tiene actividad útil que detectar.",
+      "Con ritmo sinusal y bloqueo AV se prefiere estimulación bicameral (DDD)."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC 2021 indica marcapasos si el bloqueo AV tras la TAVI persiste 24-48 horas. El BRD previo es el mejor predictor.",
+     "fuente": "ESC 2021 · Guía de marcapasos y resincronización (resumen ACC)",
+     "url": "https://acc.org/latest-in-cardiology/ten-points-to-remember/2021/08/31/18/37/2021-esc-guidelines-on-cardiac-pacing-esc-2021",
+     "anio": 2021
+    },
+    {
+     "texto": "La ESC 2021 propone el marcapasos sin cables si no hay acceso venoso o el riesgo de infección es alto.",
+     "fuente": "ESC 2021 · Guía de marcapasos y resincronización (resumen ACC)",
+     "url": "https://acc.org/latest-in-cardiology/ten-points-to-remember/2021/08/31/18/37/2021-esc-guidelines-on-cardiac-pacing-esc-2021",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué requiere un bloqueo AV de tercer grado con síncope?",
+     "r": "Marcapasos definitivo."
+    },
+    {
+     "p": "¿Requiere más estudios un síncope con Mobitz II?",
+     "r": "No. Se implanta marcapasos."
+    },
+    {
+     "p": "¿Qué marcapasos se implanta con FA permanente y bloqueo AV?",
+     "r": "VVI."
+    },
+    {
+     "p": "¿Qué sugiere un bloqueo AV completo en un joven?",
+     "r": "Enfermedad infiltrativa o inflamatoria."
+    },
+    {
+     "p": "¿Da BRI el corazón de deportista?",
+     "r": "No."
+    },
+    {
+     "p": "¿Cuál es el mejor predictor de marcapasos tras TAVI según la ESC 2021?",
+     "r": "El BRD previo."
+    }
+   ]
   },
   {
    "id": "cardio-20",
    "nombre": "Taquicardias supraventriculares y fibrilación auricular",
    "resumen": "Taquicardias de QRS estrecho, WPW, flutter y FA. El MIR pregunta la adenosina, la ablación y la anticoagulación de la FA.",
    "hechos": [
-    {"texto": "La taquicardia regular de QRS estrecho estable se trata con adenosina IV.", "preguntas": ["2011-051", "2018-031"], "nota": ""},
-    {"texto": "La vía accesoria sintomática se trata con ablación por catéter.", "preguntas": ["2013-016", "2011-155"], "nota": ""},
-    {"texto": "La FA preexcitada se trata con procainamida.", "preguntas": ["2022-125", "2016-007"], "nota": ""},
-    {"texto": "La FA se anticoagula según CHA2DS2-VASc, también si es paroxística.", "preguntas": ["2015-048", "2016-227"], "nota": ""},
-    {"texto": "El flutter común se cardiovierte si se tolera mal; la ablación del istmo cavotricuspídeo es de elección.", "preguntas": ["2026-011", "2025-013"], "nota": ""},
-    {"texto": "La ablación es el tratamiento de elección de la reentrada intranodal recurrente.", "preguntas": ["2018-066"], "nota": ""},
-    {"texto": "El primer episodio de FA no es candidato ideal a ablación.", "preguntas": ["2016-227"], "nota": ""},
-    {"texto": "En FA de más de 48 horas se hace ETE antes de cardiovertir; los betabloqueantes controlan la frecuencia.", "preguntas": ["2016-227"], "nota": ""},
-    {"texto": "La torsade de pointes no se debe a reentrada.", "preguntas": ["2023-120"], "nota": ""},
-    {"texto": "El WPW asintomático no necesita tratamiento de IC; se estudia con Holter, ergometría y eco.", "preguntas": ["2011-155"], "nota": ""},
-    {"texto": "Taquicardias incesantes con vía accesoria son reentradas ortodrómicas.", "preguntas": ["2013-015"], "nota": ""}
+    {
+     "texto": "La taquicardia regular de QRS estrecho estable se trata con adenosina IV.",
+     "preguntas": [
+      "2011-051",
+      "2018-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vía accesoria sintomática se trata con ablación por catéter.",
+     "preguntas": [
+      "2013-016",
+      "2011-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La FA preexcitada se trata con procainamida.",
+     "preguntas": [
+      "2022-125",
+      "2016-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La FA se anticoagula según CHA2DS2-VASc, también si es paroxística.",
+     "preguntas": [
+      "2015-048",
+      "2016-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El flutter común se cardiovierte si se tolera mal; la ablación del istmo cavotricuspídeo es de elección.",
+     "preguntas": [
+      "2026-011",
+      "2025-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ablación es el tratamiento de elección de la reentrada intranodal recurrente.",
+     "preguntas": [
+      "2018-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El primer episodio de FA no es candidato ideal a ablación.",
+     "preguntas": [
+      "2016-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En FA de más de 48 horas se hace ETE antes de cardiovertir; los betabloqueantes controlan la frecuencia.",
+     "preguntas": [
+      "2016-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La torsade de pointes no se debe a reentrada.",
+     "preguntas": [
+      "2023-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El WPW asintomático no necesita tratamiento de IC; se estudia con Holter, ergometría y eco.",
+     "preguntas": [
+      "2011-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Taquicardias incesantes con vía accesoria son reentradas ortodrómicas.",
+     "preguntas": [
+      "2013-015"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n A[\"Taquicardia\"] --> B[\"QRS estrecho regular\"]\n A --> C[\"FA preexcitada\"]\n A --> D[\"QRS ancho inestable\"]\n B --> E[\"Adenosina IV\"]\n C --> F[\"Procainamida\"]\n D --> G[\"Cardioversión eléctrica\"]"
+   "diagrama": "flowchart TD\n A[\"Taquicardia\"] --> B[\"QRS estrecho regular\"]\n A --> C[\"FA preexcitada\"]\n A --> D[\"QRS ancho inestable\"]\n B --> E[\"Adenosina IV\"]\n C --> F[\"Procainamida\"]\n D --> G[\"Cardioversión eléctrica\"]",
+   "desarrollo": [
+    {
+     "titulo": "Taquicardia regular de QRS estrecho",
+     "puntos": [
+      "Si es estable, se empieza por maniobras vagales.",
+      "Si fallan, se da adenosina IV.",
+      "La reentrada intranodal es la más frecuente.",
+      "La ablación es el tratamiento de elección de la reentrada intranodal recurrente.",
+      "Con inestabilidad se hace cardioversión eléctrica."
+     ]
+    },
+    {
+     "titulo": "WPW y vías accesorias",
+     "puntos": [
+      "La preexcitación da PR corto y onda delta.",
+      "Las taquicardias incesantes con vía accesoria son reentradas ortodrómicas.",
+      "La vía accesoria sintomática se trata con ablación por catéter.",
+      "La FA preexcitada se trata con procainamida. Se evitan adenosina, digoxina y verapamilo.",
+      "El WPW asintomático no necesita antiarrítmicos. Se estudia con Holter, ergometría y eco."
+     ]
+    },
+    {
+     "titulo": "Flutter auricular",
+     "puntos": [
+      "El flutter común es una macrorreentrada que usa el istmo cavotricuspídeo.",
+      "Da ondas F en dientes de sierra en II, III y aVF.",
+      "Se cardiovierte si se tolera mal.",
+      "La ablación del istmo cavotricuspídeo es el tratamiento de elección."
+     ]
+    },
+    {
+     "titulo": "FA: anticoagulación",
+     "puntos": [
+      "Se anticoagula según el riesgo embólico, también si la FA es paroxística.",
+      "El riesgo embólico no depende del patrón de FA.",
+      "Se prefieren los ACOD, salvo prótesis mecánica o estenosis mitral."
+     ]
+    },
+    {
+     "titulo": "FA: ritmo y frecuencia",
+     "puntos": [
+      "Los betabloqueantes controlan la frecuencia.",
+      "En FA de más de 48 horas sin anticoagulación previa se hace ETE antes de cardiovertir.",
+      "El primer episodio de FA no es el candidato ideal a ablación.",
+      "La torsade de pointes no se debe a reentrada. Se debe a pospotenciales precoces."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC/EACTS 2024 cambia a la escala CHA2DS2-VA: quita el sexo. Recomienda ACOD con 2 puntos o más.",
+     "fuente": "ESC/EACTS 2024 · Guía de FA: 10 novedades clave",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666470",
+     "anio": 2024
+    },
+    {
+     "texto": "El límite para cardiovertir sin anticoagulación previa ni imagen baja de 48 a 24 horas.",
+     "fuente": "ESC/EACTS 2024 · Guía de FA: 10 novedades clave",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666470",
+     "anio": 2024
+    },
+    {
+     "texto": "La ablación pasa a ser opción de primera línea en la FA paroxística sin fármacos previos, tras decisión compartida.",
+     "fuente": "ESC/EACTS 2024 · Guía de FA: 10 novedades clave",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666470",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué fármaco se da en la taquicardia regular de QRS estrecho estable?",
+     "r": "Adenosina IV."
+    },
+    {
+     "p": "¿Cómo se trata la FA preexcitada?",
+     "r": "Con procainamida."
+    },
+    {
+     "p": "¿Se anticoagula la FA paroxística?",
+     "r": "Sí, según el riesgo embólico, igual que las demás."
+    },
+    {
+     "p": "¿Cuál es el tratamiento de elección del flutter común?",
+     "r": "La ablación del istmo cavotricuspídeo."
+    },
+    {
+     "p": "¿Qué tratamiento definitivo tiene la reentrada intranodal recurrente?",
+     "r": "La ablación."
+    },
+    {
+     "p": "¿Qué escala de riesgo embólico propone la guía ESC 2024?",
+     "r": "CHA2DS2-VA, sin el sexo."
+    }
+   ]
   },
   {
    "id": "cardio-21",
    "nombre": "Arritmias ventriculares, muerte súbita y síncope",
    "resumen": "Taquicardia ventricular, QT largo, DAI y estratificación del síncope. El MIR pregunta el QT largo adquirido por fármacos.",
    "hechos": [
-    {"texto": "Los fármacos que alargan el QT causan torsade de pointes.", "preguntas": ["2019-006", "2020-095", "2022-123"], "nota": ""},
-    {"texto": "Los betabloqueantes no están contraindicados en el QT largo congénito.", "preguntas": ["2022-123"], "nota": ""},
-    {"texto": "Taquicardia de QRS ancho con infarto previo es taquicardia ventricular.", "preguntas": ["2017-006"], "nota": ""},
-    {"texto": "La taquicardia de QRS ancho con inestabilidad requiere cardioversión eléctrica urgente.", "preguntas": ["2024-118"], "nota": ""},
-    {"texto": "Las extrasístoles ventriculares sin cardiopatía no necesitan tratamiento.", "preguntas": ["2009-031"], "nota": ""},
-    {"texto": "La causa más frecuente de muerte súbita cardiaca es el infarto.", "preguntas": ["2009-032"], "nota": ""},
-    {"texto": "En la MCH la muerte súbita no aparece solo en reposo.", "preguntas": ["2009-032"], "nota": ""},
-    {"texto": "El DAI no está indicado días después de un infarto revascularizado con FEVI del 35 %.", "preguntas": ["2026-116"], "nota": ""},
-    {"texto": "La historia clínica es la prueba de mayor rendimiento en el síncope.", "preguntas": ["2011-053"], "nota": ""},
-    {"texto": "El síncope de esfuerzo o en decúbito es de alto riesgo.", "preguntas": ["2023-119"], "nota": ""},
-    {"texto": "El síncope con pródromos vegetativos no requiere ingreso en cardiología.", "preguntas": ["2026-119"], "nota": ""},
-    {"texto": "Ante sospecha de hipotensión ortostática se mide la presión en decúbito y bipedestación.", "preguntas": ["2015-075"], "nota": ""}
+    {
+     "texto": "Los fármacos que alargan el QT causan torsade de pointes.",
+     "preguntas": [
+      "2019-006",
+      "2020-095",
+      "2022-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los betabloqueantes no están contraindicados en el QT largo congénito.",
+     "preguntas": [
+      "2022-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Taquicardia de QRS ancho con infarto previo es taquicardia ventricular.",
+     "preguntas": [
+      "2017-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La taquicardia de QRS ancho con inestabilidad requiere cardioversión eléctrica urgente.",
+     "preguntas": [
+      "2024-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las extrasístoles ventriculares sin cardiopatía no necesitan tratamiento.",
+     "preguntas": [
+      "2009-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La causa más frecuente de muerte súbita cardiaca es el infarto.",
+     "preguntas": [
+      "2009-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la MCH la muerte súbita no aparece solo en reposo.",
+     "preguntas": [
+      "2009-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DAI no está indicado días después de un infarto revascularizado con FEVI del 35 %.",
+     "preguntas": [
+      "2026-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La historia clínica es la prueba de mayor rendimiento en el síncope.",
+     "preguntas": [
+      "2011-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síncope de esfuerzo o en decúbito es de alto riesgo.",
+     "preguntas": [
+      "2023-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síncope con pródromos vegetativos no requiere ingreso en cardiología.",
+     "preguntas": [
+      "2026-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante sospecha de hipotensión ortostática se mide la presión en decúbito y bipedestación.",
+     "preguntas": [
+      "2015-075"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "QT largo",
+     "puntos": [
+      "Los fármacos que alargan el QT causan torsade de pointes.",
+      "Ejemplos: antiarrítmicos IA y III, macrólidos, antipsicóticos y metadona.",
+      "La hipopotasemia y la hipomagnesemia también alargan el QT.",
+      "La torsade se trata con sulfato de magnesio IV.",
+      "En el QT largo congénito los betabloqueantes son el tratamiento de base."
+     ]
+    },
+    {
+     "titulo": "Taquicardia de QRS ancho",
+     "puntos": [
+      "Una taquicardia de QRS ancho con infarto previo es taquicardia ventricular.",
+      "Con inestabilidad requiere cardioversión eléctrica urgente.",
+      "Si es estable, se usan amiodarona o procainamida IV.",
+      "Las extrasístoles ventriculares sin cardiopatía no necesitan tratamiento."
+     ]
+    },
+    {
+     "titulo": "Muerte súbita y DAI",
+     "puntos": [
+      "La causa más frecuente de muerte súbita cardiaca es la cardiopatía isquémica.",
+      "En la MCH la muerte súbita no aparece solo en reposo. También ocurre con el esfuerzo.",
+      "Días después de un infarto revascularizado con FEVI del 35 % no se indica DAI.",
+      "La FEVI puede mejorar. Se reevalúa tras meses de tratamiento óptimo."
+     ]
+    },
+    {
+     "titulo": "Síncope",
+     "puntos": [
+      "La historia clínica es la prueba de mayor rendimiento.",
+      "El síncope de esfuerzo o en decúbito es de alto riesgo. Sugiere causa cardiaca.",
+      "El síncope con pródromos vegetativos es reflejo. No requiere ingreso en cardiología.",
+      "Ante sospecha de hipotensión ortostática se mide la presión en decúbito y bipedestación."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC 2022 propone DAI en cardiopatía isquémica con FEVI de 30 % o menos tras al menos 3 meses de tratamiento óptimo.",
+     "fuente": "ESC 2022 · Guía de arritmias ventriculares y muerte súbita (resumen ACC)",
+     "url": "https://acc.org/Latest-in-Cardiology/ten-points-to-remember/2022/09/02/14/23/2022-ESC-Guidelines-for-VAs-ESC-2022",
+     "anio": 2022
+    },
+    {
+     "texto": "En el QT largo con QT prolongado documentado, la ESC 2022 recomienda betabloqueantes no selectivos: nadolol o propranolol.",
+     "fuente": "ESC 2022 · Guía de arritmias ventriculares y muerte súbita (resumen ACC)",
+     "url": "https://acc.org/Latest-in-Cardiology/ten-points-to-remember/2022/09/02/14/23/2022-ESC-Guidelines-for-VAs-ESC-2022",
+     "anio": 2022
+    },
+    {
+     "texto": "Con FE reducida sin causa y extrasístoles de 10 % o más, la ESC 2022 propone sospechar miocardiopatía por extrasístoles.",
+     "fuente": "ESC 2022 · Guía de arritmias ventriculares y muerte súbita (resumen ACC)",
+     "url": "https://acc.org/Latest-in-Cardiology/ten-points-to-remember/2022/09/02/14/23/2022-ESC-Guidelines-for-VAs-ESC-2022",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué arritmia causan los fármacos que alargan el QT?",
+     "r": "Torsade de pointes."
+    },
+    {
+     "p": "¿Están contraindicados los betabloqueantes en el QT largo congénito?",
+     "r": "No. Son el tratamiento de base."
+    },
+    {
+     "p": "¿Qué es una taquicardia de QRS ancho con infarto previo?",
+     "r": "Taquicardia ventricular."
+    },
+    {
+     "p": "¿Cuál es la prueba de mayor rendimiento en el síncope?",
+     "r": "La historia clínica."
+    },
+    {
+     "p": "¿Qué síncopes son de alto riesgo?",
+     "r": "Los de esfuerzo o en decúbito."
+    },
+    {
+     "p": "¿Qué betabloqueantes recomienda la ESC 2022 en el QT largo?",
+     "r": "Los no selectivos: nadolol o propranolol."
+    }
+   ]
   },
   {
    "id": "cardio-22",
    "nombre": "Cardiopatías congénitas",
    "resumen": "CIA, coartación, ductus y transposición. El MIR pregunta sobre todo la exploración y el ECG de la CIA.",
    "hechos": [
-    {"texto": "La CIA da desdoblamiento amplio y fijo del 2º ruido y soplo eyectivo pulmonar.", "preguntas": ["2019-175", "2014-064", "2013-158"], "nota": ""},
-    {"texto": "La CIA ostium secundum da eje derecho y patrón rsR' o BRD.", "preguntas": ["2014-025", "2014-026", "2013-158", "2014-064"], "nota": ""},
-    {"texto": "La CIA evolucionada no da hipertrofia del VI.", "preguntas": ["2025-097"], "nota": ""},
-    {"texto": "La coartación no produce sobrecarga de volumen.", "preguntas": ["2015-169"], "nota": ""},
-    {"texto": "La coartación se asocia a Turner y su tratamiento no es médico.", "preguntas": ["2009-187"], "nota": ""},
-    {"texto": "La coartación crítica neonatal en shock se trata primero con prostaglandina E1.", "preguntas": ["2025-105"], "nota": ""},
-    {"texto": "Cianosis solo en piernas sugiere ductus con Eisenmenger.", "preguntas": ["2017-174"], "nota": ""},
-    {"texto": "Neonato cianótico con imagen de huevo sugiere transposición de grandes arterias.", "preguntas": ["2024-119"], "nota": ""},
-    {"texto": "La sospecha de cardiopatía congénita se confirma con radiografía, ECG y ecocardiograma.", "preguntas": ["2012-134"], "nota": ""}
+    {
+     "texto": "La CIA da desdoblamiento amplio y fijo del 2º ruido y soplo eyectivo pulmonar.",
+     "preguntas": [
+      "2019-175",
+      "2014-064",
+      "2013-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La CIA ostium secundum da eje derecho y patrón rsR' o BRD.",
+     "preguntas": [
+      "2014-025",
+      "2014-026",
+      "2013-158",
+      "2014-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La CIA evolucionada no da hipertrofia del VI.",
+     "preguntas": [
+      "2025-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coartación no produce sobrecarga de volumen.",
+     "preguntas": [
+      "2015-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coartación se asocia a Turner y su tratamiento no es médico.",
+     "preguntas": [
+      "2009-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coartación crítica neonatal en shock se trata primero con prostaglandina E1.",
+     "preguntas": [
+      "2025-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cianosis solo en piernas sugiere ductus con Eisenmenger.",
+     "preguntas": [
+      "2017-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Neonato cianótico con imagen de huevo sugiere transposición de grandes arterias.",
+     "preguntas": [
+      "2024-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sospecha de cardiopatía congénita se confirma con radiografía, ECG y ecocardiograma.",
+     "preguntas": [
+      "2012-134"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Comunicación interauricular",
+     "puntos": [
+      "La CIA ostium secundum es la más frecuente en el adulto.",
+      "Da desdoblamiento amplio y fijo del 2.º ruido y soplo eyectivo pulmonar por hiperaflujo.",
+      "El ECG muestra eje derecho y patrón rsR' o BRD.",
+      "La sobrecarga es del VD. La CIA evolucionada no da hipertrofia del VI.",
+      "La CIA ostium primum da eje izquierdo."
+     ]
+    },
+    {
+     "titulo": "Coartación de aorta",
+     "puntos": [
+      "Se asocia a síndrome de Turner y a válvula aórtica bicúspide.",
+      "Da HTA en brazos, pulsos femorales débiles y muescas costales.",
+      "Produce sobrecarga de presión, no de volumen.",
+      "Su tratamiento no es médico: stent percutáneo o cirugía.",
+      "La coartación crítica neonatal en shock se trata primero con prostaglandina E1."
+     ]
+    },
+    {
+     "titulo": "Ductus arterioso persistente",
+     "puntos": [
+      "Da soplo continuo en maquinaria infraclavicular izquierdo.",
+      "Con Eisenmenger el flujo se invierte hacia la aorta descendente.",
+      "Aparece cianosis solo en piernas: cianosis diferencial."
+     ]
+    },
+    {
+     "titulo": "Transposición de grandes arterias",
+     "puntos": [
+      "Es la cardiopatía cianótica más frecuente en el recién nacido.",
+      "La radiografía muestra imagen de huevo con pedículo estrecho.",
+      "Se da prostaglandina E1 y se corrige con el switch arterial."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "La sospecha de cardiopatía congénita se confirma con radiografía, ECG y ecocardiograma.",
+      "El ecocardiograma es la prueba clave."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ACC/AHA 2025 de congénitas del adulto incluye el cierre entre las opciones de la CIA ostium secundum con hipertensión arterial pulmonar.",
+     "fuente": "ACC/AHA 2025 · Guía de cardiopatías congénitas del adulto",
+     "url": "https://www.acc.org/latest-in-cardiology/articles/2025/12/18/16/40/new-acc-aha-guideline-addresses-management-of-congenital-heart-disease-in-adults",
+     "anio": 2025
+    },
+    {
+     "texto": "La guía 2025 recomienda consejo preconcepcional con un cardiólogo experto. Señala que la mayoría de gestantes pueden tener parto vaginal seguro.",
+     "fuente": "ACC/AHA 2025 · Guía de cardiopatías congénitas del adulto",
+     "url": "https://www.acc.org/latest-in-cardiology/articles/2025/12/18/16/40/new-acc-aha-guideline-addresses-management-of-congenital-heart-disease-in-adults",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué auscultación da la CIA?",
+     "r": "Desdoblamiento amplio y fijo del 2.º ruido y soplo eyectivo pulmonar."
+    },
+    {
+     "p": "¿Qué ECG da la CIA ostium secundum?",
+     "r": "Eje derecho y patrón rsR' o BRD."
+    },
+    {
+     "p": "¿Con qué síndrome se asocia la coartación?",
+     "r": "Con el síndrome de Turner."
+    },
+    {
+     "p": "¿Cuál es el primer tratamiento de la coartación crítica neonatal en shock?",
+     "r": "Prostaglandina E1."
+    },
+    {
+     "p": "¿Qué sugiere un neonato cianótico con imagen de huevo?",
+     "r": "Transposición de grandes arterias."
+    },
+    {
+     "p": "¿Qué vía de parto es posible en la mayoría de gestantes con congénitas según la guía 2025?",
+     "r": "El parto vaginal."
+    }
+   ]
   },
   {
    "id": "cardio-23",
    "nombre": "Enfermedades de la aorta",
    "resumen": "Síndrome aórtico agudo y aneurismas. El MIR pregunta la clasificación de Stanford y el diagnóstico por TC.",
    "hechos": [
-    {"texto": "Stanford A es la disección que afecta a la aorta ascendente.", "preguntas": ["2015-227", "2024-011"], "nota": ""},
-    {"texto": "La TC confirma la disección aórtica.", "preguntas": ["2013-088", "2021-013"], "nota": ""},
-    {"texto": "Dolor brusco interescapular, HTA y soplo de IAo sugieren disección aórtica.", "preguntas": ["2011-055", "2025-103"], "nota": ""},
-    {"texto": "La disección De Bakey tipo III afecta solo a la aorta descendente.", "preguntas": ["2016-010"], "nota": ""},
-    {"texto": "El AAA se repara con más de 5 a 5,5 cm; su complicación principal es la rotura, no la trombosis.", "preguntas": ["2022-204"], "nota": ""},
-    {"texto": "El AAA grande con alto riesgo quirúrgico se trata con endoprótesis.", "preguntas": ["2009-035"], "nota": ""},
-    {"texto": "El aneurisma de aorta ascendente no se opera ya con 4,5 cm.", "preguntas": ["2018-069"], "nota": ""},
-    {"texto": "El aneurisma torácico descendente de 7 cm se trata con endoprótesis.", "preguntas": ["2022-129"], "nota": ""},
-    {"texto": "La necrosis quística de la media es típica del síndrome de Marfan.", "preguntas": ["2022-002"], "nota": ""},
-    {"texto": "Ante sospecha de aneurisma aórtico sintomático se hace TC toracoabdominal.", "preguntas": ["2025-191"], "nota": ""}
+    {
+     "texto": "Stanford A es la disección que afecta a la aorta ascendente.",
+     "preguntas": [
+      "2015-227",
+      "2024-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La TC confirma la disección aórtica.",
+     "preguntas": [
+      "2013-088",
+      "2021-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor brusco interescapular, HTA y soplo de IAo sugieren disección aórtica.",
+     "preguntas": [
+      "2011-055",
+      "2025-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La disección De Bakey tipo III afecta solo a la aorta descendente.",
+     "preguntas": [
+      "2016-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El AAA se repara con más de 5 a 5,5 cm; su complicación principal es la rotura, no la trombosis.",
+     "preguntas": [
+      "2022-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El AAA grande con alto riesgo quirúrgico se trata con endoprótesis.",
+     "preguntas": [
+      "2009-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aneurisma de aorta ascendente no se opera ya con 4,5 cm.",
+     "preguntas": [
+      "2018-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aneurisma torácico descendente de 7 cm se trata con endoprótesis.",
+     "preguntas": [
+      "2022-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La necrosis quística de la media es típica del síndrome de Marfan.",
+     "preguntas": [
+      "2022-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante sospecha de aneurisma aórtico sintomático se hace TC toracoabdominal.",
+     "preguntas": [
+      "2025-191"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Síndrome aórtico agudo",
+     "puntos": [
+      "Incluye disección, hematoma intramural y úlcera penetrante.",
+      "Dolor brusco interescapular, HTA y soplo de IAo sugieren disección aórtica.",
+      "Puede haber asimetría de pulsos.",
+      "La TC confirma la disección. En el paciente inestable se usa ETE."
+     ]
+    },
+    {
+     "titulo": "Clasificación y tratamiento",
+     "puntos": [
+      "Stanford A es la disección que afecta a la aorta ascendente.",
+      "De Bakey tipo III afecta solo a la aorta descendente.",
+      "La tipo A se opera de urgencia.",
+      "La tipo B no complicada se trata con control de presión y frecuencia.",
+      "Los betabloqueantes IV son el fármaco inicial."
+     ]
+    },
+    {
+     "titulo": "Aneurisma de aorta abdominal",
+     "puntos": [
+      "Su causa principal es la aterosclerosis.",
+      "Su complicación principal es la rotura, no la trombosis.",
+      "Se repara con más de 5-5,5 cm o si crece rápido.",
+      "Un AAA grande con alto riesgo quirúrgico se trata con endoprótesis.",
+      "Ante sospecha de aneurisma sintomático se hace TC toracoabdominal."
+     ]
+    },
+    {
+     "titulo": "Aneurisma torácico",
+     "puntos": [
+      "La necrosis quística de la media es típica del síndrome de Marfan.",
+      "El aneurisma de aorta ascendente no se opera ya con 4,5 cm, salvo situaciones especiales.",
+      "El aneurisma torácico descendente de 7 cm se trata con endoprótesis."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC 2024 recomienda cirugía del aneurisma de aorta ascendente con un diámetro de 55 mm o más.",
+     "fuente": "ESC 2024 · Guía de enfermedad arterial periférica y aórtica (resumen ACC)",
+     "url": "https://acc.org/latest-in-cardiology/ten-points-to-remember/2024/09/03/18/59/2024-esc-guidelines-for-pad-esc-2024",
+     "anio": 2024
+    },
+    {
+     "texto": "La ESC 2024 recomienda cribado ecográfico de AAA en varones de 65 años o más fumadores y en todos los varones desde los 75.",
+     "fuente": "ESC 2024 · Guía de enfermedad arterial periférica y aórtica (resumen ACC)",
+     "url": "https://acc.org/latest-in-cardiology/ten-points-to-remember/2024/09/03/18/59/2024-esc-guidelines-for-pad-esc-2024",
+     "anio": 2024
+    },
+    {
+     "texto": "Los familiares de primer grado de un paciente con AAA se criban desde los 50 años.",
+     "fuente": "ESC 2024 · Guía de enfermedad arterial periférica y aórtica (resumen ACC)",
+     "url": "https://acc.org/latest-in-cardiology/ten-points-to-remember/2024/09/03/18/59/2024-esc-guidelines-for-pad-esc-2024",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué disección es Stanford A?",
+     "r": "La que afecta a la aorta ascendente."
+    },
+    {
+     "p": "¿Qué prueba confirma la disección aórtica?",
+     "r": "La TC."
+    },
+    {
+     "p": "¿Qué afecta la disección De Bakey tipo III?",
+     "r": "Solo la aorta descendente."
+    },
+    {
+     "p": "¿Con qué diámetro se repara un AAA?",
+     "r": "Con más de 5-5,5 cm."
+    },
+    {
+     "p": "¿Qué lesión histológica es típica del Marfan?",
+     "r": "La necrosis quística de la media."
+    },
+    {
+     "p": "¿Con qué diámetro se opera la aorta ascendente según la ESC 2024?",
+     "r": "Con 55 mm o más."
+    }
+   ]
   },
   {
    "id": "cardio-24",
    "nombre": "Enfermedad arterial periférica",
    "resumen": "Isquemia crónica y aguda de extremidades y otras arteriopatías. El MIR pregunta sobre todo el índice tobillo-brazo.",
    "hechos": [
-    {"texto": "El índice tobillo-brazo es la primera prueba en la claudicación intermitente.", "preguntas": ["2012-055", "2013-087", "2017-066", "2021-135"], "nota": ""},
-    {"texto": "Un ITB patológico indica por sí mismo enfermedad arteriosclerótica.", "preguntas": ["2024-189"], "nota": ""},
-    {"texto": "Clínica brusca con foco embolígeno sugiere embolia arterial.", "preguntas": ["2014-075"], "nota": ""},
-    {"texto": "La trombosis arterial muestra más circulación colateral.", "preguntas": ["2026-082"], "nota": ""},
-    {"texto": "La embolia aguda de una extremidad se trata con tromboembolectomía urgente.", "preguntas": ["2022-130"], "nota": ""},
-    {"texto": "La claudicación inicial se trata con control de factores de riesgo, ejercicio y tratamiento médico.", "preguntas": ["2015-010"], "nota": ""},
-    {"texto": "Claudicación glútea con ITB bajo izquierdo indica oclusión ilíaca izquierda.", "preguntas": ["2015-009"], "nota": ""},
-    {"texto": "En el síndrome de Leriche faltan los pulsos femorales.", "preguntas": ["2020-125"], "nota": ""},
-    {"texto": "La evolución del Buerger depende sobre todo de dejar el tabaco.", "preguntas": ["2021-139"], "nota": ""},
-    {"texto": "La isquemia mesentérica crónica no se trata con sonda de Fogarty.", "preguntas": ["2021-133"], "nota": ""},
-    {"texto": "La ecografía es de elección ante sospecha de aneurisma poplíteo.", "preguntas": ["2021-132"], "nota": ""}
+    {
+     "texto": "El índice tobillo-brazo es la primera prueba en la claudicación intermitente.",
+     "preguntas": [
+      "2012-055",
+      "2013-087",
+      "2017-066",
+      "2021-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un ITB patológico indica por sí mismo enfermedad arteriosclerótica.",
+     "preguntas": [
+      "2024-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clínica brusca con foco embolígeno sugiere embolia arterial.",
+     "preguntas": [
+      "2014-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La trombosis arterial muestra más circulación colateral.",
+     "preguntas": [
+      "2026-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La embolia aguda de una extremidad se trata con tromboembolectomía urgente.",
+     "preguntas": [
+      "2022-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La claudicación inicial se trata con control de factores de riesgo, ejercicio y tratamiento médico.",
+     "preguntas": [
+      "2015-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Claudicación glútea con ITB bajo izquierdo indica oclusión ilíaca izquierda.",
+     "preguntas": [
+      "2015-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el síndrome de Leriche faltan los pulsos femorales.",
+     "preguntas": [
+      "2020-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La evolución del Buerger depende sobre todo de dejar el tabaco.",
+     "preguntas": [
+      "2021-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La isquemia mesentérica crónica no se trata con sonda de Fogarty.",
+     "preguntas": [
+      "2021-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecografía es de elección ante sospecha de aneurisma poplíteo.",
+     "preguntas": [
+      "2021-132"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diagnóstico de la isquemia crónica",
+     "puntos": [
+      "La claudicación intermitente es dolor muscular al caminar que cede en reposo.",
+      "El índice tobillo-brazo es la primera prueba en la claudicación intermitente.",
+      "Un ITB menor de 0,9 es patológico.",
+      "Un ITB patológico indica por sí mismo enfermedad arteriosclerótica y alto riesgo cardiovascular.",
+      "Un ITB mayor de 1,4 indica arterias incompresibles, típico de diabetes o ERC."
+     ]
+    },
+    {
+     "titulo": "Localización",
+     "puntos": [
+      "Claudicación glútea con ITB bajo izquierdo indica oclusión ilíaca izquierda.",
+      "En el síndrome de Leriche faltan los pulsos femorales. Hay claudicación glútea e impotencia.",
+      "La claudicación gemelar orienta a lesión femoropoplítea."
+     ]
+    },
+    {
+     "titulo": "Tratamiento de la claudicación",
+     "puntos": [
+      "La claudicación inicial se trata con control de factores de riesgo, ejercicio y tratamiento médico.",
+      "Se indican antiagregante y estatina.",
+      "El cilostazol mejora la distancia de marcha.",
+      "La revascularización se reserva para claudicación invalidante o isquemia crítica."
+     ]
+    },
+    {
+     "titulo": "Isquemia aguda",
+     "puntos": [
+      "Clínica brusca con foco embolígeno sugiere embolia arterial. La FA es el foco más frecuente.",
+      "La trombosis arterial aparece sobre arteria enferma y muestra más circulación colateral.",
+      "La embolia aguda de una extremidad se trata con heparina y tromboembolectomía urgente.",
+      "La isquemia mesentérica crónica no se trata con sonda de Fogarty."
+     ]
+    },
+    {
+     "titulo": "Otras arteriopatías",
+     "puntos": [
+      "El Buerger afecta a varones jóvenes fumadores y a arterias distales.",
+      "Su evolución depende sobre todo de dejar el tabaco.",
+      "La ecografía es de elección ante sospecha de aneurisma poplíteo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC 2024 fija en la EAP aterosclerótica un LDL menor de 55 mg/dl y una reducción mayor del 50 %.",
+     "fuente": "ESC 2024 · Guía de enfermedad arterial periférica y aórtica (resumen ACC)",
+     "url": "https://acc.org/latest-in-cardiology/ten-points-to-remember/2024/09/03/18/59/2024-esc-guidelines-for-pad-esc-2024",
+     "anio": 2024
+    },
+    {
+     "texto": "En la EAP con HTA, la ESC 2024 propone una sistólica objetivo de 120-129 mmHg.",
+     "fuente": "ESC 2024 · Guía de enfermedad arterial periférica y aórtica (resumen ACC)",
+     "url": "https://acc.org/latest-in-cardiology/ten-points-to-remember/2024/09/03/18/59/2024-esc-guidelines-for-pad-esc-2024",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la primera prueba en la claudicación intermitente?",
+     "r": "El índice tobillo-brazo."
+    },
+    {
+     "p": "¿Qué indica un ITB patológico?",
+     "r": "Enfermedad arteriosclerótica."
+    },
+    {
+     "p": "¿Qué pulsos faltan en el síndrome de Leriche?",
+     "r": "Los femorales."
+    },
+    {
+     "p": "¿Cómo se trata la embolia aguda de una extremidad?",
+     "r": "Con tromboembolectomía urgente."
+    },
+    {
+     "p": "¿De qué depende sobre todo la evolución del Buerger?",
+     "r": "De dejar el tabaco."
+    },
+    {
+     "p": "¿Qué objetivo de LDL fija la ESC 2024 en la EAP aterosclerótica?",
+     "r": "Menor de 55 mg/dl y reducción mayor del 50 %."
+    }
+   ]
   },
   {
    "id": "cardio-25",
    "nombre": "Enfermedad venosa e hipertensión pulmonar",
    "resumen": "Trombosis venosa profunda, TEP e hipertensión pulmonar. El MIR pregunta el diagnóstico de la TVP con dímero D y eco-Doppler.",
    "hechos": [
-    {"texto": "La TVP se diagnostica con eco-Doppler venoso.", "preguntas": ["2014-142", "2026-202"], "nota": ""},
-    {"texto": "El dímero D no es específico; con baja probabilidad, un resultado negativo descarta TVP.", "preguntas": ["2009-037", "2019-223"], "nota": ""},
-    {"texto": "La TVP empieza con más frecuencia en los plexos del sóleo.", "preguntas": ["2018-074"], "nota": ""},
-    {"texto": "El acenocumarol es el fármaco menos indicado para iniciar la anticoagulación.", "preguntas": ["2024-177"], "nota": ""},
-    {"texto": "La trombosis axilosubclavia no necesita flebografía para confirmarse.", "preguntas": ["2023-125"], "nota": ""},
-    {"texto": "Disnea súbita en un paciente oncológico sugiere TEP.", "preguntas": ["2020-027"], "nota": ""},
-    {"texto": "Presión pulmonar media mayor de 25 y capilar mayor de 15 mmHg indica HP por cardiopatía izquierda.", "preguntas": ["2018-073"], "nota": ""},
-    {"texto": "Disnea en esclerodermia sin otra causa sugiere hipertensión arterial pulmonar.", "preguntas": ["2020-158"], "nota": ""},
-    {"texto": "El riociguat no es un análogo de la prostaciclina.", "preguntas": ["2018-045"], "nota": ""}
+    {
+     "texto": "La TVP se diagnostica con eco-Doppler venoso.",
+     "preguntas": [
+      "2014-142",
+      "2026-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dímero D no es específico; con baja probabilidad, un resultado negativo descarta TVP.",
+     "preguntas": [
+      "2009-037",
+      "2019-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La TVP empieza con más frecuencia en los plexos del sóleo.",
+     "preguntas": [
+      "2018-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acenocumarol es el fármaco menos indicado para iniciar la anticoagulación.",
+     "preguntas": [
+      "2024-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La trombosis axilosubclavia no necesita flebografía para confirmarse.",
+     "preguntas": [
+      "2023-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Disnea súbita en un paciente oncológico sugiere TEP.",
+     "preguntas": [
+      "2020-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Presión pulmonar media mayor de 25 y capilar mayor de 15 mmHg indica HP por cardiopatía izquierda.",
+     "preguntas": [
+      "2018-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Disnea en esclerodermia sin otra causa sugiere hipertensión arterial pulmonar.",
+     "preguntas": [
+      "2020-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El riociguat no es un análogo de la prostaciclina.",
+     "preguntas": [
+      "2018-045"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "TVP: diagnóstico",
+     "puntos": [
+      "La TVP empieza con más frecuencia en los plexos venosos del sóleo.",
+      "La probabilidad clínica se estima con la escala de Wells.",
+      "El dímero D es sensible, pero no específico.",
+      "Con baja probabilidad, un dímero D negativo descarta TVP.",
+      "La TVP se diagnostica con eco-Doppler venoso."
+     ]
+    },
+    {
+     "titulo": "Tratamiento anticoagulante",
+     "puntos": [
+      "Se inicia con heparina de bajo peso molecular o con un ACOD.",
+      "El acenocumarol es el fármaco menos indicado para iniciar. Tarda días en actuar.",
+      "La trombosis axilosubclavia se confirma con eco-Doppler, sin flebografía."
+     ]
+    },
+    {
+     "titulo": "Embolia pulmonar",
+     "puntos": [
+      "Disnea súbita en un paciente oncológico sugiere TEP.",
+      "La prueba de elección es la angio-TC pulmonar.",
+      "Con inestabilidad hemodinámica se da fibrinólisis."
+     ]
+    },
+    {
+     "titulo": "Hipertensión pulmonar",
+     "puntos": [
+      "La HP por cardiopatía izquierda es la causa más frecuente.",
+      "Se define por presión pulmonar media alta con presión capilar mayor de 15 mmHg.",
+      "Disnea en esclerodermia sin otra causa sugiere hipertensión arterial pulmonar.",
+      "La HAP se trata con antagonistas de endotelina, inhibidores de PDE5, riociguat y prostanoides.",
+      "El riociguat estimula la guanilato ciclasa soluble. No es un análogo de la prostaciclina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC/ERS 2022 define la HP con presión pulmonar media mayor de 20 mmHg. La ficha usa el umbral antiguo de 25.",
+     "fuente": "ESC/ERS 2022 · Guía de hipertensión pulmonar (resumen ACC)",
+     "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2022/08/30/19/11/2022-esc-guidelines-for-pulmonary-hypertension-esc-2022",
+     "anio": 2022
+    },
+    {
+     "texto": "La HAP exige además resistencia vascular pulmonar mayor de 2 UW y presión capilar de 15 mmHg o menos.",
+     "fuente": "ESC/ERS 2022 · Guía de hipertensión pulmonar (resumen ACC)",
+     "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2022/08/30/19/11/2022-esc-guidelines-for-pulmonary-hypertension-esc-2022",
+     "anio": 2022
+    },
+    {
+     "texto": "La guía AHA/ACC 2026 de TEP clasifica a los pacientes en cinco categorías clínicas, de A a E. Prefiere los ACOD frente a la warfarina.",
+     "fuente": "AHA/ACC 2026 · Guía de embolia pulmonar aguda",
+     "url": "https://newsroom.heart.org/news/first-ahaacc-acute-pulmonary-embolism-guideline-prompt-diagnosis-and-treatment-are-key",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Con qué prueba se diagnostica la TVP?",
+     "r": "Con eco-Doppler venoso."
+    },
+    {
+     "p": "¿Cuándo descarta TVP un dímero D negativo?",
+     "r": "Cuando la probabilidad clínica es baja."
+    },
+    {
+     "p": "¿Dónde empieza con más frecuencia la TVP?",
+     "r": "En los plexos venosos del sóleo."
+    },
+    {
+     "p": "¿Qué fármaco es el menos indicado para iniciar la anticoagulación?",
+     "r": "El acenocumarol."
+    },
+    {
+     "p": "¿Es el riociguat un análogo de la prostaciclina?",
+     "r": "No. Estimula la guanilato ciclasa soluble."
+    },
+    {
+     "p": "¿Qué presión pulmonar media define la HP según la ESC/ERS 2022?",
+     "r": "Mayor de 20 mmHg."
+    }
+   ]
   }
  ],
  "asignacion": {
-  "2009-250": "cardio-01", "2012-222": "cardio-01", "2017-044": "cardio-01", "2019-046": "cardio-01", "2024-032": "cardio-01", "2026-067": "cardio-01", "2011-005": "cardio-01",
-  "2009-023": "cardio-02", "2014-073": "cardio-02", "2016-064": "cardio-02", "2019-070": "cardio-02", "2021-136": "cardio-02", "2017-064": "cardio-02", "2015-056": "cardio-02",
-  "2009-076": "cardio-03", "2013-061": "cardio-03", "2015-089": "cardio-03", "2022-127": "cardio-03", "2026-110": "cardio-03", "2023-210": "cardio-03", "2017-042": "cardio-03",
-  "2009-075": "cardio-04", "2012-089": "cardio-04", "2013-230": "cardio-04", "2017-089": "cardio-04", "2021-140": "cardio-04", "2022-191": "cardio-04", "2023-006": "cardio-04", "2024-175": "cardio-04", "2024-176": "cardio-04", "2024-178": "cardio-04", "2024-207": "cardio-04", "2025-167": "cardio-04", "2026-140": "cardio-04",
-  "2009-034": "cardio-05", "2010-049": "cardio-05", "2011-052": "cardio-05", "2012-088": "cardio-05", "2012-227": "cardio-05", "2014-070": "cardio-05", "2016-174": "cardio-05", "2017-062": "cardio-05", "2018-002": "cardio-05", "2019-068": "cardio-05", "2020-024": "cardio-05", "2020-152": "cardio-05", "2021-134": "cardio-05", "2009-025": "cardio-05", "2011-050": "cardio-05",
-  "2009-029": "cardio-06", "2009-030": "cardio-06", "2012-054": "cardio-06", "2013-090": "cardio-06", "2014-065": "cardio-06", "2017-059": "cardio-06", "2026-065": "cardio-06", "2013-014": "cardio-06", "2013-137": "cardio-06", "2009-142": "cardio-06", "2023-123": "cardio-06",
-  "2011-226": "cardio-07", "2013-013": "cardio-07", "2014-066": "cardio-07", "2014-067": "cardio-07", "2017-007": "cardio-07", "2023-004": "cardio-07", "2025-208": "cardio-07",
-  "2010-007": "cardio-08", "2010-008": "cardio-08", "2012-050": "cardio-08", "2015-050": "cardio-08", "2016-008": "cardio-08", "2016-057": "cardio-08", "2017-009": "cardio-08", "2019-066": "cardio-08", "2020-018": "cardio-08", "2024-111": "cardio-08", "2026-115": "cardio-08",
-  "2009-028": "cardio-09", "2011-048": "cardio-09", "2011-054": "cardio-09", "2012-049": "cardio-09", "2013-080": "cardio-09", "2013-089": "cardio-09", "2015-051": "cardio-09", "2016-055": "cardio-09", "2017-061": "cardio-09", "2018-068": "cardio-09", "2018-227": "cardio-09", "2021-138": "cardio-09", "2022-022": "cardio-09", "2026-121": "cardio-09",
-  "2009-027": "cardio-10", "2010-005": "cardio-10", "2010-006": "cardio-10", "2011-007": "cardio-10", "2011-008": "cardio-10", "2011-049": "cardio-10", "2013-083": "cardio-10", "2015-054": "cardio-10", "2015-055": "cardio-10", "2016-059": "cardio-10", "2018-070": "cardio-10", "2019-069": "cardio-10", "2021-128": "cardio-10", "2022-194": "cardio-10", "2026-197": "cardio-10", "2025-183": "cardio-10", "2016-060": "cardio-10",
-  "2009-024": "cardio-11", "2012-046": "cardio-11", "2012-047": "cardio-11", "2012-048": "cardio-11", "2012-051": "cardio-11", "2012-052": "cardio-11", "2013-091": "cardio-11", "2014-071": "cardio-11", "2017-063": "cardio-11", "2018-071": "cardio-11", "2019-228": "cardio-11", "2020-094": "cardio-11", "2020-179": "cardio-11", "2021-130": "cardio-11", "2021-137": "cardio-11", "2022-128": "cardio-11", "2023-192": "cardio-11", "2024-117": "cardio-11", "2025-104": "cardio-11", "2025-099": "cardio-11", "2017-205": "cardio-11",
-  "2009-224": "cardio-12", "2012-057": "cardio-12", "2019-067": "cardio-12", "2019-071": "cardio-12", "2024-114": "cardio-12", "2026-010": "cardio-12",
-  "2010-047": "cardio-13", "2010-048": "cardio-13", "2010-155": "cardio-13", "2012-044": "cardio-13", "2013-226": "cardio-13", "2015-049": "cardio-13", "2016-009": "cardio-13", "2017-058": "cardio-13", "2018-067": "cardio-13", "2019-065": "cardio-13", "2022-008": "cardio-13", "2022-023": "cardio-13", "2022-201": "cardio-13", "2023-005": "cardio-13", "2026-122": "cardio-13", "2026-124": "cardio-13", "2010-044": "cardio-13", "2025-098": "cardio-13",
-  "2009-036": "cardio-14", "2010-042": "cardio-14", "2010-050": "cardio-14", "2011-047": "cardio-14", "2012-045": "cardio-14", "2013-086": "cardio-14", "2014-068": "cardio-14", "2015-057": "cardio-14", "2016-062": "cardio-14", "2020-093": "cardio-14", "2021-129": "cardio-14", "2022-122": "cardio-14", "2023-124": "cardio-14", "2024-012": "cardio-14", "2025-108": "cardio-14", "2026-083": "cardio-14", "2026-118": "cardio-14", "2026-120": "cardio-14", "2025-101": "cardio-14",
-  "2009-026": "cardio-15", "2011-046": "cardio-15", "2013-085": "cardio-15", "2017-008": "cardio-15", "2017-060": "cardio-15", "2018-004": "cardio-15", "2020-156": "cardio-15", "2024-116": "cardio-15",
-  "2014-074": "cardio-16", "2015-080": "cardio-16", "2019-072": "cardio-16", "2021-057": "cardio-16", "2023-121": "cardio-16", "2026-117": "cardio-16",
-  "2016-056": "cardio-17", "2018-013": "cardio-17", "2019-019": "cardio-17", "2022-020": "cardio-17", "2023-118": "cardio-17", "2023-169": "cardio-17", "2024-112": "cardio-17", "2024-115": "cardio-17", "2025-102": "cardio-17",
-  "2009-033": "cardio-18", "2011-006": "cardio-18", "2012-053": "cardio-18", "2013-084": "cardio-18", "2014-069": "cardio-18", "2014-072": "cardio-18", "2015-007": "cardio-18", "2015-008": "cardio-18", "2017-227": "cardio-18", "2018-072": "cardio-18", "2019-008": "cardio-18", "2019-009": "cardio-18", "2020-096": "cardio-18", "2020-165": "cardio-18", "2021-023": "cardio-18", "2023-122": "cardio-18", "2024-120": "cardio-18", "2025-014": "cardio-18", "2026-123": "cardio-18",
-  "2010-046": "cardio-19", "2012-005": "cardio-19", "2012-006": "cardio-19", "2014-062": "cardio-19", "2018-001": "cardio-19", "2019-064": "cardio-19", "2021-131": "cardio-19", "2022-124": "cardio-19", "2024-013": "cardio-19", "2025-012": "cardio-19", "2025-100": "cardio-19",
-  "2010-045": "cardio-20", "2011-051": "cardio-20", "2013-015": "cardio-20", "2013-016": "cardio-20", "2011-155": "cardio-20", "2015-048": "cardio-20", "2016-007": "cardio-20", "2016-227": "cardio-20", "2018-031": "cardio-20", "2018-066": "cardio-20", "2021-022": "cardio-20", "2022-125": "cardio-20", "2023-120": "cardio-20", "2025-013": "cardio-20", "2026-011": "cardio-20",
-  "2009-031": "cardio-21", "2009-032": "cardio-21", "2011-053": "cardio-21", "2015-075": "cardio-21", "2017-006": "cardio-21", "2019-006": "cardio-21", "2020-095": "cardio-21", "2022-123": "cardio-21", "2023-119": "cardio-21", "2024-118": "cardio-21", "2026-116": "cardio-21", "2026-119": "cardio-21",
-  "2009-187": "cardio-22", "2010-171": "cardio-22", "2012-134": "cardio-22", "2013-158": "cardio-22", "2014-025": "cardio-22", "2014-026": "cardio-22", "2014-064": "cardio-22", "2015-169": "cardio-22", "2017-174": "cardio-22", "2019-175": "cardio-22", "2024-119": "cardio-22", "2025-097": "cardio-22", "2025-105": "cardio-22",
-  "2009-035": "cardio-23", "2011-055": "cardio-23", "2013-088": "cardio-23", "2015-227": "cardio-23", "2016-010": "cardio-23", "2018-069": "cardio-23", "2021-013": "cardio-23", "2022-002": "cardio-23", "2022-129": "cardio-23", "2022-204": "cardio-23", "2024-011": "cardio-23", "2025-103": "cardio-23", "2025-191": "cardio-23",
-  "2012-055": "cardio-24", "2013-087": "cardio-24", "2014-075": "cardio-24", "2015-009": "cardio-24", "2015-010": "cardio-24", "2017-066": "cardio-24", "2019-002": "cardio-24", "2020-125": "cardio-24", "2021-133": "cardio-24", "2021-139": "cardio-24", "2022-130": "cardio-24", "2024-189": "cardio-24", "2026-082": "cardio-24", "2021-132": "cardio-24", "2021-135": "cardio-24",
-  "2009-037": "cardio-25", "2014-142": "cardio-25", "2018-074": "cardio-25", "2019-223": "cardio-25", "2023-125": "cardio-25", "2024-177": "cardio-25", "2026-202": "cardio-25", "2020-027": "cardio-25", "2018-045": "cardio-25", "2018-073": "cardio-25", "2020-158": "cardio-25"
+  "2009-250": "cardio-01",
+  "2012-222": "cardio-01",
+  "2017-044": "cardio-01",
+  "2019-046": "cardio-01",
+  "2024-032": "cardio-01",
+  "2026-067": "cardio-01",
+  "2011-005": "cardio-01",
+  "2009-023": "cardio-02",
+  "2014-073": "cardio-02",
+  "2016-064": "cardio-02",
+  "2019-070": "cardio-02",
+  "2021-136": "cardio-02",
+  "2017-064": "cardio-02",
+  "2015-056": "cardio-02",
+  "2009-076": "cardio-03",
+  "2013-061": "cardio-03",
+  "2015-089": "cardio-03",
+  "2022-127": "cardio-03",
+  "2026-110": "cardio-03",
+  "2023-210": "cardio-03",
+  "2017-042": "cardio-03",
+  "2009-075": "cardio-04",
+  "2012-089": "cardio-04",
+  "2013-230": "cardio-04",
+  "2017-089": "cardio-04",
+  "2021-140": "cardio-04",
+  "2022-191": "cardio-04",
+  "2023-006": "cardio-04",
+  "2024-175": "cardio-04",
+  "2024-176": "cardio-04",
+  "2024-178": "cardio-04",
+  "2024-207": "cardio-04",
+  "2025-167": "cardio-04",
+  "2026-140": "cardio-04",
+  "2009-034": "cardio-05",
+  "2010-049": "cardio-05",
+  "2011-052": "cardio-05",
+  "2012-088": "cardio-05",
+  "2012-227": "cardio-05",
+  "2014-070": "cardio-05",
+  "2016-174": "cardio-05",
+  "2017-062": "cardio-05",
+  "2018-002": "cardio-05",
+  "2019-068": "cardio-05",
+  "2020-024": "cardio-05",
+  "2020-152": "cardio-05",
+  "2021-134": "cardio-05",
+  "2009-025": "cardio-05",
+  "2011-050": "cardio-05",
+  "2009-029": "cardio-06",
+  "2009-030": "cardio-06",
+  "2012-054": "cardio-06",
+  "2013-090": "cardio-06",
+  "2014-065": "cardio-06",
+  "2017-059": "cardio-06",
+  "2026-065": "cardio-06",
+  "2013-014": "cardio-06",
+  "2013-137": "cardio-06",
+  "2009-142": "cardio-06",
+  "2023-123": "cardio-06",
+  "2011-226": "cardio-07",
+  "2013-013": "cardio-07",
+  "2014-066": "cardio-07",
+  "2014-067": "cardio-07",
+  "2017-007": "cardio-07",
+  "2023-004": "cardio-07",
+  "2025-208": "cardio-07",
+  "2010-007": "cardio-08",
+  "2010-008": "cardio-08",
+  "2012-050": "cardio-08",
+  "2015-050": "cardio-08",
+  "2016-008": "cardio-08",
+  "2016-057": "cardio-08",
+  "2017-009": "cardio-08",
+  "2019-066": "cardio-08",
+  "2020-018": "cardio-08",
+  "2024-111": "cardio-08",
+  "2026-115": "cardio-08",
+  "2009-028": "cardio-09",
+  "2011-048": "cardio-09",
+  "2011-054": "cardio-09",
+  "2012-049": "cardio-09",
+  "2013-080": "cardio-09",
+  "2013-089": "cardio-09",
+  "2015-051": "cardio-09",
+  "2016-055": "cardio-09",
+  "2017-061": "cardio-09",
+  "2018-068": "cardio-09",
+  "2018-227": "cardio-09",
+  "2021-138": "cardio-09",
+  "2022-022": "cardio-09",
+  "2026-121": "cardio-09",
+  "2009-027": "cardio-10",
+  "2010-005": "cardio-10",
+  "2010-006": "cardio-10",
+  "2011-007": "cardio-10",
+  "2011-008": "cardio-10",
+  "2011-049": "cardio-10",
+  "2013-083": "cardio-10",
+  "2015-054": "cardio-10",
+  "2015-055": "cardio-10",
+  "2016-059": "cardio-10",
+  "2018-070": "cardio-10",
+  "2019-069": "cardio-10",
+  "2021-128": "cardio-10",
+  "2022-194": "cardio-10",
+  "2026-197": "cardio-10",
+  "2025-183": "cardio-10",
+  "2016-060": "cardio-10",
+  "2009-024": "cardio-11",
+  "2012-046": "cardio-11",
+  "2012-047": "cardio-11",
+  "2012-048": "cardio-11",
+  "2012-051": "cardio-11",
+  "2012-052": "cardio-11",
+  "2013-091": "cardio-11",
+  "2014-071": "cardio-11",
+  "2017-063": "cardio-11",
+  "2018-071": "cardio-11",
+  "2019-228": "cardio-11",
+  "2020-094": "cardio-11",
+  "2020-179": "cardio-11",
+  "2021-130": "cardio-11",
+  "2021-137": "cardio-11",
+  "2022-128": "cardio-11",
+  "2023-192": "cardio-11",
+  "2024-117": "cardio-11",
+  "2025-104": "cardio-11",
+  "2025-099": "cardio-11",
+  "2017-205": "cardio-11",
+  "2009-224": "cardio-12",
+  "2012-057": "cardio-12",
+  "2019-067": "cardio-12",
+  "2019-071": "cardio-12",
+  "2024-114": "cardio-12",
+  "2026-010": "cardio-12",
+  "2010-047": "cardio-13",
+  "2010-048": "cardio-13",
+  "2010-155": "cardio-13",
+  "2012-044": "cardio-13",
+  "2013-226": "cardio-13",
+  "2015-049": "cardio-13",
+  "2016-009": "cardio-13",
+  "2017-058": "cardio-13",
+  "2018-067": "cardio-13",
+  "2019-065": "cardio-13",
+  "2022-008": "cardio-13",
+  "2022-023": "cardio-13",
+  "2022-201": "cardio-13",
+  "2023-005": "cardio-13",
+  "2026-122": "cardio-13",
+  "2026-124": "cardio-13",
+  "2010-044": "cardio-13",
+  "2025-098": "cardio-13",
+  "2009-036": "cardio-14",
+  "2010-042": "cardio-14",
+  "2010-050": "cardio-14",
+  "2011-047": "cardio-14",
+  "2012-045": "cardio-14",
+  "2013-086": "cardio-14",
+  "2014-068": "cardio-14",
+  "2015-057": "cardio-14",
+  "2016-062": "cardio-14",
+  "2020-093": "cardio-14",
+  "2021-129": "cardio-14",
+  "2022-122": "cardio-14",
+  "2023-124": "cardio-14",
+  "2024-012": "cardio-14",
+  "2025-108": "cardio-14",
+  "2026-083": "cardio-14",
+  "2026-118": "cardio-14",
+  "2026-120": "cardio-14",
+  "2025-101": "cardio-14",
+  "2009-026": "cardio-15",
+  "2011-046": "cardio-15",
+  "2013-085": "cardio-15",
+  "2017-008": "cardio-15",
+  "2017-060": "cardio-15",
+  "2018-004": "cardio-15",
+  "2020-156": "cardio-15",
+  "2024-116": "cardio-15",
+  "2014-074": "cardio-16",
+  "2015-080": "cardio-16",
+  "2019-072": "cardio-16",
+  "2021-057": "cardio-16",
+  "2023-121": "cardio-16",
+  "2026-117": "cardio-16",
+  "2016-056": "cardio-17",
+  "2018-013": "cardio-17",
+  "2019-019": "cardio-17",
+  "2022-020": "cardio-17",
+  "2023-118": "cardio-17",
+  "2023-169": "cardio-17",
+  "2024-112": "cardio-17",
+  "2024-115": "cardio-17",
+  "2025-102": "cardio-17",
+  "2009-033": "cardio-18",
+  "2011-006": "cardio-18",
+  "2012-053": "cardio-18",
+  "2013-084": "cardio-18",
+  "2014-069": "cardio-18",
+  "2014-072": "cardio-18",
+  "2015-007": "cardio-18",
+  "2015-008": "cardio-18",
+  "2017-227": "cardio-18",
+  "2018-072": "cardio-18",
+  "2019-008": "cardio-18",
+  "2019-009": "cardio-18",
+  "2020-096": "cardio-18",
+  "2020-165": "cardio-18",
+  "2021-023": "cardio-18",
+  "2023-122": "cardio-18",
+  "2024-120": "cardio-18",
+  "2025-014": "cardio-18",
+  "2026-123": "cardio-18",
+  "2010-046": "cardio-19",
+  "2012-005": "cardio-19",
+  "2012-006": "cardio-19",
+  "2014-062": "cardio-19",
+  "2018-001": "cardio-19",
+  "2019-064": "cardio-19",
+  "2021-131": "cardio-19",
+  "2022-124": "cardio-19",
+  "2024-013": "cardio-19",
+  "2025-012": "cardio-19",
+  "2025-100": "cardio-19",
+  "2010-045": "cardio-20",
+  "2011-051": "cardio-20",
+  "2013-015": "cardio-20",
+  "2013-016": "cardio-20",
+  "2011-155": "cardio-20",
+  "2015-048": "cardio-20",
+  "2016-007": "cardio-20",
+  "2016-227": "cardio-20",
+  "2018-031": "cardio-20",
+  "2018-066": "cardio-20",
+  "2021-022": "cardio-20",
+  "2022-125": "cardio-20",
+  "2023-120": "cardio-20",
+  "2025-013": "cardio-20",
+  "2026-011": "cardio-20",
+  "2009-031": "cardio-21",
+  "2009-032": "cardio-21",
+  "2011-053": "cardio-21",
+  "2015-075": "cardio-21",
+  "2017-006": "cardio-21",
+  "2019-006": "cardio-21",
+  "2020-095": "cardio-21",
+  "2022-123": "cardio-21",
+  "2023-119": "cardio-21",
+  "2024-118": "cardio-21",
+  "2026-116": "cardio-21",
+  "2026-119": "cardio-21",
+  "2009-187": "cardio-22",
+  "2010-171": "cardio-22",
+  "2012-134": "cardio-22",
+  "2013-158": "cardio-22",
+  "2014-025": "cardio-22",
+  "2014-026": "cardio-22",
+  "2014-064": "cardio-22",
+  "2015-169": "cardio-22",
+  "2017-174": "cardio-22",
+  "2019-175": "cardio-22",
+  "2024-119": "cardio-22",
+  "2025-097": "cardio-22",
+  "2025-105": "cardio-22",
+  "2009-035": "cardio-23",
+  "2011-055": "cardio-23",
+  "2013-088": "cardio-23",
+  "2015-227": "cardio-23",
+  "2016-010": "cardio-23",
+  "2018-069": "cardio-23",
+  "2021-013": "cardio-23",
+  "2022-002": "cardio-23",
+  "2022-129": "cardio-23",
+  "2022-204": "cardio-23",
+  "2024-011": "cardio-23",
+  "2025-103": "cardio-23",
+  "2025-191": "cardio-23",
+  "2012-055": "cardio-24",
+  "2013-087": "cardio-24",
+  "2014-075": "cardio-24",
+  "2015-009": "cardio-24",
+  "2015-010": "cardio-24",
+  "2017-066": "cardio-24",
+  "2019-002": "cardio-24",
+  "2020-125": "cardio-24",
+  "2021-133": "cardio-24",
+  "2021-139": "cardio-24",
+  "2022-130": "cardio-24",
+  "2024-189": "cardio-24",
+  "2026-082": "cardio-24",
+  "2021-132": "cardio-24",
+  "2021-135": "cardio-24",
+  "2009-037": "cardio-25",
+  "2014-142": "cardio-25",
+  "2018-074": "cardio-25",
+  "2019-223": "cardio-25",
+  "2023-125": "cardio-25",
+  "2024-177": "cardio-25",
+  "2026-202": "cardio-25",
+  "2020-027": "cardio-25",
+  "2018-045": "cardio-25",
+  "2018-073": "cardio-25",
+  "2020-158": "cardio-25"
  }
 }
