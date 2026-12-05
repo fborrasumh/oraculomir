@@ -289,6 +289,14 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Hipersensibilidad y alergia](inmuno/inmuno-05.md) · 16 preguntas · 1.4 previstas
 - [Inmunoterapia, vacunas, trasplante y tumores](inmuno/inmuno-06.md) · 14 preguntas · 1.1 previstas
 
+## Bioética y Medicina legal · 4.2 preguntas previstas en 2027
+
+- [Principios bioéticos, comités e investigación](bioetica/bioetica-01.md) · 10 preguntas · 0.6 previstas
+- [Relación médico-paciente, información y confidencialidad](bioetica/bioetica-02.md) · 16 preguntas · 0.6 previstas
+- [Consentimiento informado y capacidad](bioetica/bioetica-03.md) · 10 preguntas · 0.6 previstas
+- [Final de la vida](bioetica/bioetica-04.md) · 11 preguntas · 1.2 previstas
+- [Medicina legal](bioetica/bioetica-05.md) · 10 preguntas · 1.3 previstas
+
 ## Estadística y Epidemiología · 4.2 preguntas previstas en 2027
 
 - [Variables, estadística descriptiva y muestreo](estadistica/estadistica-01.md) · 7 preguntas · 0.1 previstas
