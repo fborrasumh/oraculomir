@@ -1,0 +1,88 @@
+{
+ "asig": "radio",
+ "temas": [
+  {
+   "id": "radio-01",
+   "nombre": "Radiología de tórax",
+   "resumen": "Signo de la silueta, atelectasias, masas pulmonares y mediastínicas, diafragma y aorta. El MIR pregunta sobre todo la atelectasia lobar por carcinoma broncogénico central.",
+   "hechos": [
+    {"texto": "Una atelectasia lobar en un fumador sugiere primero un carcinoma broncogénico central.", "preguntas": ["2014-007", "2014-008", "2019-022"], "nota": ""},
+    {"texto": "La Rx de tórax puede mostrar colapso del lóbulo superior izquierdo, del lóbulo superior derecho o del lóbulo inferior izquierdo.", "preguntas": ["2014-007", "2019-022", "2023-025"], "nota": ""},
+    {"texto": "Una tumoración broncopulmonar central con adenopatías en un fumador sugiere carcinoma de células pequeñas.", "preguntas": ["2013-007", "2013-008"], "nota": ""},
+    {"texto": "Una masa que borra el borde cardiaco derecho en la Rx PA está en el lóbulo medio.", "preguntas": ["2009-046"], "nota": ""},
+    {"texto": "La Rx PA en espiración forzada ayuda a detectar un neumotórax mínimo.", "preguntas": ["2015-064"], "nota": ""},
+    {"texto": "La hernia de Bochdalek es un defecto diafragmático posterior visible en la Rx de tórax.", "preguntas": ["2016-023"], "nota": ""},
+    {"texto": "La hernia de hiato aparece en la Rx de tórax y puede causar dolor centrotorácico.", "preguntas": ["2022-013"], "nota": ""},
+    {"texto": "La Rx de tórax puede mostrar un patrón miliar.", "preguntas": ["2016-020"], "nota": ""},
+    {"texto": "El hematoma intramural aórtico tiene una imagen característica en la TC sin contraste.", "preguntas": ["2019-010"], "nota": ""},
+    {"texto": "En el politraumatizado la TC puede mostrar derrame pleural, derrame pericárdico y ensanchamiento mediastínico.", "preguntas": ["2018-140"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "radio-02",
+   "nombre": "Radiología de abdomen y pelvis",
+   "resumen": "TC, ecografía y RM de hígado, vía biliar, páncreas, bazo, pared abdominal y pelvis. El MIR pregunta lesiones típicas en imagen, como el hepatocarcinoma y la coledocolitiasis.",
+   "hechos": [
+    {"texto": "En cirrosis, un nódulo hipervascular en fase arterial con lavado en fase venosa es un carcinoma hepatocelular.", "preguntas": ["2012-001"], "nota": ""},
+    {"texto": "Ictericia con dolor en hipocondrio derecho: la ecografía puede mostrar litiasis y dilatación del colédoco.", "preguntas": ["2012-003"], "nota": ""},
+    {"texto": "Una masa en cabeza de páncreas con dilatación biliar y del Wirsung sugiere adenocarcinoma.", "preguntas": ["2014-001"], "nota": ""},
+    {"texto": "La RM pélvica de alta resolución del mesorrecto define el tratamiento local del cáncer de recto.", "preguntas": ["2026-206"], "nota": ""},
+    {"texto": "Dolor abdominal y anemia en un paciente anticoagulado con INR alto sugieren hematoma en la vaina del recto.", "preguntas": ["2020-013"], "nota": ""},
+    {"texto": "Dolor pélvico en una mujer con masa pélvica en la TC: el diagnóstico es teratoma ovárico maduro.", "preguntas": ["2021-015"], "nota": ""},
+    {"texto": "La ecografía por la línea axilar anterior derecha muestra diafragma, psoas y receso hepatorrenal, no la suprarrenal.", "preguntas": ["2019-003"], "nota": ""},
+    {"texto": "La esplenomegalia se reconoce en la radiografía simple de abdomen.", "preguntas": ["2018-033"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "radio-03",
+   "nombre": "Neurorradiología, hueso y medicina nuclear",
+   "resumen": "Cráneo, silla turca, TC craneal, metástasis óseas y gammagrafía ósea. El MIR pregunta lesiones líticas y blásticas y el aumento de la silla turca.",
+   "hechos": [
+    {"texto": "Cefalea con alteraciones visuales sugiere macroadenoma hipofisario, con aumento de tamaño de la silla turca.", "preguntas": ["2012-019", "2023-020"], "nota": ""},
+    {"texto": "La Rx de cráneo puede mostrar lesiones líticas o cambios líticos y escleróticos.", "preguntas": ["2011-017", "2013-031"], "nota": ""},
+    {"texto": "En un varón anciano, las metástasis vertebrales blásticas sugieren cáncer de próstata.", "preguntas": ["2023-023"], "nota": ""},
+    {"texto": "Una tumoración frontal dolorosa en un niño pequeño sin traumatismo sugiere histiocitosis de células de Langerhans.", "preguntas": ["2021-014"], "nota": ""},
+    {"texto": "En el sarcoma de Ewing la gammagrafía ósea sirve para el estudio de extensión.", "preguntas": ["2023-019"], "nota": ""},
+    {"texto": "La TC craneal urgente tras un TCE diagnostica el hematoma subdural agudo.", "preguntas": ["2016-024"], "nota": ""}
+   ],
+   "diagrama": ""
+  }
+ ],
+ "asignacion": {
+  "2009-046": "radio-01",
+  "2010-003": "radio-02",
+  "2010-013": "radio-01",
+  "2010-014": "radio-01",
+  "2010-017": "radio-01",
+  "2011-017": "radio-03",
+  "2012-001": "radio-02",
+  "2012-003": "radio-02",
+  "2012-019": "radio-03",
+  "2013-007": "radio-01",
+  "2013-008": "radio-01",
+  "2013-031": "radio-03",
+  "2014-001": "radio-02",
+  "2014-007": "radio-01",
+  "2014-008": "radio-01",
+  "2015-064": "radio-01",
+  "2016-020": "radio-01",
+  "2016-023": "radio-01",
+  "2016-024": "radio-03",
+  "2018-033": "radio-02",
+  "2018-140": "radio-01",
+  "2019-003": "radio-02",
+  "2019-010": "radio-01",
+  "2019-022": "radio-01",
+  "2020-013": "radio-02",
+  "2021-014": "radio-03",
+  "2021-015": "radio-02",
+  "2022-013": "radio-01",
+  "2023-019": "radio-03",
+  "2023-020": "radio-03",
+  "2023-023": "radio-03",
+  "2023-025": "radio-01",
+  "2026-206": "radio-02"
+ }
+}

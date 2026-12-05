@@ -382,3 +382,9 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Patología general, inflamación y técnicas](patologia/patologia-01.md) · 15 preguntas · 0.5 previstas
 - [Patología digestiva, hepática y pancreática](patologia/patologia-02.md) · 12 preguntas · 0.6 previstas
 - [Tumores, linfomas y patología tiroidea](patologia/patologia-03.md) · 15 preguntas · 0.6 previstas
+
+## Radiología y Medicina nuclear · 1.0 preguntas previstas en 2027
+
+- [Radiología de tórax](radio/radio-01.md) · 16 preguntas · 0.4 previstas
+- [Radiología de abdomen y pelvis](radio/radio-02.md) · 9 preguntas · 0.3 previstas
+- [Neurorradiología, hueso y medicina nuclear](radio/radio-03.md) · 8 preguntas · 0.3 previstas
