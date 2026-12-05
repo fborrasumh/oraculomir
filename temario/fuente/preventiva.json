@@ -1,0 +1,146 @@
+{
+ "asig": "preventiva",
+ "temas": [
+  {
+   "id": "preventiva-01",
+   "nombre": "Sistema sanitario, Atención Primaria y gestión clínica",
+   "resumen": "Sistema sanitario español, Atención Primaria, GPC, GRD y medidas de carga de enfermedad. El MIR pregunta sobre todo los AVAD y el grado de recomendación de las GPC.",
+   "hechos": [
+    {"texto": "Los años de vida ajustados por discapacidad son la mejor medida de la carga global de una enfermedad.", "preguntas": ["2020-183", "2022-049"], "nota": ""},
+    {"texto": "Una recomendación fuerte o de clase I en una GPC significa que sus beneficios superan a sus riesgos.", "preguntas": ["2021-182", "2023-046"], "nota": ""},
+    {"texto": "Las GPC son recomendaciones. El médico las adapta a la situación clínica de cada paciente.", "preguntas": ["2021-047"], "nota": ""},
+    {"texto": "La experiencia profesional individual es la herramienta menos útil para decidir estrategias terapéuticas en gestión clínica.", "preguntas": ["2012-196"], "nota": ""},
+    {"texto": "Los GRD clasifican los episodios de hospitalización según el proceso clínico y el consumo de recursos.", "preguntas": ["2009-215"], "nota": ""},
+    {"texto": "El sistema sanitario español tiene financiación pública, cobertura universal, asistencia integral, equidad en la accesibilidad y descentralización territorial.", "preguntas": ["2018-218"], "nota": ""},
+    {"texto": "Alma-Ata define la Atención Primaria como asistencia esencial, científicamente fundada, accesible a todos y a un coste soportable por la comunidad.", "preguntas": ["2019-125"], "nota": ""},
+    {"texto": "La atención integral en Atención Primaria aborda las esferas física, psíquica y social.", "preguntas": ["2016-171"], "nota": ""},
+    {"texto": "La participación activa en Atención Primaria exige equipos proactivos que aborden necesidades expresadas y no verbalizadas.", "preguntas": ["2026-205"], "nota": ""},
+    {"texto": "La calidad de vida relacionada con la salud se mide con cuestionarios estandarizados con propiedades métricas demostradas.", "preguntas": ["2018-217"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "preventiva-02",
+   "nombre": "Evaluación económica",
+   "resumen": "Eficiencia, tipos de evaluación económica, costes y perspectiva. El MIR pregunta sobre todo el análisis coste-utilidad y los AVAC.",
+   "hechos": [
+    {"texto": "El análisis coste-utilidad mide los resultados en AVAC o AVAD.", "preguntas": ["2009-217", "2014-208", "2025-042"], "nota": ""},
+    {"texto": "El análisis coste-utilidad tiene en cuenta las preferencias de los pacientes.", "preguntas": ["2012-195"], "nota": ""},
+    {"texto": "La eficiencia relaciona los costes empleados con los resultados obtenidos: mejorar la salud al menor coste posible.", "preguntas": ["2011-194", "2016-196"], "nota": ""},
+    {"texto": "Con igual eficacia, el fármaco más caro es menos eficiente.", "preguntas": ["2009-216"], "nota": ""},
+    {"texto": "Una alternativa es coste-efectiva si su coste-efectividad incremental queda por debajo del umbral.", "preguntas": ["2015-188"], "nota": ""},
+    {"texto": "Los estudios de coste de la enfermedad valoran solo costes, sin evaluar resultados clínicos.", "preguntas": ["2011-193"], "nota": ""},
+    {"texto": "La pérdida de productividad del paciente es un coste indirecto no sanitario.", "preguntas": ["2015-187"], "nota": ""},
+    {"texto": "Si el estudio incluye costes sanitarios, de transporte y de pérdida de productividad, la perspectiva es la de la sociedad.", "preguntas": ["2016-195"], "nota": ""}
+   ],
+   "diagrama": "flowchart TD\n  A[\"Evaluación económica\"] --> B[\"Solo costes: coste de la enfermedad\"]\n  A --> C[\"Coste-efectividad: unidades clínicas\"]\n  A --> D[\"Coste-utilidad: AVAC o AVAD\"]\n  A --> E[\"Coste-beneficio: unidades monetarias\"]"
+  },
+  {
+   "id": "preventiva-03",
+   "nombre": "Calidad asistencial y seguridad del paciente",
+   "resumen": "Definición de calidad, modelos EFQM y acreditación, indicadores de Donabedian y seguridad del paciente. El MIR pregunta conceptos y definiciones.",
+   "hechos": [
+    {"texto": "La calidad asistencial satisface las necesidades reales y percibidas de los pacientes con el menor consumo de recursos.", "preguntas": ["2014-209"], "nota": ""},
+    {"texto": "Las reclamaciones de los pacientes miden la calidad extrínseca o percibida.", "preguntas": ["2016-197"], "nota": ""},
+    {"texto": "El modelo EFQM es un enfoque holístico que permite a la organización autoevaluarse hacia la excelencia.", "preguntas": ["2011-192"], "nota": ""},
+    {"texto": "La acreditación observa y reconoce que la atención se realiza según un modelo de calidad.", "preguntas": ["2019-126"], "nota": ""},
+    {"texto": "Según Donabedian, la incidencia de infecciones relacionadas con la asistencia es un indicador de resultado.", "preguntas": ["2026-032"], "nota": ""},
+    {"texto": "La teoría del queso suizo de Reason esquematiza la seguridad en la atención del paciente.", "preguntas": ["2019-221"], "nota": ""},
+    {"texto": "Un evento centinela es un evento imprevisto que causa la muerte o la pérdida permanente e importante de una función.", "preguntas": ["2026-028"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "preventiva-04",
+   "nombre": "Infecciones relacionadas con la asistencia sanitaria",
+   "resumen": "Higiene de manos, aislamientos y prevención de la infección quirúrgica. El MIR pregunta sobre todo los cinco momentos de la higiene de manos.",
+   "hechos": [
+    {"texto": "Los cinco momentos de la OMS no incluyen antes del contacto con el entorno del paciente.", "preguntas": ["2020-035", "2026-026"], "nota": ""},
+    {"texto": "La profilaxis antibiótica quirúrgica se administra en los 30 minutos previos a la incisión.", "preguntas": ["2020-130"], "nota": ""},
+    {"texto": "La infusión del antibiótico debe empezar menos de 60 minutos antes de la incisión.", "preguntas": ["2025-129"], "nota": ""},
+    {"texto": "El vello no se rasura con cuchilla. Se recomienda temperatura corporal mayor de 35,5 ºC y glucemia menor de 180 mg/dL.", "preguntas": ["2025-129"], "nota": ""},
+    {"texto": "La clorhexidina alcohólica es la antisepsia cutánea más eficaz del campo quirúrgico.", "preguntas": ["2024-140"], "nota": ""},
+    {"texto": "El aislamiento por gotas no requiere mascarilla N95.", "preguntas": ["2020-036"], "nota": ""},
+    {"texto": "La varicela requiere aislamiento de contacto y aéreo.", "preguntas": ["2023-047"], "nota": ""},
+    {"texto": "Una neumonía con síntomas a las 24 horas del ingreso no es infección relacionada con la asistencia. Se exigen 48 horas.", "preguntas": ["2026-030"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "preventiva-05",
+   "nombre": "Niveles de prevención y cribado",
+   "resumen": "Prevención primaria a cuaternaria, requisitos de un cribado y sobrediagnóstico. El MIR pregunta sobre todo la prevención cuaternaria y la sensibilidad de la prueba de cribado.",
+   "hechos": [
+    {"texto": "La prueba de cribado necesita alta sensibilidad. La alta especificidad es lo menos importante.", "preguntas": ["2013-197", "2018-222"], "nota": ""},
+    {"texto": "La prevención cuaternaria reduce la iatrogenia y los riesgos del contacto con los servicios sanitarios.", "preguntas": ["2019-206", "2020-154"], "nota": ""},
+    {"texto": "El sobrediagnóstico es efecto indeseado del cribado y causa sobretratamiento. No se debe principalmente a falsos positivos.", "preguntas": ["2026-027"], "nota": ""},
+    {"texto": "El cribado de cáncer de próstata con PSA en hombres sanos causa sobrediagnóstico.", "preguntas": ["2018-194"], "nota": ""},
+    {"texto": "Un cribado poblacional exige una prueba aceptable para la población, enfermedad relevante y tratable, y recursos suficientes.", "preguntas": ["2024-043"], "nota": ""},
+    {"texto": "El cribado de una enfermedad, en grupos de riesgo y en estadio inicial, es simple, selectivo y precoz.", "preguntas": ["2015-194"], "nota": ""},
+    {"texto": "El cribado de cáncer colorrectal en población asintomática empieza a los 50 años.", "preguntas": ["2024-191"], "nota": ""},
+    {"texto": "El PAPPS recomienda tomar la presión arterial cada año en mayores de 40 años.", "preguntas": ["2022-193"], "nota": ""},
+    {"texto": "Detectar una violencia de pareja no comunicada es prevención secundaria.", "preguntas": ["2023-189"], "nota": ""},
+    {"texto": "La educación en igualdad a embarazadas y parejas es prevención primaria del maltrato.", "preguntas": ["2020-151"], "nota": ""}
+   ],
+   "diagrama": "flowchart LR\n  A[\"Primaria: evita la enfermedad\"] --> B[\"Secundaria: detección precoz\"]\n  B --> C[\"Terciaria: rehabilitación\"]\n  C --> D[\"Cuaternaria: evita la iatrogenia\"]"
+  },
+  {
+   "id": "preventiva-06",
+   "nombre": "Estilos de vida, tabaquismo y riesgo cardiovascular",
+   "resumen": "Tabaco, intervención para el cambio de conducta y factores de riesgo cardiovascular. El MIR pregunta el abordaje del tabaquismo y el modelo de Prochaska.",
+   "hechos": [
+    {"texto": "Dejar de fumar es el primer objetivo en un diabético que consulta por primera vez.", "preguntas": ["2012-087"], "nota": ""},
+    {"texto": "La principal causa de muerte por tabaco no son las neoplasias malignas.", "preguntas": ["2016-203"], "nota": ""},
+    {"texto": "Tratar la dependencia del tabaco es coste-efectivo, con un coste por año de vida ganado favorable.", "preguntas": ["2024-192"], "nota": ""},
+    {"texto": "La entrevista motivacional explora ambivalencias y negocia un plan de cambio.", "preguntas": ["2017-217"], "nota": ""},
+    {"texto": "Prochaska y DiClemente incluyen precontemplación, acción y mantenimiento. La postcontemplación no es una etapa.", "preguntas": ["2020-148"], "nota": ""},
+    {"texto": "Aumentar la percepción de riesgo no forma parte de las cinco aes.", "preguntas": ["2021-053"], "nota": ""},
+    {"texto": "El control óptimo de la presión arterial es lo que más reduce el riesgo de ACV.", "preguntas": ["2014-097"], "nota": ""},
+    {"texto": "Perímetro abdominal de 104 cm, triglicéridos 160, HDL 30 y PA 136/89 suman cuatro criterios ATP III de síndrome metabólico.", "preguntas": ["2023-190"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "preventiva-07",
+   "nombre": "Vacunas",
+   "resumen": "Tipos de vacunas, calendario, embarazo, inmunodeprimidos y profilaxis posexposición. El MIR pregunta sobre todo las vacunas atenuadas y sus contraindicaciones.",
+   "hechos": [
+    {"texto": "Las vacunas atenuadas, como sarampión y varicela, están contraindicadas en el embarazo y en inmunodeprimidos.", "preguntas": ["2014-234", "2016-204"], "nota": ""},
+    {"texto": "Ante una exposición de riesgo, la embarazada puede recibir inmunoglobulinas inespecíficas.", "preguntas": ["2016-201"], "nota": ""},
+    {"texto": "Vacunar de rubéola a una embarazada ya no se considera indicación de aborto.", "preguntas": ["2015-192"], "nota": ""},
+    {"texto": "La rubéola se previene con una vacuna viva atenuada. La vacuna de la rabia no contiene virus vivos.", "preguntas": ["2016-198", "2019-128"], "nota": ""},
+    {"texto": "Las vacunas sistemáticas no son obligatorias. La antigripal es una vacuna no sistemática.", "preguntas": ["2023-084", "2016-200"], "nota": ""},
+    {"texto": "Pinchazo con sangre VHB positiva en no vacunado: primera dosis de vacuna más inmunoglobulina antihepatitis B.", "preguntas": ["2017-128"], "nota": ""},
+    {"texto": "Con vacunación completa frente a VHB y anti-HBs de 30 UI/l no se revacuna.", "preguntas": ["2012-197"], "nota": ""},
+    {"texto": "La vacuna antimeningocócica C se pauta a los 4 meses, 12 meses y 12 años. Hay vacunas conjugadas muy eficaces.", "preguntas": ["2019-127", "2009-220"], "nota": "Pauta del calendario del Consejo Interterritorial de 2018."},
+    {"texto": "Antes de una esplenectomía no se indica la antitetánica. Sí neumococo, Haemophilus B y meningococo C.", "preguntas": ["2022-145"], "nota": ""},
+    {"texto": "No está demostrado que la inmunidad de la vacuna del VPH sea de por vida.", "preguntas": ["2009-219"], "nota": ""},
+    {"texto": "La vacuna antipoliomielítica inactivada genera inmunidad de grupo.", "preguntas": ["2015-191"], "nota": ""},
+    {"texto": "La viruela es la única enfermedad erradicada en todo el mundo.", "preguntas": ["2016-202"], "nota": ""}
+   ],
+   "diagrama": ""
+  }
+ ],
+ "asignacion": {
+  "2009-215": "preventiva-01", "2009-216": "preventiva-02", "2009-217": "preventiva-02", "2009-219": "preventiva-07",
+  "2009-220": "preventiva-07", "2010-078": "preventiva-06", "2010-197": "preventiva-02", "2010-198": "preventiva-02",
+  "2010-199": "preventiva-03", "2010-200": "preventiva-07", "2010-201": "preventiva-07", "2011-192": "preventiva-03",
+  "2011-193": "preventiva-02", "2011-194": "preventiva-02", "2012-087": "preventiva-06", "2012-195": "preventiva-02",
+  "2012-196": "preventiva-01", "2012-197": "preventiva-07", "2013-197": "preventiva-05", "2014-097": "preventiva-06",
+  "2014-208": "preventiva-02", "2014-209": "preventiva-03", "2014-234": "preventiva-07", "2015-187": "preventiva-02",
+  "2015-188": "preventiva-02", "2015-191": "preventiva-07", "2015-192": "preventiva-07", "2015-194": "preventiva-05",
+  "2016-171": "preventiva-01", "2016-195": "preventiva-02", "2016-196": "preventiva-02", "2016-197": "preventiva-03",
+  "2016-198": "preventiva-07", "2016-200": "preventiva-07", "2016-201": "preventiva-07", "2016-202": "preventiva-07",
+  "2016-203": "preventiva-06", "2016-204": "preventiva-07", "2017-128": "preventiva-07", "2017-217": "preventiva-06",
+  "2018-194": "preventiva-05", "2018-217": "preventiva-01", "2018-218": "preventiva-01", "2018-222": "preventiva-05",
+  "2019-125": "preventiva-01", "2019-126": "preventiva-03", "2019-127": "preventiva-07", "2019-128": "preventiva-07",
+  "2019-206": "preventiva-05", "2019-221": "preventiva-03", "2020-035": "preventiva-04", "2020-036": "preventiva-04",
+  "2020-130": "preventiva-04", "2020-148": "preventiva-06", "2020-151": "preventiva-05", "2020-154": "preventiva-05",
+  "2020-183": "preventiva-01", "2021-047": "preventiva-01", "2021-053": "preventiva-06", "2021-182": "preventiva-01",
+  "2022-049": "preventiva-01", "2022-145": "preventiva-07", "2022-193": "preventiva-05", "2023-046": "preventiva-01",
+  "2023-047": "preventiva-04", "2023-084": "preventiva-07", "2023-189": "preventiva-05", "2023-190": "preventiva-06",
+  "2024-043": "preventiva-05", "2024-140": "preventiva-04", "2024-191": "preventiva-05", "2024-192": "preventiva-06",
+  "2025-042": "preventiva-02", "2025-129": "preventiva-04", "2026-026": "preventiva-04", "2026-027": "preventiva-05",
+  "2026-028": "preventiva-03", "2026-030": "preventiva-04", "2026-032": "preventiva-03", "2026-205": "preventiva-01"
+ }
+}

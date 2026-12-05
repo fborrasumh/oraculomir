@@ -304,6 +304,16 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Neuropsicofármacos y analgésicos](farmaco/farmaco-08.md) · 15 preguntas · 0.7 previstas
 - [Digestivo, endocrino y otros grupos](farmaco/farmaco-09.md) · 11 preguntas · 0.5 previstas
 
+## Medicina preventiva y Salud pública · 4.1 preguntas previstas en 2027
+
+- [Sistema sanitario, Atención Primaria y gestión clínica](preventiva/preventiva-01.md) · 12 preguntas · 0.7 previstas
+- [Evaluación económica](preventiva/preventiva-02.md) · 13 preguntas · 0.3 previstas
+- [Calidad asistencial y seguridad del paciente](preventiva/preventiva-03.md) · 8 preguntas · 0.5 previstas
+- [Infecciones relacionadas con la asistencia sanitaria](preventiva/preventiva-04.md) · 8 preguntas · 0.8 previstas
+- [Niveles de prevención y cribado](preventiva/preventiva-05.md) · 12 preguntas · 0.8 previstas
+- [Estilos de vida, tabaquismo y riesgo cardiovascular](preventiva/preventiva-06.md) · 9 preguntas · 0.4 previstas
+- [Vacunas](preventiva/preventiva-07.md) · 18 preguntas · 0.6 previstas
+
 ## Urología · 4.1 preguntas previstas en 2027
 
 - [Uropatía obstructiva e infección urinaria](uro/uro-01.md) · 14 preguntas · 0.6 previstas
