@@ -1,0 +1,131 @@
+{
+ "asig": "basicas",
+ "temas": [
+  {
+   "id": "basicas-01",
+   "nombre": "Embriología e histología",
+   "resumen": "Fecundación, placenta, somitas y articulación sinovial. El MIR pregunta el bloqueo de la poliespermia y el origen de la placenta.",
+   "hechos": [
+    {"texto": "La reacción cortical y de zona previene la poliespermia tras la fecundación.", "preguntas": ["2011-216"], "nota": ""},
+    {"texto": "La placenta deriva del trofoblasto.", "preguntas": ["2014-035"], "nota": ""},
+    {"texto": "El cartílago articular hialino está formado sobre todo por agua y matriz, no fundamentalmente por colágeno.", "preguntas": ["2011-215"], "nota": "La respuesta oficial solo marca como falsa la afirmación sobre el colágeno."},
+    {"texto": "El condrocito vive en un medio hipóxico y usa la glucólisis anaerobia.", "preguntas": ["2011-215"], "nota": ""},
+    {"texto": "Los sinoviocitos tipo A son fagocíticos, similares a macrófagos.", "preguntas": ["2011-215"], "nota": ""},
+    {"texto": "La entesis es la zona de unión de tendón, ligamento o cápsula al hueso.", "preguntas": ["2011-215"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "basicas-02",
+   "nombre": "Anatomía vascular y cardíaca",
+   "resumen": "Ramas arteriales, sistema porta, venas profundas y triángulo de Koch. El MIR pregunta qué ramas nacen de cada arteria y la formación de la vena porta.",
+   "hechos": [
+    {"texto": "La vena porta se forma por la unión de la vena esplénica, la mesentérica superior y la mesentérica inferior.", "preguntas": ["2013-201"], "nota": ""},
+    {"texto": "La vena porta se forma detrás del cuello del páncreas y no tiene válvulas.", "preguntas": ["2018-036"], "nota": ""},
+    {"texto": "La arteria oftálmica no es rama de la carótida externa. Lingual, facial y temporal superficial sí lo son.", "preguntas": ["2018-037"], "nota": ""},
+    {"texto": "La arteria coroidea anterior nace de la carótida interna.", "preguntas": ["2009-239"], "nota": ""},
+    {"texto": "La arteria diafragmática superior no procede de la aorta abdominal.", "preguntas": ["2009-237"], "nota": ""},
+    {"texto": "La arteria hemorroidal superior es rama de la mesentérica inferior.", "preguntas": ["2009-238"], "nota": ""},
+    {"texto": "La safena interna pertenece al sistema venoso superficial, no al profundo.", "preguntas": ["2009-236"], "nota": ""},
+    {"texto": "El nodo auriculoventricular está en el triángulo de Koch, en la aurícula derecha.", "preguntas": ["2012-211"], "nota": ""},
+    {"texto": "El MIR pide identificar en imagen la arteria basilar, la vertebral y la mesentérica superior.", "preguntas": ["2017-002", "2018-032", "2017-003"], "nota": ""}
+   ],
+   "diagrama": "flowchart TD\n  A[\"Vena esplénica\"] --> D[\"Vena porta\"]\n  B[\"Vena mesentérica superior\"] --> D\n  C[\"Vena mesentérica inferior\"] --> D\n  D --> E[\"Hilio hepático\"]"
+  },
+  {
+   "id": "basicas-03",
+   "nombre": "Neuroanatomía, nervios periféricos y dolor",
+   "resumen": "Pares craneales, nervios espinales y periféricos, sistema autónomo y dolor visceral. El MIR pregunta lesiones nerviosas y el dolor referido.",
+   "hechos": [
+    {"texto": "El dolor referido se debe a la convergencia de información cutánea y visceral en neuronas de rango dinámico amplio.", "preguntas": ["2013-208"], "nota": ""},
+    {"texto": "El peritoneo visceral es sensible al estiramiento, pero no a estímulos térmicos.", "preguntas": ["2011-043"], "nota": ""},
+    {"texto": "Las glándulas sudoríparas y los músculos piloerectores reciben fibras simpáticas colinérgicas.", "preguntas": ["2012-225"], "nota": ""},
+    {"texto": "El nervio facial tiene el recorrido más largo por un conducto óseo.", "preguntas": ["2015-202"], "nota": ""},
+    {"texto": "En el agujero C4-C5 sale el quinto nervio cervical. En el agujero T4-T5 sale el cuarto torácico.", "preguntas": ["2011-219"], "nota": ""},
+    {"texto": "El nervio peroneo común rodea el cuello del peroné. Su integridad permite la flexión dorsal del tobillo y los dedos.", "preguntas": ["2016-001"], "nota": ""},
+    {"texto": "La bolsa cubital contiene los tendones del flexor profundo de los dedos.", "preguntas": ["2011-222"], "nota": ""},
+    {"texto": "El pronador cuadrado lo inerva el nervio mediano y prona el antebrazo. No supina.", "preguntas": ["2017-001"], "nota": ""},
+    {"texto": "En la tiroidectomía se identifica y se preserva el nervio laríngeo recurrente.", "preguntas": ["2016-003"], "nota": ""},
+    {"texto": "El MIR pide localizar en imagen el acueducto de Silvio y la apófisis odontoides.", "preguntas": ["2016-002", "2018-034"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "basicas-04",
+   "nombre": "Anatomía de tórax, mama y abdomen",
+   "resumen": "Pared torácica y abdominal, mama, diafragma y relaciones del esófago. El MIR pregunta anatomía aplicada a la cirugía.",
+   "hechos": [
+    {"texto": "El drenaje torácico en el tercer espacio, línea medioclavicular, atraviesa piel, subcutáneo, pectoral, intercostales y pleura parietal.", "preguntas": ["2019-036"], "nota": ""},
+    {"texto": "El vago entra en el abdomen por el hiato esofágico.", "preguntas": ["2019-037"], "nota": ""},
+    {"texto": "El esófago recorre la cara posterior de la aurícula izquierda. Esto permite la ecocardiografía transesofágica.", "preguntas": ["2024-030"], "nota": ""},
+    {"texto": "El complejo areola-pezón lo inervan sobre todo las ramas cutáneas laterales de los nervios intercostales.", "preguntas": ["2022-061"], "nota": ""},
+    {"texto": "Tras un colgajo TRAM la debilidad de la pared abdominal es mayor por debajo de la línea arcuata.", "preguntas": ["2021-060"], "nota": ""},
+    {"texto": "El recto abdominal recibe los vasos epigástricos superiores e inferiores profundos y sirve para reconstruir defectos mediastínicos.", "preguntas": ["2021-060"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "basicas-05",
+   "nombre": "Fisiología celular, muscular y cardiovascular",
+   "resumen": "Líquidos corporales, calcio intracelular, músculo, hemodinámica, endotelio y fisiología digestiva y renal básica. El MIR pregunta sobre todo el músculo liso y la hemodinámica.",
+   "hechos": [
+    {"texto": "La contracción del músculo liso no depende de la troponina. Se contrae al subir el calcio intracelular.", "preguntas": ["2014-047"], "nota": ""},
+    {"texto": "El músculo liso mantiene contracción tónica con poca energía por la lentitud del ciclo de puentes cruzados.", "preguntas": ["2025-030"], "nota": ""},
+    {"texto": "La despolarización de las ondas lentas gastrointestinales no se debe a la entrada de sodio y calcio.", "preguntas": ["2022-030"], "nota": ""},
+    {"texto": "El potencial de placa terminal se debe a receptores nicotínicos que dejan pasar sobre todo Na+ y algo de K+.", "preguntas": ["2026-070"], "nota": ""},
+    {"texto": "En la fibra muscular el flujo de corriente en profundidad no es similar al de la motoneurona. Por eso existen los túbulos T.", "preguntas": ["2022-032"], "nota": ""},
+    {"texto": "ATPasas que bombean calcio al retículo endoplásmico mantienen baja la concentración citosólica de calcio.", "preguntas": ["2026-068"], "nota": ""},
+    {"texto": "Añadir vasos en paralelo disminuye la resistencia vascular total.", "preguntas": ["2021-028"], "nota": ""},
+    {"texto": "La turbulencia aumenta con la velocidad, el diámetro y la densidad. Disminuye con la viscosidad.", "preguntas": ["2023-030"], "nota": ""},
+    {"texto": "El efecto vagal sobre las coronarias no es solo vasodilatador.", "preguntas": ["2020-042"], "nota": ""},
+    {"texto": "La angiotensina II no es antitrombótica. El endotelio usa prostaciclina, heparán sulfato, trombomodulina y óxido nítrico.", "preguntas": ["2011-217"], "nota": ""},
+    {"texto": "La osmolaridad intracelular depende sobre todo del potasio, no del calcio. La extracelular depende del sodio y el cloro.", "preguntas": ["2023-031"], "nota": "El dato del potasio es la versión verdadera habitual; la pregunta solo marca como falso el calcio."},
+    {"texto": "El túbulo proximal reabsorbe el 60 % del cloruro sódico. El esfínter anal externo es voluntario, por el nervio pudendo.", "preguntas": ["2013-207", "2015-045"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "basicas-06",
+   "nombre": "Fisiología respiratoria y ácido-base",
+   "resumen": "Mecánica ventilatoria, control químico, curva de disociación de la hemoglobina e interpretación de gasometrías. El MIR pregunta los factores que desplazan la curva.",
+   "hechos": [
+    {"texto": "El aumento de la temperatura aumenta la liberación de oxígeno por la hemoglobina.", "preguntas": ["2020-043"], "nota": ""},
+    {"texto": "La hemoglobina fetal tiene menor afinidad por el 2,3-BPG que la hemoglobina A.", "preguntas": ["2021-027"], "nota": ""},
+    {"texto": "En la espiración normal la presión alveolar supera a la atmosférica.", "preguntas": ["2023-029"], "nota": ""},
+    {"texto": "El efecto estimulador del CO2 sobre la ventilación se atenúa en los primeros días.", "preguntas": ["2025-031"], "nota": ""},
+    {"texto": "pH 7,40 con PaCO2 60 y bicarbonato 36 indica acidosis respiratoria y alcalosis metabólica.", "preguntas": ["2021-031"], "nota": ""},
+    {"texto": "pH 7,25, bicarbonato 17 y pCO2 33 indican acidosis metabólica parcialmente compensada.", "preguntas": ["2025-067"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "basicas-07",
+   "nombre": "Bioquímica y metabolismo",
+   "resumen": "Metabolismo de glúcidos, lípidos y aminoácidos, ayuno, ciclo de la urea y proteínas plasmáticas. El MIR pregunta sobre todo la adaptación al ayuno.",
+   "hechos": [
+    {"texto": "En el ayuno nocturno la principal fuente de glucosa es la glucogenólisis hepática.", "preguntas": ["2019-226"], "nota": ""},
+    {"texto": "En el ayuno prolongado el cerebro usa cuerpos cetónicos del hígado.", "preguntas": ["2018-049"], "nota": ""},
+    {"texto": "En el ayuno de más de 24 horas el hígado capta la alanina muscular para la gluconeogénesis.", "preguntas": ["2021-026"], "nota": ""},
+    {"texto": "El ser humano no transforma ácidos grasos en hidratos de carbono.", "preguntas": ["2018-046"], "nota": ""},
+    {"texto": "Las glucogenosis hepáticas debutan con hepatomegalia e hipoglucemia, no hiperglucemia.", "preguntas": ["2018-047"], "nota": ""},
+    {"texto": "La glucogenosis Ia de von Gierke cursa con lactato plasmático alto.", "preguntas": ["2023-028"], "nota": ""},
+    {"texto": "El músculo usa como fuente de energía los alfa-cetoácidos de los aminoácidos ramificados.", "preguntas": ["2023-027"], "nota": ""},
+    {"texto": "El aspartato aporta el segundo nitrógeno de la urea al condensarse con citrulina.", "preguntas": ["2026-173"], "nota": ""},
+    {"texto": "El déficit de acil-CoA-deshidrogenasa disminuye la ureagénesis.", "preguntas": ["2025-027"], "nota": ""},
+    {"texto": "La vía de las pentosas fosfato produce NADPH, que protege al eritrocito del daño oxidativo.", "preguntas": ["2020-029"], "nota": ""},
+    {"texto": "Las LDL llevan colesterol del hígado a los tejidos, donde entra por endocitosis.", "preguntas": ["2014-048"], "nota": ""},
+    {"texto": "Otros datos: el etanol inhibe la gluconeogénesis por exceso de NADH, la B12 se deposita en el hígado y la albúmina no transporta bilirrubina conjugada.", "preguntas": ["2022-027", "2016-041", "2020-028", "2016-042", "2019-045", "2020-184", "2022-028"], "nota": "Agrupa también: el ATP muscular dura segundos, la ubiquitina marca proteínas para degradación, la CK-BB sube en el ictus y tras comida proteica no aumenta el uso de citrulina por el enterocito."}
+   ],
+   "diagrama": "flowchart LR\n  A[\"Ayuno nocturno\"] --> B[\"Glucogenólisis hepática\"]\n  C[\"Ayuno de más de 24 h\"] --> D[\"Gluconeogénesis desde alanina\"]\n  E[\"Ayuno prolongado\"] --> F[\"Cuerpos cetónicos para el cerebro\"]"
+  }
+ ],
+ "asignacion": {
+  "2010-223": "basicas-01", "2011-215": "basicas-01", "2011-216": "basicas-01", "2014-035": "basicas-01",
+  "2009-236": "basicas-02", "2009-237": "basicas-02", "2009-238": "basicas-02", "2009-239": "basicas-02", "2012-211": "basicas-02", "2013-201": "basicas-02", "2017-002": "basicas-02", "2017-003": "basicas-02", "2018-032": "basicas-02", "2018-036": "basicas-02", "2018-037": "basicas-02",
+  "2010-222": "basicas-03", "2011-043": "basicas-03", "2011-219": "basicas-03", "2011-222": "basicas-03", "2012-225": "basicas-03", "2013-208": "basicas-03", "2015-202": "basicas-03", "2016-001": "basicas-03", "2016-002": "basicas-03", "2016-003": "basicas-03", "2017-001": "basicas-03", "2018-034": "basicas-03",
+  "2010-225": "basicas-04", "2019-036": "basicas-04", "2019-037": "basicas-04", "2021-060": "basicas-04", "2022-061": "basicas-04", "2024-030": "basicas-04",
+  "2010-219": "basicas-05", "2010-220": "basicas-05", "2010-221": "basicas-05", "2011-217": "basicas-05", "2013-207": "basicas-05", "2014-047": "basicas-05", "2015-045": "basicas-05", "2020-042": "basicas-05", "2021-028": "basicas-05", "2022-030": "basicas-05", "2022-032": "basicas-05", "2023-030": "basicas-05", "2023-031": "basicas-05", "2025-030": "basicas-05", "2026-068": "basicas-05", "2026-070": "basicas-05",
+  "2020-043": "basicas-06", "2021-027": "basicas-06", "2021-031": "basicas-06", "2023-029": "basicas-06", "2025-031": "basicas-06", "2025-067": "basicas-06",
+  "2014-048": "basicas-07", "2016-041": "basicas-07", "2016-042": "basicas-07", "2018-046": "basicas-07", "2018-047": "basicas-07", "2018-049": "basicas-07", "2019-045": "basicas-07", "2019-226": "basicas-07", "2020-028": "basicas-07", "2020-029": "basicas-07", "2020-184": "basicas-07", "2021-026": "basicas-07", "2022-027": "basicas-07", "2022-028": "basicas-07", "2023-027": "basicas-07", "2023-028": "basicas-07", "2025-027": "basicas-07", "2026-173": "basicas-07"
+ }
+}

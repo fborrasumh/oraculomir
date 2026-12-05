@@ -331,3 +331,13 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Cáncer de próstata](uro/uro-04.md) · 9 preguntas · 0.8 previstas
 - [Tumores renales y uroteliales](uro/uro-05.md) · 19 preguntas · 1.1 previstas
 - [Testículo, pene y urología pediátrica](uro/uro-06.md) · 17 preguntas · 0.7 previstas
+
+## Anatomía, Fisiología y Bioquímica · 3.5 preguntas previstas en 2027
+
+- [Embriología e histología](basicas/basicas-01.md) · 4 preguntas · 0.1 previstas
+- [Anatomía vascular y cardíaca](basicas/basicas-02.md) · 11 preguntas · 0.2 previstas
+- [Neuroanatomía, nervios periféricos y dolor](basicas/basicas-03.md) · 12 preguntas · 0.2 previstas
+- [Anatomía de tórax, mama y abdomen](basicas/basicas-04.md) · 6 preguntas · 0.3 previstas
+- [Fisiología celular, muscular y cardiovascular](basicas/basicas-05.md) · 16 preguntas · 1.0 previstas
+- [Fisiología respiratoria y ácido-base](basicas/basicas-06.md) · 6 preguntas · 0.5 previstas
+- [Bioquímica y metabolismo](basicas/basicas-07.md) · 18 preguntas · 1.1 previstas
