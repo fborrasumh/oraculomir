@@ -260,3 +260,15 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Valores predictivos, cocientes de probabilidad y concordancia](estadistica/estadistica-16.md) · 18 preguntas · 0.4 previstas
 - [Medicina basada en la evidencia y metaanálisis](estadistica/estadistica-17.md) · 18 preguntas · 0.4 previstas
 - [Evaluación económica](estadistica/estadistica-18.md) · 3 preguntas · 0.0 previstas
+
+## Farmacología · 4.1 preguntas previstas en 2027
+
+- [Farmacocinética y monitorización](farmaco/farmaco-01.md) · 15 preguntas · 0.5 previstas
+- [Farmacodinámica y farmacogenética](farmaco/farmaco-02.md) · 6 preguntas · 0.3 previstas
+- [Interacciones, reacciones adversas y embarazo](farmaco/farmaco-03.md) · 22 preguntas · 0.7 previstas
+- [Ensayos clínicos y desarrollo de fármacos](farmaco/farmaco-04.md) · 15 preguntas · 0.4 previstas
+- [Farmacoeconomía, genéricos y regulación](farmaco/farmaco-05.md) · 12 preguntas · 0.4 previstas
+- [Antimicrobianos](farmaco/farmaco-06.md) · 8 preguntas · 0.3 previstas
+- [Cardiovascular y antitrombóticos](farmaco/farmaco-07.md) · 14 preguntas · 0.4 previstas
+- [Neuropsicofármacos y analgésicos](farmaco/farmaco-08.md) · 15 preguntas · 0.7 previstas
+- [Digestivo, endocrino y otros grupos](farmaco/farmaco-09.md) · 11 preguntas · 0.5 previstas
