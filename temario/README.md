@@ -271,6 +271,15 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Oncología de cabeza y cuello](orl/orl-06.md) · 14 preguntas · 0.7 previstas
 - [Glándulas salivales y maxilofacial](orl/orl-07.md) · 15 preguntas · 0.7 previstas
 
+## Inmunología y Alergología · 4.4 preguntas previstas en 2027
+
+- [Inmunidad innata y órganos linfoides](inmuno/inmuno-01.md) · 11 preguntas · 0.4 previstas
+- [Inmunidad adaptativa: linfocitos, HLA e inmunoglobulinas](inmuno/inmuno-02.md) · 19 preguntas · 0.7 previstas
+- [Complemento y angioedema](inmuno/inmuno-03.md) · 6 preguntas · 0.2 previstas
+- [Inmunodeficiencias](inmuno/inmuno-04.md) · 12 preguntas · 0.7 previstas
+- [Hipersensibilidad y alergia](inmuno/inmuno-05.md) · 16 preguntas · 1.4 previstas
+- [Inmunoterapia, vacunas, trasplante y tumores](inmuno/inmuno-06.md) · 14 preguntas · 1.1 previstas
+
 ## Estadística y Epidemiología · 4.2 preguntas previstas en 2027
 
 - [Variables, estadística descriptiva y muestreo](estadistica/estadistica-01.md) · 7 preguntas · 0.1 previstas
