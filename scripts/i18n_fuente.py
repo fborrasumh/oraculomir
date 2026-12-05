@@ -11,6 +11,7 @@ T = [
  ('hero.h1', 'What 18 MIR exams, from 2009 to 2026, say <em>about your 2027 exam</em>', 'O que 18 exames MIR, de 2009 a 2026, dizem <em>sobre o seu exame de 2027</em>'),
  ('hero.lede', cfg['i18n']['en']['lede'], cfg['i18n']['pt']['lede']),
  ('s.empezar', 'See the forecast', 'Ver a previsão'), ('s.ejemplo', "Today's challenge", 'Desafio de hoje'),
+ ('s.mapa', 'Syllabus map', 'Mapa do temário'),
  ('s.idea', 'Based on ConvocatorIA (Fernando Borrás Rocher), adapted to the MIR exam.', 'Baseada no ConvocatorIA (Fernando Borrás Rocher), adaptada ao exame MIR.'),
  ('s.j1b', 'Forecast by subject', 'Previsão por disciplina'),
  ('s.j1s', 'How many questions each subject will have, with a margin and a blind test of what it would have got right in other years.', 'Quantas perguntas terá cada disciplina, com uma margem e um teste às cegas do que teria acertado noutros anos.'),
