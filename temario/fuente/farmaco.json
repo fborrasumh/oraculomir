@@ -6,191 +6,1602 @@
    "nombre": "Farmacocinética y monitorización",
    "resumen": "Distribución, eliminación, estado estacionario, ajuste renal y monitorización de niveles. El MIR pregunta sobre todo el tiempo hasta el estado estacionario.",
    "hechos": [
-    {"texto": "El estado estacionario se alcanza tras unas cinco semividas. Solo depende de la semivida de eliminación.", "preguntas": ["2013-222", "2017-235", "2020-041", "2015-209"], "nota": ""},
-    {"texto": "Con una semivida de 72 horas, el estado estacionario tarda entre 12 y 15 días.", "preguntas": ["2015-209"], "nota": ""},
-    {"texto": "Alcalinizar la orina con bicarbonato aumenta la fracción ionizada de un ácido débil y acelera su eliminación renal.", "preguntas": ["2023-054", "2026-069"], "nota": ""},
-    {"texto": "La digoxina se monitoriza por niveles plasmáticos. El acenocumarol no se monitoriza por niveles.", "preguntas": ["2012-199", "2021-126"], "nota": ""},
-    {"texto": "El volumen aparente de distribución depende de la unión a proteínas plasmáticas y tisulares y del coeficiente de reparto.", "preguntas": ["2014-043"], "nota": ""},
-    {"texto": "Un volumen de distribución alto da una concentración plasmática menor.", "preguntas": ["2018-042"], "nota": ""},
-    {"texto": "En insuficiencia renal grave, un fármaco de eliminación renal se ajusta alargando el intervalo entre dosis.", "preguntas": ["2021-184"], "nota": ""},
-    {"texto": "La rifampicina no necesita ajuste de dosis en insuficiencia renal moderada.", "preguntas": ["2011-198"], "nota": ""},
-    {"texto": "Si el paciente está bien controlado, un nivel bajo de fenitoína no obliga a cambiar la pauta.", "preguntas": ["2009-221"], "nota": ""},
-    {"texto": "Un profármaco es un producto inactivo que se convierte enzimáticamente en fármaco activo.", "preguntas": ["2014-044"], "nota": ""}
+    {
+     "texto": "El estado estacionario se alcanza tras unas cinco semividas. Solo depende de la semivida de eliminación.",
+     "preguntas": [
+      "2013-222",
+      "2017-235",
+      "2020-041",
+      "2015-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con una semivida de 72 horas, el estado estacionario tarda entre 12 y 15 días.",
+     "preguntas": [
+      "2015-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Alcalinizar la orina con bicarbonato aumenta la fracción ionizada de un ácido débil y acelera su eliminación renal.",
+     "preguntas": [
+      "2023-054",
+      "2026-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La digoxina se monitoriza por niveles plasmáticos. El acenocumarol no se monitoriza por niveles.",
+     "preguntas": [
+      "2012-199",
+      "2021-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El volumen aparente de distribución depende de la unión a proteínas plasmáticas y tisulares y del coeficiente de reparto.",
+     "preguntas": [
+      "2014-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un volumen de distribución alto da una concentración plasmática menor.",
+     "preguntas": [
+      "2018-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En insuficiencia renal grave, un fármaco de eliminación renal se ajusta alargando el intervalo entre dosis.",
+     "preguntas": [
+      "2021-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rifampicina no necesita ajuste de dosis en insuficiencia renal moderada.",
+     "preguntas": [
+      "2011-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el paciente está bien controlado, un nivel bajo de fenitoína no obliga a cambiar la pauta.",
+     "preguntas": [
+      "2009-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un profármaco es un producto inactivo que se convierte enzimáticamente en fármaco activo.",
+     "preguntas": [
+      "2014-044"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Semivida y estado estacionario",
+     "puntos": [
+      "La semivida es el tiempo que tarda la concentración plasmática en bajar a la mitad.",
+      "Con dosis repetidas, el fármaco se acumula hasta que la entrada iguala a la eliminación.",
+      "El estado estacionario se alcanza tras unas cinco semividas. No depende de la dosis ni del intervalo.",
+      "Ejemplo MIR: con semivida de 72 horas, el estado estacionario tarda 12-15 días.",
+      "La dosis de carga alcanza antes la concentración diana. No cambia la semivida del fármaco."
+     ]
+    },
+    {
+     "titulo": "Volumen de distribución",
+     "puntos": [
+      "El volumen aparente de distribución relaciona la dosis en el organismo con la concentración plasmática.",
+      "Depende de la unión a proteínas plasmáticas y tisulares y del coeficiente de reparto lípido-agua.",
+      "Un fármaco muy unido a tejidos tiene volumen alto y concentración plasmática baja.",
+      "Un volumen alto dificulta la eliminación por hemodiálisis."
+     ]
+    },
+    {
+     "titulo": "Eliminación renal y pH urinario",
+     "puntos": [
+      "Solo la fracción no ionizada atraviesa membranas y se reabsorbe en el túbulo.",
+      "Alcalinizar la orina con bicarbonato ioniza los ácidos débiles. Quedan atrapados en la orina y se eliminan antes.",
+      "Es la base del tratamiento de la intoxicación por salicilatos o fenobarbital.",
+      "Acidificar la orina favorecería la eliminación de bases débiles, pero hoy apenas se usa."
+     ]
+    },
+    {
+     "titulo": "Ajuste en insuficiencia renal",
+     "puntos": [
+      "Los fármacos de eliminación renal se acumulan cuando cae el filtrado glomerular.",
+      "En insuficiencia renal grave se suele alargar el intervalo entre dosis. Otra opción es reducir cada dosis.",
+      "La rifampicina se elimina sobre todo por vía biliar y no necesita ajuste en insuficiencia renal moderada.",
+      "Aminoglucósidos, vancomicina y digoxina sí exigen ajuste y vigilancia."
+     ]
+    },
+    {
+     "titulo": "Monitorización de niveles",
+     "puntos": [
+      "Se monitorizan fármacos de margen terapéutico estrecho con relación clara entre nivel y efecto.",
+      "Ejemplos: digoxina, litio, fenitoína, aminoglucósidos, vancomicina, ciclosporina y tacrolimus.",
+      "El acenocumarol no se monitoriza por niveles. Se controla su efecto con el INR.",
+      "Se trata al paciente, no al nivel. Si está bien controlado, un nivel bajo de fenitoína no obliga a cambiar la pauta."
+     ]
+    },
+    {
+     "titulo": "Profármacos",
+     "puntos": [
+      "Un profármaco es una molécula inactiva que se activa por transformación enzimática.",
+      "Ejemplos: codeína, clopidogrel, enalapril, IBP, valaciclovir y azatioprina.",
+      "Su eficacia depende de las enzimas que los activan y de sus polimorfismos."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía KDIGO 2024 propone dosificar fármacos con ecuaciones de FG validadas sin raza, como CKD-EPI o EKFC, en lugar de Cockcroft-Gault.",
+     "fuente": "AJHP 2025 · Primer para farmacéuticos de la guía KDIGO 2024 de ERC",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12158546/",
+     "anio": 2024
+    },
+    {
+     "texto": "Cuando la creatinina no es fiable, la ecuación combinada de creatinina y cistatina C puede usarse para dosificar. En fármacos de margen estrecho recomienda monitorizar niveles si es posible.",
+     "fuente": "AJHP 2025 · Primer para farmacéuticos de la guía KDIGO 2024 de ERC",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12158546/",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuántas semividas tarda en alcanzarse el estado estacionario?",
+     "r": "Unas cinco. Solo depende de la semivida de eliminación."
+    },
+    {
+     "p": "Semivida de 72 horas: ¿cuándo se alcanza el estado estacionario?",
+     "r": "Entre 12 y 15 días."
+    },
+    {
+     "p": "¿Cómo acelera el bicarbonato la eliminación de un ácido débil?",
+     "r": "Alcaliniza la orina, aumenta la fracción ionizada y reduce su reabsorción tubular."
+    },
+    {
+     "p": "¿Qué efecto tiene un volumen de distribución alto sobre la concentración plasmática?",
+     "r": "La reduce."
+    },
+    {
+     "p": "¿Cómo se ajusta un fármaco renal en insuficiencia renal grave?",
+     "r": "Alargando el intervalo entre dosis."
+    },
+    {
+     "p": "Según KDIGO 2024, ¿qué ecuación ayuda a dosificar si la creatinina no es fiable?",
+     "r": "La ecuación combinada de creatinina y cistatina C."
+    }
+   ]
   },
   {
    "id": "farmaco-02",
    "nombre": "Farmacodinámica y farmacogenética",
    "resumen": "Eficacia, actividad intrínseca y polimorfismos del metabolismo. El MIR pregunta la codeína y el CYP2D6.",
    "hechos": [
-    {"texto": "Los metabolizadores lentos del CYP2D6 tienen menos analgesia con codeína.", "preguntas": ["2018-043"], "nota": ""},
-    {"texto": "Los metabolizadores ultrarrápidos del CYP2D6 pueden intoxicarse con codeína: miosis, somnolencia y depresión respiratoria.", "preguntas": ["2019-043"], "nota": ""},
-    {"texto": "La actividad intrínseca determina la eficacia máxima de un fármaco.", "preguntas": ["2021-055"], "nota": ""},
-    {"texto": "Un opioide con mayor afinidad y menor actividad intrínseca que la morfina desencadena abstinencia en un paciente dependiente.", "preguntas": ["2026-071"], "nota": ""},
-    {"texto": "La eficacia es la capacidad de producir el efecto deseado en condiciones ideales.", "preguntas": ["2021-056"], "nota": ""},
-    {"texto": "El déficit homocigoto de tiopurina metiltransferasa causa toxicidad hematológica grave con azatioprina.", "preguntas": ["2017-037"], "nota": ""}
+    {
+     "texto": "Los metabolizadores lentos del CYP2D6 tienen menos analgesia con codeína.",
+     "preguntas": [
+      "2018-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los metabolizadores ultrarrápidos del CYP2D6 pueden intoxicarse con codeína: miosis, somnolencia y depresión respiratoria.",
+     "preguntas": [
+      "2019-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La actividad intrínseca determina la eficacia máxima de un fármaco.",
+     "preguntas": [
+      "2021-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un opioide con mayor afinidad y menor actividad intrínseca que la morfina desencadena abstinencia en un paciente dependiente.",
+     "preguntas": [
+      "2026-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eficacia es la capacidad de producir el efecto deseado en condiciones ideales.",
+     "preguntas": [
+      "2021-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit homocigoto de tiopurina metiltransferasa causa toxicidad hematológica grave con azatioprina.",
+     "preguntas": [
+      "2017-037"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Afinidad, eficacia y potencia",
+     "puntos": [
+      "La afinidad es la capacidad de unirse al receptor. La actividad intrínseca es la capacidad de activarlo.",
+      "La actividad intrínseca determina la eficacia máxima del fármaco.",
+      "La potencia es la dosis necesaria para un efecto dado. Depende sobre todo de la afinidad.",
+      "La eficacia es la capacidad de producir el efecto deseado en condiciones ideales. La efectividad se mide en condiciones reales."
+     ]
+    },
+    {
+     "titulo": "Agonistas, parciales y antagonistas",
+     "puntos": [
+      "Un agonista total tiene actividad intrínseca máxima. Un antagonista tiene afinidad sin actividad intrínseca.",
+      "Un agonista parcial tiene actividad intrínseca menor que el total.",
+      "Si el parcial tiene más afinidad, desplaza al agonista total y reduce su efecto.",
+      "Ejemplo MIR: buprenorfina en un dependiente de morfina desencadena síndrome de abstinencia.",
+      "Un antagonista competitivo desplaza la curva dosis-respuesta a la derecha sin bajar el efecto máximo."
+     ]
+    },
+    {
+     "titulo": "CYP2D6 y codeína",
+     "puntos": [
+      "La codeína es un profármaco. El CYP2D6 la convierte en morfina.",
+      "El metabolizador lento forma poca morfina y tiene menos analgesia.",
+      "El metabolizador ultrarrápido forma mucha morfina. Puede presentar miosis, somnolencia y depresión respiratoria.",
+      "El riesgo es mayor en niños y en lactantes de madres ultrarrápidas que toman codeína.",
+      "El tramadol también depende del CYP2D6 para formar su metabolito activo."
+     ]
+    },
+    {
+     "titulo": "TPMT y tiopurinas",
+     "puntos": [
+      "La tiopurina metiltransferasa inactiva la azatioprina y la mercaptopurina.",
+      "El déficit homocigoto de TPMT causa mielotoxicidad grave con dosis estándar.",
+      "Se determina la actividad o el genotipo de TPMT antes de iniciar el tratamiento.",
+      "El alopurinol inhibe la xantina oxidasa y también aumenta la toxicidad de la azatioprina."
+     ]
+    },
+    {
+     "titulo": "Otros polimorfismos útiles",
+     "puntos": [
+      "El HLA-B*57:01 predice hipersensibilidad grave al abacavir. Se estudia antes de prescribirlo.",
+      "El HLA-B*15:02 predice síndrome de Stevens-Johnson con carbamazepina en población asiática.",
+      "El CYP2C19 lento activa mal el clopidogrel y reduce su efecto antiagregante.",
+      "El déficit de DPD aumenta la toxicidad grave de fluoropirimidinas."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía CPIC 2021 recomienda evitar codeína y tramadol en metabolizadores CYP2D6 ultrarrápidos por toxicidad y en lentos por falta de analgesia.",
+     "fuente": "CPIC 2021 · Guideline for CYP2D6, OPRM1, and COMT genotype and select opioid therapy",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8249478",
+     "anio": 2021
+    },
+    {
+     "texto": "La misma guía no hace recomendaciones de dosis de opioides según el genotipo de OPRM1 o COMT.",
+     "fuente": "CPIC 2021 · Guideline for CYP2D6, OPRM1, and COMT genotype and select opioid therapy",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8249478",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué le pasa al metabolizador lento del CYP2D6 que toma codeína?",
+     "r": "Tiene menos analgesia, porque forma poca morfina."
+    },
+    {
+     "p": "Clínica de intoxicación por codeína en un metabolizador ultrarrápido",
+     "r": "Miosis, somnolencia y depresión respiratoria."
+    },
+    {
+     "p": "¿Qué propiedad determina la eficacia máxima de un fármaco?",
+     "r": "La actividad intrínseca."
+    },
+    {
+     "p": "¿Qué ocurre si un dependiente de morfina recibe un opioide con más afinidad y menos actividad intrínseca?",
+     "r": "Aparece síndrome de abstinencia."
+    },
+    {
+     "p": "¿Qué déficit enzimático causa mielotoxicidad grave con azatioprina?",
+     "r": "El déficit homocigoto de tiopurina metiltransferasa (TPMT)."
+    },
+    {
+     "p": "Según CPIC 2021, ¿qué opioides se evitan en metabolizadores CYP2D6 ultrarrápidos?",
+     "r": "Codeína y tramadol."
+    }
+   ]
   },
   {
    "id": "farmaco-03",
    "nombre": "Interacciones, reacciones adversas y embarazo",
    "resumen": "Interacciones por CYP3A4, reacciones adversas, farmacovigilancia, intoxicaciones y fármacos en el embarazo. El MIR pregunta sobre todo las interacciones del tacrolimus.",
    "hechos": [
-    {"texto": "Los macrólidos inhiben el CYP3A4 y elevan los niveles de tacrolimus. La fenitoína los reduce.", "preguntas": ["2009-222", "2014-084", "2011-202"], "nota": ""},
-    {"texto": "La rifampicina es el antibiótico con más interacciones. Carbamazepina, fenitoína y fenobarbital reducen la eficacia de los anticonceptivos orales; el valproato no.", "preguntas": ["2009-225", "2019-157"], "nota": ""},
-    {"texto": "El levetiracetam es el antiepiléptico con menos interacciones.", "preguntas": ["2012-202"], "nota": ""},
-    {"texto": "Linezolid con ISRS está contraindicado. ISRS con opioides puede causar síndrome serotoninérgico.", "preguntas": ["2012-233", "2017-040"], "nota": ""},
-    {"texto": "Bradicardia y confusión en un anciano con digoxina sugieren intoxicación digitálica. Betabloqueante, digoxina y verapamilo pueden causar bloqueo AV completo.", "preguntas": ["2012-129", "2014-063"], "nota": ""},
-    {"texto": "Isotretinoína y estatinas están contraindicadas en el embarazo. La categoría A de la FDA es segura en toda la gestación.", "preguntas": ["2018-041", "2020-038", "2011-199"], "nota": ""},
-    {"texto": "Las reacciones adversas muy raras se detectan mejor con notificación espontánea.", "preguntas": ["2024-051"], "nota": ""},
-    {"texto": "La agranulocitosis por clozapina no es una reacción tipo A.", "preguntas": ["2019-042"], "nota": ""},
-    {"texto": "Fenitoína y nifedipino causan hiperplasia gingival. La hidroclorotiazida causa fotosensibilidad.", "preguntas": ["2016-006", "2025-046"], "nota": ""},
-    {"texto": "Los estrógenos no favorecen la hiperuricemia.", "preguntas": ["2015-206"], "nota": ""},
-    {"texto": "La intoxicación grave por litio se trata con hemodiálisis. El síndrome colinérgico se trata con atropina.", "preguntas": ["2017-185", "2022-053"], "nota": ""},
-    {"texto": "El tabaco baja los niveles plasmáticos de antipsicóticos.", "preguntas": ["2020-090"], "nota": ""}
+    {
+     "texto": "Los macrólidos inhiben el CYP3A4 y elevan los niveles de tacrolimus. La fenitoína los reduce.",
+     "preguntas": [
+      "2009-222",
+      "2014-084",
+      "2011-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rifampicina es el antibiótico con más interacciones. Carbamazepina, fenitoína y fenobarbital reducen la eficacia de los anticonceptivos orales; el valproato no.",
+     "preguntas": [
+      "2009-225",
+      "2019-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El levetiracetam es el antiepiléptico con menos interacciones.",
+     "preguntas": [
+      "2012-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Linezolid con ISRS está contraindicado. ISRS con opioides puede causar síndrome serotoninérgico.",
+     "preguntas": [
+      "2012-233",
+      "2017-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bradicardia y confusión en un anciano con digoxina sugieren intoxicación digitálica. Betabloqueante, digoxina y verapamilo pueden causar bloqueo AV completo.",
+     "preguntas": [
+      "2012-129",
+      "2014-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Isotretinoína y estatinas están contraindicadas en el embarazo. La categoría A de la FDA es segura en toda la gestación.",
+     "preguntas": [
+      "2018-041",
+      "2020-038",
+      "2011-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las reacciones adversas muy raras se detectan mejor con notificación espontánea.",
+     "preguntas": [
+      "2024-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La agranulocitosis por clozapina no es una reacción tipo A.",
+     "preguntas": [
+      "2019-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fenitoína y nifedipino causan hiperplasia gingival. La hidroclorotiazida causa fotosensibilidad.",
+     "preguntas": [
+      "2016-006",
+      "2025-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estrógenos no favorecen la hiperuricemia.",
+     "preguntas": [
+      "2015-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La intoxicación grave por litio se trata con hemodiálisis. El síndrome colinérgico se trata con atropina.",
+     "preguntas": [
+      "2017-185",
+      "2022-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tabaco baja los niveles plasmáticos de antipsicóticos.",
+     "preguntas": [
+      "2020-090"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Interacciones por CYP3A4",
+     "puntos": [
+      "Los inhibidores del CYP3A4 elevan los niveles de sus sustratos. Los inductores los reducen.",
+      "Inhibidores clásicos: macrólidos (no azitromicina), azoles, ritonavir, diltiazem, verapamilo y zumo de pomelo.",
+      "Inductores clásicos: rifampicina, carbamazepina, fenitoína, fenobarbital e hipérico.",
+      "Tacrolimus y ciclosporina son sustratos. Con claritromicina suben y aparecen nefrotoxicidad y neurotoxicidad.",
+      "La rifampicina es el antibiótico con más interacciones por su potente inducción enzimática."
+     ]
+    },
+    {
+     "titulo": "Antiepilépticos y anticoncepción",
+     "puntos": [
+      "Carbamazepina, fenitoína y fenobarbital inducen enzimas y reducen la eficacia de los anticonceptivos orales.",
+      "El valproato es inhibidor enzimático y no reduce su eficacia.",
+      "El levetiracetam apenas se metaboliza por CYP. Es el antiepiléptico con menos interacciones.",
+      "El tabaco induce el CYP1A2 y baja los niveles de clozapina y olanzapina."
+     ]
+    },
+    {
+     "titulo": "Interacciones farmacodinámicas",
+     "puntos": [
+      "Linezolid inhibe la MAO. Con ISRS puede causar síndrome serotoninérgico.",
+      "Tramadol, fentanilo y meperidina también aumentan el riesgo serotoninérgico con ISRS.",
+      "Betabloqueante, digoxina y verapamilo suman efecto sobre el nodo AV. Pueden causar bloqueo AV completo.",
+      "En el anciano con digoxina, bradicardia, náuseas, confusión o visión amarilla sugieren intoxicación digitálica."
+     ]
+    },
+    {
+     "titulo": "Reacciones adversas y farmacovigilancia",
+     "puntos": [
+      "Las reacciones tipo A son dosis-dependientes y previsibles por el efecto farmacológico.",
+      "Las tipo B son idiosincrásicas e impredecibles. La agranulocitosis por clozapina es tipo B.",
+      "Las reacciones muy raras se detectan mejor con notificación espontánea, como la tarjeta amarilla.",
+      "Hiperplasia gingival: fenitoína, nifedipino y ciclosporina. Fotosensibilidad: hidroclorotiazida, amiodarona y tetraciclinas.",
+      "Las tiazidas causan hiperuricemia. Los estrógenos no la favorecen."
+     ]
+    },
+    {
+     "titulo": "Intoxicaciones",
+     "puntos": [
+      "La intoxicación grave por litio se trata con hemodiálisis. El litio es pequeño y no se une a proteínas.",
+      "El síndrome colinérgico por organofosforados se trata con atropina y pralidoxima.",
+      "La intoxicación digitálica grave se trata con anticuerpos antidigoxina."
+     ]
+    },
+    {
+     "titulo": "Fármacos en el embarazo",
+     "puntos": [
+      "La isotretinoína es muy teratógena. Exige programa de prevención del embarazo.",
+      "Otros teratógenos clásicos: valproato, warfarina, IECA y ARA II en el 2.º-3.er trimestre, metotrexato y talidomida.",
+      "La categoría A de la FDA indica seguridad demostrada en toda la gestación.",
+      "La FDA sustituyó las letras por un etiquetado descriptivo en 2015. El MIR sigue usando la categoría A."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "En 2021 la FDA pidió retirar la contraindicación absoluta de las estatinas en el embarazo. Aconseja suspenderlas en la mayoría, pero valorar mantenerlas en riesgo cardiovascular muy alto.",
+     "fuente": "FDA 2021 · Drug Safety Communication on statins and pregnancy",
+     "url": "https://www.fda.gov/safety/medical-product-safety-information/statins-drug-safety-communication-fda-requests-removal-strongest-warning-against-using-cholesterol",
+     "anio": 2021
+    },
+    {
+     "texto": "El PRAC de la EMA recomendó en 2023 no usar topiramato para epilepsia en el embarazo salvo sin alternativa. Añadió un programa de prevención del embarazo.",
+     "fuente": "EMA PRAC 2023 · Meeting highlights 28-31 August 2023",
+     "url": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-28-31-august-2023",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué efecto tiene la claritromicina sobre el tacrolimus?",
+     "r": "Inhibe el CYP3A4 y eleva sus niveles."
+    },
+    {
+     "p": "¿Qué antiepiléptico no reduce la eficacia de los anticonceptivos orales: carbamazepina, fenitoína o valproato?",
+     "r": "El valproato."
+    },
+    {
+     "p": "¿Qué antiepiléptico tiene menos interacciones?",
+     "r": "El levetiracetam."
+    },
+    {
+     "p": "Tratamiento de la intoxicación grave por litio",
+     "r": "Hemodiálisis."
+    },
+    {
+     "p": "¿Qué método detecta mejor las reacciones adversas muy raras?",
+     "r": "La notificación espontánea."
+    },
+    {
+     "p": "¿Qué cambió la FDA en 2021 sobre estatinas y embarazo?",
+     "r": "Retiró la contraindicación absoluta. Se suspenden casi siempre, salvo riesgo cardiovascular muy alto."
+    }
+   ]
   },
   {
    "id": "farmaco-04",
    "nombre": "Ensayos clínicos y desarrollo de fármacos",
    "resumen": "Fases del desarrollo clínico y diseño de ensayos. El MIR pregunta sobre todo los objetivos de la fase II.",
    "hechos": [
-    {"texto": "La fase II obtiene datos preliminares de eficacia y busca el intervalo de dosis.", "preguntas": ["2017-116", "2021-048", "2024-050"], "nota": ""},
-    {"texto": "La fase II incluye pocos pacientes, no entre 100 y 1000.", "preguntas": ["2013-190", "2014-203"], "nota": ""},
-    {"texto": "Las fases precoces miden parámetros farmacodinámicos o variables intermedias. La fase I evalúa la tolerabilidad.", "preguntas": ["2009-202", "2011-188"], "nota": ""},
-    {"texto": "La fase III usa criterios amplios de inclusión y fundamenta el registro.", "preguntas": ["2013-191"], "nota": ""},
-    {"texto": "En la fase IV el fármaco ya está aprobado para alguna indicación.", "preguntas": ["2024-049"], "nota": ""},
-    {"texto": "Para confirmar la eficacia de un antibiótico se usa un ensayo paralelo, aleatorizado, doble ciego y con antibiótico control.", "preguntas": ["2017-117"], "nota": ""},
-    {"texto": "En ensayos de depresión el control con placebo se considera ético.", "preguntas": ["2014-202"], "nota": ""},
-    {"texto": "Determinar el patrón de prescripción habitual no es objetivo de un ensayo clínico.", "preguntas": ["2009-207"], "nota": ""},
-    {"texto": "Vigilar los efectos adversos de una vacuna comercializada es un estudio postautorización observacional prospectivo.", "preguntas": ["2017-119"], "nota": ""}
+    {
+     "texto": "La fase II obtiene datos preliminares de eficacia y busca el intervalo de dosis.",
+     "preguntas": [
+      "2017-116",
+      "2021-048",
+      "2024-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fase II incluye pocos pacientes, no entre 100 y 1000.",
+     "preguntas": [
+      "2013-190",
+      "2014-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fases precoces miden parámetros farmacodinámicos o variables intermedias. La fase I evalúa la tolerabilidad.",
+     "preguntas": [
+      "2009-202",
+      "2011-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fase III usa criterios amplios de inclusión y fundamenta el registro.",
+     "preguntas": [
+      "2013-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fase IV el fármaco ya está aprobado para alguna indicación.",
+     "preguntas": [
+      "2024-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para confirmar la eficacia de un antibiótico se usa un ensayo paralelo, aleatorizado, doble ciego y con antibiótico control.",
+     "preguntas": [
+      "2017-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En ensayos de depresión el control con placebo se considera ético.",
+     "preguntas": [
+      "2014-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Determinar el patrón de prescripción habitual no es objetivo de un ensayo clínico.",
+     "preguntas": [
+      "2009-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Vigilar los efectos adversos de una vacuna comercializada es un estudio postautorización observacional prospectivo.",
+     "preguntas": [
+      "2017-119"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart LR\n  A[\"Fase I: tolerabilidad\"] --> B[\"Fase II: eficacia preliminar y dosis\"]\n  B --> C[\"Fase III: confirmación y registro\"]\n  C --> D[\"Fase IV: fármaco ya aprobado\"]"
+   "diagrama": "flowchart LR\n  A[\"Fase I: tolerabilidad\"] --> B[\"Fase II: eficacia preliminar y dosis\"]\n  B --> C[\"Fase III: confirmación y registro\"]\n  C --> D[\"Fase IV: fármaco ya aprobado\"]",
+   "desarrollo": [
+    {
+     "titulo": "Fase I",
+     "puntos": [
+      "Es la primera administración en humanos. Suele hacerse en voluntarios sanos y pocos sujetos.",
+      "Evalúa tolerabilidad, seguridad y farmacocinética.",
+      "En oncología se hace en pacientes, porque los fármacos son tóxicos.",
+      "Las fases precoces miden parámetros farmacodinámicos o variables intermedias."
+     ]
+    },
+    {
+     "titulo": "Fase II",
+     "puntos": [
+      "Incluye pocos pacientes con la enfermedad, en general decenas o pocos cientos.",
+      "Obtiene datos preliminares de eficacia y busca el intervalo de dosis.",
+      "Usa criterios de inclusión estrictos y poblaciones homogéneas.",
+      "Trampa MIR: la fase II no incluye entre 100 y 1000 pacientes de forma típica."
+     ]
+    },
+    {
+     "titulo": "Fase III",
+     "puntos": [
+      "Confirma eficacia y seguridad en muchos pacientes.",
+      "Usa criterios de inclusión más amplios y se acerca a la práctica real.",
+      "Sus resultados fundamentan la solicitud de registro.",
+      "Para confirmar un antibiótico se usa un ensayo paralelo, aleatorizado, doble ciego y con antibiótico control."
+     ]
+    },
+    {
+     "titulo": "Fase IV y estudios postautorización",
+     "puntos": [
+      "En la fase IV el fármaco ya está aprobado para alguna indicación.",
+      "Detecta efectos adversos raros o tardíos y estudia nuevas poblaciones.",
+      "Vigilar los efectos adversos de una vacuna comercializada es un estudio postautorización observacional prospectivo.",
+      "Conocer el patrón habitual de prescripción es objeto de estudios de utilización, no de un ensayo clínico."
+     ]
+    },
+    {
+     "titulo": "Ética del control con placebo",
+     "puntos": [
+      "El placebo es ético si no existe tratamiento eficaz o si su retraso no causa daño grave.",
+      "En depresión el placebo se considera aceptable por la alta respuesta a placebo.",
+      "Si hay tratamiento eficaz para una enfermedad grave, el control debe ser activo.",
+      "Todo ensayo exige consentimiento informado y aprobación de un comité de ética.",
+      "En España lo autoriza la AEMPS con el dictamen de un CEIm."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Desde el 31 de enero de 2025 todos los ensayos en curso en la UE deben gestionarse por el sistema CTIS del Reglamento 536/2014.",
+     "fuente": "EMA 2024 · Clinical trials: transition to new EU system, one year left",
+     "url": "https://www.ema.europa.eu/en/news/clinical-trials-transition-new-eu-system-one-year-left",
+     "anio": 2024
+    },
+    {
+     "texto": "Los principios y el anexo 1 de la guía ICH E6(R3) de buena práctica clínica están en vigor desde julio de 2025. Promueven un enfoque proporcional basado en el riesgo.",
+     "fuente": "EMA 2025 · ICH E6 Good clinical practice, scientific guideline",
+     "url": "https://www.ema.europa.eu/ro/scientific-guidelines/ich-e6-good-clinical-practice",
+     "anio": 2025
+    },
+    {
+     "texto": "El anexo 2 de ICH E6(R3) cubre ensayos pragmáticos, descentralizados y con datos de vida real. Entra en vigor en enero de 2027.",
+     "fuente": "EMA 2026 · ICH E6 Good clinical practice, scientific guideline",
+     "url": "https://www.ema.europa.eu/ro/scientific-guidelines/ich-e6-good-clinical-practice",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Objetivo principal de la fase II",
+     "r": "Datos preliminares de eficacia y búsqueda del intervalo de dosis."
+    },
+    {
+     "p": "¿Qué evalúa sobre todo la fase I?",
+     "r": "La tolerabilidad y la farmacocinética."
+    },
+    {
+     "p": "¿Qué fase fundamenta el registro y usa criterios amplios de inclusión?",
+     "r": "La fase III."
+    },
+    {
+     "p": "¿Qué caracteriza a la fase IV?",
+     "r": "El fármaco ya está aprobado para alguna indicación."
+    },
+    {
+     "p": "Diseño para vigilar efectos adversos de una vacuna comercializada",
+     "r": "Estudio postautorización observacional prospectivo."
+    },
+    {
+     "p": "¿Qué propone la guía ICH E6(R3) de buena práctica clínica?",
+     "r": "Un enfoque proporcional basado en el riesgo."
+    }
+   ]
   },
   {
    "id": "farmaco-05",
    "nombre": "Farmacoeconomía, genéricos y regulación",
    "resumen": "Tipos de análisis económico, bioequivalencia, consumo y normativa del medicamento. El MIR pregunta el análisis coste-utilidad.",
    "hechos": [
-    {"texto": "El análisis que mide el coste por AVAC es coste-utilidad.", "preguntas": ["2017-125", "2019-124"], "nota": ""},
-    {"texto": "La bioequivalencia es equivalencia farmacocinética: biodisponibilidad similar.", "preguntas": ["2015-208", "2016-038"], "nota": ""},
-    {"texto": "Los estudios de bioequivalencia de un genérico no se hacen en pacientes con la enfermedad.", "preguntas": ["2017-036"], "nota": ""},
-    {"texto": "Genérico frente a referencia se compara con un análisis de minimización de costes.", "preguntas": ["2017-126"], "nota": ""},
-    {"texto": "La DDD es una unidad de la OMS para medir consumo. No es la dosis recomendada.", "preguntas": ["2009-223"], "nota": ""},
-    {"texto": "El sistema de precios de referencia fija el precio de grupos de medicamentos intercambiables.", "preguntas": ["2017-127"], "nota": ""},
-    {"texto": "El análisis de sensibilidad de extremos es multivariante.", "preguntas": ["2018-216"], "nota": ""},
-    {"texto": "CIMA es la aplicación de la AEMPS con ficha técnica y prospecto.", "preguntas": ["2019-132"], "nota": ""},
-    {"texto": "La prescripción médica restringida se aplica a enfermedades de diagnóstico hospitalario.", "preguntas": ["2026-066"], "nota": ""},
-    {"texto": "La homeopatía usa remedios que producen síntomas similares, no contrarios.", "preguntas": ["2019-219"], "nota": ""}
+    {
+     "texto": "El análisis que mide el coste por AVAC es coste-utilidad.",
+     "preguntas": [
+      "2017-125",
+      "2019-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bioequivalencia es equivalencia farmacocinética: biodisponibilidad similar.",
+     "preguntas": [
+      "2015-208",
+      "2016-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estudios de bioequivalencia de un genérico no se hacen en pacientes con la enfermedad.",
+     "preguntas": [
+      "2017-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Genérico frente a referencia se compara con un análisis de minimización de costes.",
+     "preguntas": [
+      "2017-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La DDD es una unidad de la OMS para medir consumo. No es la dosis recomendada.",
+     "preguntas": [
+      "2009-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sistema de precios de referencia fija el precio de grupos de medicamentos intercambiables.",
+     "preguntas": [
+      "2017-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El análisis de sensibilidad de extremos es multivariante.",
+     "preguntas": [
+      "2018-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CIMA es la aplicación de la AEMPS con ficha técnica y prospecto.",
+     "preguntas": [
+      "2019-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prescripción médica restringida se aplica a enfermedades de diagnóstico hospitalario.",
+     "preguntas": [
+      "2026-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La homeopatía usa remedios que producen síntomas similares, no contrarios.",
+     "preguntas": [
+      "2019-219"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de evaluación económica",
+     "puntos": [
+      "Minimización de costes: compara opciones con eficacia demostrada igual. Solo mide costes.",
+      "Coste-efectividad: mide resultados en unidades naturales, como vidas salvadas o mmHg.",
+      "Coste-utilidad: mide resultados en AVAC. Integra cantidad y calidad de vida.",
+      "Coste-beneficio: expresa costes y resultados en unidades monetarias.",
+      "El cociente coste-efectividad incremental divide la diferencia de costes por la diferencia de resultados."
+     ]
+    },
+    {
+     "titulo": "Análisis de sensibilidad",
+     "puntos": [
+      "Comprueba si el resultado se mantiene al variar supuestos inciertos.",
+      "El univariante cambia una variable cada vez.",
+      "El de extremos combina a la vez los valores más favorables o desfavorables. Es multivariante.",
+      "El probabilístico asigna distribuciones a los parámetros y simula muchos escenarios."
+     ]
+    },
+    {
+     "titulo": "Genéricos y bioequivalencia",
+     "puntos": [
+      "Un genérico tiene el mismo principio activo, dosis y forma farmacéutica que el de referencia.",
+      "La bioequivalencia es equivalencia farmacocinética: biodisponibilidad similar en velocidad y cantidad.",
+      "Se estudia en voluntarios sanos, no en pacientes con la enfermedad.",
+      "Como la eficacia se supone igual, se comparan con un análisis de minimización de costes."
+     ]
+    },
+    {
+     "titulo": "Consumo y precios",
+     "puntos": [
+      "La DDD es la dosis diaria definida de la OMS. Sirve para comparar consumos.",
+      "La DDD no es la dosis recomendada ni la prescrita.",
+      "Se expresa como DDD por 1000 habitantes y día.",
+      "El sistema de precios de referencia fija el precio máximo financiado de grupos de medicamentos intercambiables."
+     ]
+    },
+    {
+     "titulo": "Regulación en España",
+     "puntos": [
+      "CIMA es la aplicación de la AEMPS con fichas técnicas y prospectos autorizados.",
+      "La prescripción médica restringida se aplica a enfermedades de diagnóstico hospitalario o con seguimiento especial.",
+      "La homeopatía se basa en la similitud: usa remedios que producen síntomas parecidos a la enfermedad.",
+      "La homeopatía carece de eficacia demostrada en ensayos rigurosos."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El Reglamento europeo de evaluación de tecnologías sanitarias se aplica desde enero de 2025. Introduce evaluaciones clínicas conjuntas de eficacia relativa.",
+     "fuente": "EMA 2025 · New EU rules for health technology assessments become effective",
+     "url": "https://www.ema.europa.eu/en/news/new-eu-rules-health-technology-assessments-become-effective",
+     "anio": 2025
+    },
+    {
+     "texto": "Empieza por nuevos fármacos oncológicos y terapias avanzadas. Añade huérfanos en 2028 y todos los fármacos centralizados en 2030.",
+     "fuente": "EMA 2025 · New EU rules for health technology assessments become effective",
+     "url": "https://www.ema.europa.eu/en/news/new-eu-rules-health-technology-assessments-become-effective",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué análisis mide el coste por AVAC?",
+     "r": "El análisis coste-utilidad."
+    },
+    {
+     "p": "¿Qué análisis compara un genérico con su referencia?",
+     "r": "El de minimización de costes."
+    },
+    {
+     "p": "¿Qué es la bioequivalencia?",
+     "r": "Equivalencia farmacocinética: biodisponibilidad similar."
+    },
+    {
+     "p": "¿Qué es la DDD?",
+     "r": "Una unidad de la OMS para medir consumo. No es la dosis recomendada."
+    },
+    {
+     "p": "¿Qué tipo de análisis de sensibilidad es el de extremos?",
+     "r": "Multivariante."
+    },
+    {
+     "p": "¿Qué medicamentos entran primero en la evaluación clínica conjunta europea de 2025?",
+     "r": "Nuevos oncológicos y terapias avanzadas."
+    }
+   ]
   },
   {
    "id": "farmaco-06",
    "nombre": "Antimicrobianos",
    "resumen": "Betalactámicos, macrólidos, rifampicina, daptomicina, antifúngicos y antisépticos. El MIR pregunta propiedades y efectos adversos de cada grupo.",
    "hechos": [
-    {"texto": "Los betalactámicos son bactericidas y cualquiera puede causar alergia grave.", "preguntas": ["2013-225", "2018-044"], "nota": ""},
-    {"texto": "La rifampicina se asocia a otros antibióticos para evitar resistencias.", "preguntas": ["2013-220"], "nota": ""},
-    {"texto": "Claritromicina y clindamicina tienen alto riesgo de resistencia cruzada.", "preguntas": ["2011-200"], "nota": ""},
-    {"texto": "En alergia a penicilina se usa claritromicina.", "preguntas": ["2022-056"], "nota": ""},
-    {"texto": "La daptomicina eleva la CPK.", "preguntas": ["2019-041"], "nota": ""},
-    {"texto": "Las equinocandinas inhiben la beta-1,3 glucano sintasa de la pared fúngica.", "preguntas": ["2018-065"], "nota": ""},
-    {"texto": "La clorhexidina pertenece a las biguanidas.", "preguntas": ["2021-051"], "nota": ""}
+    {
+     "texto": "Los betalactámicos son bactericidas y cualquiera puede causar alergia grave.",
+     "preguntas": [
+      "2013-225",
+      "2018-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rifampicina se asocia a otros antibióticos para evitar resistencias.",
+     "preguntas": [
+      "2013-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Claritromicina y clindamicina tienen alto riesgo de resistencia cruzada.",
+     "preguntas": [
+      "2011-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En alergia a penicilina se usa claritromicina.",
+     "preguntas": [
+      "2022-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La daptomicina eleva la CPK.",
+     "preguntas": [
+      "2019-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las equinocandinas inhiben la beta-1,3 glucano sintasa de la pared fúngica.",
+     "preguntas": [
+      "2018-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clorhexidina pertenece a las biguanidas.",
+     "preguntas": [
+      "2021-051"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Betalactámicos",
+     "puntos": [
+      "Inhiben la síntesis de la pared bacteriana al unirse a las PBP. Son bactericidas.",
+      "Su actividad depende del tiempo por encima de la CMI.",
+      "Cualquier betalactámico puede causar alergia grave, incluida la anafilaxia.",
+      "La reacción cruzada entre penicilinas y cefalosporinas es baja, y menor aún con las de 3.ª generación.",
+      "Los carbapenémicos son de amplio espectro y bajan los niveles de valproato."
+     ]
+    },
+    {
+     "titulo": "Macrólidos y lincosamidas",
+     "puntos": [
+      "Se unen a la subunidad 50S del ribosoma. Son bacteriostáticos.",
+      "Claritromicina y clindamicina comparten diana. Tienen alto riesgo de resistencia cruzada.",
+      "En alergia a penicilina con infección respiratoria se usa un macrólido, como la claritromicina.",
+      "Claritromicina y eritromicina inhiben el CYP3A4 y alargan el QT. La azitromicina interacciona menos."
+     ]
+    },
+    {
+     "titulo": "Rifampicina",
+     "puntos": [
+      "Inhibe la ARN polimerasa bacteriana dependiente de ADN.",
+      "Selecciona mutantes resistentes con rapidez. Siempre se asocia a otros antibióticos.",
+      "Es un potente inductor enzimático. Tiñe de naranja la orina y las lágrimas."
+     ]
+    },
+    {
+     "titulo": "Daptomicina y otros grampositivos",
+     "puntos": [
+      "La daptomicina despolariza la membrana de grampositivos.",
+      "Eleva la CPK y puede causar miopatía. Se vigila la CPK semanal.",
+      "No sirve en neumonía porque el surfactante la inactiva.",
+      "El linezolid causa mielosupresión y es inhibidor débil de la MAO."
+     ]
+    },
+    {
+     "titulo": "Antifúngicos",
+     "puntos": [
+      "Las equinocandinas inhiben la beta-1,3-glucano sintasa de la pared fúngica.",
+      "Los azoles inhiben la síntesis de ergosterol de la membrana.",
+      "La anfotericina B se une al ergosterol y forma poros. Es nefrotóxica."
+     ]
+    },
+    {
+     "titulo": "Antisépticos",
+     "puntos": [
+      "La clorhexidina es una biguanida. Se usa en piel y mucosa oral.",
+      "La povidona yodada es un yodóforo. El alcohol actúa rápido pero sin efecto residual."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El libro AWaRe de la OMS de 2022 da pautas de elección, dosis, vía y duración de antibiótico para más de 30 infecciones frecuentes.",
+     "fuente": "OMS 2022 · The WHO AWaRe (Access, Watch, Reserve) antibiotic book",
+     "url": "https://www.who.int/publications/i/item/9789240062382",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Son bactericidas o bacteriostáticos los betalactámicos?",
+     "r": "Bactericidas."
+    },
+    {
+     "p": "¿Por qué la rifampicina se asocia siempre a otro antibiótico?",
+     "r": "Para evitar la aparición de resistencias."
+    },
+    {
+     "p": "¿Qué parámetro analítico eleva la daptomicina?",
+     "r": "La CPK."
+    },
+    {
+     "p": "Mecanismo de acción de las equinocandinas",
+     "r": "Inhiben la beta-1,3-glucano sintasa de la pared fúngica."
+    },
+    {
+     "p": "¿A qué grupo químico pertenece la clorhexidina?",
+     "r": "A las biguanidas."
+    },
+    {
+     "p": "¿Qué ofrece el libro AWaRe de la OMS?",
+     "r": "Pautas de elección, dosis, vía y duración de antibióticos para infecciones frecuentes."
+    }
+   ]
   },
   {
    "id": "farmaco-07",
    "nombre": "Cardiovascular y antitrombóticos",
    "resumen": "Antihipertensivos, antiarrítmicos, nitratos y anticoagulantes. El MIR pregunta la trombopenia por heparina y los efectos adversos de los antihipertensivos.",
    "hechos": [
-    {"texto": "La heparina puede causar trombopenia grave con trombosis.", "preguntas": ["2017-038", "2022-159"], "nota": ""},
-    {"texto": "La warfarina inhibe la vitamina K epóxido reductasa. El dabigatrán inhibe directamente la trombina.", "preguntas": ["2014-045", "2015-210"], "nota": ""},
-    {"texto": "Los IECA causan tos seca e hiperpotasemia.", "preguntas": ["2014-042"], "nota": ""},
-    {"texto": "La hidroclorotiazida es el antihipertensivo menos indicado en la gota.", "preguntas": ["2013-221"], "nota": ""},
-    {"texto": "El verapamilo produce bradicardia, no taquicardia.", "preguntas": ["2013-235"], "nota": ""},
-    {"texto": "Los nitratos están contraindicados con inhibidores de la fosfodiesterasa 5.", "preguntas": ["2017-142", "2019-007"], "nota": ""},
-    {"texto": "Los antiarrítmicos Ia, como la procainamida, alargan el QT y causan torsades de pointes.", "preguntas": ["2021-127"], "nota": ""},
-    {"texto": "La ivabradina bloquea la corriente If del nodo sinusal.", "preguntas": ["2023-055"], "nota": ""},
-    {"texto": "La clonidina es un agonista adrenérgico hipotensor.", "preguntas": ["2016-035"], "nota": ""},
-    {"texto": "En el feocromocitoma se usa fenoxibenzamina antes de la anestesia.", "preguntas": ["2011-127"], "nota": ""}
+    {
+     "texto": "La heparina puede causar trombopenia grave con trombosis.",
+     "preguntas": [
+      "2017-038",
+      "2022-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La warfarina inhibe la vitamina K epóxido reductasa. El dabigatrán inhibe directamente la trombina.",
+     "preguntas": [
+      "2014-045",
+      "2015-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los IECA causan tos seca e hiperpotasemia.",
+     "preguntas": [
+      "2014-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hidroclorotiazida es el antihipertensivo menos indicado en la gota.",
+     "preguntas": [
+      "2013-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El verapamilo produce bradicardia, no taquicardia.",
+     "preguntas": [
+      "2013-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los nitratos están contraindicados con inhibidores de la fosfodiesterasa 5.",
+     "preguntas": [
+      "2017-142",
+      "2019-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los antiarrítmicos Ia, como la procainamida, alargan el QT y causan torsades de pointes.",
+     "preguntas": [
+      "2021-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ivabradina bloquea la corriente If del nodo sinusal.",
+     "preguntas": [
+      "2023-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clonidina es un agonista adrenérgico hipotensor.",
+     "preguntas": [
+      "2016-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el feocromocitoma se usa fenoxibenzamina antes de la anestesia.",
+     "preguntas": [
+      "2011-127"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Heparinas y trombopenia",
+     "puntos": [
+      "La heparina potencia la antitrombina. La HBPM actúa sobre todo contra el factor Xa.",
+      "La trombopenia inducida por heparina tipo II es inmune. Aparece hacia los días 5-10.",
+      "Paradójicamente produce trombosis arteriales y venosas.",
+      "Se suspende toda heparina y se pasa a un anticoagulante no heparínico, como argatrobán o fondaparinux."
+     ]
+    },
+    {
+     "titulo": "Anticoagulantes orales",
+     "puntos": [
+      "La warfarina y el acenocumarol inhiben la vitamina K epóxido reductasa. Se controlan con el INR.",
+      "El dabigatrán inhibe directamente la trombina. Su antídoto es el idarucizumab.",
+      "Rivaroxabán, apixabán y edoxabán inhiben el factor Xa.",
+      "Los anticoagulantes directos están contraindicados en prótesis valvulares mecánicas."
+     ]
+    },
+    {
+     "titulo": "Antihipertensivos",
+     "puntos": [
+      "Los IECA causan tos seca por acumulo de bradicinina. También angioedema e hiperpotasemia.",
+      "La hidroclorotiazida eleva el ácido úrico. Es el antihipertensivo menos indicado en la gota.",
+      "El losartán es uricosúrico y conviene en gota.",
+      "El verapamilo es un calcioantagonista no dihidropiridínico. Produce bradicardia, no taquicardia.",
+      "La clonidina es agonista alfa-2 central. Su retirada brusca causa hipertensión de rebote."
+     ]
+    },
+    {
+     "titulo": "Antianginosos",
+     "puntos": [
+      "Los nitratos liberan óxido nítrico y aumentan el GMPc.",
+      "Con inhibidores de la fosfodiesterasa 5 provocan hipotensión grave. Están contraindicados juntos.",
+      "La ivabradina bloquea la corriente If del nodo sinusal. Baja la frecuencia sin efecto inotrópico.",
+      "La ivabradina solo actúa en ritmo sinusal."
+     ]
+    },
+    {
+     "titulo": "Antiarrítmicos y feocromocitoma",
+     "puntos": [
+      "Los antiarrítmicos Ia, como procainamida y quinidina, bloquean sodio y potasio.",
+      "Alargan el QT y pueden causar torsades de pointes.",
+      "En el feocromocitoma se bloquea primero el receptor alfa con fenoxibenzamina antes de la cirugía.",
+      "El betabloqueante se añade después. Si se da antes, la vasoconstricción alfa sin oposición causa crisis hipertensiva."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC 2024 de hipertensión recomienda un objetivo de presión sistólica de 120-129 mmHg si se tolera bien.",
+     "fuente": "ESC 2024 · Guía de presión arterial elevada e hipertensión (resumen de PCRonline)",
+     "url": "https://pcronline.com/Cases-resources-images/Tools-and-Practice/The-Essentials/Hypertension/A-review-of-the-2024-ESC-Guidelines-on-elevated-blood-pressure-and-hypertension",
+     "anio": 2024
+    },
+    {
+     "texto": "La misma guía inicia la mayoría de los tratamientos con dos fármacos a dosis bajas en un solo comprimido. Combina bloqueante del SRA con calcioantagonista dihidropiridínico o diurético.",
+     "fuente": "ESC 2024 · Guía de presión arterial elevada e hipertensión (resumen de PCRonline)",
+     "url": "https://pcronline.com/Cases-resources-images/Tools-and-Practice/The-Essentials/Hypertension/A-review-of-the-2024-ESC-Guidelines-on-elevated-blood-pressure-and-hypertension",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué complicación grave puede causar la heparina?",
+     "r": "Trombopenia inducida por heparina, con trombosis."
+    },
+    {
+     "p": "Mecanismo de la warfarina",
+     "r": "Inhibe la vitamina K epóxido reductasa."
+    },
+    {
+     "p": "¿Qué antihipertensivo es el menos indicado en la gota?",
+     "r": "La hidroclorotiazida."
+    },
+    {
+     "p": "¿Con qué fármacos están contraindicados los nitratos?",
+     "r": "Con los inhibidores de la fosfodiesterasa 5."
+    },
+    {
+     "p": "¿Qué corriente bloquea la ivabradina?",
+     "r": "La corriente If del nodo sinusal."
+    },
+    {
+     "p": "Objetivo de presión sistólica en la guía ESC 2024 si se tolera",
+     "r": "120-129 mmHg."
+    }
+   ]
   },
   {
    "id": "farmaco-08",
    "nombre": "Neuropsicofármacos y analgésicos",
    "resumen": "Antiepilépticos, psicofármacos, opioides y AINE. El MIR pregunta mecanismos de antiepilépticos y elección de AINE.",
    "hechos": [
-    {"texto": "La gabapentina no bloquea canales de sodio. La etosuximida bloquea canales de calcio T en las ausencias.", "preguntas": ["2013-224", "2020-040"], "nota": ""},
-    {"texto": "El valproato se evita en lactantes con posible metabolopatía.", "preguntas": ["2019-183"], "nota": ""},
-    {"texto": "La aspirina antiagrega más porque inhibe la COX de forma irreversible. El etoricoxib es el más selectivo de COX-2.", "preguntas": ["2019-040", "2017-039"], "nota": ""},
-    {"texto": "Con úlcera duodenal y alto riesgo cardiovascular, el AINE más seguro es el naproxeno.", "preguntas": ["2023-056"], "nota": ""},
-    {"texto": "El metamizol relaja la fibra muscular lisa. No se recomienda por vía subcutánea.", "preguntas": ["2024-052", "2024-209"], "nota": ""},
-    {"texto": "El tramadol se evita si hay predisposición a convulsiones.", "preguntas": ["2016-037"], "nota": ""},
-    {"texto": "El triazolam es el hipnótico de acción más corta. En el anciano se elige lorazepam.", "preguntas": ["2011-201", "2023-092"], "nota": ""},
-    {"texto": "El bupropión inhibe la recaptación de noradrenalina y dopamina.", "preguntas": ["2020-088"], "nota": ""},
-    {"texto": "La clozapina obliga a vigilar los leucocitos.", "preguntas": ["2022-052"], "nota": ""}
+    {
+     "texto": "La gabapentina no bloquea canales de sodio. La etosuximida bloquea canales de calcio T en las ausencias.",
+     "preguntas": [
+      "2013-224",
+      "2020-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El valproato se evita en lactantes con posible metabolopatía.",
+     "preguntas": [
+      "2019-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aspirina antiagrega más porque inhibe la COX de forma irreversible. El etoricoxib es el más selectivo de COX-2.",
+     "preguntas": [
+      "2019-040",
+      "2017-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con úlcera duodenal y alto riesgo cardiovascular, el AINE más seguro es el naproxeno.",
+     "preguntas": [
+      "2023-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metamizol relaja la fibra muscular lisa. No se recomienda por vía subcutánea.",
+     "preguntas": [
+      "2024-052",
+      "2024-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tramadol se evita si hay predisposición a convulsiones.",
+     "preguntas": [
+      "2016-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El triazolam es el hipnótico de acción más corta. En el anciano se elige lorazepam.",
+     "preguntas": [
+      "2011-201",
+      "2023-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bupropión inhibe la recaptación de noradrenalina y dopamina.",
+     "preguntas": [
+      "2020-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clozapina obliga a vigilar los leucocitos.",
+     "preguntas": [
+      "2022-052"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Antiepilépticos",
+     "puntos": [
+      "Fenitoína, carbamazepina y lamotrigina bloquean canales de sodio.",
+      "La gabapentina y la pregabalina se unen a la subunidad alfa-2-delta del canal de calcio. No bloquean el sodio.",
+      "La etosuximida bloquea canales de calcio T del tálamo. Se usa en las ausencias.",
+      "El valproato se evita en lactantes con posible metabolopatía o enfermedad mitocondrial por riesgo de hepatotoxicidad.",
+      "El valproato es muy teratógeno. Se evita en mujeres con capacidad de gestación."
+     ]
+    },
+    {
+     "titulo": "AINE",
+     "puntos": [
+      "La aspirina acetila la COX de forma irreversible. La plaqueta no sintetiza COX nueva.",
+      "Por eso la aspirina antiagrega durante toda la vida de la plaqueta.",
+      "El etoricoxib es el AINE más selectivo de COX-2.",
+      "Con úlcera duodenal y alto riesgo cardiovascular, el AINE más seguro es el naproxeno con IBP.",
+      "Los coxib protegen el estómago, pero aumentan el riesgo cardiovascular."
+     ]
+    },
+    {
+     "titulo": "Metamizol y opioides",
+     "puntos": [
+      "El metamizol es analgésico y antipirético. Relaja la fibra muscular lisa y es útil en el cólico.",
+      "Su efecto adverso grave es la agranulocitosis. No se recomienda por vía subcutánea.",
+      "El tramadol baja el umbral convulsivo. Se evita si hay predisposición a convulsiones.",
+      "El tramadol también aumenta el riesgo de síndrome serotoninérgico."
+     ]
+    },
+    {
+     "titulo": "Hipnóticos y ansiolíticos",
+     "puntos": [
+      "Las benzodiacepinas potencian el GABA-A.",
+      "El triazolam es el hipnótico de acción más corta.",
+      "En el anciano se elige lorazepam, porque se conjuga sin metabolitos activos.",
+      "El antídoto de las benzodiacepinas es el flumazenilo."
+     ]
+    },
+    {
+     "titulo": "Antidepresivos y antipsicóticos",
+     "puntos": [
+      "El bupropión inhibe la recaptación de noradrenalina y dopamina. También ayuda a dejar de fumar.",
+      "El bupropión baja el umbral convulsivo y apenas causa disfunción sexual.",
+      "La clozapina sirve en esquizofrenia resistente.",
+      "La clozapina puede causar agranulocitosis. Obliga a vigilar los leucocitos."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "En 2024 el PRAC mantuvo el metamizol, pero abandonó el hemograma rutinario. Pide hemograma inmediato y suspensión si aparecen fiebre, dolor de garganta o úlceras mucosas.",
+     "fuente": "EMA 2024 · Medidas para minimizar las consecuencias graves de la agranulocitosis por metamizol",
+     "url": "https://www.ema.europa.eu/en/news/ema-recommends-measures-minimise-serious-outcomes-known-side-effect-painkiller-metamizole",
+     "anio": 2024
+    },
+    {
+     "texto": "La EMA contraindica el metamizol con agranulocitosis previa por pirazolonas o con alteración de la médula ósea.",
+     "fuente": "EMA 2024 · Medidas para minimizar las consecuencias graves de la agranulocitosis por metamizol",
+     "url": "https://www.ema.europa.eu/en/news/ema-recommends-measures-minimise-serious-outcomes-known-side-effect-painkiller-metamizole",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué antiepiléptico bloquea canales de calcio T y se usa en las ausencias?",
+     "r": "La etosuximida."
+    },
+    {
+     "p": "¿Por qué la aspirina antiagrega más que otros AINE?",
+     "r": "Inhibe la COX de forma irreversible."
+    },
+    {
+     "p": "AINE más seguro con úlcera duodenal y alto riesgo cardiovascular",
+     "r": "Naproxeno."
+    },
+    {
+     "p": "Benzodiacepina de elección en el anciano",
+     "r": "Lorazepam."
+    },
+    {
+     "p": "Mecanismo del bupropión",
+     "r": "Inhibe la recaptación de noradrenalina y dopamina."
+    },
+    {
+     "p": "Según la EMA 2024, ¿qué hacer si aparece fiebre con metamizol?",
+     "r": "Suspenderlo y hacer un hemograma inmediato."
+    }
+   ]
   },
   {
    "id": "farmaco-09",
    "nombre": "Digestivo, endocrino y otros grupos",
    "resumen": "IBP, procinéticos, antidiabéticos, corticoides, inmunosupresores y otros. El MIR pregunta los IBP y los efectos adversos de los antidiabéticos.",
    "hechos": [
-    {"texto": "Los IBP son profármacos y requieren cubierta entérica.", "preguntas": ["2014-046", "2022-054"], "nota": ""},
-    {"texto": "Las náuseas por agonistas dopaminérgicos se tratan con domperidona. La gastroparesia diabética se trata con metoclopramida.", "preguntas": ["2020-039", "2022-051"], "nota": ""},
-    {"texto": "La metformina obliga a vigilar la vitamina B12. La pioglitazona está contraindicada en insuficiencia cardiaca.", "preguntas": ["2022-055", "2023-057"], "nota": ""},
-    {"texto": "Los glucocorticoides no disminuyen la presión intraocular.", "preguntas": ["2009-070"], "nota": ""},
-    {"texto": "La ciclosporina inhibe la calcineurina.", "preguntas": ["2013-213"], "nota": ""},
-    {"texto": "Los beta-2 agonistas relajan el músculo liso bronquial de pequeño y gran calibre.", "preguntas": ["2009-040"], "nota": ""},
-    {"texto": "Los bifosfonatos pueden causar osteonecrosis de mandíbula.", "preguntas": ["2020-180"], "nota": ""},
-    {"texto": "El cigarrillo electrónico no es tratamiento de primera elección para dejar de fumar.", "preguntas": ["2023-050"], "nota": ""}
+    {
+     "texto": "Los IBP son profármacos y requieren cubierta entérica.",
+     "preguntas": [
+      "2014-046",
+      "2022-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las náuseas por agonistas dopaminérgicos se tratan con domperidona. La gastroparesia diabética se trata con metoclopramida.",
+     "preguntas": [
+      "2020-039",
+      "2022-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metformina obliga a vigilar la vitamina B12. La pioglitazona está contraindicada en insuficiencia cardiaca.",
+     "preguntas": [
+      "2022-055",
+      "2023-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los glucocorticoides no disminuyen la presión intraocular.",
+     "preguntas": [
+      "2009-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ciclosporina inhibe la calcineurina.",
+     "preguntas": [
+      "2013-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los beta-2 agonistas relajan el músculo liso bronquial de pequeño y gran calibre.",
+     "preguntas": [
+      "2009-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los bifosfonatos pueden causar osteonecrosis de mandíbula.",
+     "preguntas": [
+      "2020-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cigarrillo electrónico no es tratamiento de primera elección para dejar de fumar.",
+     "preguntas": [
+      "2023-050"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "IBP y procinéticos",
+     "puntos": [
+      "Los IBP son profármacos. Se activan en el medio ácido de la célula parietal.",
+      "Bloquean la bomba H+/K+ ATPasa de forma irreversible.",
+      "El ácido gástrico los destruye antes de absorberse. Por eso llevan cubierta entérica.",
+      "La domperidona no cruza la barrera hematoencefálica. Trata las náuseas por agonistas dopaminérgicos sin empeorar el párkinson.",
+      "La metoclopramida trata la gastroparesia diabética. Puede causar síntomas extrapiramidales."
+     ]
+    },
+    {
+     "titulo": "Antidiabéticos",
+     "puntos": [
+      "La metformina reduce la gluconeogénesis hepática y no causa hipoglucemia.",
+      "La metformina reduce la absorción de vitamina B12. Se vigila en tratamientos largos.",
+      "La pioglitazona retiene líquidos. Está contraindicada en insuficiencia cardiaca.",
+      "Las sulfonilureas causan hipoglucemia. Los iSGLT2 causan infecciones genitales.",
+      "Los agonistas de GLP-1 causan náuseas y bajan el peso."
+     ]
+    },
+    {
+     "titulo": "Corticoides e inmunosupresores",
+     "puntos": [
+      "Los glucocorticoides pueden elevar la presión intraocular y causar cataratas.",
+      "Nunca disminuyen la presión intraocular.",
+      "La ciclosporina y el tacrolimus inhiben la calcineurina y bloquean la producción de IL-2.",
+      "Ambos son nefrotóxicos. La ciclosporina causa hirsutismo e hiperplasia gingival."
+     ]
+    },
+    {
+     "titulo": "Broncodilatadores y bifosfonatos",
+     "puntos": [
+      "Los beta-2 agonistas relajan el músculo liso bronquial de pequeño y gran calibre.",
+      "Pueden causar temblor, taquicardia e hipopotasemia.",
+      "Los bifosfonatos inhiben los osteoclastos.",
+      "Pueden causar osteonecrosis de mandíbula y fracturas atípicas de fémur."
+     ]
+    },
+    {
+     "titulo": "Deshabituación tabáquica",
+     "puntos": [
+      "Los tratamientos de primera elección combinan apoyo conductual y fármacos.",
+      "Fármacos eficaces: vareniclina, terapia sustitutiva con nicotina, bupropión y citisina.",
+      "El cigarrillo electrónico no es tratamiento de primera elección para dejar de fumar.",
+      "La vareniclina es agonista parcial del receptor nicotínico alfa-4-beta-2.",
+      "La citisina actúa sobre el mismo receptor y es más barata."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "En 2024 la OMS publicó su primera guía clínica para dejar el tabaco en adultos. Recomienda vareniclina, terapia sustitutiva con nicotina, bupropión y citisina.",
+     "fuente": "OMS 2024 · WHO clinical treatment guideline for tobacco cessation in adults",
+     "url": "https://www.who.int/news/item/02-07-2024-who-releases-first-ever-clinical-treatment-guideline-for-tobacco-cessation-in-adults",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Por qué los IBP llevan cubierta entérica?",
+     "r": "Son profármacos que el ácido gástrico destruiría antes de absorberse."
+    },
+    {
+     "p": "¿Qué vitamina se vigila con metformina?",
+     "r": "La vitamina B12."
+    },
+    {
+     "p": "¿En qué situación está contraindicada la pioglitazona?",
+     "r": "En la insuficiencia cardiaca."
+    },
+    {
+     "p": "Mecanismo de la ciclosporina",
+     "r": "Inhibe la calcineurina."
+    },
+    {
+     "p": "¿Qué efecto adverso óseo-maxilar producen los bifosfonatos?",
+     "r": "Osteonecrosis de mandíbula."
+    },
+    {
+     "p": "¿Qué fármacos recomienda la guía OMS 2024 para dejar de fumar?",
+     "r": "Vareniclina, sustitutos de nicotina, bupropión y citisina."
+    }
+   ]
   }
  ],
  "asignacion": {
-  "2009-040": "farmaco-09", "2009-070": "farmaco-09", "2009-202": "farmaco-04", "2009-207": "farmaco-04",
-  "2009-221": "farmaco-01", "2009-222": "farmaco-03", "2009-223": "farmaco-05", "2009-225": "farmaco-03",
-  "2010-112": "farmaco-07", "2010-123": "farmaco-08", "2010-187": "farmaco-04", "2010-192": "farmaco-04",
-  "2010-202": "farmaco-03", "2010-204": "farmaco-08", "2010-205": "farmaco-01",
-  "2011-127": "farmaco-07", "2011-188": "farmaco-04", "2011-198": "farmaco-01", "2011-199": "farmaco-03",
-  "2011-200": "farmaco-06", "2011-201": "farmaco-08", "2011-202": "farmaco-03",
-  "2012-129": "farmaco-03", "2012-199": "farmaco-01", "2012-202": "farmaco-03", "2012-233": "farmaco-03",
-  "2013-190": "farmaco-04", "2013-191": "farmaco-04", "2013-213": "farmaco-09", "2013-220": "farmaco-06",
-  "2013-221": "farmaco-07", "2013-222": "farmaco-01", "2013-224": "farmaco-08", "2013-225": "farmaco-06",
+  "2009-040": "farmaco-09",
+  "2009-070": "farmaco-09",
+  "2009-202": "farmaco-04",
+  "2009-207": "farmaco-04",
+  "2009-221": "farmaco-01",
+  "2009-222": "farmaco-03",
+  "2009-223": "farmaco-05",
+  "2009-225": "farmaco-03",
+  "2010-112": "farmaco-07",
+  "2010-123": "farmaco-08",
+  "2010-187": "farmaco-04",
+  "2010-192": "farmaco-04",
+  "2010-202": "farmaco-03",
+  "2010-204": "farmaco-08",
+  "2010-205": "farmaco-01",
+  "2011-127": "farmaco-07",
+  "2011-188": "farmaco-04",
+  "2011-198": "farmaco-01",
+  "2011-199": "farmaco-03",
+  "2011-200": "farmaco-06",
+  "2011-201": "farmaco-08",
+  "2011-202": "farmaco-03",
+  "2012-129": "farmaco-03",
+  "2012-199": "farmaco-01",
+  "2012-202": "farmaco-03",
+  "2012-233": "farmaco-03",
+  "2013-190": "farmaco-04",
+  "2013-191": "farmaco-04",
+  "2013-213": "farmaco-09",
+  "2013-220": "farmaco-06",
+  "2013-221": "farmaco-07",
+  "2013-222": "farmaco-01",
+  "2013-224": "farmaco-08",
+  "2013-225": "farmaco-06",
   "2013-235": "farmaco-07",
-  "2014-042": "farmaco-07", "2014-043": "farmaco-01", "2014-044": "farmaco-01", "2014-045": "farmaco-07",
-  "2014-046": "farmaco-09", "2014-063": "farmaco-03", "2014-084": "farmaco-03", "2014-202": "farmaco-04",
+  "2014-042": "farmaco-07",
+  "2014-043": "farmaco-01",
+  "2014-044": "farmaco-01",
+  "2014-045": "farmaco-07",
+  "2014-046": "farmaco-09",
+  "2014-063": "farmaco-03",
+  "2014-084": "farmaco-03",
+  "2014-202": "farmaco-04",
   "2014-203": "farmaco-04",
-  "2015-206": "farmaco-03", "2015-208": "farmaco-05", "2015-209": "farmaco-01", "2015-210": "farmaco-07",
-  "2016-006": "farmaco-03", "2016-035": "farmaco-07", "2016-037": "farmaco-08", "2016-038": "farmaco-05",
-  "2017-036": "farmaco-05", "2017-037": "farmaco-02", "2017-038": "farmaco-07", "2017-039": "farmaco-08",
-  "2017-040": "farmaco-03", "2017-116": "farmaco-04", "2017-117": "farmaco-04", "2017-119": "farmaco-04",
-  "2017-125": "farmaco-05", "2017-126": "farmaco-05", "2017-127": "farmaco-05", "2017-142": "farmaco-07",
-  "2017-185": "farmaco-03", "2017-235": "farmaco-01",
-  "2018-041": "farmaco-03", "2018-042": "farmaco-01", "2018-043": "farmaco-02", "2018-044": "farmaco-06",
-  "2018-065": "farmaco-06", "2018-216": "farmaco-05",
-  "2019-007": "farmaco-07", "2019-040": "farmaco-08", "2019-041": "farmaco-06", "2019-042": "farmaco-03",
-  "2019-043": "farmaco-02", "2019-124": "farmaco-05", "2019-132": "farmaco-05", "2019-157": "farmaco-03",
-  "2019-183": "farmaco-08", "2019-219": "farmaco-05",
-  "2020-038": "farmaco-03", "2020-039": "farmaco-09", "2020-040": "farmaco-08", "2020-041": "farmaco-01",
-  "2020-088": "farmaco-08", "2020-090": "farmaco-03", "2020-180": "farmaco-09",
-  "2021-048": "farmaco-04", "2021-051": "farmaco-06", "2021-055": "farmaco-02", "2021-056": "farmaco-02",
-  "2021-126": "farmaco-01", "2021-127": "farmaco-07", "2021-184": "farmaco-01",
-  "2022-051": "farmaco-09", "2022-052": "farmaco-08", "2022-053": "farmaco-03", "2022-054": "farmaco-09",
-  "2022-055": "farmaco-09", "2022-056": "farmaco-06", "2022-159": "farmaco-07",
-  "2023-050": "farmaco-09", "2023-054": "farmaco-01", "2023-055": "farmaco-07", "2023-056": "farmaco-08",
-  "2023-057": "farmaco-09", "2023-092": "farmaco-08",
-  "2024-049": "farmaco-04", "2024-050": "farmaco-04", "2024-051": "farmaco-03", "2024-052": "farmaco-08",
+  "2015-206": "farmaco-03",
+  "2015-208": "farmaco-05",
+  "2015-209": "farmaco-01",
+  "2015-210": "farmaco-07",
+  "2016-006": "farmaco-03",
+  "2016-035": "farmaco-07",
+  "2016-037": "farmaco-08",
+  "2016-038": "farmaco-05",
+  "2017-036": "farmaco-05",
+  "2017-037": "farmaco-02",
+  "2017-038": "farmaco-07",
+  "2017-039": "farmaco-08",
+  "2017-040": "farmaco-03",
+  "2017-116": "farmaco-04",
+  "2017-117": "farmaco-04",
+  "2017-119": "farmaco-04",
+  "2017-125": "farmaco-05",
+  "2017-126": "farmaco-05",
+  "2017-127": "farmaco-05",
+  "2017-142": "farmaco-07",
+  "2017-185": "farmaco-03",
+  "2017-235": "farmaco-01",
+  "2018-041": "farmaco-03",
+  "2018-042": "farmaco-01",
+  "2018-043": "farmaco-02",
+  "2018-044": "farmaco-06",
+  "2018-065": "farmaco-06",
+  "2018-216": "farmaco-05",
+  "2019-007": "farmaco-07",
+  "2019-040": "farmaco-08",
+  "2019-041": "farmaco-06",
+  "2019-042": "farmaco-03",
+  "2019-043": "farmaco-02",
+  "2019-124": "farmaco-05",
+  "2019-132": "farmaco-05",
+  "2019-157": "farmaco-03",
+  "2019-183": "farmaco-08",
+  "2019-219": "farmaco-05",
+  "2020-038": "farmaco-03",
+  "2020-039": "farmaco-09",
+  "2020-040": "farmaco-08",
+  "2020-041": "farmaco-01",
+  "2020-088": "farmaco-08",
+  "2020-090": "farmaco-03",
+  "2020-180": "farmaco-09",
+  "2021-048": "farmaco-04",
+  "2021-051": "farmaco-06",
+  "2021-055": "farmaco-02",
+  "2021-056": "farmaco-02",
+  "2021-126": "farmaco-01",
+  "2021-127": "farmaco-07",
+  "2021-184": "farmaco-01",
+  "2022-051": "farmaco-09",
+  "2022-052": "farmaco-08",
+  "2022-053": "farmaco-03",
+  "2022-054": "farmaco-09",
+  "2022-055": "farmaco-09",
+  "2022-056": "farmaco-06",
+  "2022-159": "farmaco-07",
+  "2023-050": "farmaco-09",
+  "2023-054": "farmaco-01",
+  "2023-055": "farmaco-07",
+  "2023-056": "farmaco-08",
+  "2023-057": "farmaco-09",
+  "2023-092": "farmaco-08",
+  "2024-049": "farmaco-04",
+  "2024-050": "farmaco-04",
+  "2024-051": "farmaco-03",
+  "2024-052": "farmaco-08",
   "2024-209": "farmaco-08",
   "2025-046": "farmaco-03",
-  "2026-066": "farmaco-05", "2026-069": "farmaco-01", "2026-071": "farmaco-02"
+  "2026-066": "farmaco-05",
+  "2026-069": "farmaco-01",
+  "2026-071": "farmaco-02"
  }
 }
