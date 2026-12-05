@@ -27,12 +27,27 @@ input[type=search]{flex:1 1 200px;min-width:0;padding:9px 12px;border:1.5px soli
 .leyenda{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--acero);margin:0 0 10px}
 .leyenda i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:4px}
 #mapa{position:relative;width:100%;background:#fff;border:1px solid var(--linea);border-radius:14px;overflow:hidden}
-.g{position:absolute;border:2px solid #fff;overflow:hidden}
-.g>.gt{position:absolute;left:0;right:0;top:0;height:20px;padding:2px 6px;font:700 11.5px var(--texto);color:#fff;background:var(--tinta);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;z-index:1}
-.t{position:absolute;border:1px solid #fff;padding:3px 5px;font:500 11px/1.25 var(--texto);overflow:hidden;cursor:pointer;color:#04342C}
-.t:hover,.t:focus{outline:2px solid var(--tinta);outline-offset:-2px;z-index:2}
-.t.off{opacity:.18}
-.t b{font-weight:700}
+.t{position:absolute;border:2px solid #fff;border-radius:6px;padding:6px 7px;overflow:hidden;cursor:pointer;color:var(--tinta);display:flex;flex-direction:column;justify-content:space-between}
+.t:hover,.t:focus-visible{outline:3px solid var(--tinta);outline-offset:-3px;z-index:2}
+.t.off{opacity:.15}
+.t.sel{outline:3px solid var(--brasa);outline-offset:-3px}
+.t .nm{font:700 13.5px/1.2 var(--texto);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;hyphens:none;overflow-wrap:break-word}
+.t.as .nm{font:800 15px/1.15 var(--display)}
+.t .dt{font:600 12px/1.2 var(--texto);color:#2C3E50;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.t.pe{padding:4px 5px}.t.pe .nm{font-size:11.5px;-webkit-line-clamp:4}
+.migas{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+.migas button{border:1.5px solid var(--tinta);background:#fff;border-radius:999px;padding:7px 14px;font:600 13.5px var(--texto);cursor:pointer;color:var(--tinta)}
+.migas h2{font:800 20px/1.2 var(--display);margin:0}
+.migas span{font-size:13.5px;color:var(--acero)}
+#lista{margin-top:12px;background:#fff;border:1px solid var(--linea);border-radius:14px;overflow:hidden}
+#lista:empty{display:none}
+#lista h3{font:700 14px var(--texto);margin:0;padding:10px 14px;border-bottom:1px solid var(--linea);color:var(--acero)}
+.fila{display:grid;grid-template-columns:14px 1fr minmax(56px,92px) 34px;gap:10px;align-items:center;padding:10px 14px;border-bottom:1px solid #EEF2F5;cursor:pointer;font-size:14.5px;line-height:1.3}
+.fila:last-child{border-bottom:0}.fila.off{opacity:.3}.fila b{font-weight:700}.fila:hover,.fila:focus-visible{background:#F3F6F8;outline:none}
+.fila i{width:12px;height:12px;border-radius:3px}
+.fila small{display:block;color:var(--acero);font-size:12px}
+.barra-p{height:8px;background:#EEF2F5;border-radius:4px;overflow:hidden}.barra-p b{display:block;height:100%;background:var(--acero);border-radius:4px}
+.fila .v{font:600 13px var(--mono);text-align:right}
 #ficha{margin-top:16px}
 .card{background:#fff;border:1px solid var(--linea);border-radius:16px;padding:18px 18px 14px}
 .card h2{font:800 24px/1.15 var(--display);margin:2px 0 6px}
@@ -76,15 +91,22 @@ details.tj[open]{background:#fff;border:1.5px solid #5DCAA5}details.tj p{margin:
     <input type="search" id="busca" placeholder="Buscar tema: SIADH, ictus, Graves…" aria-label="Buscar tema">
   </div>
   <p class="leyenda" id="leyenda"></p>
+  <div class="migas" id="migas"></div>
   <div id="mapa" role="list" aria-label="Temas del MIR"><p class="vacio" style="padding:16px">Cargando el mapa…</p></div>
-  <section id="ficha" aria-live="polite"><p class="vacio">Toca un tema del mapa.</p></section>
+  <div id="lista"></div>
+  <section id="ficha" aria-live="polite"></section>
 </main>
 <script src="d3-hierarchy.min.js"></script>
 <script>
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const COL = {sube:'#5DCAA5', estable:'#D3D1C7', baja:'#F0997B', sin:'#E9E7E1', bajo:'#F7C1C1', medio:'#FAC775', alto:'#C0DD97'};
-let M = null, HIST = {}, modo = 'tend', sel = null;
+const COL = {sube:'#8FDCC2', estable:'#E4E1D8', baja:'#F6B49B', sin:'#E9E7E1', bajo:'#F7C1C1', medio:'#FAD48F', alto:'#C0DD97'};
+const FLE = {sube:'↑', estable:'', baja:'↓'};
+const CORTO = {digestivo:'Digestivo', neuro:'Neurología', infecciosas:'Infecciosas', gine:'Ginecología y Obstetricia', endocrino:'Endocrino', anestesia:'Anestesia y Urgencias',
+  preventiva:'Preventiva', estadistica:'Estadística', basicas:'Básicas', patologia:'Anatomía patológica', radio:'Radiología', inmuno:'Inmunología', bioetica:'Bioética',
+  trauma:'Traumatología', onco:'Oncología', orl:'ORL', oftalmo:'Oftalmología', farmaco:'Farmacología', hemato:'Hematología', derma:'Dermatología'};
+const corto = a => CORTO[a.id] || a.nombre;
+let M = null, HIST = {}, modo = 'tend', sel = null, asig = null, TOTY = [];
 
 /* respuestas guardadas por la app en este navegador (IndexedDB «oraculomir», solo lectura) */
 function leeHistorial() {
@@ -110,40 +132,94 @@ function dominio(t) {
   const n = ok + ko;
   return n ? {p: ok / n, n} : null;
 }
-function color(t) {
-  if (modo === 'tend') return COL[t.tendencia];
-  const d = dominio(t);
+/* agregados de una asignatura: tendencia por cuota del examen, igual que los temas */
+function datosAsig(a) {
+  if (a._d) return a._d;
+  const pa = M.anios.map((_, i) => a.temas.reduce((s, t) => s + t.por_anio[i], 0));
+  const cuota = (desde, hasta) => { let n = 0, d = 0; M.anios.forEach((y, i) => { if (y >= desde && y <= hasta) { n += pa[i]; d += TOTY[i]; } }); return d ? n / d : 0; };
+  const rec = cuota(2022, 2026), ant = cuota(2009, 2021), dif = (rec - ant) * 200;
+  const tend = rec >= ant * 1.25 && dif >= 1 ? 'sube' : rec <= ant * 0.8 && dif <= -1 ? 'baja' : 'estable';
+  return (a._d = {tend, sube: a.temas.filter(t => t.tendencia === 'sube').length, baja: a.temas.filter(t => t.tendencia === 'baja').length,
+    ids: a.temas.flatMap(t => t.ids)});
+}
+function color(x) {
+  const tend = x.temas ? datosAsig(x).tend : x.tendencia;
+  if (modo === 'tend') return COL[tend];
+  const d = dominio(x.temas ? {ids: datosAsig(x).ids} : x);
   return !d ? COL.sin : d.p < .5 ? COL.bajo : d.p < .75 ? COL.medio : COL.alto;
 }
 function leyenda() {
   const it = modo === 'tend'
-    ? [['sube','Sube en 2022-2026'],['estable','Estable'],['baja','Baja']]
+    ? [['sube','↑ Sube en 2022-2026'],['estable','Estable'],['baja','↓ Baja']]
     : [['sin','Sin responder'],['bajo','Menos del 50 %'],['medio','50-75 %'],['alto','Más del 75 %']];
   const resp = Object.keys(HIST).length;
   $('leyenda').innerHTML = it.map(([k, l]) => `<span><i style="background:${COL[k]}"></i>${l}</span>`).join('') +
-    '<span>· Tamaño = preguntas previstas en 2027</span>' +
+    `<span>· ${$('mapa').clientWidth < 600 ? 'Barra' : 'Tamaño'} = preguntas previstas en 2027</span>` +
     (modo === 'dom' ? `<span>· ${resp ? resp + ' preguntas respondidas en la app' : 'Aún no has respondido preguntas en la app de este navegador'}</span>` : '');
 }
+function teselas(items, W, H) {
+  const raiz = d3.hierarchy({children: items}).sum(d => d.v ? Math.max(d.v, 0.15) : 0).sort((x, y) => y.value - x.value);
+  d3.treemap().tile(d3.treemapSquarify.ratio(1.3)).size([W, H]).paddingInner(3).paddingOuter(3).round(true)(raiz);
+  return raiz.leaves();
+}
+function fila(t, max) {
+  const d = dominio(t);
+  return `<div class="fila" role="listitem" tabindex="0" data-id="${t.id}"><i style="background:${color(t)}"></i>
+    <span>${FLE[t.tendencia] ? FLE[t.tendencia] + ' ' : ''}${esc(t.nombre)}<small>${t.preguntas} preguntas en 18 exámenes${d ? ` · tu acierto ${Math.round(d.p * 100)} %` : ''}</small></span>
+    <span class="barra-p" aria-hidden="true"><b style="width:${Math.round(100 * t.prevision / max)}%"></b></span><span class="v">${t.prevision.toFixed(1)}</span></div>`;
+}
 function dibuja() {
-  const el = $('mapa'), W = el.clientWidth, H = Math.max(520, Math.round(W * (W < 600 ? 1.9 : 0.75)));
-  el.style.height = H + 'px';
-  const raiz = d3.hierarchy({children: M.asignaturas.map(a => ({a, children: a.temas.map(t => ({t, a}))}))})
-    .sum(d => d.t ? Math.max(d.t.prevision, 0.05) : 0).sort((x, y) => y.value - x.value);
-  d3.treemap().size([W, H]).paddingTop(d => d.depth === 1 ? 20 : 0).paddingInner(1).round(true)(raiz);
-  const q = $('busca').value.trim().toLowerCase();
+  const el = $('mapa'), W = el.clientWidth, movil = W < 600, q = $('busca').value.trim().toLowerCase();
+  const casa = t => !q || (t.nombre + ' ' + t.resumen + ' ' + t.hechos.map(x => x.texto).join(' ')).toLowerCase().includes(q);
+  const A = asig && M.asignaturas.find(x => x.id === asig);
   let h = '';
-  for (const g of raiz.children) {
-    const a = g.data.a;
-    h += `<div class="g" style="left:${g.x0}px;top:${g.y0}px;width:${g.x1 - g.x0}px;height:${g.y1 - g.y0}px"><div class="gt" title="${esc(a.nombre)}">${esc(a.nombre)} · ${a.prevision.toFixed(0)}</div></div>`;
-    for (const n of g.children) {
-      const t = n.data.t, w = n.x1 - n.x0, hh = n.y1 - n.y0;
-      const hit = !q || (t.nombre + ' ' + t.resumen + ' ' + t.hechos.map(x => x.texto).join(' ')).toLowerCase().includes(q);
-      const txt = w > 46 && hh > 22 ? `<b>${esc(t.nombre)}</b>${hh > 40 ? '<br>' + t.prevision.toFixed(1) : ''}` : '';
-      h += `<div class="t${hit ? '' : ' off'}" role="listitem" tabindex="0" data-id="${t.id}" title="${esc(t.nombre)} · ${t.prevision.toFixed(1)} previstas" style="left:${n.x0}px;top:${n.y0}px;width:${w}px;height:${hh}px;background:${color(t)}">${txt}</div>`;
+  if (!A) {
+    $('migas').innerHTML = '<span>Toca una asignatura para ver sus temas.</span>';
+    if (movil) {   /* en el móvil, las 29 asignaturas como barras: se leen mejor que un mosaico estrecho */
+      el.style.height = 'auto';
+      const as = [...M.asignaturas].sort((x, y) => y.prevision - x.prevision), max = as[0].prevision;
+      el.innerHTML = as.map(a => { const dd = datosAsig(a), hit = !q || a.temas.some(casa);
+        return `<div class="fila${hit ? '' : ' off'}" role="listitem" tabindex="0" data-a="${a.id}"><i style="background:${color(a)}"></i>
+          <span><b>${FLE[dd.tend] ? FLE[dd.tend] + ' ' : ''}${esc(corto(a))}</b><small>${a.temas.length} temas · ${dd.sube} suben, ${dd.baja} bajan</small></span>
+          <span class="barra-p" aria-hidden="true"><b style="width:${Math.round(100 * a.prevision / max)}%"></b></span><span class="v">${a.prevision.toFixed(1)}</span></div>`; }).join('');
+    } else {
+    const H = Math.round(W * 0.56); el.style.height = H + 'px';
+    for (const n of teselas(M.asignaturas.map(a => ({a, v: a.prevision})), W, H)) {
+      const a = n.data.a, w = n.x1 - n.x0, hh = n.y1 - n.y0, dd = datosAsig(a), hit = !q || a.temas.some(casa);
+      const grande = w > 70 && hh > 44;
+      const det = `${a.prevision.toFixed(0)} previstas · ${a.temas.length} temas`;
+      h += `<div class="t as${grande ? '' : ' pe'}${hit ? '' : ' off'}" role="listitem" tabindex="0" data-a="${a.id}" title="${esc(a.nombre)} · ${det}" style="left:${n.x0}px;top:${n.y0}px;width:${w}px;height:${hh}px;background:${color(a)}">
+        ${w > 44 && hh > 26 ? `<span class="nm">${FLE[dd.tend] ? FLE[dd.tend] + ' ' : ''}${esc(corto(a))}</span>` : ''}${grande && hh > 62 ? `<span class="dt">${det}</span>` : ''}</div>`;
     }
+    el.innerHTML = h;
+    }
+    if (q) {
+      const res = M.asignaturas.flatMap(a => a.temas.filter(casa)).sort((x, y) => y.prevision - x.prevision).slice(0, 40);
+      const max = Math.max(...res.map(t => t.prevision), 1);
+      $('lista').innerHTML = `<h3>${res.length ? res.length + ' temas contienen «' + esc(q) + '»' : 'Ningún tema contiene «' + esc(q) + '»'}</h3>` + res.map(t => fila(t, max)).join('');
+    } else {
+      const top = M.asignaturas.flatMap(a => a.temas).sort((x, y) => y.prevision - x.prevision).slice(0, 15);
+      const max = top[0].prevision;
+      $('lista').innerHTML = '<h3>Los 15 temas con más preguntas previstas en 2027</h3>' + top.map(t => fila(t, max)).join('');
+    }
+    return;
+  }
+  const dd = datosAsig(A);
+  $('migas').innerHTML = `<button id="volver">← Todas las asignaturas</button><h2>${esc(A.nombre)}</h2><span>${A.prevision.toFixed(1)} preguntas previstas · ${A.temas.length} temas · ${dd.sube} suben, ${dd.baja} bajan</span>`;
+  $('volver').onclick = () => { asig = null; history.replaceState(null, '', location.pathname); dibuja(); $('migas').scrollIntoView({block: 'nearest'}); };
+  const ts = [...A.temas].sort((x, y) => y.prevision - x.prevision), max = ts[0].prevision;
+  if (movil) { el.style.height = 'auto'; el.innerHTML = ts.map(t => fila(t, max)).join(''); $('lista').innerHTML = ''; return; }
+  const H = Math.round(W * 0.5); el.style.height = H + 'px';
+  for (const n of teselas(A.temas.map(t => ({t, v: t.prevision})), W, H)) {
+    const t = n.data.t, w = n.x1 - n.x0, hh = n.y1 - n.y0;
+    const pequeña = w < 90 || hh < 50;
+    h += `<div class="t${pequeña ? ' pe' : ''}${casa(t) ? '' : ' off'}${t.id === sel ? ' sel' : ''}" role="listitem" tabindex="0" data-id="${t.id}" title="${esc(t.nombre)} · ${t.prevision.toFixed(1)} previstas" style="left:${n.x0}px;top:${n.y0}px;width:${w}px;height:${hh}px;background:${color(t)}">
+      ${w > 40 && hh > 24 ? `<span class="nm">${FLE[t.tendencia] ? FLE[t.tendencia] + ' ' : ''}${esc(t.nombre)}</span>` : ''}${!pequeña && hh > 64 ? `<span class="dt">${t.prevision.toFixed(1)} previstas</span>` : ''}</div>`;
   }
   el.innerHTML = h;
+  $('lista').innerHTML = `<h3>Temas de ${esc(A.nombre)}, de más a menos preguntas previstas</h3>` + ts.map(t => fila(t, max)).join('');
 }
+function abreAsig(id) { asig = id; sel = null; $('ficha').innerHTML = ''; history.replaceState(null, '', '#' + id); dibuja(); $('migas').scrollIntoView({behavior: 'smooth', block: 'start'}); }
 function tira(pa) {
   const pal = ['#E9E7E1','#9FE1CB','#5DCAA5','#1D9E75','#0F6E56'], w = 22, g = 3;
   let s = `<svg width="${pa.length * (w + g)}" height="40" role="img" aria-label="Preguntas por año, 2009 a 2026">`;
@@ -168,6 +244,8 @@ function ficha(id) {
   for (const x of M.asignaturas) for (const y of x.temas) if (y.id === id) { t = y; a = x; }
   if (!t) return;
   sel = id;
+  if (asig !== a.id) { asig = a.id; dibuja(); }
+  history.replaceState(null, '', '#' + id);
   const d = dominio(t), cita = q => `${q.slice(0, 4)}·${+q.slice(5)}`;
   $('ficha').innerHTML = `<article class="card">
     <p class="meta">${esc(a.nombre)}</p>
@@ -191,8 +269,9 @@ function modoColor(m) {
   modo = m; $('cTend').setAttribute('aria-pressed', m === 'tend'); $('cDom').setAttribute('aria-pressed', m === 'dom');
   leyenda(); dibuja();
 }
-$('mapa').addEventListener('click', e => { const t = e.target.closest('.t'); if (t) ficha(t.dataset.id); });
-$('mapa').addEventListener('keydown', e => { const t = e.target.closest('.t'); if (t && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); ficha(t.dataset.id); } });
+const clic = e => { const t = e.target.closest('[data-id],[data-a]'); if (!t) return; t.dataset.a ? abreAsig(t.dataset.a) : ficha(t.dataset.id); };
+const tecla = e => { if (e.key === 'Enter' || e.key === ' ') { const t = e.target.closest('[data-id],[data-a]'); if (t) { e.preventDefault(); clic(e); } } };
+for (const id of ['mapa', 'lista']) { $(id).addEventListener('click', clic); $(id).addEventListener('keydown', tecla); }
 $('cTend').onclick = () => modoColor('tend');
 $('cDom').onclick = () => modoColor('dom');
 $('busca').addEventListener('input', dibuja);
@@ -203,9 +282,13 @@ let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(dib
   } catch { $('mapa').innerHTML = '<p class="vacio" style="padding:16px">No se pudo cargar el temario. Recarga la página.</p>'; return; }
   if (!window.d3) { $('mapa').innerHTML = '<p class="vacio" style="padding:16px">No se pudo cargar el dibujo del mapa. Recarga la página.</p>'; return; }
   $('firma').textContent = M.firma;
-  $('sub').textContent = `El temario que dibujan 18 exámenes oficiales (2009-2026): ${M.total_temas} temas en ${M.asignaturas.length} asignaturas. El tamaño de cada bloque son las preguntas previstas en 2027. Toca un tema para ver lo que pregunta el MIR.`;
+  $('sub').textContent = `El temario que dibujan 18 exámenes oficiales (2009-2026): ${M.total_temas} temas en ${M.asignaturas.length} asignaturas. El tamaño de cada bloque son las preguntas previstas en 2027. Toca una asignatura y después un tema.`;
+  addEventListener('resize', leyenda);
+  TOTY = M.anios.map((_, i) => M.asignaturas.reduce((s, a) => s + a.temas.reduce((u, t) => u + t.por_anio[i], 0), 0));
+  const h = location.hash.slice(1);
+  if (M.asignaturas.some(a => a.id === h)) asig = h;
   leyenda(); dibuja();
-  const h = location.hash.slice(1); if (h) ficha(h);
+  if (h && !asig) ficha(h);
 })();
 </script>
 </body>
