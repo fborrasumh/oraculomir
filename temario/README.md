@@ -251,6 +251,16 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Trombofilia y anticoagulación](hemato/hemato-14.md) · 9 preguntas · 0.2 previstas
 - [Transfusión y trasplante de progenitores hematopoyéticos](hemato/hemato-15.md) · 11 preguntas · 0.5 previstas
 
+## Dermatología · 5.8 preguntas previstas en 2027
+
+- [Psoriasis y liquen plano](derma/derma-01.md) · 8 preguntas · 0.6 previstas
+- [Eccemas, urticaria y toxicodermias](derma/derma-02.md) · 14 preguntas · 0.9 previstas
+- [Enfermedades ampollosas, porfirias y conectivopatías](derma/derma-03.md) · 11 preguntas · 0.6 previstas
+- [Infecciones cutáneas e ITS](derma/derma-04.md) · 14 preguntas · 1.4 previstas
+- [Tumores cutáneos no melanoma y lesiones premalignas](derma/derma-05.md) · 14 preguntas · 0.8 previstas
+- [Melanoma](derma/derma-06.md) · 6 preguntas · 0.4 previstas
+- [Anejos, piel en enfermedades sistémicas y miscelánea](derma/derma-07.md) · 18 preguntas · 1.1 previstas
+
 ## Estadística y Epidemiología · 4.2 preguntas previstas en 2027
 
 - [Variables, estadística descriptiva y muestreo](estadistica/estadistica-01.md) · 7 preguntas · 0.1 previstas
