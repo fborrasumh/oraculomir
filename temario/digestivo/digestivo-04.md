@@ -30,5 +30,63 @@ flowchart TD
   C --> F["Sin terapia endoscópica"]
 ```
 
+## Desarrollo
+
+### Manejo inicial
+
+- Lo primero es la estabilización hemodinámica: dos vías gruesas y reposición de volumen.
+- La transfusión es restrictiva. Se transfunde con hemoglobina menor de 7 g/dl, o de 8 g/dl con cardiopatía.
+- Las escalas de Glasgow-Blatchford y Rockall estratifican el riesgo.
+- La endoscopia precoz, en las primeras 24 horas, diagnostica y trata.
+
+### Clasificación de Forrest
+
+- Forrest Ia y Ib: sangrado activo en chorro o en babeo.
+- Forrest IIa: vaso visible. Forrest IIb: coágulo adherido.
+- Forrest IIc: manchas planas pigmentadas. Forrest III: base de fibrina limpia.
+- Sangrado activo, vaso visible y coágulo adherido tienen alto riesgo de recidiva. Reciben tratamiento endoscópico.
+- La base limpia y las manchas planas no necesitan terapia endoscópica.
+
+### Tratamiento endoscópico y médico
+
+- La adrenalina sola es insuficiente. Se combina con clips o termocoagulación.
+- Tras la hemostasia, el IBP intravenoso a dosis altas reduce la recidiva.
+- Si la úlcera recidiva, se repite la endoscopia.
+- Si falla la segunda endoscopia, se recurre a embolización arterial o cirugía.
+- La úlcera de cara posterior del bulbo puede erosionar la arteria gastroduodenal.
+
+### Hemorragia baja
+
+- La causa más frecuente en ancianos es la diverticular, seguida de la angiodisplasia.
+- En el paciente inestable no se insiste en preparar el colon. Se busca el origen con angio-TC o gastroscopia.
+- El divertículo con sangrado activo se trata por vía endoscópica.
+- En el niño o joven, el divertículo de Meckel con mucosa gástrica ectópica se detecta con gammagrafía con pertecnetato-99mTc.
+
+### Hemorragia de origen oscuro y anemia ferropénica
+
+- La anemia ferropénica sin causa en la gastroscopia exige colonoscopia completa.
+- Si gastroscopia y colonoscopia son normales, el siguiente paso es la cápsula endoscópica.
+- La enteroscopia de doble balón permite tratar las lesiones del intestino delgado.
+
+## Novedades que aún no han caído
+
+- La actualización ESGE 2021 usa la escala de Glasgow-Blatchford para identificar pacientes de bajo riesgo tratables sin ingreso. También aplica un umbral restrictivo de transfusión. <sub>([ESGE 2021 · Guía de hemorragia digestiva alta no varicosa (registro de la Universidad de Leiden)](https://scholarlypublications.universiteitleiden.nl/access/item%3A3196130/view))</sub>
+- La ESGE 2021 recomienda endoscopia en las primeras 24 horas y considera el clip sobre endoscopio (OTSC) en la úlcera que resangra. <sub>([ESGE 2021 · Guía de hemorragia digestiva alta no varicosa (registro de la Universidad de Leiden)](https://scholarlypublications.universiteitleiden.nl/access/item%3A3196130/view))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>¿Qué estigmas de úlcera exigen tratamiento endoscópico?</summary>Sangrado activo, vaso visible y coágulo adherido.</details>
+
+<details><summary>¿Qué combinación se usa en la terapia endoscópica de la úlcera?</summary>Adrenalina más clips.</details>
+
+<details><summary>¿Qué fármaco se da tras la hemostasia endoscópica?</summary>IBP intravenoso a dosis altas.</details>
+
+<details><summary>Anemia con gastroscopia y colonoscopia normales: ¿siguiente prueba?</summary>Cápsula endoscópica.</details>
+
+<details><summary>¿Qué prueba detecta un divertículo de Meckel sangrante?</summary>Gammagrafía con pertecnetato-99mTc.</details>
+
+<details><summary>¿Qué escala usa la ESGE 2021 para el alta sin ingreso?</summary>Glasgow-Blatchford.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

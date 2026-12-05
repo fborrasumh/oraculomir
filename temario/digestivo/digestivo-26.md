@@ -21,5 +21,64 @@ Laparoscopia, heridas quirúrgicas, trauma, esplenectomía, porfiria y otros tem
 - Graves con oftalmopatía grave que rechaza radioyodo: tiroidectomía total. <sub>(1×: 2022·142)</sub>
 - El mixoma odontogénico requiere resección parcial o marginal. <sub>(1×: 2018·124)</sub>
 
+## Desarrollo
+
+### Clasificación de las heridas quirúrgicas
+
+- Clase I, limpia: sin apertura de tracto digestivo, respiratorio ni urinario.
+- Clase II, limpia-contaminada: apertura controlada de esos tractos.
+- Clase III, contaminada: enterotomía con vertido, inflamación aguda no purulenta o herida traumática reciente.
+- Clase IV, sucia: pus, víscera perforada o herida traumática antigua.
+
+### Porfiria aguda intermitente
+
+- Es un déficit de porfobilinógeno desaminasa con herencia autosómica dominante.
+- Da dolor abdominal intenso, clínica neuropsiquiátrica, hiponatremia y orina oscura.
+- Se diagnostica con porfobilinógeno y ALA elevados en orina.
+- La crisis se trata con hemina (hemarginato) y glucosa intravenosos.
+- La desencadenan la fase lútea, los fármacos inductores, el ayuno y las infecciones. La dieta pobre en proteínas no.
+
+### Laparoscopia
+
+- El gas más usado para el neumoperitoneo es el CO2.
+- El CO2 es poco combustible y se absorbe rápido.
+- Las complicaciones del acceso son lesiones vasculares, viscerales y embolia gaseosa.
+- El íleo paralítico no es una complicación del acceso laparoscópico.
+
+### Trauma y esplenectomía
+
+- En el traumatismo hepático, la inestabilidad hemodinámica indica cirugía.
+- El paciente estable se trata de forma conservadora o con embolización.
+- Antes de una esplenectomía programada se vacuna frente a neumococo, meningococo y Haemophilus.
+- La vacunación se hace al menos 2 semanas antes de la cirugía.
+
+### Miscelánea
+
+- La disfagia neurológica con necesidad de nutrición prolongada requiere gastrostomía.
+- El síndrome de Wilkie es la compresión del duodeno por la arteria mesentérica superior. Se trata con duodenoyeyunostomía.
+- El ligamento de Treitz marca la unión duodenoyeyunal.
+- El Graves con oftalmopatía grave que rechaza radioyodo se trata con tiroidectomía total.
+- El mixoma odontogénico requiere resección parcial o marginal.
+
+## Novedades que aún no han caído
+
+- La actualización AGA 2023 diagnostica la porfiria aguda hepática con PBG y ALA en orina aislada, corregidos por creatinina. No necesita orina de 24 horas. <sub>([AGA 2023 · Clinical Practice Update sobre porfirias hepáticas agudas](https://pmc.ncbi.nlm.nih.gov/articles/PMC10335308))</sub>
+- La AGA 2023 trata la crisis con hemina y carga de glucosa intravenosas. Propone givosiran o hemina como profilaxis con 4 o más crisis al año. <sub>([AGA 2023 · Clinical Practice Update sobre porfirias hepáticas agudas](https://pmc.ncbi.nlm.nih.gov/articles/PMC10335308))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>Enterotomía o inflamación aguda no purulenta: ¿qué clase de herida es?</summary>Contaminada, clase III.</details>
+
+<details><summary>¿Cómo se diagnostica la porfiria aguda?</summary>Porfobilinógeno y ALA elevados en orina.</details>
+
+<details><summary>¿Tratamiento de la crisis porfírica?</summary>Glucosa y hemarginato intravenosos.</details>
+
+<details><summary>¿Qué gas se usa para el neumoperitoneo?</summary>CO2.</details>
+
+<details><summary>¿Cuándo se vacuna antes de una esplenectomía programada?</summary>Al menos 2 semanas antes.</details>
+
+<details><summary>¿Qué fármaco propone la AGA 2023 para prevenir crisis porfíricas recurrentes?</summary>Givosiran.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

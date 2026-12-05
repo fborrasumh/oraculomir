@@ -34,5 +34,64 @@ flowchart TD
   D --> G["Tratamiento sistémico"]
 ```
 
+## Desarrollo
+
+### Diagnóstico del hepatocarcinoma
+
+- Aparece sobre todo en cirróticos. Su incidencia seguirá aumentando por la esteatosis metabólica.
+- Al cirrótico se le hace ecografía cada 6 meses como cribado.
+- En el cirrótico, el diagnóstico es radiológico con TC o RM dinámica.
+- El patrón típico es captación arterial con lavado en fase venosa o tardía.
+- Tras el diagnóstico se hace estudio de extensión. La biopsia solo se pide si la imagen no es típica.
+
+### Tratamiento según el estadio BCLC
+
+- Nódulo único sin hipertensión portal y función preservada: resección hepática.
+- Con hipertensión portal o Child B, el tumor pequeño se trata con ablación percutánea o trasplante.
+- Estadio intermedio multinodular: quimioembolización transarterial.
+- Invasión portal o metástasis con buena función: tratamiento sistémico.
+- Estadio terminal: tratamiento de soporte.
+
+### Trasplante hepático
+
+- En el hepatocarcinoma se usa dentro de los criterios de Milán: nódulo único de hasta 5 cm, o hasta 3 nódulos de 3 cm o menos.
+- El MELD prioriza la lista de espera. Usa bilirrubina, INR y creatinina, no hemoglobina.
+- La trombosis de la arteria hepática causa isquemia biliar extensa. Suele requerir retrasplante.
+
+### Lesiones hepáticas benignas
+
+- El hemangioma es el tumor benigno hepático más frecuente.
+- El hemangioma gigante puede causar síndrome de Kasabach-Merritt: trombopenia y coagulopatía de consumo.
+- La hiperplasia nodular focal tiene cicatriz central. Contiene hepatocitos, conductos biliares y otras células.
+- El adenoma se asocia a anticonceptivos. Puede sangrar o malignizarse.
+
+### Absceso hepático
+
+- El piógeno suele tener origen biliar.
+- Da fiebre con escalofríos y una lesión hipodensa en la TC.
+- Se trata con antibiótico y drenaje percutáneo.
+- El absceso amebiano responde a metronidazol.
+
+## Novedades que aún no han caído
+
+- La actualización BCLC 2022 mantiene atezolizumab con bevacizumab como primera línea preferida del estadio C. Añade durvalumab con tremelimumab como alternativa. <sub>([BCLC 2022 · Actualización de la estrategia de pronóstico y tratamiento (J Hepatol)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8866082/))</sub>
+- En la BCLC 2022, sorafenib y lenvatinib quedan como opciones cuando la inmunoterapia está contraindicada. Esto cambia la respuesta antigua de sorafenib en primera línea. <sub>([BCLC 2022 · Actualización de la estrategia de pronóstico y tratamiento (J Hepatol)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8866082/))</sub>
+- La BCLC 2022 subdivide el estadio intermedio B en tres grupos: candidatos a trasplante ampliado, a quimioembolización o a tratamiento sistémico. <sub>([BCLC 2022 · Actualización de la estrategia de pronóstico y tratamiento (J Hepatol)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8866082/))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>¿Qué patrón de imagen diagnostica el hepatocarcinoma en el cirrótico?</summary>Captación arterial y lavado venoso.</details>
+
+<details><summary>Hepatocarcinoma único, Child A sin hipertensión portal: ¿tratamiento?</summary>Resección hepática.</details>
+
+<details><summary>Hepatocarcinoma único de 3 cm, Child B con varices: ¿tratamiento?</summary>Ablación percutánea.</details>
+
+<details><summary>¿Qué variables usa el MELD?</summary>Bilirrubina, INR y creatinina.</details>
+
+<details><summary>¿Qué complicación da el hemangioma gigante?</summary>Síndrome de Kasabach-Merritt.</details>
+
+<details><summary>¿Primera línea sistémica preferida del hepatocarcinoma avanzado según BCLC 2022?</summary>Atezolizumab con bevacizumab.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._
