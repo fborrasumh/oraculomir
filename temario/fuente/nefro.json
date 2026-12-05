@@ -1,0 +1,1009 @@
+{
+ "asig": "nefro",
+ "temas": [
+  {
+   "id": "nefro-01",
+   "nombre": "Fisiología renal",
+   "resumen": "Hemodinámica glomerular, autorregulación y transporte tubular de sodio. El MIR pregunta sobre todo la acción de la angiotensina II.",
+   "hechos": [
+    {
+     "texto": "La angiotensina II contrae sobre todo la arteriola eferente y eleva la presión hidrostática glomerular.",
+     "preguntas": [
+      "2015-213",
+      "2018-048",
+      "2024-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El FG se autorregula: los cambios de presión arterial no cambian el FG en la misma proporción.",
+     "preguntas": [
+      "2024-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la deshidratación se activa el sistema renina-angiotensina-aldosterona, sube la ADH y aumenta la secreción renal de potasio.",
+     "preguntas": [
+      "2024-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El asa ascendente de Henle reabsorbe sodio sin agua.",
+     "preguntas": [
+      "2023-032",
+      "2017-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un aumento del potasio plasmático aumenta la reabsorción de sodio en la nefrona distal.",
+     "preguntas": [
+      "2012-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El FG aumenta cuando baja la concentración de proteínas plasmáticas.",
+     "preguntas": [
+      "2014-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El óxido nítrico endotelial reduce la resistencia vascular y aumenta el FG.",
+     "preguntas": [
+      "2022-029"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "nefro-02",
+   "nombre": "Equilibrio ácido-base",
+   "resumen": "Clasificación de las acidosis metabólicas por anión gap y trastornos mixtos. El MIR pregunta casi siempre la diarrea como acidosis con anión gap normal.",
+   "hechos": [
+    {
+     "texto": "La diarrea causa acidosis metabólica con anión gap normal.",
+     "preguntas": [
+      "2011-104",
+      "2020-114",
+      "2024-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cetoacidosis, la acidosis láctica por metformina y el metanol causan acidosis con anión gap elevado.",
+     "preguntas": [
+      "2024-141",
+      "2011-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ERC avanzada causa acidosis metabólica con anión gap aumentado.",
+     "preguntas": [
+      "2014-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aporte masivo de suero salino isotónico causa acidosis metabólica hiperclorémica.",
+     "preguntas": [
+      "2019-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sepsis puede asociar acidosis metabólica con anión gap elevado y alcalosis respiratoria.",
+     "preguntas": [
+      "2009-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipercapnia se debe a hipoventilación, no a un aumento de la producción de CO2.",
+     "preguntas": [
+      "2015-098"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "flowchart TD\n  A[\"Acidosis metabólica\"] --> B[\"Anión gap normal\"]\n  A --> C[\"Anión gap elevado\"]\n  B --> D[\"Diarrea\"]\n  B --> E[\"Suero salino masivo\"]\n  C --> F[\"Cetoacidosis\"]\n  C --> G[\"Láctica, metformina\"]\n  C --> H[\"Metanol\"]\n  C --> I[\"ERC avanzada\"]"
+  },
+  {
+   "id": "nefro-03",
+   "nombre": "Sodio y agua",
+   "resumen": "Hiponatremias, hipernatremia y diabetes insípida nefrogénica. El MIR pregunta sobre todo los criterios del SIADH.",
+   "hechos": [
+    {
+     "texto": "El SIADH cursa con hiponatremia, osmolalidad plasmática baja y osmolalidad urinaria inapropiadamente alta, mayor de 100.",
+     "preguntas": [
+      "2025-132",
+      "2024-166",
+      "2011-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el SIADH el paciente está euvolémico y el sodio urinario es alto, mayor de 40 mEq/l.",
+     "preguntas": [
+      "2011-228",
+      "2012-106",
+      "2024-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las tiazidas causan hiponatremia.",
+     "preguntas": [
+      "2026-141",
+      "2013-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiperglucemia causa hiponatremia con osmolalidad plasmática alta.",
+     "preguntas": [
+      "2009-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La urea oral trata la hiponatremia hipotónica euvolémica.",
+     "preguntas": [
+      "2020-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La polidipsia primaria puede causar hiponatremia grave con crisis convulsivas.",
+     "preguntas": [
+      "2023-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tuberculosis es una causa pulmonar de SIADH.",
+     "preguntas": [
+      "2011-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El litio causa diabetes insípida nefrogénica por descenso de acuaporina-2. Es su forma renal más frecuente.",
+     "preguntas": [
+      "2018-132",
+      "2020-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipernatremia por deshidratación con hipotensión se trata con suero hiposalino al 0,45 %.",
+     "preguntas": [
+      "2012-107"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "flowchart TD\n  A[\"Hiponatremia\"] --> B[\"Osmolalidad plasmática alta\"]\n  B --> C[\"Hiperglucemia\"]\n  A --> D[\"Osmolalidad plasmática baja\"]\n  D --> E[\"Euvolemia\"]\n  E --> F[\"SIADH: orina concentrada y sodio urinario alto\"]\n  E --> G[\"Polidipsia primaria\"]\n  D --> H[\"Tiazidas\"]"
+  },
+  {
+   "id": "nefro-04",
+   "nombre": "Potasio",
+   "resumen": "Hiperpotasemia y causas de hipopotasemia. El MIR pregunta el ECG y la primera medida terapéutica.",
+   "hechos": [
+    {
+     "texto": "Ante hiperpotasemia con alteraciones en el ECG, la primera medida es gluconato cálcico intravenoso.",
+     "preguntas": [
+      "2021-167",
+      "2018-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiperpotasemia produce ondas T picudas en el ECG.",
+     "preguntas": [
+      "2013-123",
+      "2020-076",
+      "2017-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gluconato cálcico antagoniza el efecto del potasio sobre la membrana del miocardio. No baja el potasio.",
+     "preguntas": [
+      "2020-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "IECA, ARA II y espironolactona causan hiperpotasemia, sobre todo en ancianos y en ERC.",
+     "preguntas": [
+      "2013-123",
+      "2018-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el ECG sugiere hiperpotasemia, se confirma con un ionograma.",
+     "preguntas": [
+      "2017-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hipoaldosteronismo no causa hipopotasemia. Los vómitos, la hipomagnesemia y el síndrome de Bartter sí la causan.",
+     "preguntas": [
+      "2026-190"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "nefro-05",
+   "nombre": "Fracaso renal agudo",
+   "resumen": "Diferencia entre FRA prerrenal y necrosis tubular aguda, rabdomiólisis e indicaciones de diálisis. El MIR pregunta sobre todo los índices urinarios.",
+   "hechos": [
+    {
+     "texto": "FRA prerrenal: sodio urinario bajo, EFNa menor de 1 % y osmolalidad urinaria mayor de 500.",
+     "preguntas": [
+      "2018-128",
+      "2009-094",
+      "2013-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el FRA prerrenal el índice de fallo renal es menor de 1.",
+     "preguntas": [
+      "2013-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "NTA: osmolalidad urinaria menor de 350 mOsm/kg.",
+     "preguntas": [
+      "2026-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cilindros hialinos, la EFNa menor de 1 % y el sodio urinario menor de 10 orientan a prerrenal, no a NTA.",
+     "preguntas": [
+      "2019-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El FRA prerrenal revierte rápido al restaurar la perfusión renal.",
+     "preguntas": [
+      "2009-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rabdomiólisis da CPK muy alta. Se sospecha en un paciente inmóvil tras un coma o tóxicos.",
+     "preguntas": [
+      "2011-099",
+      "2026-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cilindros hemáticos son infrecuentes en la nefritis intersticial inmunoalérgica.",
+     "preguntas": [
+      "2019-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Indicaciones de diálisis en FRA: acidosis o hiperpotasemia refractarias y edema agudo de pulmón. La proteinuria no es indicación.",
+     "preguntas": [
+      "2025-130"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "flowchart LR\n  A[\"FRA oligúrico\"] --> B[\"Prerrenal\"]\n  A --> C[\"NTA\"]\n  B --> D[\"Na urinario bajo, EFNa menor de 1 %, Osm orina mayor de 500\"]\n  C --> E[\"Na urinario alto, EFNa mayor de 1 %, Osm orina menor de 350\"]"
+  },
+  {
+   "id": "nefro-06",
+   "nombre": "Nefropatías tubulointersticiales",
+   "resumen": "Nefritis intersticial aguda por fármacos, nefrotoxicidad por AINE y nefropatía intersticial crónica. El MIR pregunta el cuadro clínico de la nefritis inmunoalérgica.",
+   "hechos": [
+    {
+     "texto": "La nefritis intersticial aguda por fármacos cursa con fiebre, exantema, eosinofilia y FRA días después de empezar el fármaco.",
+     "preguntas": [
+      "2009-098",
+      "2015-100",
+      "2017-136",
+      "2022-150",
+      "2025-134",
+      "2024-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fármacos causales frecuentes: AINE, betalactámicos, rifampicina, quinolonas y omeprazol.",
+     "preguntas": [
+      "2009-098",
+      "2015-100",
+      "2017-136",
+      "2022-150",
+      "2024-144",
+      "2019-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tratamiento: suspender el fármaco y dar corticoides si la función renal no mejora en 2 o 3 días.",
+     "preguntas": [
+      "2025-134",
+      "2024-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La proteinuria en rango nefrótico es poco probable en la nefritis intersticial aguda.",
+     "preguntas": [
+      "2016-113",
+      "2021-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los AINE causan FRA con sedimento poco expresivo y proteinuria baja.",
+     "preguntas": [
+      "2016-111",
+      "2017-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La nefropatía tubulointersticial crónica cursa con FG muy bajo, sin albuminuria y con riñones pequeños.",
+     "preguntas": [
+      "2023-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las nefropatías intersticiales crónicas no producen alcalosis metabólica hipoclorémica.",
+     "preguntas": [
+      "2015-103"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "nefro-07",
+   "nombre": "Síndrome nefrítico",
+   "resumen": "Nefropatía IgA, GN postinfecciosa y GN endocapilar. El MIR pregunta el tiempo entre la infección y la hematuria.",
+   "hechos": [
+    {
+     "texto": "La nefropatía IgA da hematuria macroscópica a los pocos días de una infección respiratoria, con episodios repetidos.",
+     "preguntas": [
+      "2013-117",
+      "2017-232",
+      "2022-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La GN postinfecciosa aparece 1 o 2 semanas después de una faringoamigdalitis, con C3 bajo.",
+     "preguntas": [
+      "2021-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los hematíes dismórficos y los cilindros hemáticos indican origen glomerular de la hematuria.",
+     "preguntas": [
+      "2018-130",
+      "2017-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La púrpura de Schönlein-Henoch cursa con artralgias, dolor abdominal y hematuria tras una infección.",
+     "preguntas": [
+      "2011-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La GN postestreptocócica no tiene depósitos mesangiales de IgA.",
+     "preguntas": [
+      "2009-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre y prótesis valvular con C3 bajo y sedimento activo sugieren GN proliferativa difusa endocapilar.",
+     "preguntas": [
+      "2009-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La nefropatía IgA con HTA y proteinuria se trata con control de la presión arterial y un ARA II.",
+     "preguntas": [
+      "2025-133"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "flowchart TD\n  A[\"Hematuria tras infección\"] --> B[\"A los pocos días\"]\n  A --> C[\"A las 1 o 2 semanas\"]\n  B --> D[\"Nefropatía IgA, C3 normal\"]\n  C --> E[\"GN postinfecciosa, C3 bajo\"]"
+  },
+  {
+   "id": "nefro-08",
+   "nombre": "Glomerulonefritis rápidamente progresiva",
+   "resumen": "GNRP por anti-MBG y pauciinmune. El MIR pregunta la inmunofluorescencia y el primer estudio serológico.",
+   "hechos": [
+    {
+     "texto": "La GNRP es una pérdida rápida de función renal con semilunas en la biopsia.",
+     "preguntas": [
+      "2011-203",
+      "2023-202",
+      "2025-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inmunofluorescencia negativa con ANCA positivos indica GN pauciinmune.",
+     "preguntas": [
+      "2012-021",
+      "2023-202",
+      "2025-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante hemoptisis, hematuria y FRA se piden ANCA y anticuerpos anti-MBG.",
+     "preguntas": [
+      "2009-082",
+      "2023-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad anti-MBG muestra depósito lineal de IgG y se trata con plasmaféresis.",
+     "preguntas": [
+      "2014-126"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "flowchart TD\n  A[\"GNRP con semilunas\"] --> B[\"IF lineal\"]\n  A --> C[\"IF negativa\"]\n  B --> D[\"Anti-MBG: plasmaféresis\"]\n  C --> E[\"Pauciinmune: ANCA positivos\"]"
+  },
+  {
+   "id": "nefro-09",
+   "nombre": "Síndrome nefrótico",
+   "resumen": "Cambios mínimos, membranosa y GEFS, con sus complicaciones. El MIR pregunta qué glomerulopatía corresponde a cada perfil de paciente.",
+   "hechos": [
+    {
+     "texto": "La nefropatía membranosa es la causa más frecuente de síndrome nefrótico en el anciano.",
+     "preguntas": [
+      "2018-234",
+      "2015-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La membranosa tiene anticuerpos anti-PLA2R, espículas con plata y depósitos de IgG en la pared capilar.",
+     "preguntas": [
+      "2017-135",
+      "2016-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cambios mínimos tienen inmunofluorescencia negativa, no tienen hematuria y responden a corticoides.",
+     "preguntas": [
+      "2011-101",
+      "2021-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El linfoma de Hodgkin se asocia a cambios mínimos.",
+     "preguntas": [
+      "2024-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome nefrótico causa dislipemia, con aumento de apo B-100, e hipercoagulabilidad.",
+     "preguntas": [
+      "2012-142",
+      "2023-026",
+      "2023-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La obesidad con proteinuria nefrótica sin edemas sugiere GEFS por hiperfiltración. Se trata con IECA o ARA II.",
+     "preguntas": [
+      "2013-229",
+      "2015-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La membranosa no remite con corticoides solos en la mayoría de los casos.",
+     "preguntas": [
+      "2020-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un niño con síndrome nefrótico, la presencia de síndrome nefrítico indica biopsia renal.",
+     "preguntas": [
+      "2016-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Edemas generalizados en un niño sin oliguria orientan a síndrome nefrótico.",
+     "preguntas": [
+      "2009-189"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "nefro-10",
+   "nombre": "Riñón en enfermedades sistémicas",
+   "resumen": "Amiloidosis, mieloma y otras enfermedades sistémicas con afectación renal. El MIR pregunta la amiloidosis y los mecanismos del riñón del mieloma.",
+   "hechos": [
+    {
+     "texto": "La amiloidosis renal produce proteinuria, a menudo de rango nefrótico.",
+     "preguntas": [
+      "2009-099",
+      "2013-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la biopsia renal es difícil, la amiloidosis se diagnostica con biopsia de grasa subcutánea.",
+     "preguntas": [
+      "2013-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La espondilitis anquilosante de larga evolución puede causar amiloidosis con síndrome nefrótico.",
+     "preguntas": [
+      "2013-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vasculitis no es un mecanismo de daño renal en el mieloma múltiple.",
+     "preguntas": [
+      "2012-104",
+      "2019-138"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "nefro-11",
+   "nombre": "Vascular renal",
+   "resumen": "Estenosis de arteria renal, ateroembolia, microangiopatía trombótica e infarto renal. El MIR pregunta el efecto de los IECA en la estenosis bilateral.",
+   "hechos": [
+    {
+     "texto": "Los IECA están contraindicados en la estenosis bilateral de arterias renales.",
+     "preguntas": [
+      "2013-082",
+      "2024-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la estenosis bilateral el IECA baja el FG porque elimina la vasoconstricción de la arteriola eferente.",
+     "preguntas": [
+      "2024-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una subida brusca de creatinina tras iniciar IECA o ARA II obliga a estudiar las arterias renales.",
+     "preguntas": [
+      "2011-103",
+      "2019-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad ateroembólica aparece tras un cateterismo o cirugía vascular, con lesiones purpúreas en los dedos y FRA.",
+     "preguntas": [
+      "2015-106",
+      "2013-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El SHU cursa con anemia hemolítica con Coombs negativo, trombopenia, esquistocitos y FRA.",
+     "preguntas": [
+      "2016-114",
+      "2022-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La microangiopatía por alteración de la vía alterna del complemento cursa con trombopenia, no con trombocitosis.",
+     "preguntas": [
+      "2016-110",
+      "2022-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor lumbar con fibrilación auricular sugiere infarto renal. Se estudia con TC con contraste.",
+     "preguntas": [
+      "2012-111"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "nefro-12",
+   "nombre": "Enfermedad renal crónica",
+   "resumen": "Definición, estadios KDIGO, progresión, nefroprotección y complicaciones metabólicas. El MIR pregunta los estadios y el tratamiento de la enfermedad renal diabética.",
+   "hechos": [
+    {
+     "texto": "La diabetes es la causa más frecuente de ERC y de entrada en diálisis.",
+     "preguntas": [
+      "2011-100",
+      "2026-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estadios KDIGO: G3a es FG 45-59, G3b es 30-44 y G5 es menor de 15. A1 es menor de 30 mg/g y A3 mayor de 300 mg/g.",
+     "preguntas": [
+      "2020-112",
+      "2022-195",
+      "2022-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ERC exige alteraciones renales durante más de 3 meses.",
+     "preguntas": [
+      "2014-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La microalbuminuria es una albuminuria de 30 a 300 mg/g de creatinina.",
+     "preguntas": [
+      "2016-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Nefroprotección en ERC diabética con albuminuria: IECA o ARA II, después iSGLT2 y, si persiste la albuminuria, finerenona.",
+     "preguntas": [
+      "2023-178",
+      "2012-056",
+      "2025-131",
+      "2026-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiperfiltración es un mecanismo de progresión común a todas las causas. La albuminuria marca mayor riesgo.",
+     "preguntas": [
+      "2017-137",
+      "2015-102",
+      "2017-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ERC avanzada produce hiperpotasemia, hiperfosforemia, hipocalcemia y acidosis metabólica.",
+     "preguntas": [
+      "2018-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Anemia de la ERC con ferropenia: primero reponer hierro y después un agente eritropoyético.",
+     "preguntas": [
+      "2013-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Riñones pequeños con mala diferenciación corticomedular indican ERC y no requieren biopsia.",
+     "preguntas": [
+      "2017-138",
+      "2022-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El FG estimado es el mejor marcador de función renal. Cockcroft-Gault usa edad, peso, sexo y creatinina. MDRD no usa la talla.",
+     "preguntas": [
+      "2026-192",
+      "2013-206",
+      "2016-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la enfermedad renal diabética, la hematuria persistente no apoya el diagnóstico.",
+     "preguntas": [
+      "2024-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En ERC estadio 5 se evita el contraste yodado: la angio-TC está contraindicada.",
+     "preguntas": [
+      "2014-123"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "flowchart TD\n  A[\"ERC diabética con albuminuria\"] --> B[\"IECA o ARA II a dosis máxima\"]\n  B --> C[\"Añadir iSGLT2\"]\n  C --> D[\"Persiste albuminuria\"]\n  D --> E[\"Añadir finerenona\"]"
+  },
+  {
+   "id": "nefro-13",
+   "nombre": "Trasplante renal",
+   "resumen": "Inmunosupresión, compatibilidad, rechazo y complicaciones precoces. El MIR pregunta la triple terapia y las causas de disfunción del injerto.",
+   "hechos": [
+    {
+     "texto": "La inmunosupresión de mantenimiento es tacrolimus, micofenolato y corticoides.",
+     "preguntas": [
+      "2015-105",
+      "2019-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tacrolimus se usa más que la ciclosporina.",
+     "preguntas": [
+      "2016-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trasplante exige compatibilidad ABO y prueba cruzada negativa.",
+     "preguntas": [
+      "2017-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rechazo agudo celular muestra infiltrado de linfocitos T en intersticio y túbulos.",
+     "preguntas": [
+      "2014-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cese brusco de diuresis en las primeras horas se estudia con eco-doppler.",
+     "preguntas": [
+      "2018-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un deterioro del injerto en las primeras semanas puede deberse a nefropatía por poliomavirus BK.",
+     "preguntas": [
+      "2019-140"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "nefro-14",
+   "nombre": "Nefropatías hereditarias y pediátricas",
+   "resumen": "Poliquistosis, Alport y reflujo vesicoureteral. El MIR pregunta el cribado familiar de la poliquistosis.",
+   "hechos": [
+    {
+     "texto": "La poliquistosis autosómica dominante se criba en familiares con ecografía abdominal.",
+     "preguntas": [
+      "2013-121",
+      "2021-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Alport cursa con hematuria, proteinuria e hipoacusia neurosensorial.",
+     "preguntas": [
+      "2022-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El riñón en esponja medular no tiene causa hereditaria definida.",
+     "preguntas": [
+      "2017-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reflujo vesicoureteral de alto grado con ITU repetidas produce nefropatía cicatricial.",
+     "preguntas": [
+      "2020-007"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  }
+ ],
+ "asignacion": {
+  "2009-073": "nefro-03",
+  "2009-082": "nefro-08",
+  "2009-093": "nefro-12",
+  "2009-094": "nefro-05",
+  "2009-095": "nefro-02",
+  "2009-097": "nefro-07",
+  "2009-098": "nefro-06",
+  "2009-099": "nefro-10",
+  "2009-189": "nefro-09",
+  "2009-232": "nefro-07",
+  "2010-043": "nefro-04",
+  "2010-082": "nefro-10",
+  "2010-091": "nefro-05",
+  "2010-092": "nefro-12",
+  "2010-093": "nefro-04",
+  "2010-094": "nefro-02",
+  "2010-095": "nefro-10",
+  "2010-096": "nefro-09",
+  "2010-097": "nefro-13",
+  "2010-167": "nefro-02",
+  "2011-099": "nefro-05",
+  "2011-100": "nefro-12",
+  "2011-101": "nefro-09",
+  "2011-102": "nefro-07",
+  "2011-103": "nefro-11",
+  "2011-104": "nefro-02",
+  "2011-203": "nefro-08",
+  "2011-228": "nefro-03",
+  "2012-021": "nefro-08",
+  "2012-056": "nefro-12",
+  "2012-103": "nefro-12",
+  "2012-104": "nefro-10",
+  "2012-106": "nefro-03",
+  "2012-107": "nefro-03",
+  "2012-111": "nefro-11",
+  "2012-142": "nefro-09",
+  "2012-223": "nefro-01",
+  "2013-081": "nefro-11",
+  "2013-082": "nefro-11",
+  "2013-117": "nefro-07",
+  "2013-118": "nefro-03",
+  "2013-119": "nefro-05",
+  "2013-120": "nefro-12",
+  "2013-121": "nefro-14",
+  "2013-122": "nefro-10",
+  "2013-123": "nefro-04",
+  "2013-206": "nefro-12",
+  "2013-229": "nefro-09",
+  "2014-049": "nefro-01",
+  "2014-122": "nefro-07",
+  "2014-123": "nefro-12",
+  "2014-124": "nefro-02",
+  "2014-125": "nefro-12",
+  "2014-126": "nefro-08",
+  "2014-127": "nefro-13",
+  "2015-098": "nefro-02",
+  "2015-099": "nefro-09",
+  "2015-100": "nefro-06",
+  "2015-101": "nefro-09",
+  "2015-102": "nefro-12",
+  "2015-103": "nefro-06",
+  "2015-104": "nefro-10",
+  "2015-105": "nefro-13",
+  "2015-106": "nefro-11",
+  "2015-213": "nefro-01",
+  "2016-018": "nefro-09",
+  "2016-040": "nefro-12",
+  "2016-110": "nefro-11",
+  "2016-111": "nefro-06",
+  "2016-112": "nefro-12",
+  "2016-113": "nefro-06",
+  "2016-114": "nefro-11",
+  "2016-115": "nefro-13",
+  "2016-155": "nefro-09",
+  "2017-019": "nefro-07",
+  "2017-021": "nefro-04",
+  "2017-043": "nefro-01",
+  "2017-135": "nefro-09",
+  "2017-136": "nefro-06",
+  "2017-137": "nefro-12",
+  "2017-138": "nefro-12",
+  "2017-139": "nefro-12",
+  "2017-140": "nefro-06",
+  "2017-141": "nefro-13",
+  "2017-144": "nefro-14",
+  "2017-232": "nefro-07",
+  "2018-014": "nefro-04",
+  "2018-048": "nefro-01",
+  "2018-128": "nefro-05",
+  "2018-129": "nefro-12",
+  "2018-130": "nefro-07",
+  "2018-131": "nefro-07",
+  "2018-132": "nefro-03",
+  "2018-133": "nefro-13",
+  "2018-234": "nefro-09",
+  "2019-133": "nefro-02",
+  "2019-134": "nefro-05",
+  "2019-135": "nefro-11",
+  "2019-136": "nefro-06",
+  "2019-137": "nefro-05",
+  "2019-138": "nefro-10",
+  "2019-140": "nefro-13",
+  "2019-197": "nefro-02",
+  "2020-007": "nefro-14",
+  "2020-076": "nefro-04",
+  "2020-103": "nefro-03",
+  "2020-104": "nefro-03",
+  "2020-112": "nefro-12",
+  "2020-113": "nefro-09",
+  "2020-114": "nefro-02",
+  "2021-017": "nefro-14",
+  "2021-029": "nefro-01",
+  "2021-074": "nefro-07",
+  "2021-166": "nefro-09",
+  "2021-167": "nefro-04",
+  "2021-168": "nefro-06",
+  "2022-029": "nefro-01",
+  "2022-148": "nefro-12",
+  "2022-149": "nefro-12",
+  "2022-150": "nefro-06",
+  "2022-151": "nefro-07",
+  "2022-152": "nefro-14",
+  "2022-153": "nefro-11",
+  "2022-195": "nefro-12",
+  "2023-026": "nefro-09",
+  "2023-032": "nefro-01",
+  "2023-136": "nefro-08",
+  "2023-137": "nefro-06",
+  "2023-140": "nefro-03",
+  "2023-178": "nefro-12",
+  "2023-179": "nefro-09",
+  "2023-202": "nefro-08",
+  "2024-017": "nefro-11",
+  "2024-028": "nefro-01",
+  "2024-141": "nefro-02",
+  "2024-142": "nefro-12",
+  "2024-143": "nefro-09",
+  "2024-144": "nefro-06",
+  "2024-166": "nefro-03",
+  "2025-130": "nefro-05",
+  "2025-131": "nefro-12",
+  "2025-132": "nefro-03",
+  "2025-133": "nefro-07",
+  "2025-134": "nefro-06",
+  "2025-195": "nefro-08",
+  "2026-137": "nefro-05",
+  "2026-141": "nefro-03",
+  "2026-190": "nefro-04",
+  "2026-191": "nefro-12",
+  "2026-192": "nefro-12",
+  "2026-194": "nefro-12",
+  "2026-195": "nefro-05"
+ }
+}

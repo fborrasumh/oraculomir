@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa MIR 2027 · Temario OráculoMIR</title>
+<meta name="description" content="Temario del MIR construido a partir de los exámenes oficiales 2009-2026: unos 300 temas con los hechos que más se preguntan.">
+<link rel="icon" href="../icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--tinta:#0B1C2E;--acero:#3C5368;--linea:#D9E1E8;--papel:#F6F4EF;--brasa:#E4572E;--display:'Bricolage Grotesque',system-ui,sans-serif;--texto:'Instrument Sans',system-ui,sans-serif;--mono:'JetBrains Mono',monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--papel);color:var(--tinta);font:16px/1.55 var(--texto)}
+header{background:var(--tinta);color:#fff;padding:22px 16px 18px}
+.in{max-width:1180px;margin:0 auto}
+header a{color:#FFB38A;text-decoration:none;font:600 13px var(--texto)}
+h1{font:800 clamp(26px,5vw,40px)/1.1 var(--display);margin:8px 0 6px}
+.sub{color:#C3D3E2;font-size:14.5px;margin:0;max-width:70ch}
+.firma{display:inline-block;margin-top:10px;font:600 11.5px var(--mono);color:#7FD6C4;letter-spacing:.02em}
+main{padding:14px 16px 80px}
+.barra{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:4px 0 12px}
+.seg{display:inline-flex;border:1.5px solid var(--linea);border-radius:999px;overflow:hidden;background:#fff}
+.seg button{border:0;background:none;padding:8px 14px;font:600 13.5px var(--texto);color:var(--acero);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--tinta);color:#fff}
+input[type=search]{flex:1 1 200px;min-width:0;padding:9px 12px;border:1.5px solid var(--linea);border-radius:10px;font:15px var(--texto);background:#fff}
+.leyenda{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--acero);margin:0 0 10px}
+.leyenda i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:4px}
+#mapa{position:relative;width:100%;background:#fff;border:1px solid var(--linea);border-radius:14px;overflow:hidden}
+.g{position:absolute;border:2px solid #fff;overflow:hidden}
+.g>.gt{position:absolute;left:0;right:0;top:0;height:20px;padding:2px 6px;font:700 11.5px var(--texto);color:#fff;background:var(--tinta);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;z-index:1}
+.t{position:absolute;border:1px solid #fff;padding:3px 5px;font:500 11px/1.25 var(--texto);overflow:hidden;cursor:pointer;color:#04342C}
+.t:hover,.t:focus{outline:2px solid var(--tinta);outline-offset:-2px;z-index:2}
+.t.off{opacity:.18}
+.t b{font-weight:700}
+#ficha{margin-top:16px}
+.card{background:#fff;border:1px solid var(--linea);border-radius:16px;padding:18px 18px 14px}
+.card h2{font:800 24px/1.15 var(--display);margin:2px 0 6px}
+.meta{font-size:13.5px;color:var(--acero);margin:0 0 10px}
+.chip{display:inline-block;font:700 11.5px var(--texto);border-radius:999px;padding:3px 10px;margin-right:6px;background:#E9E7E1;color:#3C3C3A}
+.chip.sube{background:#E1F5EE;color:#085041}.chip.baja{background:#FAECE7;color:#712B13}
+.card h3{font:700 16px var(--display);margin:16px 0 6px}
+.hechos{margin:0;padding-left:20px}.hechos li{margin:5px 0}
+.hechos small{color:#6E8299;font:12px var(--mono)}
+.nota{display:block;color:#7A4B00;font-size:13px}
+.tira{overflow-x:auto}
+.dg{overflow-x:auto;background:var(--papel);border-radius:12px;padding:10px}
+.pie{font-size:12.5px;color:#6E8299;margin:12px 0 0}
+.vacio{color:var(--acero);font-size:14px}
+a.btn{display:inline-block;margin-top:10px;padding:8px 14px;border-radius:10px;border:1.5px solid var(--tinta);color:var(--tinta);text-decoration:none;font:600 13.5px var(--texto)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <a href="../">← OráculoMIR</a>
+  <h1>Mapa MIR 2027</h1>
+  <p class="sub" id="sub">El temario que dibujan 18 exámenes oficiales (2009-2026). Cada bloque es un tema: su tamaño son las preguntas previstas en 2027. Toca un tema para ver lo que pregunta el MIR.</p>
+  <span class="firma" id="firma"></span>
+</div></header>
+<main class="in">
+  <div class="barra">
+    <div class="seg" role="group" aria-label="Color del mapa">
+      <button id="cTend" aria-pressed="true">Tendencia</button>
+      <button id="cDom" aria-pressed="false">Tu dominio</button>
+    </div>
+    <input type="search" id="busca" placeholder="Buscar tema: SIADH, ictus, Graves…" aria-label="Buscar tema">
+  </div>
+  <p class="leyenda" id="leyenda"></p>
+  <div id="mapa" role="list" aria-label="Temas del MIR"></div>
+  <section id="ficha" aria-live="polite"><p class="vacio">Toca un tema del mapa.</p></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/d3-hierarchy@3/dist/d3-hierarchy.min.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const COL = {sube:'#5DCAA5', estable:'#D3D1C7', baja:'#F0997B', sin:'#E9E7E1', bajo:'#F7C1C1', medio:'#FAC775', alto:'#C0DD97'};
+let M = null, HIST = {}, modo = 'tend', sel = null;
+
+/* respuestas guardadas por la app en este navegador (IndexedDB «oraculomir», solo lectura) */
+function leeHistorial() {
+  return new Promise(ok => {
+    try {
+      const r = indexedDB.open('oraculomir', 1);
+      r.onupgradeneeded = () => r.result.createObjectStore('kv');
+      r.onerror = () => ok({});
+      r.onsuccess = () => {
+        try {
+          const q = r.result.transaction('kv', 'readonly').objectStore('kv').get('main');
+          q.onsuccess = () => ok((q.result && q.result.hist) || {});
+          q.onerror = () => ok({});
+        } catch { ok({}); }
+      };
+    } catch { ok({}); }
+  });
+}
+function dominio(t) {
+  let ok = 0, ko = 0;
+  for (const id of t.ids) { const h = HIST[id]; if (h) { ok += h.ok || 0; ko += h.ko || 0; } }
+  const n = ok + ko;
+  return n ? {p: ok / n, n} : null;
+}
+function color(t) {
+  if (modo === 'tend') return COL[t.tendencia];
+  const d = dominio(t);
+  return !d ? COL.sin : d.p < .5 ? COL.bajo : d.p < .75 ? COL.medio : COL.alto;
+}
+function leyenda() {
+  const it = modo === 'tend'
+    ? [['sube','Sube en 2022-2026'],['estable','Estable'],['baja','Baja']]
+    : [['sin','Sin responder'],['bajo','Menos del 50 %'],['medio','50-75 %'],['alto','Más del 75 %']];
+  const resp = Object.keys(HIST).length;
+  $('leyenda').innerHTML = it.map(([k, l]) => `<span><i style="background:${COL[k]}"></i>${l}</span>`).join('') +
+    '<span>· Tamaño = preguntas previstas en 2027</span>' +
+    (modo === 'dom' ? `<span>· ${resp ? resp + ' preguntas respondidas en la app' : 'Aún no has respondido preguntas en la app de este navegador'}</span>` : '');
+}
+function dibuja() {
+  const el = $('mapa'), W = el.clientWidth, H = Math.max(520, Math.round(W * (W < 600 ? 1.9 : 0.75)));
+  el.style.height = H + 'px';
+  const raiz = d3.hierarchy({children: M.asignaturas.map(a => ({a, children: a.temas.map(t => ({t, a}))}))})
+    .sum(d => d.t ? Math.max(d.t.prevision, 0.05) : 0).sort((x, y) => y.value - x.value);
+  d3.treemap().size([W, H]).paddingTop(d => d.depth === 1 ? 20 : 0).paddingInner(1).round(true)(raiz);
+  const q = $('busca').value.trim().toLowerCase();
+  let h = '';
+  for (const g of raiz.children) {
+    const a = g.data.a;
+    h += `<div class="g" style="left:${g.x0}px;top:${g.y0}px;width:${g.x1 - g.x0}px;height:${g.y1 - g.y0}px"><div class="gt" title="${esc(a.nombre)}">${esc(a.nombre)} · ${a.prevision.toFixed(0)}</div></div>`;
+    for (const n of g.children) {
+      const t = n.data.t, w = n.x1 - n.x0, hh = n.y1 - n.y0;
+      const hit = !q || (t.nombre + ' ' + t.resumen + ' ' + t.hechos.map(x => x.texto).join(' ')).toLowerCase().includes(q);
+      const txt = w > 46 && hh > 22 ? `<b>${esc(t.nombre)}</b>${hh > 40 ? '<br>' + t.prevision.toFixed(1) : ''}` : '';
+      h += `<div class="t${hit ? '' : ' off'}" role="listitem" tabindex="0" data-id="${t.id}" title="${esc(t.nombre)} · ${t.prevision.toFixed(1)} previstas" style="left:${n.x0}px;top:${n.y0}px;width:${w}px;height:${hh}px;background:${color(t)}">${txt}</div>`;
+    }
+  }
+  el.innerHTML = h;
+}
+function tira(pa) {
+  const pal = ['#E9E7E1','#9FE1CB','#5DCAA5','#1D9E75','#0F6E56'], w = 22, g = 3;
+  let s = `<svg width="${pa.length * (w + g)}" height="40" role="img" aria-label="Preguntas por año, 2009 a 2026">`;
+  pa.forEach((n, i) => {
+    const y = M.anios[i], x = i * (w + g);
+    s += `<rect x="${x}" y="0" width="${w}" height="22" rx="3" fill="${pal[Math.min(n, 4)]}"><title>${y}: ${n}</title></rect>`;
+    if (n) s += `<text x="${x + w / 2}" y="15" font-size="11" text-anchor="middle" fill="${n < 3 ? '#04342C' : '#fff'}">${n}</text>`;
+    if ([2009, 2014, 2019, 2026].includes(y)) s += `<text x="${x + w / 2}" y="36" font-size="10" text-anchor="middle" fill="#5F5E5A">${y}</text>`;
+  });
+  return s + '</svg>';
+}
+let mermaidP = null;
+async function pintaDiagrama(codigo, nodo) {
+  try {
+    mermaidP = mermaidP || import('https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs').then(m => { m.default.initialize({startOnLoad: false, securityLevel: 'strict', theme: 'neutral'}); return m.default; });
+    const mm = await mermaidP, {svg} = await mm.render('dg' + Date.now(), codigo);
+    nodo.innerHTML = svg;
+  } catch { nodo.innerHTML = '<pre>' + esc(codigo) + '</pre>'; }
+}
+function ficha(id) {
+  let t, a;
+  for (const x of M.asignaturas) for (const y of x.temas) if (y.id === id) { t = y; a = x; }
+  if (!t) return;
+  sel = id;
+  const d = dominio(t), cita = q => `${q.slice(0, 4)}·${+q.slice(5)}`;
+  $('ficha').innerHTML = `<article class="card">
+    <p class="meta">${esc(a.nombre)}</p>
+    <h2>${esc(t.nombre)}</h2>
+    <p class="meta"><span class="chip">${t.prevision.toFixed(1)} previstas en 2027</span><span class="chip ${t.tendencia}">${t.tendencia}</span><span class="chip">${t.preguntas} preguntas en ${t.anios_con_pregunta} de 18 exámenes</span>${d ? `<span class="chip">Tu acierto: ${Math.round(d.p * 100)} % (${d.n})</span>` : ''}</p>
+    <div class="tira">${tira(t.por_anio)}</div>
+    <p>${esc(t.resumen)}</p>
+    <h3>Lo que pregunta el MIR</h3>
+    <ol class="hechos">${t.hechos.map(h => `<li>${esc(h.texto)} <small>${h.veces}× · ${h.preguntas.map(cita).join(', ')}</small>${h.nota ? `<span class="nota">Nota: ${esc(h.nota)}</span>` : ''}</li>`).join('')}</ol>
+    ${t.diagrama ? '<h3>Esquema</h3><div class="dg" id="dg"></div>' : ''}
+    <a class="btn" href="https://github.com/fborrasumh/oraculomir/blob/main/temario/${a.id}/${t.id}.md" target="_blank" rel="noopener">Ficha en GitHub</a>
+    <p class="pie">${esc(M.firma)}. Cada hecho sale de la respuesta oficial de las preguntas citadas (año·número).</p>
+  </article>`;
+  if (t.diagrama) pintaDiagrama(t.diagrama, $('dg'));
+  $('ficha').scrollIntoView({behavior: 'smooth', block: 'start'});
+}
+function modoColor(m) {
+  modo = m; $('cTend').setAttribute('aria-pressed', m === 'tend'); $('cDom').setAttribute('aria-pressed', m === 'dom');
+  leyenda(); dibuja();
+}
+$('mapa').addEventListener('click', e => { const t = e.target.closest('.t'); if (t) ficha(t.dataset.id); });
+$('mapa').addEventListener('keydown', e => { const t = e.target.closest('.t'); if (t && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); ficha(t.dataset.id); } });
+$('cTend').onclick = () => modoColor('tend');
+$('cDom').onclick = () => modoColor('dom');
+$('busca').addEventListener('input', dibuja);
+let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(dibuja, 150); });
+(async () => {
+  try {
+    [M, HIST] = await Promise.all([fetch('temas.json', {cache: 'no-cache'}).then(r => r.json()), leeHistorial()]);
+  } catch { $('mapa').innerHTML = '<p class="vacio" style="padding:16px">No se pudo cargar el temario.</p>'; return; }
+  $('firma').textContent = M.firma;
+  $('sub').textContent = `El temario que dibujan 18 exámenes oficiales (2009-2026): ${M.total_temas} temas en ${M.asignaturas.length} asignaturas. El tamaño de cada bloque son las preguntas previstas en 2027. Toca un tema para ver lo que pregunta el MIR.`;
+  leyenda(); dibuja();
+  const h = location.hash.slice(1); if (h) ficha(h);
+})();
+</script>
+</body>
+</html>
