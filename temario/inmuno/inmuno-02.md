@@ -22,4 +22,4 @@ Linfocitos T y B, HLA, citocinas e isotipos de inmunoglobulinas con sus receptor
 - El 90 % de los celíacos expresa HLA-DQ2. <sub>(1×: 2016·47)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

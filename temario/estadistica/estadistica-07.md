@@ -19,4 +19,4 @@ Riesgo relativo, odds ratio y riesgo atribuible con su intervalo de confianza. E
 - Un RR de 0,47 significa que la incidencia en no expuestos bajaría un 53 % si se expusieran al factor protector. <sub>(1×: 2025·45)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

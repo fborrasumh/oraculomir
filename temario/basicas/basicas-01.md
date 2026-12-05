@@ -17,4 +17,4 @@ Fecundación, placenta, somitas y articulación sinovial. El MIR pregunta el blo
 - La entesis es la zona de unión de tendón, ligamento o cápsula al hueso. <sub>(1×: 2011·215)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

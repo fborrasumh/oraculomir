@@ -22,4 +22,4 @@ Otitis externa, otitis media serosa, aguda y crónica, colesteatoma y complicaci
 - La reactivación de una otitis media crónica simple con perforación central se trata con ciprofloxacino tópico. <sub>(1×: 2025·55)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

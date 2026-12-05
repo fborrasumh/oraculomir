@@ -22,4 +22,4 @@ Taquicardia ventricular, QT largo, DAI y estratificación del síncope. El MIR p
 - Ante sospecha de hipotensión ortostática se mide la presión en decúbito y bipedestación. <sub>(1×: 2015·75)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

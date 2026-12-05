@@ -18,4 +18,4 @@
 - La integrina alfa4beta7 se une a MadCAM-1 y lleva linfocitos a la placa de Peyer y la lámina propia intestinal. <sub>(1×: 2020·46)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -22,4 +22,4 @@ Valoración preanestésica, ASA, vía aérea, complicaciones anestésicas y dolo
 - En la gestante, una hemorragia quirúrgica afecta al feto: la circulación placentaria no se autorregula. <sub>(1×: 2009·167)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

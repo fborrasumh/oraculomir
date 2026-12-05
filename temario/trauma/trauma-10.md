@@ -20,4 +20,4 @@ Osteosarcoma, Ewing, tumor de células gigantes, lesiones benignas y metástasis
 - El sarcoma de alto grado muy proximal en el muslo puede requerir hemipelvectomía modificada. <sub>(1×: 2021·21)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

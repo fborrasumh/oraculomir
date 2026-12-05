@@ -22,4 +22,4 @@ Tipos de shock, manejo del shock séptico y anafilaxia. El MIR pregunta la norad
 - El qSOFA puntúa PAS de 100 mmHg o menos, FR de 22 o más y alteración mental. <sub>(1×: 2023·198)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

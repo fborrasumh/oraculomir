@@ -20,4 +20,4 @@ Penfigoide, pénfigo, dermatitis herpetiforme, porfirias cutáneas y lupus o der
 - Placas anulares fotodistribuidas que curan sin cicatriz en una mujer con síndrome seco sugieren lupus eritematoso cutáneo subagudo. <sub>(1×: 2017·69)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

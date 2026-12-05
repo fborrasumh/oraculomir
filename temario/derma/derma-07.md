@@ -22,4 +22,4 @@ Pioderma gangrenoso, dermatosis paraneoplásicas, vasculitis, alopecias, acné, 
 - Pápulas arciformes con necrobiosis del colágeno indican granuloma anular. Los injertos de piel parcial incluyen parte de la dermis. <sub>(2×: 2019·73, 2023·61)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

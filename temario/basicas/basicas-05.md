@@ -23,4 +23,4 @@ Líquidos corporales, calcio intracelular, músculo, hemodinámica, endotelio y 
 - El túbulo proximal reabsorbe el 60 % del cloruro sódico. El esfínter anal externo es voluntario, por el nervio pudendo. <sub>(2×: 2013·207, 2015·45)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

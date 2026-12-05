@@ -18,4 +18,4 @@ Tabaco, intervención para el cambio de conducta y factores de riesgo cardiovasc
 - Perímetro abdominal de 104 cm, triglicéridos 160, HDL 30 y PA 136/89 suman cuatro criterios ATP III de síndrome metabólico. <sub>(1×: 2023·190)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

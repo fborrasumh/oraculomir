@@ -22,4 +22,4 @@ Hipercolesterolemia familiar, objetivos de LDL, Lp(a) e hipertrigliceridemia. El
 - En hipertrigliceridemia con diabetes mal controlada, primero se controla la diabetes y se añade estatina. <sub>(1×: 2024·207)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

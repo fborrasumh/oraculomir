@@ -21,4 +21,4 @@ Tumores salivales, fracturas faciales, ATM, osteonecrosis y reconstrucción. El 
 - El colgajo anterolateral de muslo pediculado no sirve para reconstruir la región cervical posterior. <sub>(1×: 2024·57)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

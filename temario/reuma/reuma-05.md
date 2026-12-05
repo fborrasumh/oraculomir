@@ -22,4 +22,4 @@ Gota y enfermedad por depósito de pirofosfato. El MIR pregunta cuándo iniciar 
 - Para buscar condrocalcinosis se piden radiografías de rodillas y sínfisis del pubis. <sub>(1×: 2025·95)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

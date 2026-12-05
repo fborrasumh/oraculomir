@@ -19,4 +19,4 @@ Espondilodiscitis, artritis séptica, fascitis, shock tóxico, mordeduras y tét
 - El tétanos cursa con rigidez generalizada y espasmos musculares. <sub>(1×: 2009·121)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

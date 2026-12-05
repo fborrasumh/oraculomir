@@ -15,4 +15,4 @@ Patología benigna de la voz, epiglotitis y parálisis laríngea. El MIR pregunt
 - Estridor tras extubar una tiroidectomía total sugiere parálisis bilateral de cuerdas vocales. <sub>(1×: 2013·141)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

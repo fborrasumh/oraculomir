@@ -19,4 +19,4 @@ Diagnóstico por ecografía, colecistitis, coledocolitiasis y colangitis. El MIR
 - Hemólisis e infección biliar causan cálculos de pigmento. La colangitis biliar primaria no. <sub>(1×: 2020·178)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

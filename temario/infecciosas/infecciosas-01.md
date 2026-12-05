@@ -19,4 +19,4 @@ Espectro de los antibióticos, CMI y mecanismos de resistencia. El MIR pregunta 
 - La fiebre inhibe el crecimiento bacteriano y secuestra hierro. No estimula la vía alternativa del complemento. <sub>(1×: 2014·55)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

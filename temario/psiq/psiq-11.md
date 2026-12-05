@@ -16,4 +16,4 @@ Diferencia entre delirium y demencia y manejo de síntomas conductuales. El MIR 
   - _Nota: El cuadro sugiere más demencia frontotemporal._
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

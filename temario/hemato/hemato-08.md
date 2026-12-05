@@ -16,4 +16,4 @@ LLC, tricoleucemia y linfoma del manto. El MIR pregunta el manejo expectante de 
 - En la LLC las hipermutaciones de IgVH son de buen pronóstico. ZAP70, CD38 y TP53 son de mal pronóstico. <sub>(1×: 2019·99)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

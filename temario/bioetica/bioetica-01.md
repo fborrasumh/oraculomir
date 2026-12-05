@@ -19,4 +19,4 @@ Principios de Beauchamp y Childress, comités de ética y requisitos éticos de 
 - La deliberación es un método de toma de decisiones prudentes en condiciones de incertidumbre. <sub>(1×: 2026·74)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

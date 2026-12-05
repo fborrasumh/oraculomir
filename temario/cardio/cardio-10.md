@@ -23,4 +23,4 @@ Mecanismos, IC con FE conservada, edema agudo de pulmón y descompensación. El 
 - Una subida de 2 kg de peso en una semana obliga a revisar al paciente con IC. <sub>(1×: 2025·183)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

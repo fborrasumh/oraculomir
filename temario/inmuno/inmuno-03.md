@@ -16,4 +16,4 @@ Vías del complemento, sus déficits y el angioedema hereditario o por IECA. El 
 - La vía alternativa tiene el primer enlace más fuerte del complemento a los patógenos. <sub>(1×: 2009·242)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

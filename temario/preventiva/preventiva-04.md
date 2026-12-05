@@ -18,4 +18,4 @@ Higiene de manos, aislamientos y prevención de la infección quirúrgica. El MI
 - Una neumonía con síntomas a las 24 horas del ingreso no es infección relacionada con la asistencia. Se exigen 48 horas. <sub>(1×: 2026·30)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

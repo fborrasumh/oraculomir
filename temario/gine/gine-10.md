@@ -19,4 +19,4 @@ Imagen mamaria, BI-RADS, cáncer de mama y su estadificación. El MIR pregunta q
 - La mastopatía fibroquística no aumenta el riesgo de cáncer de mama. El alcohol, la obesidad y la menopausia tardía sí. <sub>(1×: 2021·70)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

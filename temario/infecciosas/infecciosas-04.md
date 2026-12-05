@@ -17,4 +17,4 @@ Faringitis estreptocócica y tosferina en niños y adultos. El MIR pregunta los 
 - Contactos de tosferina: tratar a toda la familia, vacunar a los adultos y aislar al niño 5 días. No se trata a todo el personal sanitario sin criterio. <sub>(1×: 2025·69)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

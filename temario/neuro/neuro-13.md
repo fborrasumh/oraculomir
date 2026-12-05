@@ -18,4 +18,4 @@ ELA, miastenia, Eaton-Lambert y distrofias. El MIR pregunta sobre todo la miaste
 - Ptosis y disfagia con vacuolas ribeteadas y antecedente familiar sugieren distrofia oculofaríngea. <sub>(1×: 2025·173)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

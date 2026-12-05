@@ -22,4 +22,4 @@ Evaluación primaria, neumotórax a tensión, hemotórax, Glasgow y triaje. El M
 - Ante un accidente, primero se protege la escena. En el triaje, los que caminan son verdes. <sub>(2×: 2018·179, 2018·192)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

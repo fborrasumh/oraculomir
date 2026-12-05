@@ -22,4 +22,4 @@ Revisión sistemática, metaanálisis, forest plot, sesgo de publicación, jerar
 - Al elaborar un protocolo, primero se justifica el problema. <sub>(1×: 2018·225)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

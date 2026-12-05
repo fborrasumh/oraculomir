@@ -16,4 +16,4 @@ Piernas inquietas, narcolepsia, fisiología del sueño y dolor neuropático. El 
 - La temperatura corporal baja ligeramente durante el sueño. <sub>(1×: 2017·41)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

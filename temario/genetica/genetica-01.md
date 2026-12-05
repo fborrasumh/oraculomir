@@ -18,4 +18,4 @@ Estructura del gen, expresión génica, mutaciones, variabilidad e impronta. El 
 - El gen AIRE se expresa en el epitelio de la médula tímica y participa en la selección negativa. <sub>(1×: 2022·35)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

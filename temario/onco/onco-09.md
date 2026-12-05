@@ -21,4 +21,4 @@ Escalera de la OMS, opioides, dolor irruptivo, coadyuvantes y neurotoxicidad. El
 - Los agonistas dopaminérgicos no son analgésicos ni coadyuvantes. <sub>(1×: 2017·215)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

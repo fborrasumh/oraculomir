@@ -14,4 +14,4 @@ Tipos de evaluación económica y clasificación de costes. El MIR pregunta el a
 - El coste-utilidad es un tipo de evaluación económica que se somete a análisis de sensibilidad. <sub>(1×: 2019·20)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

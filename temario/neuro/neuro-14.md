@@ -16,4 +16,4 @@ Absceso cerebral, LMP, encefalitis anti-NMDAR y Wernicke. El MIR pregunta sobre 
 - Confusión, paresia de rectos externos y ataxia obligan a dar tiamina de inmediato. <sub>(1×: 2015·73)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

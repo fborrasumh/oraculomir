@@ -22,4 +22,4 @@ Ligamentos y meniscos de rodilla, inestabilidad rotuliana, tobillo, pie y síndr
 - Dolor lateral de rodilla en corredor sobre el epicóndilo externo: cintilla iliotibial. Dolor glúteo en sedestación con rotación externa resistida: síndrome piramidal. Pie caído tras UCI: ciático poplíteo externo, con férula antiequino. <sub>(3×: 2021·111, 2025·90, 2026·89)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -23,4 +23,4 @@ Ventilación mecánica, SDRA, sedación, neurocrítico y escalas de gravedad. El
 - La quetiapina no se usa para intubar. Sí rocuronio, etomidato y fentanilo. <sub>(1×: 2023·105)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

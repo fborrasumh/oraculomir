@@ -21,4 +21,4 @@ Riesgo y valoración de caídas, incontinencia urinaria, úlceras por presión y
 - No se inician bifosfonatos si hay hipocalcemia. <sub>(1×: 2024·160)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

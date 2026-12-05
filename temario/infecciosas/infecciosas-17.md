@@ -22,4 +22,4 @@ Aspergilosis, mucormicosis, candidiasis, hongos dimórficos, Nocardia, Actinomyc
 - Trasplantado con disnea e infiltrado difuso: neumonía por Pneumocystis. Antes de anti-TNF no hace falta recuento linfocitario. <sub>(2×: 2014·93, 2024·10)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -17,4 +17,4 @@ Diagnóstico, indicaciones de cirugía y profilaxis. El MIR pregunta sobre todo 
 - Prótesis, incluida TAVI, cardiopatía cianótica no tratada y endocarditis previa indican profilaxis. <sub>(1×: 2024·112)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

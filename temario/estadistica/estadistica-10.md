@@ -16,4 +16,4 @@ Definición, tipos y ventajas de las cohortes. El MIR pregunta casi cada año re
 - Para estudiar el efecto de una exposición en útero sobre el aprendizaje, el diseño adecuado es una cohorte que mide incidencia. <sub>(1×: 2009·214)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -21,4 +21,4 @@ Policitemia vera, trombocitemia esencial, mielofibrosis, LMC y mastocitosis. El 
 - El prurito es típico de Hodgkin, policitemia vera, micosis fungoide y mastocitosis. No de la LAM. <sub>(1×: 2015·84)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

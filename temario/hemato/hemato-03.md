@@ -16,4 +16,4 @@ Datos generales de hemólisis, esferocitosis hereditaria y drepanocitosis. El MI
 - Las adenopatías no son propias del síndrome hemolítico. <sub>(1×: 2012·92)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

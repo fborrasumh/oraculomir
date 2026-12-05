@@ -16,4 +16,4 @@ Abordaje de la monoartritis aguda y de la artritis séptica. El MIR pregunta la 
 - Una poliartritis simétrica aguda con fiebre en una joven es probablemente viral. <sub>(1×: 2019·193)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

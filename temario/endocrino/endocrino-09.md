@@ -22,4 +22,4 @@ Hipercalcemia, hiperparatiroidismo, hipocalcemia, osteoporosis, osteomalacia y P
 - Las tiazidas deben considerarse al evaluar un hiperparatiroidismo. La hidroxiprolinuria no es útil en el estudio inicial de hipercalcemia. <sub>(2×: 2016·88, 2025·157)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

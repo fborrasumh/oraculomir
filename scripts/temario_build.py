@@ -90,7 +90,8 @@ def main():
             fila['temas'].append({'id': t['id'], 'nombre': t['nombre'], 'resumen': t['resumen'], 'preguntas': len(qs),
                                   'anios_con_pregunta': len(cuenta), 'prevision': round(prev, 2), 'tendencia': tend,
                                   'por_anio': [cuenta.get(y, 0) for y in ANIOS], 'hechos': hechos,
-                                  'diagrama': t.get('diagrama', ''), 'ids': sorted(q['id'] for q in qs)})
+                                  'diagrama': t.get('diagrama', ''), 'ids': sorted(q['id'] for q in qs),
+                                  'desarrollo': t.get('desarrollo', []), 'novedades': t.get('novedades', []), 'tarjetas': t.get('tarjetas', [])})
             (T / a / f'{t["id"]}.svg').write_text(tira_svg(cuenta), encoding='utf-8')
             md = [f'# {t["nombre"]}', '',
                   f'**{nombres.get(a, a)}** · {len(qs)} preguntas oficiales en {len(cuenta)} de 18 exámenes · '
@@ -102,7 +103,18 @@ def main():
                 if h['nota']: md.append(f'  - _Nota: {h["nota"]}_')
             if t.get('diagrama'):
                 md += ['', '## Esquema', '', '```mermaid', t['diagrama'], '```']
-            md += ['', '---', f'_{FIRMA}. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._', '']
+            if t.get('desarrollo'):
+                md += ['', '## Desarrollo']
+                for sec in t['desarrollo']:
+                    md += ['', f'### {sec["titulo"]}', ''] + [f'- {x}' for x in sec['puntos']]
+            if t.get('novedades'):
+                md += ['', '## Novedades que aún no han caído', '']
+                md += [f'- {n["texto"]} <sub>([{n["fuente"]}]({n["url"]}))</sub>' for n in t['novedades']]
+            if t.get('tarjetas'):
+                md += ['', '## Tarjetas de repaso', '']
+                for x in t['tarjetas']:
+                    md += [f'<details><summary>{x["p"]}</summary>{x["r"]}</details>', '']
+            md += ['', '---', f'_{FIRMA}. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._', '']
             (T / a / f'{t["id"]}.md').write_text('\n'.join(md), encoding='utf-8')
             indice.append(f'- [{t["nombre"]}]({a}/{t["id"]}.md) · {len(qs)} preguntas · {prev:.1f} previstas')
         indice.append('')

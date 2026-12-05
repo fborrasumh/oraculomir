@@ -17,4 +17,4 @@ Clínica, histología y tratamiento de la psoriasis, y clínica del liquen plano
 - Lesiones descamativas palmoplantares sugieren psoriasis, liquen plano o sífilis. La gonorrea es improbable. <sub>(1×: 2023·16)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

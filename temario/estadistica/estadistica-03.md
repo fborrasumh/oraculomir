@@ -15,4 +15,4 @@ Valor p, error tipo I y II, potencia y significación frente a relevancia clíni
 - Una p de 0,03 indica diferencia estadísticamente significativa. No demuestra relevancia clínica. <sub>(1×: 2014·204)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

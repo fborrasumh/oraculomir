@@ -17,4 +17,4 @@ Compresión medular, lisis tumoral, hipercalcemia, vena cava superior, meningiti
 - Neutropenia febril: fiebre de 38,5 °C o más con menos de 500 neutrófilos/mm3. <sub>(1×: 2025·142)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -20,4 +20,4 @@ Tipos de análisis económico, bioequivalencia, consumo y normativa del medicame
 - La homeopatía usa remedios que producen síntomas similares, no contrarios. <sub>(1×: 2019·219)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -59,7 +59,96 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Qué mide el filtrado glomerular",
+     "puntos": [
+      "El FG es el volumen de plasma que los glomérulos filtran por minuto. El valor normal es unos 90-120 ml/min/1,73 m².",
+      "El FG depende del flujo plasmático renal y del equilibrio de presiones a través de la barrera glomerular.",
+      "La presión hidrostática del capilar glomerular favorece el filtrado. La presión oncótica del plasma y la presión de la cápsula de Bowman se oponen.",
+      "Si baja la albúmina plasmática, baja la presión oncótica y el FG tiende a subir."
+     ]
+    },
+    {
+     "titulo": "Arteriolas aferente y eferente",
+     "puntos": [
+      "La aferente lleva sangre al glomérulo. Si se dilata, sube la presión glomerular y el FG.",
+      "La eferente saca sangre del glomérulo. Si se contrae, sube la presión glomerular y se mantiene el FG.",
+      "La angiotensina II contrae sobre todo la eferente. Por eso sostiene el FG cuando baja la perfusión renal.",
+      "Las prostaglandinas y el óxido nítrico dilatan la aferente. Los AINE quitan esa protección.",
+      "Combinación peligrosa: hipoperfusión + IECA o ARA II (pierde la eferente) + AINE (pierde la aferente)."
+     ]
+    },
+    {
+     "titulo": "Autorregulación",
+     "puntos": [
+      "El riñón mantiene el FG casi constante con presiones arteriales medias de unos 80 a 180 mmHg.",
+      "Actúan dos mecanismos: el reflejo miogénico de la aferente y la retroalimentación tubuloglomerular de la mácula densa.",
+      "Fuera de ese rango, el FG cambia con la presión. En el anciano y en la ERC el rango es más estrecho."
+     ]
+    },
+    {
+     "titulo": "Transporte tubular de sodio y agua",
+     "puntos": [
+      "El túbulo proximal reabsorbe dos tercios del sodio y del agua filtrados, de forma isosmótica.",
+      "La rama descendente del asa de Henle es permeable al agua. La ascendente gruesa reabsorbe NaCl por el cotransportador NKCC2 y es impermeable al agua.",
+      "La ascendente gruesa diluye la orina y crea el gradiente medular. Allí actúa la furosemida.",
+      "El túbulo distal reabsorbe NaCl por el cotransportador NCC. Allí actúan las tiazidas.",
+      "El túbulo colector reabsorbe sodio por el canal ENaC bajo control de la aldosterona, y secreta potasio e hidrogeniones.",
+      "La ADH inserta acuaporina-2 en el colector y concentra la orina."
+     ]
+    },
+    {
+     "titulo": "Sistema renina-angiotensina-aldosterona",
+     "puntos": [
+      "La renina se libera ante hipoperfusión renal, descenso del NaCl en la mácula densa y estímulo simpático beta-1.",
+      "La angiotensina II contrae vasos, estimula la sed, la ADH y la aldosterona.",
+      "La aldosterona reabsorbe sodio y secreta potasio en el colector. La hiperpotasemia estimula su secreción.",
+      "En la deshidratación suben la renina, la aldosterona y la ADH."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La KDIGO 2024 recomienda estimar el FG con creatinina y, si se dispone, combinar creatinina y cistatina C para clasificar la función renal.",
+     "fuente": "KDIGO 2024 · Resumen de recomendaciones de la guía de ERC",
+     "url": "https://kdigo.org/wp-content/uploads/2026/05/KDIGO-2024-CKD-Guideline-Summary-Recommendations-and-Practice-Points.pdf",
+     "anio": 2024
+    },
+    {
+     "texto": "La cistatina C es más fiable que la creatinina cuando la masa muscular es anómala: fragilidad, sarcopenia, amputación o hepatopatía.",
+     "fuente": "KDIGO 2024 · Guía de evaluación y manejo de la ERC",
+     "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué arteriola contrae sobre todo la angiotensina II?",
+     "r": "La eferente. Así eleva la presión glomerular y mantiene el FG."
+    },
+    {
+     "p": "¿Qué ocurre con el FG si baja la albúmina plasmática?",
+     "r": "Tiende a subir, porque baja la presión oncótica que se opone al filtrado."
+    },
+    {
+     "p": "¿Qué segmento reabsorbe NaCl sin agua?",
+     "r": "La rama ascendente gruesa del asa de Henle (cotransportador NKCC2)."
+    },
+    {
+     "p": "¿Qué efecto tiene la hiperpotasemia sobre la aldosterona?",
+     "r": "Estimula su secreción. La aldosterona aumenta la excreción de potasio y la reabsorción distal de sodio."
+    },
+    {
+     "p": "¿Por qué los AINE dañan el riñón hipoperfundido?",
+     "r": "Bloquean las prostaglandinas que dilatan la aferente. Cae el flujo glomerular."
+    },
+    {
+     "p": "¿Cuándo es mejor la cistatina C que la creatinina?",
+     "r": "Cuando la masa muscular es anómala: fragilidad, amputación, desnutrición o hepatopatía."
+    }
+   ]
   },
   {
    "id": "nefro-02",
@@ -112,7 +201,85 @@
      "nota": ""
     }
    ],
-   "diagrama": "flowchart TD\n  A[\"Acidosis metabólica\"] --> B[\"Anión gap normal\"]\n  A --> C[\"Anión gap elevado\"]\n  B --> D[\"Diarrea\"]\n  B --> E[\"Suero salino masivo\"]\n  C --> F[\"Cetoacidosis\"]\n  C --> G[\"Láctica, metformina\"]\n  C --> H[\"Metanol\"]\n  C --> I[\"ERC avanzada\"]"
+   "diagrama": "flowchart TD\n  A[\"Acidosis metabólica\"] --> B[\"Anión gap normal\"]\n  A --> C[\"Anión gap elevado\"]\n  B --> D[\"Diarrea\"]\n  B --> E[\"Suero salino masivo\"]\n  C --> F[\"Cetoacidosis\"]\n  C --> G[\"Láctica, metformina\"]\n  C --> H[\"Metanol\"]\n  C --> I[\"ERC avanzada\"]",
+   "desarrollo": [
+    {
+     "titulo": "Lectura sistemática de una gasometría",
+     "puntos": [
+      "Primero mira el pH: menor de 7,35 es acidemia y mayor de 7,45 es alcalemia.",
+      "Después identifica el trastorno primario: bicarbonato bajo es acidosis metabólica y pCO2 alta es acidosis respiratoria.",
+      "Comprueba la compensación esperada. Si no se cumple, hay un trastorno mixto.",
+      "En la acidosis metabólica, la pCO2 esperada es 1,5 × HCO3 + 8 (± 2)."
+     ]
+    },
+    {
+     "titulo": "Anión gap",
+     "puntos": [
+      "Anión gap = Na − (Cl + HCO3). El valor normal es unos 8-12 mEq/l.",
+      "Corrige el anión gap si la albúmina está baja: suma unos 2,5 mEq/l por cada g/dl de albúmina por debajo de 4.",
+      "Anión gap normal (hiperclorémica): pérdida de bicarbonato por diarrea, acidosis tubular renal o aporte masivo de suero salino.",
+      "Anión gap elevado: cetoacidosis, acidosis láctica (shock, sepsis, metformina), tóxicos (metanol, etilenglicol, salicilatos) y ERC avanzada."
+     ]
+    },
+    {
+     "titulo": "Acidosis tubulares renales",
+     "puntos": [
+      "Tipo 1 (distal): el riñón no excreta hidrogeniones. Orina con pH mayor de 5,5, hipopotasemia y litiasis.",
+      "Tipo 2 (proximal): el riñón pierde bicarbonato. Se asocia a síndrome de Fanconi.",
+      "Tipo 4: hipoaldosteronismo o resistencia a la aldosterona. Cursa con hiperpotasemia. Es típica de la nefropatía diabética."
+     ]
+    },
+    {
+     "titulo": "Alcalosis metabólica",
+     "puntos": [
+      "Las causas más frecuentes son los vómitos y los diuréticos.",
+      "Con cloro urinario bajo (menor de 20 mEq/l) responde a suero salino: vómitos, aspiración gástrica.",
+      "Con cloro urinario alto no responde a salino: hiperaldosteronismo, Bartter, Gitelman o diurético activo."
+     ]
+    },
+    {
+     "titulo": "Trastornos respiratorios y mixtos",
+     "puntos": [
+      "La acidosis respiratoria se debe a hipoventilación. La causa no es el aumento de producción de CO2.",
+      "La sepsis puede asociar acidosis láctica y alcalosis respiratoria por taquipnea.",
+      "La intoxicación por salicilatos da también acidosis metabólica con anión gap elevado y alcalosis respiratoria."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La KDIGO 2024 restringe el bicarbonato oral en la ERC: se recomienda solo si el bicarbonato sérico baja de 18 mmol/l, tras ensayos de suplementación con resultados negativos.",
+     "fuente": "Revisión 2025 sobre acidosis metabólica en la ERC (cita la KDIGO 2024)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12385983",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué acidosis produce la diarrea?",
+     "r": "Acidosis metabólica con anión gap normal (hiperclorémica)."
+    },
+    {
+     "p": "Cita cuatro causas de anión gap elevado.",
+     "r": "Cetoacidosis, acidosis láctica, tóxicos (metanol, etilenglicol, salicilatos) y ERC avanzada."
+    },
+    {
+     "p": "¿Qué fórmula da la pCO2 esperada en la acidosis metabólica?",
+     "r": "pCO2 = 1,5 × HCO3 + 8 (± 2), la fórmula de Winter."
+    },
+    {
+     "p": "¿Qué acidosis tubular cursa con hiperpotasemia?",
+     "r": "La tipo 4 (hipoaldosteronismo), típica de la nefropatía diabética."
+    },
+    {
+     "p": "Alcalosis metabólica con cloro urinario bajo: ¿qué causa y qué tratamiento?",
+     "r": "Vómitos o aspiración gástrica. Responde a suero salino."
+    },
+    {
+     "p": "¿Desde qué bicarbonato sérico recomienda la KDIGO 2024 dar alcalinos en la ERC?",
+     "r": "Por debajo de 18 mmol/l."
+    }
+   ]
   },
   {
    "id": "nefro-03",
@@ -189,7 +356,103 @@
      "nota": ""
     }
    ],
-   "diagrama": "flowchart TD\n  A[\"Hiponatremia\"] --> B[\"Osmolalidad plasmática alta\"]\n  B --> C[\"Hiperglucemia\"]\n  A --> D[\"Osmolalidad plasmática baja\"]\n  D --> E[\"Euvolemia\"]\n  E --> F[\"SIADH: orina concentrada y sodio urinario alto\"]\n  E --> G[\"Polidipsia primaria\"]\n  D --> H[\"Tiazidas\"]"
+   "diagrama": "flowchart TD\n  A[\"Hiponatremia\"] --> B[\"Osmolalidad plasmática alta\"]\n  B --> C[\"Hiperglucemia\"]\n  A --> D[\"Osmolalidad plasmática baja\"]\n  D --> E[\"Euvolemia\"]\n  E --> F[\"SIADH: orina concentrada y sodio urinario alto\"]\n  E --> G[\"Polidipsia primaria\"]\n  D --> H[\"Tiazidas\"]",
+   "desarrollo": [
+    {
+     "titulo": "Enfoque de la hiponatremia",
+     "puntos": [
+      "Hiponatremia es un sodio menor de 135 mEq/l. Es el trastorno electrolítico más frecuente en el hospital.",
+      "Paso 1: mide la osmolalidad plasmática. Si es normal o alta, no es una hiponatremia hipotónica.",
+      "La hiperglucemia causa hiponatremia con osmolalidad alta: el agua sale de las células.",
+      "Paso 2: mide la osmolalidad urinaria. Si es menor de 100 mOsm/kg, la ADH está suprimida: polidipsia primaria o baja ingesta de solutos.",
+      "Paso 3: valora el volumen extracelular y el sodio urinario."
+     ]
+    },
+    {
+     "titulo": "Hipovolemia, hipervolemia y euvolemia",
+     "puntos": [
+      "Hipovolemia con sodio urinario bajo: pérdidas digestivas o cutáneas. Tratamiento: suero salino isotónico.",
+      "Hipovolemia con sodio urinario alto: diuréticos (sobre todo tiazidas), insuficiencia suprarrenal o nefropatía pierde-sal.",
+      "Hipervolemia: insuficiencia cardiaca, cirrosis o síndrome nefrótico. Tratamiento: restricción de agua y sodio, y diuréticos de asa.",
+      "Euvolemia: SIADH, hipotiroidismo, insuficiencia suprarrenal secundaria y polidipsia."
+     ]
+    },
+    {
+     "titulo": "SIADH",
+     "puntos": [
+      "Criterios: hiponatremia hipotónica, orina inapropiadamente concentrada (mayor de 100 mOsm/kg) y sodio urinario mayor de 40 mEq/l con euvolemia.",
+      "Exige descartar hipotiroidismo, insuficiencia suprarrenal y diuréticos.",
+      "Causas: tumores (sobre todo cáncer de pulmón microcítico), enfermedades pulmonares (neumonía, tuberculosis), del SNC, fármacos (ISRS, carbamazepina, ciclofosfamida) y dolor o náuseas postoperatorios.",
+      "El ácido úrico y la urea plasmáticos suelen estar bajos."
+     ]
+    },
+    {
+     "titulo": "Tratamiento y velocidad de corrección",
+     "puntos": [
+      "Síntomas graves (convulsiones, coma, vómitos): salino hipertónico al 3 %.",
+      "SIADH sin síntomas graves: restricción hídrica como primera línea.",
+      "Segunda línea en el SIADH: urea oral o tolvaptán.",
+      "No subas el sodio más de 10 mEq/l en 24 horas en la hiponatremia crónica. El exceso causa desmielinización osmótica.",
+      "El riesgo de desmielinización es mayor en alcoholismo, desnutrición, hipopotasemia y cirrosis."
+     ]
+    },
+    {
+     "titulo": "Hipernatremia y diabetes insípida",
+     "puntos": [
+      "La hipernatremia casi siempre indica falta de acceso al agua: ancianos, lactantes o pacientes intubados.",
+      "Hipernatremia con hipovolemia: primero restaura el volumen y después aporta agua libre, por ejemplo con salino al 0,45 %.",
+      "Diabetes insípida central: falta ADH. Responde a desmopresina.",
+      "Diabetes insípida nefrogénica: el riñón no responde a la ADH. El litio es la causa adquirida más frecuente.",
+      "El litio reduce la expresión de acuaporina-2 en el colector."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "En la hiponatremia con síntomas graves se prefieren bolos de 100 ml de salino al 3 %, repetibles hasta 3 veces, para subir el sodio 4-6 mmol/l de inicio.",
+     "fuente": "Revisión del tratamiento de la hiponatremia y del SIAD (bolos de salino hipertónico, iSGLT2)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10502587/",
+     "anio": 2023
+    },
+    {
+     "texto": "La urea y el tolvaptán son la segunda línea del SIAD cuando falla la restricción hídrica, algo que ocurre en cerca de la mitad de los casos.",
+     "fuente": "Revisión del tratamiento de la hiponatremia y del SIAD (bolos de salino hipertónico, iSGLT2)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10502587/",
+     "anio": 2023
+    },
+    {
+     "texto": "La empagliflozina aumenta la excreción de agua por diuresis osmótica y es un tratamiento en estudio del SIAD.",
+     "fuente": "Therapy for SIAD: what does the future hold? (empagliflozina en el SIAD)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10123912/",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Hiponatremia con osmolalidad plasmática alta: ¿causa típica?",
+     "r": "Hiperglucemia."
+    },
+    {
+     "p": "¿Qué tres datos urinarios definen el SIADH?",
+     "r": "Osmolalidad urinaria mayor de 100 mOsm/kg, sodio urinario mayor de 40 mEq/l y euvolemia."
+    },
+    {
+     "p": "¿Cuál es la primera línea del SIADH sin síntomas graves?",
+     "r": "Restricción hídrica."
+    },
+    {
+     "p": "¿Cuánto puede subir el sodio en 24 horas en una hiponatremia crónica?",
+     "r": "No más de 10 mEq/l, para evitar la desmielinización osmótica."
+    },
+    {
+     "p": "¿Qué fármaco causa con más frecuencia diabetes insípida nefrogénica?",
+     "r": "El litio, por descenso de acuaporina-2."
+    },
+    {
+     "p": "¿Qué diurético causa hiponatremia con más frecuencia?",
+     "r": "Las tiazidas."
+    }
+   ]
   },
   {
    "id": "nefro-04",
@@ -243,7 +506,86 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hiperpotasemia: causas",
+     "puntos": [
+      "Hiperpotasemia es un potasio mayor de 5,0-5,5 mEq/l.",
+      "Descarta primero la pseudohiperpotasemia: hemólisis de la muestra, trombocitosis o leucocitosis extremas.",
+      "Causas por menor excreción: ERC, IECA, ARA II, espironolactona, AINE, trimetoprim, heparina e hipoaldosteronismo.",
+      "Causas por salida celular: acidosis, déficit de insulina, rabdomiólisis, lisis tumoral y betabloqueantes."
+     ]
+    },
+    {
+     "titulo": "Electrocardiograma",
+     "puntos": [
+      "Primer signo: ondas T altas y picudas.",
+      "Después: PR largo, pérdida de la onda P y QRS ancho.",
+      "Fase final: patrón sinusoidal, fibrilación ventricular o asistolia.",
+      "El ECG no siempre se correlaciona con la cifra de potasio. Confirma siempre con un ionograma."
+     ]
+    },
+    {
+     "titulo": "Tratamiento urgente en tres pasos",
+     "puntos": [
+      "Paso 1, proteger el corazón: gluconato cálcico intravenoso si hay cambios en el ECG. No baja el potasio.",
+      "Paso 2, meter potasio en las células: insulina con glucosa, salbutamol nebulizado y bicarbonato si hay acidosis.",
+      "Paso 3, sacar potasio del cuerpo: diuréticos de asa, quelantes intestinales o hemodiálisis.",
+      "La hemodiálisis es el tratamiento más eficaz en la hiperpotasemia grave refractaria o con FRA oligúrico."
+     ]
+    },
+    {
+     "titulo": "Hipopotasemia",
+     "puntos": [
+      "Causas digestivas: vómitos, diarrea, laxantes.",
+      "Causas renales: diuréticos de asa y tiazidas, hiperaldosteronismo, Bartter, Gitelman e hipomagnesemia.",
+      "El hipoaldosteronismo no causa hipopotasemia. Causa hiperpotasemia.",
+      "ECG: ondas U, aplanamiento de la T y descenso del ST.",
+      "Corrige el magnesio. Sin él, la hipopotasemia no se corrige."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Los quelantes nuevos, patirómero y ciclosilicato de sodio y zirconio, permiten mantener los inhibidores del SRAA en pacientes con hiperpotasemia.",
+     "fuente": "Recomendaciones para la hiperpotasemia en pacientes con inhibidores del SRAA (Intern Emerg Med 2024)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10954964/",
+     "anio": 2024
+    },
+    {
+     "texto": "Los iSGLT2 reducen el riesgo de hiperpotasemia en pacientes con ERC tratados con inhibidores del SRAA.",
+     "fuente": "Recomendaciones para la hiperpotasemia en pacientes con inhibidores del SRAA (Intern Emerg Med 2024)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10954964/",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el primer signo ECG de hiperpotasemia?",
+     "r": "Ondas T altas y picudas."
+    },
+    {
+     "p": "¿Cuál es la primera medida si la hiperpotasemia altera el ECG?",
+     "r": "Gluconato cálcico intravenoso."
+    },
+    {
+     "p": "¿Baja el potasio el gluconato cálcico?",
+     "r": "No. Estabiliza la membrana del miocardio."
+    },
+    {
+     "p": "Cita tres fármacos que causan hiperpotasemia.",
+     "r": "IECA, ARA II y espironolactona. También AINE, trimetoprim y heparina."
+    },
+    {
+     "p": "¿Qué alteración debes corregir para que se corrija una hipopotasemia?",
+     "r": "La hipomagnesemia."
+    },
+    {
+     "p": "¿Qué quelantes nuevos permiten mantener el IECA con hiperpotasemia?",
+     "r": "Patirómero y ciclosilicato de sodio y zirconio."
+    }
+   ]
   },
   {
    "id": "nefro-05",
@@ -310,7 +652,93 @@
      "nota": ""
     }
    ],
-   "diagrama": "flowchart LR\n  A[\"FRA oligúrico\"] --> B[\"Prerrenal\"]\n  A --> C[\"NTA\"]\n  B --> D[\"Na urinario bajo, EFNa menor de 1 %, Osm orina mayor de 500\"]\n  C --> E[\"Na urinario alto, EFNa mayor de 1 %, Osm orina menor de 350\"]"
+   "diagrama": "flowchart LR\n  A[\"FRA oligúrico\"] --> B[\"Prerrenal\"]\n  A --> C[\"NTA\"]\n  B --> D[\"Na urinario bajo, EFNa menor de 1 %, Osm orina mayor de 500\"]\n  C --> E[\"Na urinario alto, EFNa mayor de 1 %, Osm orina menor de 350\"]",
+   "desarrollo": [
+    {
+     "titulo": "Definición y estadios KDIGO",
+     "puntos": [
+      "FRA: subida de creatinina de 0,3 mg/dl o más en 48 horas, o de 1,5 veces la basal en 7 días, o diuresis menor de 0,5 ml/kg/h durante 6 horas.",
+      "Estadio 1: creatinina 1,5-1,9 veces la basal. Estadio 2: 2-2,9 veces. Estadio 3: 3 veces o más, creatinina de 4 mg/dl o más, o necesidad de diálisis.",
+      "Clasifica la causa en tres grupos: prerrenal, parenquimatosa y obstructiva."
+     ]
+    },
+    {
+     "titulo": "Prerrenal frente a necrosis tubular aguda",
+     "puntos": [
+      "Prerrenal: el túbulo funciona y ahorra sodio y agua.",
+      "Prerrenal: sodio urinario menor de 20 mEq/l, EFNa menor de 1 %, osmolalidad urinaria mayor de 500 mOsm/kg e índice de fallo renal menor de 1.",
+      "NTA: el túbulo no funciona. Sodio urinario mayor de 40 mEq/l, EFNa mayor de 2 % y osmolalidad urinaria menor de 350 mOsm/kg.",
+      "Sedimento: cilindros hialinos en el prerrenal y cilindros granulosos pardos en la NTA.",
+      "Con diuréticos, usa la excreción fraccional de urea: menor de 35 % sugiere prerrenal.",
+      "El prerrenal revierte rápido al restaurar la perfusión. Si se prolonga, evoluciona a NTA isquémica."
+     ]
+    },
+    {
+     "titulo": "Causas parenquimatosas",
+     "puntos": [
+      "NTA isquémica: shock, cirugía mayor, sepsis.",
+      "NTA tóxica: aminoglucósidos, contraste yodado, cisplatino, mioglobina y hemoglobina.",
+      "Nefritis intersticial aguda: fármacos. Glomerulonefritis: sedimento nefrítico. Vascular: ateroembolia y microangiopatía.",
+      "Los cilindros hemáticos orientan a glomerulonefritis. Los leucocitarios a nefritis intersticial o pielonefritis."
+     ]
+    },
+    {
+     "titulo": "Rabdomiólisis",
+     "puntos": [
+      "Causas: inmovilización prolongada (coma, tóxicos), traumatismo, ejercicio extremo, convulsiones, estatinas.",
+      "Datos: CPK muy elevada, orina oscura con tira positiva para sangre sin hematíes, hiperpotasemia, hiperfosforemia e hipocalcemia.",
+      "Tratamiento: sueroterapia intensa precoz para mantener una diuresis alta."
+     ]
+    },
+    {
+     "titulo": "Obstrucción y diálisis urgente",
+     "puntos": [
+      "Sospecha obstrucción en el varón mayor con prostatismo o anuria brusca. Pide una ecografía.",
+      "Indicaciones de diálisis urgente: hiperpotasemia refractaria, acidosis grave refractaria, edema agudo de pulmón refractario, uremia sintomática (pericarditis, encefalopatía) y algunos tóxicos dializables.",
+      "La proteinuria no es indicación de diálisis."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La KDIGO prepara la primera gran actualización de su guía de FRA desde 2012. El borrador de 2026 añade la enfermedad renal aguda y el uso de biomarcadores estructurales.",
+     "fuente": "KDIGO 2026 · Borrador de la guía de FRA y enfermedad renal aguda (revisión pública)",
+     "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+     "anio": 2026
+    },
+    {
+     "texto": "El borrador de 2026 sugiere usar la cistatina C para identificar el FRA cuando la creatinina es poco fiable.",
+     "fuente": "KDIGO 2026 · Borrador de la guía de FRA y enfermedad renal aguda (revisión pública)",
+     "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué EFNa orienta a FRA prerrenal?",
+     "r": "Menor de 1 %."
+    },
+    {
+     "p": "¿Qué osmolalidad urinaria orienta a NTA?",
+     "r": "Menor de 350 mOsm/kg."
+    },
+    {
+     "p": "¿Qué índice usas si el paciente tomó diuréticos?",
+     "r": "La excreción fraccional de urea: menor de 35 % sugiere prerrenal."
+    },
+    {
+     "p": "¿Qué dato de laboratorio define la rabdomiólisis?",
+     "r": "CPK muy elevada."
+    },
+    {
+     "p": "¿Qué cilindros orientan a glomerulonefritis?",
+     "r": "Los cilindros hemáticos."
+    },
+    {
+     "p": "¿Es la proteinuria una indicación de diálisis urgente?",
+     "r": "No."
+    }
+   ]
   },
   {
    "id": "nefro-06",
@@ -380,7 +808,87 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Nefritis intersticial aguda inmunoalérgica",
+     "puntos": [
+      "Es una reacción de hipersensibilidad a un fármaco en el intersticio renal.",
+      "Aparece días o semanas después de empezar el fármaco. Con AINE puede tardar meses.",
+      "Tríada clásica: fiebre, exantema y eosinofilia. Aparece completa en menos de la mitad de los casos.",
+      "Orina: leucocituria estéril, cilindros leucocitarios, eosinofiluria y proteinuria baja.",
+      "La proteinuria nefrótica es rara. Si aparece con AINE, piensa en cambios mínimos asociados."
+     ]
+    },
+    {
+     "titulo": "Fármacos causales",
+     "puntos": [
+      "Betalactámicos (penicilinas, cefalosporinas), quinolonas, rifampicina y sulfamidas.",
+      "AINE, inhibidores de la bomba de protones (omeprazol) y alopurinol.",
+      "Inhibidores de puntos de control inmunitario en pacientes oncológicos."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico y tratamiento",
+     "puntos": [
+      "La biopsia renal confirma el diagnóstico: infiltrado intersticial con eosinófilos.",
+      "Primer paso: retirar el fármaco sospechoso.",
+      "Si la función renal no mejora en pocos días, se añaden corticoides.",
+      "El retraso en retirar el fármaco empeora la recuperación."
+     ]
+    },
+    {
+     "titulo": "Nefrotoxicidad por AINE",
+     "puntos": [
+      "FRA hemodinámico: los AINE bloquean las prostaglandinas que dilatan la aferente.",
+      "Riesgo alto con hipovolemia, insuficiencia cardiaca, cirrosis, ERC, ancianos e IECA o ARA II asociados.",
+      "Otras lesiones: nefritis intersticial, cambios mínimos, necrosis papilar e hiperpotasemia."
+     ]
+    },
+    {
+     "titulo": "Nefropatía tubulointersticial crónica",
+     "puntos": [
+      "Cursa con FG bajo, proteinuria escasa o nula y riñones pequeños.",
+      "Causas: analgésicos, litio, uropatía obstructiva, reflujo, hiperuricemia, hipercalcemia y metales pesados.",
+      "Datos tubulares: poliuria, defecto de concentración y acidosis metabólica hiperclorémica.",
+      "No produce alcalosis metabólica hipoclorémica."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El borrador KDIGO 2026 de FRA dedica recomendaciones nuevas a la vigilancia de fármacos nefrotóxicos y al FRA asociado a contraste.",
+     "fuente": "KDIGO 2026 · Borrador de la guía de FRA y enfermedad renal aguda (revisión pública)",
+     "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué tríada clásica tiene la nefritis intersticial aguda por fármacos?",
+     "r": "Fiebre, exantema y eosinofilia."
+    },
+    {
+     "p": "Cita cinco fármacos que causan nefritis intersticial aguda.",
+     "r": "Betalactámicos, quinolonas, rifampicina, AINE e inhibidores de la bomba de protones."
+    },
+    {
+     "p": "¿Cuál es el primer paso del tratamiento?",
+     "r": "Retirar el fármaco."
+    },
+    {
+     "p": "¿Cuándo se añaden corticoides?",
+     "r": "Si la función renal no mejora en pocos días tras retirar el fármaco."
+    },
+    {
+     "p": "¿Es frecuente la proteinuria nefrótica en la nefritis intersticial aguda?",
+     "r": "No. Si aparece con AINE, sugiere cambios mínimos asociados."
+    },
+    {
+     "p": "¿Qué alteración ácido-base da la nefropatía intersticial crónica?",
+     "r": "Acidosis metabólica hiperclorémica."
+    }
+   ]
   },
   {
    "id": "nefro-07",
@@ -440,7 +948,113 @@
      "nota": ""
     }
    ],
-   "diagrama": "flowchart TD\n  A[\"Hematuria tras infección\"] --> B[\"A los pocos días\"]\n  A --> C[\"A las 1 o 2 semanas\"]\n  B --> D[\"Nefropatía IgA, C3 normal\"]\n  C --> E[\"GN postinfecciosa, C3 bajo\"]"
+   "diagrama": "flowchart TD\n  A[\"Hematuria tras infección\"] --> B[\"A los pocos días\"]\n  A --> C[\"A las 1 o 2 semanas\"]\n  B --> D[\"Nefropatía IgA, C3 normal\"]\n  C --> E[\"GN postinfecciosa, C3 bajo\"]",
+   "desarrollo": [
+    {
+     "titulo": "Síndrome nefrítico",
+     "puntos": [
+      "Componentes: hematuria glomerular, oliguria, edemas, HTA y proteinuria no nefrótica.",
+      "Hematuria glomerular: hematíes dismórficos (acantocitos) y cilindros hemáticos.",
+      "El complemento C3 separa dos grupos: C3 normal (IgA, vasculitis) y C3 bajo (postinfecciosa, lupus, membranoproliferativa, endocarditis, crioglobulinemia)."
+     ]
+    },
+    {
+     "titulo": "Nefropatía IgA",
+     "puntos": [
+      "Es la glomerulonefritis primaria más frecuente en el mundo.",
+      "Forma típica: hematuria macroscópica 1-3 días después de una infección respiratoria (sinfaringítica). Los episodios se repiten.",
+      "C3 normal. IgA sérica elevada en la mitad de los casos.",
+      "Biopsia: depósitos mesangiales de IgA.",
+      "Mal pronóstico: proteinuria persistente, HTA, FG bajo y fibrosis en la biopsia."
+     ]
+    },
+    {
+     "titulo": "Vasculitis IgA (Schönlein-Henoch)",
+     "puntos": [
+      "Más frecuente en niños, a menudo tras una infección.",
+      "Púrpura palpable en piernas y glúteos, artralgias, dolor abdominal y hematuria.",
+      "La afectación renal es igual a la de la nefropatía IgA y marca el pronóstico."
+     ]
+    },
+    {
+     "titulo": "Glomerulonefritis postinfecciosa",
+     "puntos": [
+      "Aparece 1-3 semanas después de una faringoamigdalitis estreptocócica, o 3-6 semanas después de un impétigo.",
+      "C3 bajo que se normaliza en unas 8 semanas. Títulos de ASLO elevados.",
+      "Es la causa más frecuente de nefrítico en niños. Pronóstico excelente en ellos.",
+      "Biopsia: proliferación endocapilar difusa y depósitos subepiteliales en «jorobas».",
+      "Tratamiento de soporte: restricción de sal y agua, diuréticos y antihipertensivos."
+     ]
+    },
+    {
+     "titulo": "Otras glomerulonefritis con C3 bajo",
+     "puntos": [
+      "Endocarditis y nefritis de shunt: GN proliferativa por inmunocomplejos.",
+      "Membranoproliferativa: asociada a VHC con crioglobulinemia, o a alteración del complemento (glomerulopatía C3).",
+      "Nefritis lúpica: ver el tema de enfermedades sistémicas."
+     ]
+    },
+    {
+     "titulo": "Tratamiento de la nefropatía IgA",
+     "puntos": [
+      "Base para todos: control de la presión arterial y bloqueo del SRAA con IECA o ARA II a dosis máxima tolerada.",
+      "Medidas generales: restricción de sal, abandono del tabaco y control de peso.",
+      "Las opciones nuevas se resumen en Novedades."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La KDIGO 2025 baja el objetivo de proteinuria en la nefropatía IgA a menos de 0,5 g/día, idealmente menos de 0,3 g/día, con FG estable.",
+     "fuente": "KDIGO 2025 · Resumen ejecutivo de la guía de nefropatía IgA y vasculitis IgA",
+     "url": "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline-Executive-Summary.pdf",
+     "anio": 2025
+    },
+    {
+     "texto": "La KDIGO 2025 propone tratar a la vez la producción de IgA patógena (budesonida de liberación intestinal, Nefecon) y el daño renal crónico.",
+     "fuente": "KDIGO 2025 · Resumen ejecutivo de la guía de nefropatía IgA y vasculitis IgA",
+     "url": "https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAN-IgAV-Guideline-Executive-Summary.pdf",
+     "anio": 2025
+    },
+    {
+     "texto": "Para el daño renal recomienda IECA o ARA II, iSGLT2 y sparsentan. El sparsentan sustituye al IECA o ARA II; no se combina con ellos.",
+     "fuente": "KDIGO 2025 · Anuncio de la guía de nefropatía IgA",
+     "url": "https://kdigo.org/kdigo-announces-publication-of-igan-v-guideline/",
+     "anio": 2025
+    },
+    {
+     "texto": "Tras la guía de 2025 se aprobaron otros tratamientos, entre ellos el atrasentan, antagonista del receptor de endotelina.",
+     "fuente": "KDIGO 2026 · Comentario sobre inhibidores del complemento y fármacos anti-B en la nefropatía IgA",
+     "url": "https://kdigo.org/wp-content/uploads/2026/07/KDIGO-2026-IgAN-Commenarty-Corrected-Proof.pdf",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Hematuria macroscópica 2 días después de una faringitis: ¿diagnóstico?",
+     "r": "Nefropatía IgA."
+    },
+    {
+     "p": "Hematuria 2 semanas después de una faringitis con C3 bajo: ¿diagnóstico?",
+     "r": "Glomerulonefritis postinfecciosa."
+    },
+    {
+     "p": "¿Qué datos indican que la hematuria es glomerular?",
+     "r": "Hematíes dismórficos y cilindros hemáticos."
+    },
+    {
+     "p": "¿Cuál es el objetivo de proteinuria en la nefropatía IgA según la KDIGO 2025?",
+     "r": "Menos de 0,5 g/día, idealmente menos de 0,3 g/día."
+    },
+    {
+     "p": "¿Se combina el sparsentan con un IECA?",
+     "r": "No. Lo sustituye."
+    },
+    {
+     "p": "Cita tres glomerulonefritis con C3 bajo.",
+     "r": "Postinfecciosa, lúpica y membranoproliferativa. También endocarditis y crioglobulinemia."
+    }
+   ]
   },
   {
    "id": "nefro-08",
@@ -481,7 +1095,90 @@
      "nota": ""
     }
    ],
-   "diagrama": "flowchart TD\n  A[\"GNRP con semilunas\"] --> B[\"IF lineal\"]\n  A --> C[\"IF negativa\"]\n  B --> D[\"Anti-MBG: plasmaféresis\"]\n  C --> E[\"Pauciinmune: ANCA positivos\"]"
+   "diagrama": "flowchart TD\n  A[\"GNRP con semilunas\"] --> B[\"IF lineal\"]\n  A --> C[\"IF negativa\"]\n  B --> D[\"Anti-MBG: plasmaféresis\"]\n  C --> E[\"Pauciinmune: ANCA positivos\"]",
+   "desarrollo": [
+    {
+     "titulo": "Concepto",
+     "puntos": [
+      "La GNRP es una pérdida de función renal en días o semanas con sedimento nefrítico.",
+      "La biopsia muestra semilunas en la mayoría de los glomérulos.",
+      "Es una urgencia: sin tratamiento lleva a la diálisis en semanas."
+     ]
+    },
+    {
+     "titulo": "Tres tipos por la inmunofluorescencia",
+     "puntos": [
+      "Tipo 1, depósito lineal de IgG: enfermedad por anticuerpos anti-MBG. Con hemorragia pulmonar es el síndrome de Goodpasture.",
+      "Tipo 2, depósito granular: inmunocomplejos (lupus, postinfecciosa, IgA).",
+      "Tipo 3, sin depósitos (pauciinmune): vasculitis asociadas a ANCA. Es el tipo más frecuente en adultos."
+     ]
+    },
+    {
+     "titulo": "Vasculitis asociadas a ANCA",
+     "puntos": [
+      "Granulomatosis con poliangeítis: vías respiratorias altas, pulmón y riñón. Suele ser PR3-ANCA (c-ANCA).",
+      "Poliangeítis microscópica: riñón y pulmón sin granulomas. Suele ser MPO-ANCA (p-ANCA).",
+      "Granulomatosis eosinofílica con poliangeítis: asma, eosinofilia y neuropatía."
+     ]
+    },
+    {
+     "titulo": "Síndrome renopulmonar",
+     "puntos": [
+      "Hemoptisis o hemorragia alveolar con glomerulonefritis.",
+      "Pide a la vez ANCA y anticuerpos anti-MBG. No esperes al resultado para tratar si la sospecha es alta.",
+      "Hasta un tercio de los pacientes anti-MBG tienen también ANCA (doble positivo)."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Anti-MBG: plasmaféresis, corticoides y ciclofosfamida.",
+      "Vasculitis ANCA, inducción: corticoides con rituximab o con ciclofosfamida.",
+      "Mantenimiento de la vasculitis ANCA: rituximab o azatioprina.",
+      "El pronóstico renal depende de la creatinina al inicio y del porcentaje de glomérulos con lesión crónica."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La KDIGO 2024 admite el avacopan como alternativa a los corticoides en la vasculitis ANCA. Beneficia más a quien tiene alto riesgo de toxicidad por corticoides.",
+     "fuente": "KDIGO 2024 · Diez claves de la guía de vasculitis asociada a ANCA",
+     "url": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-AAV-Guideline-Top-10-Takeaways-for-Clinicians-1.pdf",
+     "anio": 2024
+    },
+    {
+     "texto": "La plasmaféresis se considera con creatinina mayor de 3,4 mg/dl, necesidad de diálisis, subida rápida de creatinina o hemorragia alveolar con hipoxemia, y se añade en el doble positivo ANCA y anti-MBG.",
+     "fuente": "KDIGO 2024 · Diez claves de la guía de vasculitis asociada a ANCA",
+     "url": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-AAV-Guideline-Top-10-Takeaways-for-Clinicians-1.pdf",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué patrón de inmunofluorescencia tiene la enfermedad anti-MBG?",
+     "r": "Depósito lineal de IgG."
+    },
+    {
+     "p": "Semilunas con inmunofluorescencia negativa: ¿qué anticuerpos pides?",
+     "r": "ANCA. Es una GN pauciinmune."
+    },
+    {
+     "p": "Hemoptisis, hematuria y FRA: ¿qué pides primero?",
+     "r": "ANCA y anticuerpos anti-MBG."
+    },
+    {
+     "p": "¿Qué ANCA es típico de la granulomatosis con poliangeítis?",
+     "r": "PR3-ANCA (c-ANCA)."
+    },
+    {
+     "p": "¿Qué fármaco sustituye a los corticoides en la vasculitis ANCA según la KDIGO 2024?",
+     "r": "El avacopan, como alternativa."
+    },
+    {
+     "p": "¿Cuál es el tratamiento clave de la enfermedad anti-MBG?",
+     "r": "Plasmaféresis con corticoides y ciclofosfamida."
+    }
+   ]
   },
   {
    "id": "nefro-09",
@@ -558,7 +1255,111 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Síndrome nefrótico",
+     "puntos": [
+      "Proteinuria mayor de 3,5 g/día en el adulto (más de 40 mg/m²/h en el niño), hipoalbuminemia y edemas.",
+      "Se acompaña de hiperlipemia, lipiduria e hipercoagulabilidad.",
+      "La hipercoagulabilidad se debe a la pérdida urinaria de antitrombina III y al aumento hepático de factores.",
+      "La trombosis de la vena renal es típica de la nefropatía membranosa.",
+      "Otras complicaciones: infecciones por pérdida de IgG y FRA."
+     ]
+    },
+    {
+     "titulo": "Cambios mínimos",
+     "puntos": [
+      "Causa más frecuente de síndrome nefrótico en niños.",
+      "Microscopía óptica e inmunofluorescencia normales. La microscopía electrónica muestra fusión de pedicelos.",
+      "Sin hematuria, sin HTA y con función renal normal.",
+      "Asociaciones: linfoma de Hodgkin, AINE y atopia.",
+      "Responde a corticoides en más del 90 % de los niños. En el niño típico no se biopsia de entrada."
+     ]
+    },
+    {
+     "titulo": "Nefropatía membranosa",
+     "puntos": [
+      "Causa más frecuente de síndrome nefrótico en el adulto blanco y en el anciano.",
+      "La forma primaria se debe a anticuerpos anti-PLA2R en el 70-80 % de los casos.",
+      "Biopsia: engrosamiento de la membrana basal con espículas en la tinción de plata y depósitos subepiteliales de IgG.",
+      "Formas secundarias: tumores sólidos, lupus (clase V), VHB, fármacos (sales de oro, captopril, AINE).",
+      "Un tercio remite solo. Se trata con inmunosupresión si hay riesgo de progresión."
+     ]
+    },
+    {
+     "titulo": "Glomeruloesclerosis focal y segmentaria",
+     "puntos": [
+      "Lesión de esclerosis en parte de algunos glomérulos.",
+      "Formas: primaria (factor circulante), genética (podocinas) y secundaria por hiperfiltración (obesidad, monorreno, nefropatía por reflujo), VIH o heroína.",
+      "La forma secundaria suele tener proteinuria nefrótica sin edemas ni hipoalbuminemia intensa.",
+      "Tratamiento de la secundaria: IECA o ARA II y tratar la causa.",
+      "La primaria puede recidivar tras el trasplante."
+     ]
+    },
+    {
+     "titulo": "Manejo general",
+     "puntos": [
+      "IECA o ARA II para reducir la proteinuria.",
+      "Diuréticos de asa y restricción de sal para los edemas.",
+      "Estatinas para la dislipemia.",
+      "Anticoagulación profiláctica si la albúmina es muy baja, sobre todo en la membranosa.",
+      "En el niño, biopsia si no responde a corticoides o si hay datos nefríticos."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Desde la KDIGO 2021, un anti-PLA2R positivo permite diagnosticar la nefropatía membranosa sin biopsia en el contexto clínico adecuado.",
+     "fuente": "De la KDIGO 2012 a la KDIGO 2021 en la nefropatía membranosa (J Nephrol 2022)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998552",
+     "anio": 2022
+    },
+    {
+     "texto": "El rituximab es un tratamiento de primera línea de la membranosa con riesgo moderado o alto de progresión, por su buen perfil de seguridad.",
+     "fuente": "Rituximab in Membranous Nephropathy (Kidney Int Rep 2021)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8071613/",
+     "anio": 2021
+    },
+    {
+     "texto": "La KDIGO 2025 de síndrome nefrótico infantil recomienda 8 a 12 semanas de corticoides en el primer episodio.",
+     "fuente": "KDOQI 2026 · Comentario a la guía KDIGO de síndrome nefrótico infantil",
+     "url": "https://www.kidney.org/press-room/kdoqi-provides-perspective-kdigo-childhood-nephrotic-syndrome-guideline",
+     "anio": 2026
+    },
+    {
+     "texto": "La misma guía añade un algoritmo sobre cuándo hacer biopsia o estudio genético en el niño con síndrome nefrótico.",
+     "fuente": "KDIGO 2025 · Resumen ejecutivo de la guía de síndrome nefrótico en niños",
+     "url": "https://kdigo.org/wp-content/uploads/2025/04/KDIGO-2025-Nephrotic-Syndrome-in-Children-Guideline-Executive-Summary.pdf",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Causa más frecuente de síndrome nefrótico en el niño?",
+     "r": "Cambios mínimos."
+    },
+    {
+     "p": "¿Causa más frecuente de síndrome nefrótico en el anciano?",
+     "r": "Nefropatía membranosa."
+    },
+    {
+     "p": "¿Qué anticuerpo define la membranosa primaria?",
+     "r": "Anti-PLA2R."
+    },
+    {
+     "p": "¿Qué tumor se asocia a cambios mínimos?",
+     "r": "Linfoma de Hodgkin."
+    },
+    {
+     "p": "¿Qué trombosis es típica de la membranosa?",
+     "r": "Trombosis de la vena renal."
+    },
+    {
+     "p": "Obeso con proteinuria nefrótica sin edemas: ¿diagnóstico y tratamiento?",
+     "r": "GEFS secundaria por hiperfiltración. IECA o ARA II y pérdida de peso."
+    }
+   ]
   },
   {
    "id": "nefro-10",
@@ -596,7 +1397,86 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Nefritis lúpica",
+     "puntos": [
+      "Afecta a la mitad de los pacientes con lupus. Es un factor pronóstico mayor.",
+      "Clasificación ISN/RPS: clase I y II mesangial, III focal, IV difusa, V membranosa y VI esclerosada.",
+      "Las clases III y IV son las más graves y necesitan inmunosupresión intensa.",
+      "Datos de actividad: anti-ADN de doble cadena elevados y C3 y C4 bajos.",
+      "Todos los pacientes con lupus reciben hidroxicloroquina si no hay contraindicación."
+     ]
+    },
+    {
+     "titulo": "Amiloidosis renal",
+     "puntos": [
+      "Proteinuria, a menudo nefrótica, con riñones de tamaño normal o grande.",
+      "Amiloidosis AL: discrasia de células plasmáticas. Amiloidosis AA: inflamación crónica (artritis reumatoide, espondilitis anquilosante, fiebre mediterránea familiar).",
+      "Diagnóstico: biopsia con rojo Congo y birrefringencia verde manzana. La grasa subcutánea es el sitio más accesible."
+     ]
+    },
+    {
+     "titulo": "Riñón del mieloma",
+     "puntos": [
+      "Mecanismo más frecuente: nefropatía por cilindros de cadenas ligeras (riñón de mieloma).",
+      "Otros: amiloidosis AL, enfermedad por depósito de cadenas ligeras, hipercalcemia, hiperuricemia y síndrome de Fanconi.",
+      "La vasculitis no es un mecanismo de daño renal en el mieloma.",
+      "Pista típica: proteinuria alta en orina con tira reactiva casi negativa (la tira detecta albúmina, no cadenas ligeras).",
+      "Evita deshidratación, contraste yodado y AINE."
+     ]
+    },
+    {
+     "titulo": "Otras enfermedades sistémicas",
+     "puntos": [
+      "Nefropatía diabética: ver el tema de enfermedad renal crónica.",
+      "Crioglobulinemia mixta por VHC: GN membranoproliferativa con C4 bajo.",
+      "Sarcoidosis: nefritis intersticial granulomatosa e hipercalcemia.",
+      "Esclerodermia: crisis renal esclerodérmica con HTA maligna. Se trata con IECA."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La KDIGO 2024 de nefritis lúpica añade la triple terapia en las clases III y IV: corticoides, micofenolato y belimumab o un inhibidor de la calcineurina como voclosporina.",
+     "fuente": "KDIGO 2024 · Resumen ejecutivo de la guía de nefritis lúpica",
+     "url": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-Lupus-Nephritis-Guideline_Executive-Summary.pdf",
+     "anio": 2024
+    },
+    {
+     "texto": "El obinutuzumab, anti-CD20, se ha aprobado después para la nefritis lúpica y entra en las opciones de triple terapia.",
+     "fuente": "NKF · Comentario KDOQI a la guía KDIGO 2024 de nefritis lúpica",
+     "url": "https://www.kidney.org/press-room/national-kidney-foundation-highlights-new-guidance-reflecting-rapid-advances-lupus",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué clases de nefritis lúpica son proliferativas y graves?",
+     "r": "Las clases III (focal) y IV (difusa)."
+    },
+    {
+     "p": "¿Qué fármaco reciben todos los pacientes con lupus?",
+     "r": "Hidroxicloroquina, si no hay contraindicación."
+    },
+    {
+     "p": "¿Qué tinción diagnostica la amiloidosis?",
+     "r": "Rojo Congo, con birrefringencia verde manzana."
+    },
+    {
+     "p": "¿Cuál es el mecanismo más frecuente de daño renal en el mieloma?",
+     "r": "Nefropatía por cilindros de cadenas ligeras."
+    },
+    {
+     "p": "¿Por qué la tira reactiva falla en el mieloma?",
+     "r": "Detecta albúmina, no cadenas ligeras."
+    },
+    {
+     "p": "Cita los dos fármacos que añade la KDIGO 2024 para la triple terapia lúpica.",
+     "r": "Belimumab o voclosporina, con corticoides y micofenolato."
+    }
+   ]
   },
   {
    "id": "nefro-11",
@@ -658,7 +1538,100 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estenosis de la arteria renal",
+     "puntos": [
+      "Causa más frecuente: aterosclerosis en el anciano con factores de riesgo vascular.",
+      "En la mujer joven, la causa típica es la displasia fibromuscular.",
+      "Sospecha: HTA resistente o de inicio brusco, edema agudo de pulmón recurrente, asimetría renal o subida de creatinina tras IECA o ARA II.",
+      "En la estenosis bilateral o en monorreno, el FG depende de la angiotensina II en la eferente.",
+      "Por eso los IECA y los ARA II pueden causar FRA en esa situación."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico y tratamiento de la estenosis",
+     "puntos": [
+      "Pruebas de imagen: eco-doppler, angio-TC o angio-RM. La arteriografía es la referencia.",
+      "La aterosclerótica se trata sobre todo con medicación: antihipertensivos, estatina y antiagregante.",
+      "La angioplastia de la aterosclerótica se reserva para casos seleccionados.",
+      "La displasia fibromuscular responde bien a la angioplastia sin stent."
+     ]
+    },
+    {
+     "titulo": "Enfermedad ateroembólica",
+     "puntos": [
+      "Émbolos de colesterol tras cateterismo, cirugía vascular o anticoagulación.",
+      "Clínica: livedo reticularis, dedos azules o purpúricos con pulsos conservados y FRA subagudo.",
+      "Analítica: eosinofilia y complemento bajo.",
+      "Biopsia: hendiduras de cristales de colesterol en las arterias."
+     ]
+    },
+    {
+     "titulo": "Microangiopatía trombótica",
+     "puntos": [
+      "Tríada: anemia hemolítica con Coombs negativo y esquistocitos, trombopenia y daño de órgano.",
+      "SHU típico: niño con diarrea por E. coli productor de toxina Shiga (O157:H7). No uses antibióticos.",
+      "SHU atípico: alteración de la vía alterna del complemento.",
+      "PTT: déficit grave de ADAMTS13. Predomina la clínica neurológica. Se trata con recambio plasmático."
+     ]
+    },
+    {
+     "titulo": "Infarto renal",
+     "puntos": [
+      "Causa más frecuente: embolia de origen cardiaco, sobre todo por fibrilación auricular.",
+      "Clínica: dolor lumbar brusco, hematuria y LDH elevada.",
+      "Diagnóstico: TC con contraste."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESC 2024 de hipertensión recomienda por primera vez la denervación renal en algunas formas de hipertensión no controlada.",
+     "fuente": "ESC 2024 · Guía de presión arterial elevada e hipertensión (nota de prensa)",
+     "url": "https://www.escardio.org/news/press/press-releases/New-ESC-Hypertension-Guidelines-recommend-intensified-BP-targets-and-introduce-a-novel-elevated-blood-pressure-category-to-better-identify-people-at-risk-for-heart-attack-and-stroke/",
+     "anio": 2024
+    },
+    {
+     "texto": "La misma guía fija un objetivo de presión sistólica de 120-129 mmHg para la mayoría de los tratados, si se tolera.",
+     "fuente": "ESC 2024 · Guía de presión arterial elevada e hipertensión (nota de prensa)",
+     "url": "https://www.escardio.org/news/press/press-releases/New-ESC-Hypertension-Guidelines-recommend-intensified-BP-targets-and-introduce-a-novel-elevated-blood-pressure-category-to-better-identify-people-at-risk-for-heart-attack-and-stroke/",
+     "anio": 2024
+    },
+    {
+     "texto": "Los inhibidores de C5 eculizumab y ravulizumab son el tratamiento del SHU atípico. Exigen vacunación previa y vigilancia.",
+     "fuente": "Revisión 2025 del SHU atípico: desregulación del complemento e inhibidores de C5",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11989465/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Por qué un IECA causa FRA en la estenosis bilateral?",
+     "r": "El FG depende de la vasoconstricción eferente por angiotensina II."
+    },
+    {
+     "p": "Mujer joven con HTA y soplo abdominal: ¿causa probable?",
+     "r": "Displasia fibromuscular."
+    },
+    {
+     "p": "Livedo, dedos azules y FRA tras un cateterismo: ¿diagnóstico?",
+     "r": "Enfermedad ateroembólica."
+    },
+    {
+     "p": "¿Qué tríada define la microangiopatía trombótica?",
+     "r": "Anemia hemolítica con esquistocitos y Coombs negativo, trombopenia y daño de órgano."
+    },
+    {
+     "p": "¿Qué fármacos tratan el SHU atípico?",
+     "r": "Inhibidores de C5: eculizumab y ravulizumab."
+    },
+    {
+     "p": "Dolor lumbar con fibrilación auricular: ¿diagnóstico y prueba?",
+     "r": "Infarto renal. TC con contraste."
+    }
+   ]
   },
   {
    "id": "nefro-12",
@@ -761,7 +1734,107 @@
      "nota": ""
     }
    ],
-   "diagrama": "flowchart TD\n  A[\"ERC diabética con albuminuria\"] --> B[\"IECA o ARA II a dosis máxima\"]\n  B --> C[\"Añadir iSGLT2\"]\n  C --> D[\"Persiste albuminuria\"]\n  D --> E[\"Añadir finerenona\"]"
+   "diagrama": "flowchart TD\n  A[\"ERC diabética con albuminuria\"] --> B[\"IECA o ARA II a dosis máxima\"]\n  B --> C[\"Añadir iSGLT2\"]\n  C --> D[\"Persiste albuminuria\"]\n  D --> E[\"Añadir finerenona\"]",
+   "desarrollo": [
+    {
+     "titulo": "Definición y clasificación",
+     "puntos": [
+      "ERC: alteración de la estructura o la función renal durante más de 3 meses.",
+      "Se clasifica por causa, FG (G1 a G5) y albuminuria (A1 a A3).",
+      "G3a: FG 45-59. G3b: 30-44. G4: 15-29. G5: menor de 15 ml/min/1,73 m².",
+      "A1: menos de 30 mg/g. A2: 30-300 mg/g. A3: más de 300 mg/g.",
+      "El riesgo depende a la vez del FG y de la albuminuria (mapa de calor KDIGO)."
+     ]
+    },
+    {
+     "titulo": "Causas y progresión",
+     "puntos": [
+      "La diabetes es la primera causa de ERC y de entrada en diálisis. La HTA es la segunda.",
+      "Mecanismo común de progresión: hiperfiltración en las nefronas que quedan.",
+      "Factores de progresión: proteinuria, HTA, tabaco, obesidad y episodios de FRA.",
+      "En la nefropatía diabética, la retinopatía apoya el diagnóstico. La hematuria persistente obliga a buscar otra causa."
+     ]
+    },
+    {
+     "titulo": "Nefroprotección",
+     "puntos": [
+      "IECA o ARA II a dosis máxima tolerada si hay albuminuria. No combines IECA y ARA II.",
+      "Tras iniciar el IECA o ARA II, acepta una subida de creatinina de hasta un 30 %.",
+      "Las demás capas de tratamiento (iSGLT2, finerenona, GLP-1) se resumen en Novedades.",
+      "Estatina en la mayoría de los adultos con ERC."
+     ]
+    },
+    {
+     "titulo": "Complicaciones de la ERC avanzada",
+     "puntos": [
+      "Anemia normocítica por déficit de eritropoyetina. Repón hierro antes de dar un agente eritropoyético.",
+      "Alteraciones minerales: hiperfosforemia, hipocalcemia, déficit de vitamina D activa e hiperparatiroidismo secundario.",
+      "Hiperpotasemia y acidosis metabólica.",
+      "La enfermedad cardiovascular es la primera causa de muerte en la ERC."
+     ]
+    },
+    {
+     "titulo": "Estimación del FG e imagen",
+     "puntos": [
+      "El FG estimado con creatinina (CKD-EPI) es el método habitual.",
+      "Cockcroft-Gault usa edad, peso, sexo y creatinina. MDRD no usa la talla.",
+      "Riñones pequeños con mala diferenciación corticomedular indican cronicidad y no exigen biopsia.",
+      "En la ERC estadio 5 evita el contraste yodado si hay alternativa."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La KDIGO 2024 recomienda iSGLT2 en adultos con diabetes tipo 2 y ERC con FG de 20 o más. También con FG de 20 o más y albuminuria de 200 mg/g o más, o con insuficiencia cardiaca, sea cual sea la causa.",
+     "fuente": "Actualización del manejo del adulto con ERC según la KDIGO 2024 (Am Fam Physician 2025)",
+     "url": "https://www.aafp.org/pubs/afp/issues/2025/0300/editorial-chronic-kidney-disease.html",
+     "anio": 2025
+    },
+    {
+     "texto": "La KDIGO 2024 sugiere una presión sistólica menor de 120 mmHg en la ERC con HTA, con medición estandarizada, si se tolera.",
+     "fuente": "Actualización del manejo del adulto con ERC según la KDIGO 2024 (Am Fam Physician 2025)",
+     "url": "https://www.aafp.org/pubs/afp/issues/2025/0300/editorial-chronic-kidney-disease.html",
+     "anio": 2025
+    },
+    {
+     "texto": "En diabetes tipo 2 con ERC y albuminuria se recomienda un antagonista mineralocorticoide no esteroideo con beneficio probado, como la finerenona. La metformina se usa con FG de 30 o más.",
+     "fuente": "ADA y KDIGO 2022 · Consenso sobre diabetes en la ERC",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9870667",
+     "anio": 2022
+    },
+    {
+     "texto": "El ensayo FLOW mostró que la semaglutida semanal reduce los eventos renales mayores y la mortalidad en diabetes tipo 2 con ERC.",
+     "fuente": "Ensayo FLOW: semaglutida en diabetes tipo 2 con ERC (resumen ACC; NEJM 2024)",
+     "url": "https://www.acc.org/latest-in-cardiology/clinical-trials/2024/05/29/17/23/flow",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto tiempo exige la definición de ERC?",
+     "r": "Más de 3 meses."
+    },
+    {
+     "p": "¿Qué rango de FG define el estadio G3b?",
+     "r": "30-44 ml/min/1,73 m²."
+    },
+    {
+     "p": "¿Cuál es la primera causa de ERC?",
+     "r": "La diabetes."
+    },
+    {
+     "p": "¿Desde qué FG recomienda la KDIGO 2024 los iSGLT2?",
+     "r": "Desde 20 ml/min/1,73 m²."
+    },
+    {
+     "p": "¿Qué objetivo de presión sistólica sugiere la KDIGO en la ERC?",
+     "r": "Menor de 120 mmHg, con medición estandarizada y si se tolera."
+    },
+    {
+     "p": "¿Qué das antes que la eritropoyetina en la anemia de la ERC con ferropenia?",
+     "r": "Hierro."
+    }
+   ]
   },
   {
    "id": "nefro-13",
@@ -812,7 +1885,94 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Requisitos y evaluación",
+     "puntos": [
+      "Exige compatibilidad ABO y prueba cruzada negativa.",
+      "La compatibilidad HLA mejora la supervivencia del injerto, pero no es imprescindible.",
+      "El trasplante de donante vivo tiene mejores resultados que el de cadáver.",
+      "El trasplante anticipado, antes de la diálisis, ofrece la mayor supervivencia."
+     ]
+    },
+    {
+     "titulo": "Inmunosupresión",
+     "puntos": [
+      "Inducción: basiliximab o globulina antitimocítica.",
+      "Mantenimiento estándar: tacrolimus, micofenolato y corticoides.",
+      "El tacrolimus se usa más que la ciclosporina.",
+      "Efectos de los anticalcineurínicos: nefrotoxicidad, HTA, diabetes postrasplante, hiperpotasemia y temblor.",
+      "Los inhibidores de mTOR (sirolimus, everolimus) se asocian a menos tumores cutáneos."
+     ]
+    },
+    {
+     "titulo": "Rechazo",
+     "puntos": [
+      "Hiperagudo: minutos u horas. Anticuerpos preformados. No tiene tratamiento: nefrectomía.",
+      "Agudo celular: primeros meses. Infiltrado de linfocitos T en intersticio y túbulos. Se trata con bolos de corticoides.",
+      "Agudo humoral: anticuerpos donante-específicos y depósito de C4d en capilares peritubulares.",
+      "Crónico: deterioro lento con fibrosis y lesión vascular. Es la causa principal de pérdida tardía del injerto junto con la muerte con injerto funcionante."
+     ]
+    },
+    {
+     "titulo": "Complicaciones precoces",
+     "puntos": [
+      "Anuria brusca en las primeras horas: trombosis vascular. Pide un eco-doppler urgente.",
+      "Otras causas quirúrgicas: fístula urinaria, linfocele y estenosis ureteral.",
+      "Necrosis tubular aguda del injerto: más frecuente con donante cadáver e isquemia fría larga."
+     ]
+    },
+    {
+     "titulo": "Infecciones y tumores",
+     "puntos": [
+      "Primer mes: infecciones nosocomiales. Del mes 1 al 6: oportunistas (CMV, Pneumocystis, BK). Después: infecciones comunes.",
+      "El CMV es la infección viral más importante. Se usa profilaxis con valganciclovir.",
+      "El poliomavirus BK causa nefropatía del injerto. Se trata reduciendo la inmunosupresión.",
+      "El tumor más frecuente es el cáncer de piel no melanoma."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El consenso internacional de 2024 recomienda cribar la viremia por BK cada mes hasta el mes 9 y después cada 3 meses hasta los 2 años.",
+     "fuente": "Segundo consenso internacional sobre el poliomavirus BK en el trasplante renal (Transplantation 2024)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11335089",
+     "anio": 2024
+    },
+    {
+     "texto": "El mismo consenso indica volver al cribado mensual durante 3 meses si se intensifica la inmunosupresión o se trata un rechazo.",
+     "fuente": "Segundo consenso internacional sobre el poliomavirus BK en el trasplante renal (Transplantation 2024)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11335089",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué dos pruebas son imprescindibles antes de un trasplante renal?",
+     "r": "Compatibilidad ABO y prueba cruzada negativa."
+    },
+    {
+     "p": "¿Cuál es la inmunosupresión de mantenimiento estándar?",
+     "r": "Tacrolimus, micofenolato y corticoides."
+    },
+    {
+     "p": "¿Qué muestra la biopsia en el rechazo agudo celular?",
+     "r": "Infiltrado de linfocitos T en intersticio y túbulos."
+    },
+    {
+     "p": "Anuria brusca en las primeras horas tras el trasplante: ¿qué prueba?",
+     "r": "Eco-doppler urgente para descartar trombosis vascular."
+    },
+    {
+     "p": "¿Cómo se trata la nefropatía por virus BK?",
+     "r": "Reduciendo la inmunosupresión."
+    },
+    {
+     "p": "¿Cuál es el tumor más frecuente en el trasplantado?",
+     "r": "El cáncer de piel no melanoma."
+    }
+   ]
   },
   {
    "id": "nefro-14",
@@ -849,7 +2009,97 @@
      "nota": ""
     }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Poliquistosis renal autosómica dominante",
+     "puntos": [
+      "Es la enfermedad renal hereditaria más frecuente.",
+      "Genes: PKD1 (forma más grave) y PKD2.",
+      "Clínica: HTA precoz, dolor lumbar, hematuria, infecciones de quistes, litiasis y riñones grandes palpables.",
+      "Extrarrenal: quistes hepáticos (lo más frecuente), aneurismas cerebrales y prolapso mitral.",
+      "Diagnóstico y cribado familiar: ecografía con criterios por edad. El estudio genético se usa en casos dudosos o donantes vivos."
+     ]
+    },
+    {
+     "titulo": "Síndrome de Alport",
+     "puntos": [
+      "Defecto del colágeno IV de la membrana basal. Herencia ligada al X (COL4A5) en la mayoría.",
+      "Clínica: hematuria persistente, proteinuria progresiva, hipoacusia neurosensorial y lenticono anterior.",
+      "Los varones con la forma ligada al X llegan a la ERC avanzada entre la segunda y la tercera década.",
+      "Tras el trasplante puede aparecer enfermedad anti-MBG contra el colágeno «nuevo»."
+     ]
+    },
+    {
+     "titulo": "Otras nefropatías hereditarias y congénitas",
+     "puntos": [
+      "Enfermedad de Fabry: déficit de alfa-galactosidasa A, ligada al X. Proteinuria, acroparestesias y angioqueratomas. Tiene tratamiento enzimático.",
+      "Riñón en esponja medular: dilatación de los túbulos colectores, litiasis y nefrocalcinosis. No tiene causa hereditaria definida.",
+      "Nefronoptisis: ERC en la infancia con poliuria y quistes medulares."
+     ]
+    },
+    {
+     "titulo": "Reflujo vesicoureteral",
+     "puntos": [
+      "Causa frecuente de ITU febril en el niño.",
+      "Diagnóstico: cistouretrografía miccional seriada.",
+      "El reflujo de alto grado con ITU repetidas causa nefropatía cicatricial, HTA y ERC.",
+      "La gammagrafía con DMSA detecta las cicatrices renales."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La KDIGO 2025 de poliquistosis recomienda tolvaptán en adultos con FG de 25 o más y riesgo de progresión rápida.",
+     "fuente": "KDIGO 2025 · Claves de la guía de poliquistosis renal: tratamientos para frenar la progresión",
+     "url": "https://kdigo.org/wp-content/uploads/2025/02/KDIGO-2025-ADPKD-Guideline-Key-Takeaways-Chapter-4.pdf",
+     "anio": 2025
+    },
+    {
+     "texto": "Con tolvaptán, la función hepática se controla cada mes los primeros 18 meses y después cada 3 meses.",
+     "fuente": "KDIGO 2025 · Claves de la guía de poliquistosis renal: tratamientos para frenar la progresión",
+     "url": "https://kdigo.org/wp-content/uploads/2025/02/KDIGO-2025-ADPKD-Guideline-Key-Takeaways-Chapter-4.pdf",
+     "anio": 2025
+    },
+    {
+     "texto": "La guía europea de Alport de 2024 incluye el estudio genético de COL4A3/4/5 en la evaluación inicial de la hematuria persistente, la proteinuria o la GEFS sin causa.",
+     "fuente": "ERKNet, ERA y ESPN · Guía 2024 del síndrome de Alport",
+     "url": "https://www.erknet.org/guidelines-pathways/hereditary-glomerulopathies/alport-syndrome",
+     "anio": 2024
+    },
+    {
+     "texto": "El bloqueo precoz del sistema renina-angiotensina es el tratamiento estándar del Alport, y los iSGLT2 pueden añadirse en adultos con proteinuria y ERC.",
+     "fuente": "ERKNet, ERA y ESPN · Guía 2024 del síndrome de Alport",
+     "url": "https://www.erknet.org/guidelines-pathways/hereditary-glomerulopathies/alport-syndrome",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la enfermedad renal hereditaria más frecuente?",
+     "r": "La poliquistosis renal autosómica dominante."
+    },
+    {
+     "p": "¿Cuál es la manifestación extrarrenal más frecuente de la poliquistosis?",
+     "r": "Los quistes hepáticos."
+    },
+    {
+     "p": "¿Cómo se criba la poliquistosis en familiares?",
+     "r": "Con ecografía abdominal y criterios por edad."
+    },
+    {
+     "p": "Hematuria, hipoacusia neurosensorial y lenticono: ¿diagnóstico?",
+     "r": "Síndrome de Alport."
+    },
+    {
+     "p": "¿Qué prueba diagnostica el reflujo vesicoureteral?",
+     "r": "La cistouretrografía miccional seriada."
+    },
+    {
+     "p": "¿Qué fármaco frena la poliquistosis con progresión rápida?",
+     "r": "Tolvaptán, con control hepático estrecho."
+    }
+   ]
   }
  ],
  "asignacion": {

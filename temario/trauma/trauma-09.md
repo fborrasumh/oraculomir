@@ -19,4 +19,4 @@ Manejo de la lumbalgia, niveles de hernia discal e indicaciones quirúrgicas, y 
 - El dolor irradiado que aparece al elevar la pierna extendida y cede al flexionar la rodilla orienta a lumbociatalgia. <sub>(1×: 2022·112)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

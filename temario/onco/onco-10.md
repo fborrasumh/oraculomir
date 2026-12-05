@@ -22,4 +22,4 @@ Estreñimiento, obstrucción intestinal, disnea, delirium, agonía y sedación. 
 - Se evitan los tricíclicos como antidepresivos salvo como coadyuvantes del dolor. <sub>(1×: 2023·184)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -20,4 +20,4 @@ Vasculitis de gran vaso y polimialgia reumática. El MIR pregunta el tratamiento
 - La tromboangeítis obliterante no causa aortitis en la PET. <sub>(1×: 2019·32)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

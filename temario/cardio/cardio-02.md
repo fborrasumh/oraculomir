@@ -20,4 +20,4 @@ Exploración física: ruidos, soplos, pulso venoso y signos clásicos. El MIR pr
 - Las insuficiencias valvulares producen sobrecarga de volumen del VI. <sub>(1×: 2015·56)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

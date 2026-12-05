@@ -16,4 +16,4 @@ Apnea obstructiva y central del sueño e hipoventilación neuromuscular. El MIR 
 - La reducción parcial del flujo con desaturación en la poligrafía es una hipopnea. <sub>(1×: 2022·25)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

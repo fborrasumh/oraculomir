@@ -21,4 +21,4 @@ Maltrato infantil, muerte súbita del lactante, autismo, TDAH, convulsiones febr
 - El consumo de drogas se considera en el adolescente con crisis comicial en urgencias. <sub>(1×: 2015·168)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

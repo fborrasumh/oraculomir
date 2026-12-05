@@ -19,4 +19,4 @@ Miomas, pólipos, sangrado menstrual abundante, dismenorrea primaria, incontinen
 - La causa más frecuente de fístula vesicovaginal es la cirugía ginecológica. <sub>(1×: 2017·165)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -19,4 +19,4 @@ Hitos del desarrollo psicomotor, crecimiento del primer año, pubertad y talla b
 - La erupción dental tardía a los 15 meses suele ser idiopática. <sub>(1×: 2019·177)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

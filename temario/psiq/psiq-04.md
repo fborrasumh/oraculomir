@@ -14,4 +14,4 @@ Conversión y somatización. El MIR pregunta el caso clínico y el pronóstico d
 - Múltiples síntomas físicos de larga evolución sin causa médica indican trastorno de somatización. <sub>(1×: 2016·224)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -22,4 +22,4 @@ Interacciones por CYP3A4, reacciones adversas, farmacovigilancia, intoxicaciones
 - El tabaco baja los niveles plasmáticos de antipsicóticos. <sub>(1×: 2020·90)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

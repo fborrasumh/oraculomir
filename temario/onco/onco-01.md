@@ -17,4 +17,4 @@ Oncogenes, genes supresores, cáncer hereditario y ensayos clínicos en oncolog�
 - En un ensayo fase III se estratifica la aleatorización por los factores pronósticos conocidos. <sub>(1×: 2018·210)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

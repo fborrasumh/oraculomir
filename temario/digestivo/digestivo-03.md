@@ -18,4 +18,4 @@ Infección por H. pylori, gastritis crónica y manejo de la úlcera no complicad
 - En la gastritis atrófica con déficit de B12 hay atrofia, metaplasia intestinal e hiperplasia endocrina, pero no H. pylori. <sub>(1×: 2017·35)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

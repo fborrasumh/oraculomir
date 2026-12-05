@@ -17,4 +17,4 @@ Estenosis e insuficiencia mitral, prolapso e insuficiencia tricuspídea. El MIR 
 - La degeneración mixomatosa del prolapso mitral también afecta a tricúspide y aórtica. <sub>(1×: 2024·116)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

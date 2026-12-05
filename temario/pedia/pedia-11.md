@@ -22,4 +22,4 @@ Cardiopatías congénitas, síndromes genéticos, metabolopatías, endocrino, SH
 - La anafilaxia alimentaria se trata sin demora con adrenalina intramuscular. <sub>(1×: 2013·163)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

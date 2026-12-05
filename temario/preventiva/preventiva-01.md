@@ -20,4 +20,4 @@ Sistema sanitario español, Atención Primaria, GPC, GRD y medidas de carga de e
 - La calidad de vida relacionada con la salud se mide con cuestionarios estandarizados con propiedades métricas demostradas. <sub>(1×: 2018·217)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

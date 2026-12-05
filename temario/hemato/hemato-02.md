@@ -16,4 +16,4 @@ Déficit de vitamina B12 y de ácido fólico y causas de macrocitosis. El MIR pr
 - Alcoholismo, SMD y déficit de B12 causan macrocitosis. La intoxicación por plomo no. <sub>(1×: 2019·95)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

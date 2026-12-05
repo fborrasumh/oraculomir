@@ -22,4 +22,4 @@ Infecciones bacterianas, víricas, micóticas y parasitarias de la piel. El MIR 
 - Las pápulas perianales aterciopeladas son condilomas acuminados, una ITS. <sub>(2×: 2019·11, 2024·4)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

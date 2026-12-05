@@ -18,4 +18,4 @@ Anticipación genética, X frágil, Steinert y ataxias SCA. El MIR pregunta qué
 - En la ataxia SCA3, el diagnóstico prenatal está indicado solo si la consultante es heterocigota. <sub>(1×: 2011·223)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -20,4 +20,4 @@ Biopsias de intestino, hígado y páncreas. El MIR pregunta sobre todo la enferm
 - El GIST es positivo para c-KIT y DOG1, y negativo para citoqueratinas, actina, desmina y S100. <sub>(1×: 2021·3)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

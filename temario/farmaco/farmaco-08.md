@@ -19,4 +19,4 @@ Antiepilépticos, psicofármacos, opioides y AINE. El MIR pregunta mecanismos de
 - La clozapina obliga a vigilar los leucocitos. <sub>(1×: 2022·52)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

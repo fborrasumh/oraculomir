@@ -27,5 +27,61 @@ flowchart LR
   C --> E["Na urinario alto, EFNa mayor de 1 %, Osm orina menor de 350"]
 ```
 
+## Desarrollo
+
+### Definición y estadios KDIGO
+
+- FRA: subida de creatinina de 0,3 mg/dl o más en 48 horas, o de 1,5 veces la basal en 7 días, o diuresis menor de 0,5 ml/kg/h durante 6 horas.
+- Estadio 1: creatinina 1,5-1,9 veces la basal. Estadio 2: 2-2,9 veces. Estadio 3: 3 veces o más, creatinina de 4 mg/dl o más, o necesidad de diálisis.
+- Clasifica la causa en tres grupos: prerrenal, parenquimatosa y obstructiva.
+
+### Prerrenal frente a necrosis tubular aguda
+
+- Prerrenal: el túbulo funciona y ahorra sodio y agua.
+- Prerrenal: sodio urinario menor de 20 mEq/l, EFNa menor de 1 %, osmolalidad urinaria mayor de 500 mOsm/kg e índice de fallo renal menor de 1.
+- NTA: el túbulo no funciona. Sodio urinario mayor de 40 mEq/l, EFNa mayor de 2 % y osmolalidad urinaria menor de 350 mOsm/kg.
+- Sedimento: cilindros hialinos en el prerrenal y cilindros granulosos pardos en la NTA.
+- Con diuréticos, usa la excreción fraccional de urea: menor de 35 % sugiere prerrenal.
+- El prerrenal revierte rápido al restaurar la perfusión. Si se prolonga, evoluciona a NTA isquémica.
+
+### Causas parenquimatosas
+
+- NTA isquémica: shock, cirugía mayor, sepsis.
+- NTA tóxica: aminoglucósidos, contraste yodado, cisplatino, mioglobina y hemoglobina.
+- Nefritis intersticial aguda: fármacos. Glomerulonefritis: sedimento nefrítico. Vascular: ateroembolia y microangiopatía.
+- Los cilindros hemáticos orientan a glomerulonefritis. Los leucocitarios a nefritis intersticial o pielonefritis.
+
+### Rabdomiólisis
+
+- Causas: inmovilización prolongada (coma, tóxicos), traumatismo, ejercicio extremo, convulsiones, estatinas.
+- Datos: CPK muy elevada, orina oscura con tira positiva para sangre sin hematíes, hiperpotasemia, hiperfosforemia e hipocalcemia.
+- Tratamiento: sueroterapia intensa precoz para mantener una diuresis alta.
+
+### Obstrucción y diálisis urgente
+
+- Sospecha obstrucción en el varón mayor con prostatismo o anuria brusca. Pide una ecografía.
+- Indicaciones de diálisis urgente: hiperpotasemia refractaria, acidosis grave refractaria, edema agudo de pulmón refractario, uremia sintomática (pericarditis, encefalopatía) y algunos tóxicos dializables.
+- La proteinuria no es indicación de diálisis.
+
+## Novedades que aún no han caído
+
+- La KDIGO prepara la primera gran actualización de su guía de FRA desde 2012. El borrador de 2026 añade la enfermedad renal aguda y el uso de biomarcadores estructurales. <sub>([KDIGO 2026 · Borrador de la guía de FRA y enfermedad renal aguda (revisión pública)](https://kdigo.org/guidelines/acute-kidney-injury/))</sub>
+- El borrador de 2026 sugiere usar la cistatina C para identificar el FRA cuando la creatinina es poco fiable. <sub>([KDIGO 2026 · Borrador de la guía de FRA y enfermedad renal aguda (revisión pública)](https://kdigo.org/guidelines/acute-kidney-injury/))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>¿Qué EFNa orienta a FRA prerrenal?</summary>Menor de 1 %.</details>
+
+<details><summary>¿Qué osmolalidad urinaria orienta a NTA?</summary>Menor de 350 mOsm/kg.</details>
+
+<details><summary>¿Qué índice usas si el paciente tomó diuréticos?</summary>La excreción fraccional de urea: menor de 35 % sugiere prerrenal.</details>
+
+<details><summary>¿Qué dato de laboratorio define la rabdomiólisis?</summary>CPK muy elevada.</details>
+
+<details><summary>¿Qué cilindros orientan a glomerulonefritis?</summary>Los cilindros hemáticos.</details>
+
+<details><summary>¿Es la proteinuria una indicación de diálisis urgente?</summary>No.</details>
+
+
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

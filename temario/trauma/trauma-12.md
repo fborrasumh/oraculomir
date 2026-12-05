@@ -15,4 +15,4 @@ Fracturas de mandíbula y tercio medio facial y anquilosis temporomandibular. El
 - Un traumatismo directo anterior puede causar fractura bilateral inestable de ramas horizontales mandibulares. <sub>(1×: 2024·2)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

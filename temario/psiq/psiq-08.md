@@ -14,4 +14,4 @@ Personalidad límite, antisocial y obsesiva. El MIR pregunta sobre todo el caso 
 - La falta de remordimientos y la incapacidad de planificar son propias del trastorno antisocial. <sub>(1×: 2016·221)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

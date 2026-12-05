@@ -17,4 +17,4 @@ Incidencia acumulada, densidad de incidencia, prevalencia y letalidad. El MIR pr
 - La encefalopatía espongiforme bovina tiene mayor letalidad que el ictus, el IAM o la COVID-19. <sub>(1×: 2021·49)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

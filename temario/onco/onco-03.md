@@ -22,4 +22,4 @@ Mecanismo y toxicidad de terapias dirigidas, inmunoterapia y radioterapia. El MI
 - La braquiterapia no es eficaz en el glioblastoma. <sub>(1×: 2022·158)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

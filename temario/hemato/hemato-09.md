@@ -22,4 +22,4 @@ Hodgkin, linfoma difuso de células grandes B, folicular, Burkitt, MALT, CAR-T y
 - Ante sospecha de síndrome hemofagocítico se hace estudio de médula ósea y, si se confirma, tratamiento inmunosupresor. En la forma genética se busca donante para TPH. <sub>(2×: 2014·120, 2015·219)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

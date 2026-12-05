@@ -16,4 +16,4 @@ Oncogenes, síndrome de Lynch y poliposis adenomatosa familiar. El MIR pregunta 
 - Un oncogén es un gen activado por mutación de un protooncogén. Favorece el crecimiento o la invasión tumoral. <sub>(1×: 2013·210)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

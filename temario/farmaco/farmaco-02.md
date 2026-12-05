@@ -16,4 +16,4 @@ Eficacia, actividad intrínseca y polimorfismos del metabolismo. El MIR pregunta
 - El déficit homocigoto de tiopurina metiltransferasa causa toxicidad hematológica grave con azatioprina. <sub>(1×: 2017·37)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

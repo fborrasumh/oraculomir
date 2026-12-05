@@ -20,4 +20,4 @@ Aborto, aborto de repetición, ectópico y mola. El MIR pregunta el seguimiento 
 - La incompetencia cervical se trata con cerclaje programado desde la semana 14. <sub>(1×: 2014·184)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

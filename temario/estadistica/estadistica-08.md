@@ -21,4 +21,4 @@ Validez interna y externa, sesgos de selección e información, confusión y cri
 - El gradiente biológico o dosis-respuesta es un criterio de Bradford Hill. <sub>(1×: 2025·207)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -22,4 +22,4 @@ Tumor de origen desconocido, marcadores, síndromes paraneoplásicos y tumores s
 - Una masa pélvica compleja posmenopáusica exige exploración quirúrgica. La diabetes de reciente inicio aparece en un tercio de los cánceres de páncreas avanzados. <sub>(2×: 2017·169, 2019·85)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

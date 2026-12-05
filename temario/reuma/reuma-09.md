@@ -16,4 +16,4 @@ Dermatomiositis, miopatía necrosante y anticuerpos específicos. El MIR pregunt
 - Estatinas o arroz rojo con CK muy alta y anti-HMG-CoA reductasa indican miopatía necrosante inmunomediada. <sub>(1×: 2021·8)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

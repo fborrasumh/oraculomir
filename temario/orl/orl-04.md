@@ -21,4 +21,4 @@ Sinusitis y sus complicaciones, tumores nasosinusales, faringoamigdalitis e infe
 - El divertículo de Zenker causa disfagia, regurgitación y halitosis. <sub>(1×: 2026·100)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

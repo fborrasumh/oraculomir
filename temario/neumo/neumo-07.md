@@ -20,4 +20,4 @@ Diagnóstico, tratamiento escalonado, biológicos, embarazo y crisis asmática. 
 - En la crisis grave con PaCO2 normal no se inicia VMNI. Se aumenta O2 y se dan corticoides, ipratropio y magnesio. <sub>(1×: 2014·133)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

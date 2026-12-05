@@ -18,4 +18,4 @@ TC, ecografía y RM de hígado, vía biliar, páncreas, bazo, pared abdominal y 
 - La esplenomegalia se reconoce en la radiografía simple de abdomen. <sub>(1×: 2018·33)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

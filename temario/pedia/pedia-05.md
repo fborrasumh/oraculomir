@@ -22,4 +22,4 @@ Estenosis de píloro, invaginación, atresia de esófago, Hirschsprung, defectos
 - La hernia umbilical se opera a partir de los 3-4 años. Dolor testicular brusco e intenso sugiere torsión testicular. La fisura palatina no se cierra en los 3 primeros meses. <sub>(3×: 2013·165, 2018·162, 2019·182)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

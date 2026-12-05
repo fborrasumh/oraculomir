@@ -22,4 +22,4 @@ Tipos de hipersensibilidad, anafilaxia, rinitis alérgica, alergia a Anisakis e 
 - La urticaria por fármacos puede ser IgE, por inmunocomplejos o no inmunológica. <sub>(1×: 2018·59)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

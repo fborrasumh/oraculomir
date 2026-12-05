@@ -22,4 +22,4 @@ Diagnóstico con MAPA, HTA secundaria y resistente, tratamiento y cardiopatía h
 - En la cardiopatía hipertensiva la fracción de eyección suele estar conservada. <sub>(2×: 2009·25, 2011·50)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

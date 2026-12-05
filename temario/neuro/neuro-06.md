@@ -19,4 +19,4 @@ Tipos de crisis, síndromes epilépticos, tratamiento y diagnóstico diferencial
 - Si se sospechan crisis psicógenas, se pide monitorización vídeo-EEG. <sub>(1×: 2011·65)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

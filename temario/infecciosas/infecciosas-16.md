@@ -15,4 +15,4 @@ Sarampión, COVID-19, poliomavirus BK y molusco contagioso. El MIR pregunta las 
 - El molusco contagioso lo causa un poxvirus. <sub>(1×: 2017·110)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

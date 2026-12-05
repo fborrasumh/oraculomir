@@ -20,4 +20,4 @@ Clínica, diagnóstico, LCR y tratamiento de la EM. El MIR pregunta sobre todo e
 - En la EM participan linfocitos T CD4 y CD8, linfocitos B y macrófagos. No participan los basófilos. <sub>(1×: 2011·66)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

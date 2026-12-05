@@ -17,4 +17,4 @@ Elección de prótesis, anticoagulantes y manejo perioperatorio. El MIR pregunta
 - INR de 9 sin sangrado: se suspende temporalmente y se reanuda con nueva dosis. <sub>(1×: 2023·121)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

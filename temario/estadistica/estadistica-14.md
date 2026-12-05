@@ -14,4 +14,4 @@ Interpretación del IC frente al límite de no inferioridad y criterios de bioeq
 - Bioequivalencia: el IC 90 % del cociente de medias de AUC y Cmax debe estar entre 80 y 125 %. <sub>(1×: 2012·200)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

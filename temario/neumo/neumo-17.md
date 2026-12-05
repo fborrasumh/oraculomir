@@ -15,4 +15,4 @@ Definición, causas y fisiopatología del SDRA. El MIR pregunta la lesión de la
 - La causa más frecuente es infecciosa. <sub>(1×: 2022·197)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

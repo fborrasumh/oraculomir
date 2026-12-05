@@ -18,4 +18,4 @@ Valoración y tratamiento de quemaduras y golpe de calor. El MIR pregunta la con
 - En el golpe de calor se evitan los vasoconstrictores. El cerebelo es muy sensible a la temperatura. <sub>(2×: 2014·172, 2017·65)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

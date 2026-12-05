@@ -24,4 +24,4 @@ Tumores testiculares, torsión, disfunción eréctil, pene y malformaciones pedi
   - _Nota: Desde 2023 el calendario español incluye la vacuna VPH en varones._
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -16,4 +16,4 @@ Definición de sensibilidad y especificidad y efecto del punto de corte. El MIR 
 - La sensibilidad y la especificidad, es decir, la validez interna, no cambian con la población. <sub>(1×: 2016·206)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

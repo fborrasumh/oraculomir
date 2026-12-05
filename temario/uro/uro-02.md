@@ -17,4 +17,4 @@ Diagnóstico, tratamiento y prevención de la litiasis. El MIR pregunta la deriv
 - La estenosis de la unión pieloureteral es la causa más frecuente de litiasis en niños. <sub>(1×: 2019·181)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -21,4 +21,4 @@ Opioides, benzodiacepinas, paracetamol, humo y otros tóxicos. El MIR pregunta s
 - La mala combustión de propano o butano produce CO. La belladona se usa con fines recreativos. <sub>(2×: 2021·44, 2024·186)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -22,4 +22,4 @@ C. difficile, Salmonella, toxiinfecciones, diarrea del viajero, SHU y botulismo.
 - El botulismo da parálisis flácida simétrica que empieza en pares craneales. No da hiperreflexia. Se trata con antitoxina. <sub>(1×: 2024·195)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

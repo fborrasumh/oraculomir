@@ -22,4 +22,4 @@ Valores predictivos y su dependencia de la prevalencia, cocientes de probabilida
 - El índice kappa tiende a bajar cuando aumenta el número de categorías. <sub>(1×: 2013·176)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

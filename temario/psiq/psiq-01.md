@@ -19,4 +19,4 @@ Síntomas psicopatológicos básicos, entrevista clínica, neuroimagen, terapia 
 - Ante sospecha de TDAH en un niño, primero se entrevista al niño y se pide información escolar. <sub>(1×: 2018·206)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

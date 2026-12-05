@@ -22,4 +22,4 @@ DMAE, maculopatías, desprendimiento de vítreo y de retina, distrofias y tumore
 - La metástasis coroidea suele ser una lesión amarillenta subretiniana. <sub>(1×: 2026·107)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

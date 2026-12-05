@@ -18,4 +18,4 @@ Esclerodermia, fenómeno de Raynaud y síndrome de Sjögren. El MIR pregunta la 
 - La isquemia digital grave se trata primero con prostaglandinas IV. <sub>(1×: 2025·22)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

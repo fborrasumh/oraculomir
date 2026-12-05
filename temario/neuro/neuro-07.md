@@ -18,4 +18,4 @@ Cefalea en racimos, hemicránea paroxística, migraña, tensional y neuralgia de
 - Una cefalea que aparece al incorporarse tras una punción lumbar es una cefalea pospunción. <sub>(1×: 2016·128)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -19,4 +19,4 @@ Vasculitis ANCA, PAN, crioglobulinemia y enfermedad de Behçet. El MIR pregunta 
 - Algunos pacientes con criterios de PAN tienen déficit de ADA2 por mutación de CECR1. <sub>(1×: 2024·204)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

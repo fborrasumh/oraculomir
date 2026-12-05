@@ -16,4 +16,4 @@ Etiología, diagnóstico y tratamiento empírico de la neumonía comunitaria. El
 - Condensación con fiebre y esputo purulento en un neutropénico: lo más probable es neumonía neumocócica. <sub>(1×: 2014·114)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

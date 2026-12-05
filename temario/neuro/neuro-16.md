@@ -17,4 +17,4 @@ Fracturas de base, hematomas, lesión axonal difusa y manejo del TCE leve. El MI
 - Las lesiones penetrantes y graves favorecen las crisis postraumáticas. <sub>(1×: 2023·104)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

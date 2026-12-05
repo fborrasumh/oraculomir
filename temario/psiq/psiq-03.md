@@ -18,4 +18,4 @@ Clínica y tratamiento del TOC, trastorno dismórfico corporal y síndrome de Gi
 - Compulsiones con tics motores y vocales múltiples en un adolescente orientan a síndrome de Gilles de la Tourette. <sub>(1×: 2017·189)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

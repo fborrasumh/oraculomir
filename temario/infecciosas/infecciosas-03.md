@@ -20,4 +20,4 @@ Tipos de aislamiento, vacunas en grupos de riesgo y profilaxis antibiótica en c
 - Meningococo: se transmite por gotas y hay vacunas frente a más de 4 serogrupos. La vacuna B está en el calendario. <sub>(1×: 2025·43)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

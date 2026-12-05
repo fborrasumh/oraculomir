@@ -19,4 +19,4 @@ CMV, VEB y virus varicela-zóster. El MIR pregunta las neoplasias asociadas al V
 - Gestante sin inmunidad expuesta a varicela: gammaglobulina. <sub>(1×: 2025·44)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

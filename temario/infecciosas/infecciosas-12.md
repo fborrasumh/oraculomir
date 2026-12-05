@@ -23,4 +23,4 @@ Infección latente, tuberculina, IGRA y pautas de tratamiento con resistencias. 
 - La hiperuricemia asintomática por pirazinamida no obliga a cambiar el tratamiento. <sub>(1×: 2021·143)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

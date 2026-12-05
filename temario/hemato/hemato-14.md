@@ -18,4 +18,4 @@ Trombofilias hereditarias y adquiridas, anticoagulación en el embarazo y revers
 - La trombofilia da trombosis precoces y recidivantes y puede exigir tratamientos más largos. No obliga a usar heparina no fraccionada. <sub>(1×: 2009·117)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

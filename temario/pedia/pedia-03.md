@@ -19,4 +19,4 @@ Exploración del recién nacido, test de Apgar, reanimación y alta de maternida
 - En la parálisis braquial obstétrica, un síndrome de Horner ipsilateral es signo de mal pronóstico. <sub>(1×: 2024·106)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

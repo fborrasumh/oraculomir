@@ -20,4 +20,4 @@ Lactancia materna, alimentación complementaria, raquitismo, obesidad y fluidote
 - Los líquidos de mantenimiento en un lactante de 1 mes son 100 ml/kg/día. <sub>(1×: 2021·82)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

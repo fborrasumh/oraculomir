@@ -22,4 +22,4 @@ Aleatorización, enmascaramiento, tipos de diseño, fases y ensayos pragmáticos
 - Los ensayos pragmáticos miden efectividad e informan sobre pacientes de la práctica habitual. <sub>(2×: 2009·201, 2015·180)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

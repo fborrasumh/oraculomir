@@ -21,4 +21,4 @@ Estadificación, tratamiento por estadio, microcítico y biomarcadores. El MIR p
 - KRAS es la alteración más frecuente en el no microcítico metastásico. <sub>(1×: 2024·151)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

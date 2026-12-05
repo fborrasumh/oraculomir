@@ -14,4 +14,4 @@ Sospecha clínica y complicaciones de la HSA. El MIR pregunta el vasoespasmo, la
 - La HSA perimesencefálica con angiografía normal tiene probable origen venoso o capilar. <sub>(1×: 2025·6)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

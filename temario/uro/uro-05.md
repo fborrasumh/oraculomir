@@ -21,4 +21,4 @@ Carcinoma renal, tumor vesical y tumor del tracto urinario superior. El MIR preg
 - Hematuria indolora: la primera prueba es la ecografía. Una lesión en pelvis renal se completa con TC sin y con contraste. <sub>(2×: 2020·153, 2024·147)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

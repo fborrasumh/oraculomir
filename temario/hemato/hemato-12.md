@@ -17,4 +17,4 @@ Púrpura trombótica trombocitopénica y anemia hemolítica microangiopática. E
   - _Nota: En la PTT las guías desaconsejan transfundir plaquetas salvo sangrado grave. El enunciado está truncado._
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

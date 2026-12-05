@@ -23,4 +23,4 @@ RAR, RRR, NNT, intención de tratar, subgrupos y análisis intermedios. El MIR p
   - _Nota: Respuesta oficial discutible: el ensayo BRIDGE mostró no inferioridad de no hacer terapia puente._
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

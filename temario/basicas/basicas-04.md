@@ -16,4 +16,4 @@ Pared torácica y abdominal, mama, diafragma y relaciones del esófago. El MIR p
 - El recto abdominal recibe los vasos epigástricos superiores e inferiores profundos y sirve para reconstruir defectos mediastínicos. <sub>(1×: 2021·60)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

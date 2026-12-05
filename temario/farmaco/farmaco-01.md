@@ -20,4 +20,4 @@ Distribución, eliminación, estado estacionario, ajuste renal y monitorización
 - Un profármaco es un producto inactivo que se convierte enzimáticamente en fármaco activo. <sub>(1×: 2014·44)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

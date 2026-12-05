@@ -19,4 +19,4 @@ Error estándar, distribución normal, intervalo de confianza y tamaño muestral
 - Para calcular el tamaño muestral al estimar una media se necesita la varianza, la precisión y el nivel de confianza. <sub>(1×: 2014·191)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -20,4 +20,4 @@ Valoración inicial del politraumatizado, síndrome compartimental, fracturas ab
 - En la marcha con ayudas son prioritarios el tríceps braquial, los extensores de muñeca y los flexores de dedos. El pronador redondo no lo es. <sub>(1×: 2026·146)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

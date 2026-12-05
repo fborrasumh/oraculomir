@@ -22,4 +22,4 @@ Síndrome de Lynch, poliposis, cribado familiar y pólipos malignizados. El MIR 
 - La hernia de hiato con reflujo no necesita endoscopias de vigilancia. <sub>(1×: 2013·46)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

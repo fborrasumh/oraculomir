@@ -16,4 +16,4 @@ Factores de riesgo, indicación de biopsia y tratamiento por estadio. El MIR pre
 - Un PSA mayor de 0,01 tras prostatectomía radical no define recidiva bioquímica. <sub>(1×: 2023·141)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

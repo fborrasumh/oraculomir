@@ -16,4 +16,4 @@ Dislipemias primarias y secundarias y criterios del síndrome metabólico. El MI
   - _Nota: Criterio de 2011; las guías actuales valoran el riesgo de otra forma._
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

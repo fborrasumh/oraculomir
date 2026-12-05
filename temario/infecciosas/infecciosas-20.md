@@ -21,4 +21,4 @@ Leishmaniasis visceral, Chagas, hidatidosis, toxoplasmosis y otras parasitosis. 
 - En la toxoplasmosis gestacional, el riesgo de transmisión vertical aumenta con la edad gestacional. <sub>(1×: 2019·169)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

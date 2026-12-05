@@ -22,4 +22,4 @@ Cambios fisiológicos del envejecimiento, síndromes geriátricos y valoración 
 - La VGI eficaz exige liderazgo clínico, escalas estandarizadas y plan interdisciplinar por objetivos. No basta una intervención intensa temporal. <sub>(1×: 2022·167)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

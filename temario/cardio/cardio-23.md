@@ -20,4 +20,4 @@ Síndrome aórtico agudo y aneurismas. El MIR pregunta la clasificación de Stan
 - Ante sospecha de aneurisma aórtico sintomático se hace TC toracoabdominal. <sub>(1×: 2025·191)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -17,4 +17,4 @@ Definición de calidad, modelos EFQM y acreditación, indicadores de Donabedian 
 - Un evento centinela es un evento imprevisto que causa la muerte o la pérdida permanente e importante de una función. <sub>(1×: 2026·28)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

@@ -18,4 +18,4 @@ Vulvovaginitis y enfermedad inflamatoria pélvica. El MIR pregunta el diagnósti
 - La candidiasis vaginal se trata con clotrimazol vaginal 500 mg en dosis única. <sub>(1×: 2024·167)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

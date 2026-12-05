@@ -21,4 +21,4 @@ Isquemia crónica y aguda de extremidades y otras arteriopatías. El MIR pregunt
 - La ecografía es de elección ante sospecha de aneurisma poplíteo. <sub>(1×: 2021·132)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

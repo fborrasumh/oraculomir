@@ -20,4 +20,4 @@ Gastroenteritis aguda, alergia a proteínas de leche de vaca, celiaquía, fibros
 - Ante pirosis y disfagia con atopia no se pide test de aliento para Helicobacter pylori. <sub>(1×: 2016·233)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

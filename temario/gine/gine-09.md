@@ -17,4 +17,4 @@ Tumores de ovario, su diseminación y tratamiento, y carcinoma de vulva. El MIR 
 - Prurito vulvar crónico y tumoración en anciana: carcinoma escamoso de vulva. <sub>(1×: 2012·152)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

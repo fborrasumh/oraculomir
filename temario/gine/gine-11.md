@@ -20,4 +20,4 @@ Datación, cribado de aneuploidías, isoinmunización e infecciones en la gestac
 - La vacuna de la varicela está contraindicada en el embarazo. La gestante expuesta no inmune recibe inmunoglobulina. <sub>(1×: 2015·164)</sub>
 
 ---
-_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta._
+_Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._
