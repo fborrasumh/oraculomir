@@ -35,5 +35,69 @@ flowchart TD
   H --> I["Enfermedad granulomatosa crónica"]
 ```
 
+## Desarrollo
+
+### Cuándo sospechar una inmunodeficiencia
+
+- Las infecciones de repetición, graves o por gérmenes oportunistas obligan a estudiar la inmunidad.
+- Bacterias encapsuladas en senos y pulmón orientan a defecto de anticuerpos.
+- Virus, hongos y oportunistas desde el lactante orientan a defecto celular o combinado.
+- Abscesos y granulomas orientan a defecto de fagocitos.
+- En el adulto, primero se descartan causas secundarias: quimioterapia, corticoides, rituximab, VIH o linfoma.
+
+### Defectos de anticuerpos
+
+- El déficit selectivo de IgA es hoy la inmunodeficiencia primaria más frecuente. Suele ser asintomático.
+- La inmunodeficiencia variable común es la sintomática más frecuente en el adulto.
+- Cursa con neumonías de repetición, diarrea y mala respuesta a vacunas. Se piden inmunoglobulinas y anticuerpos específicos.
+- La agammaglobulinemia de Bruton es ligada a X y se debe a mutación en BTK.
+- Faltan linfocitos B CD19+ y los T son normales. La IgG materna cae y la IgG llega a ser indetectable.
+- El tratamiento es la gammaglobulina sustitutiva.
+
+### Hiper-IgM y Wiskott-Aldrich
+
+- El hiper-IgM clásico se debe a defecto de CD40L en el linfocito T, ligado a X.
+- Sin la interacción CD40-CD40L no hay cambio de isotipo: IgM normal o alta con IgG e IgA bajas.
+- Predispone a Pneumocystis y Cryptosporidium.
+- El Wiskott-Aldrich es ligado a X: eccema, trombopenia con plaquetas pequeñas e infecciones.
+- Tiene IgM baja con IgA e IgE altas.
+
+### Inmunodeficiencia combinada severa
+
+- Lactante con infecciones graves, diarrea, retraso de crecimiento y linfopenia.
+- La ausencia de sombra tímica apoya el diagnóstico.
+- Se piden subpoblaciones linfocitarias T, B y NK.
+- Es una urgencia: requiere trasplante de progenitores hematopoyéticos.
+- No se deben dar vacunas vivas, como la BCG.
+
+### Defectos de fagocitos y del eje IL-12/IFN-gamma
+
+- El déficit de adherencia leucocitaria cursa con infecciones sin pus, neutrofilia y mala cicatrización.
+- Asocia caída tardía del cordón umbilical.
+- La enfermedad granulomatosa crónica se debe a defecto de la NADPH oxidasa.
+- Produce abscesos por catalasa positivos, Aspergillus, Nocardia y colitis granulomatosa.
+- Se diagnostica con la prueba de dihidrorrodamina. Los anticuerpos son normales.
+- La infección diseminada por BCG o micobacterias atípicas sugiere defecto del receptor de interferón gamma o de IL-12.
+
+## Novedades que aún no han caído
+
+- La actualización IUIS de 2024 recoge 508 genes de errores innatos de la inmunidad y 17 fenocopias. Añade 67 defectos monogénicos nuevos desde 2022. <sub>([IUIS 2025 · Human inborn errors of immunity: 2024 update (J Hum Immun)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12829761/))</sub>
+- Esa clasificación incluye fenocopias por autoanticuerpos neutralizantes anticitocina o mutaciones somáticas. Una clínica de inmunodeficiencia no siempre es germinal. <sub>([IUIS 2025 · Human inborn errors of immunity: 2024 update (J Hum Immun)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12829761/))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>¿Qué gen está mutado en la agammaglobulinemia de Bruton?</summary>BTK. Faltan linfocitos B CD19+ con linfocitos T normales.</details>
+
+<details><summary>¿Qué se pide en un lactante con linfopenia y sin sombra tímica?</summary>Subpoblaciones linfocitarias T, B y NK, ante sospecha de inmunodeficiencia combinada severa.</details>
+
+<details><summary>¿Qué tríada define el síndrome de Wiskott-Aldrich?</summary>Infecciones, trombopenia y eccema, con herencia ligada a X.</details>
+
+<details><summary>¿Qué sugieren infecciones sin pus y mala cicatrización?</summary>Déficit de adherencia leucocitaria.</details>
+
+<details><summary>¿Cuál es hoy la inmunodeficiencia primaria más frecuente?</summary>El déficit selectivo de IgA. La IDVC es la sintomática más frecuente.</details>
+
+<details><summary>¿Cuántos genes recoge la clasificación IUIS 2024 de errores innatos de la inmunidad?</summary>508 genes, más 17 fenocopias.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

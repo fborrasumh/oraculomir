@@ -6,128 +6,1101 @@
    "nombre": "Inmunidad innata y órganos linfoides",
    "resumen": "Órganos linfoides, receptores de reconocimiento de patrón, inflamasoma, interferones tipo I y migración linfocitaria. El MIR pregunta sobre todo los TLR como primera defensa.",
    "hechos": [
-    {"texto": "La inmunidad innata reconoce PAMP mediante receptores de tipo toll (TLR) de los fagocitos. Actúa en la fase más inicial.", "preguntas": ["2011-212", "2012-215"], "nota": ""},
-    {"texto": "Los virus de ARN inducen interferones tipo I tras su reconocimiento por TLR o RLR.", "preguntas": ["2021-034"], "nota": ""},
-    {"texto": "Los interferones tipo I activan genes que aumentan la resistencia de la célula a la infección viral.", "preguntas": ["2022-036"], "nota": ""},
-    {"texto": "Los receptores NLR se localizan exclusivamente en el citoplasma.", "preguntas": ["2018-060"], "nota": ""},
-    {"texto": "El inflamasoma es citoplasmático, activa la caspasa 1 y la IL-1. No contiene TLR.", "preguntas": ["2019-058"], "nota": ""},
-    {"texto": "Las opsoninas facilitan la fagocitosis de los microorganismos.", "preguntas": ["2017-049"], "nota": ""},
-    {"texto": "Los tejidos linfoides periféricos principales son el bazo, los ganglios linfáticos y el MALT.", "preguntas": ["2009-241"], "nota": ""},
-    {"texto": "La integrina alfa4beta7 se une a MadCAM-1 y lleva linfocitos a la placa de Peyer y la lámina propia intestinal.", "preguntas": ["2020-046"], "nota": ""}
+    {
+     "texto": "La inmunidad innata reconoce PAMP mediante receptores de tipo toll (TLR) de los fagocitos. Actúa en la fase más inicial.",
+     "preguntas": [
+      "2011-212",
+      "2012-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los virus de ARN inducen interferones tipo I tras su reconocimiento por TLR o RLR.",
+     "preguntas": [
+      "2021-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los interferones tipo I activan genes que aumentan la resistencia de la célula a la infección viral.",
+     "preguntas": [
+      "2022-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los receptores NLR se localizan exclusivamente en el citoplasma.",
+     "preguntas": [
+      "2018-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El inflamasoma es citoplasmático, activa la caspasa 1 y la IL-1. No contiene TLR.",
+     "preguntas": [
+      "2019-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las opsoninas facilitan la fagocitosis de los microorganismos.",
+     "preguntas": [
+      "2017-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tejidos linfoides periféricos principales son el bazo, los ganglios linfáticos y el MALT.",
+     "preguntas": [
+      "2009-241"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La integrina alfa4beta7 se une a MadCAM-1 y lleva linfocitos a la placa de Peyer y la lámina propia intestinal.",
+     "preguntas": [
+      "2020-046"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Inmunidad innata frente a adaptativa",
+     "puntos": [
+      "La inmunidad innata actúa en minutos u horas y no necesita exposición previa.",
+      "No genera memoria clásica y reconoce patrones moleculares compartidos por muchos microorganismos.",
+      "Sus efectores son barreras, fagocitos, células NK, complemento y citocinas inflamatorias.",
+      "La inmunidad adaptativa tarda días, es específica de antígeno y genera memoria."
+     ]
+    },
+    {
+     "titulo": "Receptores de reconocimiento de patrón",
+     "puntos": [
+      "Los PRR reconocen PAMP microbianos y DAMP liberados por células dañadas.",
+      "Los TLR están en la membrana celular o en el endosoma de fagocitos y células dendríticas.",
+      "TLR4 reconoce el LPS de gramnegativos. TLR3, TLR7, TLR8 y TLR9 reconocen ácidos nucleicos en el endosoma.",
+      "Los NLR y los RLR son exclusivamente citoplasmáticos. Los RLR, como RIG-I, detectan ARN viral.",
+      "Trampa MIR: los TLR son la primera línea de reconocimiento, no los anticuerpos ni los linfocitos T."
+     ]
+    },
+    {
+     "titulo": "Inflamasoma",
+     "puntos": [
+      "El inflamasoma es un complejo citoplasmático formado sobre un NLR, como NLRP3.",
+      "Activa la caspasa 1, que procesa pro-IL-1beta y pro-IL-18 a sus formas activas.",
+      "No contiene TLR, aunque la señal TLR prepara la síntesis de pro-IL-1beta.",
+      "Su activación excesiva causa síndromes autoinflamatorios, como los CAPS por mutación en NLRP3."
+     ]
+    },
+    {
+     "titulo": "Interferones tipo I y opsonización",
+     "puntos": [
+      "Los virus de ARN inducen interferón alfa y beta tras su detección por TLR endosómicos o RLR.",
+      "El interferón tipo I activa genes antivirales y aumenta la resistencia de las células vecinas.",
+      "También activa las células NK y aumenta la expresión de HLA de clase I.",
+      "Las opsoninas, como C3b e IgG, recubren al microorganismo y facilitan la fagocitosis."
+     ]
+    },
+    {
+     "titulo": "Órganos linfoides y migración",
+     "puntos": [
+      "Los órganos linfoides primarios son la médula ósea y el timo. Allí maduran los linfocitos.",
+      "Los periféricos son el bazo, los ganglios linfáticos y el MALT. Allí se inicia la respuesta adaptativa.",
+      "Los linfocitos vírgenes entran al ganglio por las vénulas de endotelio alto mediante L-selectina y CCR7.",
+      "La integrina alfa4beta7 se une a MAdCAM-1 y dirige los linfocitos al intestino.",
+      "El vedolizumab bloquea alfa4beta7 y se usa en la enfermedad inflamatoria intestinal."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué receptores reconocen los PAMP en la fase inicial de la infección?",
+     "r": "Los receptores de tipo toll (TLR) de los fagocitos."
+    },
+    {
+     "p": "¿Dónde se localizan los receptores NLR?",
+     "r": "Exclusivamente en el citoplasma."
+    },
+    {
+     "p": "¿Qué enzima activa el inflamasoma?",
+     "r": "La caspasa 1, que madura la IL-1beta y la IL-18."
+    },
+    {
+     "p": "¿Qué inducen los virus de ARN al ser reconocidos por TLR o RLR?",
+     "r": "Interferones tipo I, que activan genes antivirales."
+    },
+    {
+     "p": "¿Qué molécula lleva los linfocitos a la placa de Peyer?",
+     "r": "La integrina alfa4beta7, que se une a MAdCAM-1."
+    },
+    {
+     "p": "¿Cuáles son los tejidos linfoides periféricos principales?",
+     "r": "Bazo, ganglios linfáticos y MALT."
+    }
+   ]
   },
   {
    "id": "inmuno-02",
    "nombre": "Inmunidad adaptativa: linfocitos, HLA e inmunoglobulinas",
    "resumen": "Linfocitos T y B, HLA, citocinas e isotipos de inmunoglobulinas con sus receptores Fc. El MIR pregunta sobre todo el paso placentario de IgG y las funciones de la IgA.",
    "hechos": [
-    {"texto": "La IgG es la única inmunoglobulina que atraviesa la placenta, mediante el receptor FcRn.", "preguntas": ["2009-245", "2021-035", "2022-033"], "nota": ""},
-    {"texto": "La IgA secretora defiende las mucosas. Atraviesa el epitelio por el receptor poli-Ig y pasa al neonato con la lactancia.", "preguntas": ["2017-050", "2022-033", "2023-034"], "nota": ""},
-    {"texto": "La IgA no activa la vía clásica del complemento.", "preguntas": ["2023-034"], "nota": ""},
-    {"texto": "Los linfocitos T reconocen péptidos unidos a moléculas HLA propias. Las moléculas HLA unen péptidos y los presentan en la superficie.", "preguntas": ["2012-216", "2014-053"], "nota": ""},
-    {"texto": "La selección positiva de los timocitos produce restricción por HLA propio.", "preguntas": ["2011-213"], "nota": ""},
-    {"texto": "Las inmunoglobulinas circulantes las sintetizan las células plasmáticas derivadas de linfocitos B, no las células dendríticas.", "preguntas": ["2013-212"], "nota": ""},
-    {"texto": "La hipermutación somática modifica la región variable tras el reconocimiento del antígeno en el ganglio.", "preguntas": ["2016-049"], "nota": ""},
-    {"texto": "Los receptores clonotípicos: cada linfocito y su clona expresan un solo receptor con una sola especificidad.", "preguntas": ["2018-057"], "nota": ""},
-    {"texto": "Los linfocitos TH2 producen IL-4 e IL-5. IL-10 y TGF-beta son antiinflamatorias e inmunosupresoras.", "preguntas": ["2019-055", "2014-056"], "nota": ""},
-    {"texto": "Las células Treg expresan el correceptor inhibidor CTLA-4.", "preguntas": ["2022-037"], "nota": ""},
-    {"texto": "Los linfocitos T CD4+ son los linfocitos más abundantes en sangre periférica. Los linfocitos B son diana del rituximab anti-CD20.", "preguntas": ["2013-215", "2015-217"], "nota": ""},
-    {"texto": "El 90 % de los celíacos expresa HLA-DQ2.", "preguntas": ["2016-047"], "nota": ""}
+    {
+     "texto": "La IgG es la única inmunoglobulina que atraviesa la placenta, mediante el receptor FcRn.",
+     "preguntas": [
+      "2009-245",
+      "2021-035",
+      "2022-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La IgA secretora defiende las mucosas. Atraviesa el epitelio por el receptor poli-Ig y pasa al neonato con la lactancia.",
+     "preguntas": [
+      "2017-050",
+      "2022-033",
+      "2023-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La IgA no activa la vía clásica del complemento.",
+     "preguntas": [
+      "2023-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los linfocitos T reconocen péptidos unidos a moléculas HLA propias. Las moléculas HLA unen péptidos y los presentan en la superficie.",
+     "preguntas": [
+      "2012-216",
+      "2014-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La selección positiva de los timocitos produce restricción por HLA propio.",
+     "preguntas": [
+      "2011-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las inmunoglobulinas circulantes las sintetizan las células plasmáticas derivadas de linfocitos B, no las células dendríticas.",
+     "preguntas": [
+      "2013-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipermutación somática modifica la región variable tras el reconocimiento del antígeno en el ganglio.",
+     "preguntas": [
+      "2016-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los receptores clonotípicos: cada linfocito y su clona expresan un solo receptor con una sola especificidad.",
+     "preguntas": [
+      "2018-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los linfocitos TH2 producen IL-4 e IL-5. IL-10 y TGF-beta son antiinflamatorias e inmunosupresoras.",
+     "preguntas": [
+      "2019-055",
+      "2014-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células Treg expresan el correceptor inhibidor CTLA-4.",
+     "preguntas": [
+      "2022-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los linfocitos T CD4+ son los linfocitos más abundantes en sangre periférica. Los linfocitos B son diana del rituximab anti-CD20.",
+     "preguntas": [
+      "2013-215",
+      "2015-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 90 % de los celíacos expresa HLA-DQ2.",
+     "preguntas": [
+      "2016-047"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Linfocitos T y HLA",
+     "puntos": [
+      "El linfocito T reconoce péptidos unidos a moléculas HLA propias, no antígenos libres.",
+      "HLA de clase I presenta péptidos citosólicos a los CD8. Se expresa en casi todas las células nucleadas.",
+      "HLA de clase II presenta péptidos endocíticos a los CD4. Se expresa en las células presentadoras.",
+      "En el timo, la selección positiva produce restricción por HLA propio. La negativa elimina clones autorreactivos.",
+      "HLA-DQ2 aparece en el 90 % de los celíacos. HLA-B27 se asocia a espondiloartritis."
+     ]
+    },
+    {
+     "titulo": "Especificidad y diversidad",
+     "puntos": [
+      "Cada linfocito y su clona expresan un solo receptor con una sola especificidad.",
+      "La recombinación VDJ genera la diversidad inicial del receptor sin antígeno.",
+      "La hipermutación somática ocurre en el centro germinal tras el contacto con el antígeno.",
+      "Modifica la región variable y aumenta la afinidad. Es la maduración de la afinidad."
+     ]
+    },
+    {
+     "titulo": "Subpoblaciones T y citocinas",
+     "puntos": [
+      "Los TH1 producen interferón gamma y activan macrófagos frente a patógenos intracelulares.",
+      "Los TH2 producen IL-4, IL-5 e IL-13. Inducen IgE y eosinofilia.",
+      "Los TH17 producen IL-17 y defienden frente a hongos y bacterias extracelulares.",
+      "Las Treg expresan FOXP3, CD25 y CTLA-4. Producen IL-10 y TGF-beta, que son inmunosupresoras.",
+      "Los CD4 son los linfocitos más abundantes en sangre periférica."
+     ]
+    },
+    {
+     "titulo": "Linfocitos B e isotipos",
+     "puntos": [
+      "Las células plasmáticas derivadas de linfocitos B sintetizan las inmunoglobulinas circulantes.",
+      "Las células dendríticas presentan antígeno, pero no fabrican anticuerpos.",
+      "Los linfocitos B expresan CD19 y CD20. El rituximab es un anti-CD20 que los elimina.",
+      "La IgM es pentamérica, aparece primero y activa muy bien el complemento.",
+      "La IgE se une al receptor FcεRI de mastocitos y basófilos."
+     ]
+    },
+    {
+     "titulo": "IgG e IgA: lo que más pregunta el MIR",
+     "puntos": [
+      "La IgG es la única inmunoglobulina que atraviesa la placenta, mediante el receptor FcRn.",
+      "El FcRn también protege a la IgG de la degradación y alarga su vida media.",
+      "La IgA secretora es dimérica y protege las mucosas.",
+      "Atraviesa el epitelio unida al receptor poli-Ig, que queda como componente secretor.",
+      "Pasa al lactante con la leche materna. La IgA no activa la vía clásica del complemento."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué inmunoglobulina atraviesa la placenta y por qué receptor?",
+     "r": "La IgG, mediante el receptor FcRn."
+    },
+    {
+     "p": "¿Qué receptor transporta la IgA a través del epitelio mucoso?",
+     "r": "El receptor poli-Ig."
+    },
+    {
+     "p": "¿Activa la IgA la vía clásica del complemento?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué proceso tímico produce restricción por HLA propio?",
+     "r": "La selección positiva de los timocitos."
+    },
+    {
+     "p": "¿Qué correceptor inhibidor expresan las Treg?",
+     "r": "CTLA-4."
+    },
+    {
+     "p": "¿Cuándo ocurre la hipermutación somática?",
+     "r": "Tras reconocer el antígeno, en el centro germinal del ganglio."
+    }
+   ]
   },
   {
    "id": "inmuno-03",
    "nombre": "Complemento y angioedema",
    "resumen": "Vías del complemento, sus déficits y el angioedema hereditario o por IECA. El MIR pregunta el diagnóstico y el tratamiento del angioedema hereditario.",
    "hechos": [
-    {"texto": "El angioedema hereditario se diagnostica con niveles séricos y actividad funcional del C1 inhibidor.", "preguntas": ["2012-218", "2016-048"], "nota": ""},
-    {"texto": "El angioedema hereditario tipo I es autosómico dominante, por déficit cuantitativo de C1 inhibidor. Es el déficit hereditario de complemento más frecuente.", "preguntas": ["2016-048"], "nota": ""},
-    {"texto": "La crisis de angioedema hereditario con edema de glotis se trata con icatibant o concentrado de C1 inhibidor intravenoso.", "preguntas": ["2019-054"], "nota": ""},
-    {"texto": "Los IECA, como el enalapril, causan angioedema sin urticaria.", "preguntas": ["2021-038"], "nota": ""},
-    {"texto": "El déficit de C4 se asocia a lupus eritematoso sistémico.", "preguntas": ["2017-051"], "nota": ""},
-    {"texto": "La vía alternativa tiene el primer enlace más fuerte del complemento a los patógenos.", "preguntas": ["2009-242"], "nota": ""}
+    {
+     "texto": "El angioedema hereditario se diagnostica con niveles séricos y actividad funcional del C1 inhibidor.",
+     "preguntas": [
+      "2012-218",
+      "2016-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El angioedema hereditario tipo I es autosómico dominante, por déficit cuantitativo de C1 inhibidor. Es el déficit hereditario de complemento más frecuente.",
+     "preguntas": [
+      "2016-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La crisis de angioedema hereditario con edema de glotis se trata con icatibant o concentrado de C1 inhibidor intravenoso.",
+     "preguntas": [
+      "2019-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los IECA, como el enalapril, causan angioedema sin urticaria.",
+     "preguntas": [
+      "2021-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de C4 se asocia a lupus eritematoso sistémico.",
+     "preguntas": [
+      "2017-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vía alternativa tiene el primer enlace más fuerte del complemento a los patógenos.",
+     "preguntas": [
+      "2009-242"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vías del complemento",
+     "puntos": [
+      "La vía clásica se activa por complejos antígeno-anticuerpo con IgM o IgG que unen C1q.",
+      "La vía de las lectinas se activa por la lectina de unión a manosa sobre azúcares microbianos.",
+      "La vía alternativa se activa de forma espontánea sobre superficies microbianas y amplifica las otras.",
+      "Todas convergen en C3. C3b opsoniza, C3a y C5a inflaman y C5b-9 forma el complejo de ataque."
+     ]
+    },
+    {
+     "titulo": "Déficits de complemento",
+     "puntos": [
+      "Los déficits de C1q, C2 y C4 se asocian a lupus por mal aclaramiento de inmunocomplejos.",
+      "El déficit de C3 causa infecciones graves por bacterias encapsuladas.",
+      "Los déficits de C5 a C9 y de properdina predisponen a infecciones por Neisseria.",
+      "El estudio inicial es el CH50 para la vía clásica y el AP50 para la alternativa."
+     ]
+    },
+    {
+     "titulo": "Angioedema hereditario: mecanismo",
+     "puntos": [
+      "El angioedema hereditario se debe a déficit de C1 inhibidor. Es autosómico dominante.",
+      "El tipo I tiene niveles bajos de C1 inhibidor. Es el más frecuente.",
+      "El tipo II tiene niveles normales, pero proteína no funcionante.",
+      "Sin C1 inhibidor se activa la calicreína y se acumula bradicinina. La bradicinina aumenta la permeabilidad vascular.",
+      "Es un angioedema sin urticaria ni prurito, que no responde a antihistamínicos ni corticoides."
+     ]
+    },
+    {
+     "titulo": "Angioedema hereditario: diagnóstico y tratamiento",
+     "puntos": [
+      "Se piden C4, niveles de C1 inhibidor y su actividad funcional. El C4 suele estar bajo.",
+      "La crisis grave o con edema de glotis se trata con icatibant o concentrado de C1 inhibidor intravenoso.",
+      "El icatibant bloquea el receptor B2 de la bradicinina.",
+      "La adrenalina tiene poco efecto. La vía aérea puede requerir intubación precoz.",
+      "Antes de cirugía o manipulación dental se usa C1 inhibidor como profilaxis a corto plazo."
+     ]
+    },
+    {
+     "titulo": "Angioedema por IECA",
+     "puntos": [
+      "Los IECA inhiben la degradación de la bradicinina y causan angioedema sin urticaria.",
+      "Suele afectar a labios, lengua y glotis. Puede aparecer tras años de tratamiento.",
+      "Se suspende el IECA de forma definitiva.",
+      "Trampa MIR: el C4 y el C1 inhibidor son normales en el angioedema por IECA."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía WAO/EAACI recomienda estudiar a todo sospechoso con función de C1 inhibidor, nivel de C1 inhibidor y C4. No acepta el C4 aislado como única prueba.",
+     "fuente": "WAO/EAACI 2022 · Guía internacional de angioedema hereditario, revisión 2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9023902",
+     "anio": 2022
+    },
+    {
+     "texto": "La misma guía sitúa como profilaxis a largo plazo de primera línea el C1 inhibidor plasmático, el lanadelumab y el berotralstat. Relega los andrógenos a segunda línea.",
+     "fuente": "WAO/EAACI 2022 · Guía internacional de angioedema hereditario, revisión 2021",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9023902",
+     "anio": 2022
+    },
+    {
+     "texto": "La FDA aprobó en 2025 el sebetralstat, primer tratamiento oral a demanda de las crisis. Es un inhibidor de la calicreína plasmática para mayores de 12 años.",
+     "fuente": "AJMC 2025 · FDA approves sebetralstat for hereditary angioedema",
+     "url": "https://www.ajmc.com/view/fda-approves-sebetralstat-for-hereditary-angioedema",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se diagnostica el angioedema hereditario?",
+     "r": "Con C4, niveles séricos y actividad funcional del C1 inhibidor."
+    },
+    {
+     "p": "¿Qué herencia y defecto tiene el angioedema hereditario tipo I?",
+     "r": "Autosómica dominante, con déficit cuantitativo de C1 inhibidor."
+    },
+    {
+     "p": "¿Cómo se trata una crisis con edema de glotis?",
+     "r": "Con icatibant o concentrado de C1 inhibidor intravenoso."
+    },
+    {
+     "p": "¿Qué fármaco antihipertensivo causa angioedema sin urticaria?",
+     "r": "Los IECA, como el enalapril."
+    },
+    {
+     "p": "¿A qué enfermedad se asocia el déficit de C4?",
+     "r": "Al lupus eritematoso sistémico."
+    },
+    {
+     "p": "¿Qué profilaxis a largo plazo es de primera línea según WAO/EAACI?",
+     "r": "C1 inhibidor plasmático, lanadelumab o berotralstat. Los andrógenos son de segunda línea."
+    }
+   ]
   },
   {
    "id": "inmuno-04",
    "nombre": "Inmunodeficiencias",
    "resumen": "Inmunodeficiencias primarias humorales, combinadas y fagocíticas, e inmunodeficiencias secundarias. El MIR pregunta casos clínicos con su sospecha y su estudio inicial.",
    "hechos": [
-    {"texto": "La agammaglobulinemia de Bruton se debe a mutación en BTK: linfocitos B CD19+ ausentes con linfocitos T normales.", "preguntas": ["2026-174", "2025-037"], "nota": ""},
-    {"texto": "En la enfermedad de Bruton la IgG baja de forma progresiva desde el nacimiento hasta ser indetectable.", "preguntas": ["2025-037"], "nota": ""},
-    {"texto": "Las infecciones tras quimioterapia, corticoides o rituximab sugieren inmunodeficiencia secundaria. La actividad bactericida de los fagocitos es poco útil.", "preguntas": ["2009-244", "2017-100"], "nota": ""},
-    {"texto": "La inmunodeficiencia variable común es la inmunodeficiencia primaria más frecuente en nuestro medio.", "preguntas": ["2009-243"], "nota": "El déficit selectivo de IgA se considera hoy la más frecuente, como recoge 2023-034."},
-    {"texto": "Neumonías de repetición y diarrea en un adulto obligan a pedir inmunoglobulinas y producción de anticuerpos.", "preguntas": ["2015-220"], "nota": ""},
-    {"texto": "Lactante con linfopenia y sin sombra tímica: sospechar inmunodeficiencia combinada severa y pedir subpoblaciones T, B y NK.", "preguntas": ["2017-052"], "nota": ""},
-    {"texto": "El síndrome de Wiskott-Aldrich asocia infecciones, trombopenia, eccema, herencia ligada a X, IgA e IgE altas.", "preguntas": ["2012-139"], "nota": ""},
-    {"texto": "El síndrome de hiper-IgM por CD40 o CD40L altera la colaboración T-B necesaria para el cambio de isotipo.", "preguntas": ["2023-037"], "nota": ""},
-    {"texto": "La tuberculosis diseminada tras BCG sugiere déficit del receptor de interferón gamma.", "preguntas": ["2019-056"], "nota": ""},
-    {"texto": "Infecciones sin pus y mala cicatrización sugieren déficit de adherencia leucocitaria.", "preguntas": ["2019-057"], "nota": ""},
-    {"texto": "Abscesos hepáticos, tuberculosis, nocardiosis y colitis con producción normal de anticuerpos sugieren enfermedad granulomatosa crónica.", "preguntas": ["2019-180"], "nota": ""}
+    {
+     "texto": "La agammaglobulinemia de Bruton se debe a mutación en BTK: linfocitos B CD19+ ausentes con linfocitos T normales.",
+     "preguntas": [
+      "2026-174",
+      "2025-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la enfermedad de Bruton la IgG baja de forma progresiva desde el nacimiento hasta ser indetectable.",
+     "preguntas": [
+      "2025-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las infecciones tras quimioterapia, corticoides o rituximab sugieren inmunodeficiencia secundaria. La actividad bactericida de los fagocitos es poco útil.",
+     "preguntas": [
+      "2009-244",
+      "2017-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inmunodeficiencia variable común es la inmunodeficiencia primaria más frecuente en nuestro medio.",
+     "preguntas": [
+      "2009-243"
+     ],
+     "nota": "El déficit selectivo de IgA se considera hoy la más frecuente, como recoge 2023-034."
+    },
+    {
+     "texto": "Neumonías de repetición y diarrea en un adulto obligan a pedir inmunoglobulinas y producción de anticuerpos.",
+     "preguntas": [
+      "2015-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lactante con linfopenia y sin sombra tímica: sospechar inmunodeficiencia combinada severa y pedir subpoblaciones T, B y NK.",
+     "preguntas": [
+      "2017-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Wiskott-Aldrich asocia infecciones, trombopenia, eccema, herencia ligada a X, IgA e IgE altas.",
+     "preguntas": [
+      "2012-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de hiper-IgM por CD40 o CD40L altera la colaboración T-B necesaria para el cambio de isotipo.",
+     "preguntas": [
+      "2023-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tuberculosis diseminada tras BCG sugiere déficit del receptor de interferón gamma.",
+     "preguntas": [
+      "2019-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Infecciones sin pus y mala cicatrización sugieren déficit de adherencia leucocitaria.",
+     "preguntas": [
+      "2019-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Abscesos hepáticos, tuberculosis, nocardiosis y colitis con producción normal de anticuerpos sugieren enfermedad granulomatosa crónica.",
+     "preguntas": [
+      "2019-180"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Infecciones de repetición\"] --> B[\"Sin linfocitos B, T normales\"]\n  B --> C[\"Bruton: BTK\"]\n  A --> D[\"Linfopenia sin timo\"]\n  D --> E[\"Inmunodeficiencia combinada severa\"]\n  A --> F[\"Sin pus, mala cicatrización\"]\n  F --> G[\"Déficit de adherencia leucocitaria\"]\n  A --> H[\"Abscesos y granulomas\"]\n  H --> I[\"Enfermedad granulomatosa crónica\"]"
+   "diagrama": "flowchart TD\n  A[\"Infecciones de repetición\"] --> B[\"Sin linfocitos B, T normales\"]\n  B --> C[\"Bruton: BTK\"]\n  A --> D[\"Linfopenia sin timo\"]\n  D --> E[\"Inmunodeficiencia combinada severa\"]\n  A --> F[\"Sin pus, mala cicatrización\"]\n  F --> G[\"Déficit de adherencia leucocitaria\"]\n  A --> H[\"Abscesos y granulomas\"]\n  H --> I[\"Enfermedad granulomatosa crónica\"]",
+   "desarrollo": [
+    {
+     "titulo": "Cuándo sospechar una inmunodeficiencia",
+     "puntos": [
+      "Las infecciones de repetición, graves o por gérmenes oportunistas obligan a estudiar la inmunidad.",
+      "Bacterias encapsuladas en senos y pulmón orientan a defecto de anticuerpos.",
+      "Virus, hongos y oportunistas desde el lactante orientan a defecto celular o combinado.",
+      "Abscesos y granulomas orientan a defecto de fagocitos.",
+      "En el adulto, primero se descartan causas secundarias: quimioterapia, corticoides, rituximab, VIH o linfoma."
+     ]
+    },
+    {
+     "titulo": "Defectos de anticuerpos",
+     "puntos": [
+      "El déficit selectivo de IgA es hoy la inmunodeficiencia primaria más frecuente. Suele ser asintomático.",
+      "La inmunodeficiencia variable común es la sintomática más frecuente en el adulto.",
+      "Cursa con neumonías de repetición, diarrea y mala respuesta a vacunas. Se piden inmunoglobulinas y anticuerpos específicos.",
+      "La agammaglobulinemia de Bruton es ligada a X y se debe a mutación en BTK.",
+      "Faltan linfocitos B CD19+ y los T son normales. La IgG materna cae y la IgG llega a ser indetectable.",
+      "El tratamiento es la gammaglobulina sustitutiva."
+     ]
+    },
+    {
+     "titulo": "Hiper-IgM y Wiskott-Aldrich",
+     "puntos": [
+      "El hiper-IgM clásico se debe a defecto de CD40L en el linfocito T, ligado a X.",
+      "Sin la interacción CD40-CD40L no hay cambio de isotipo: IgM normal o alta con IgG e IgA bajas.",
+      "Predispone a Pneumocystis y Cryptosporidium.",
+      "El Wiskott-Aldrich es ligado a X: eccema, trombopenia con plaquetas pequeñas e infecciones.",
+      "Tiene IgM baja con IgA e IgE altas."
+     ]
+    },
+    {
+     "titulo": "Inmunodeficiencia combinada severa",
+     "puntos": [
+      "Lactante con infecciones graves, diarrea, retraso de crecimiento y linfopenia.",
+      "La ausencia de sombra tímica apoya el diagnóstico.",
+      "Se piden subpoblaciones linfocitarias T, B y NK.",
+      "Es una urgencia: requiere trasplante de progenitores hematopoyéticos.",
+      "No se deben dar vacunas vivas, como la BCG."
+     ]
+    },
+    {
+     "titulo": "Defectos de fagocitos y del eje IL-12/IFN-gamma",
+     "puntos": [
+      "El déficit de adherencia leucocitaria cursa con infecciones sin pus, neutrofilia y mala cicatrización.",
+      "Asocia caída tardía del cordón umbilical.",
+      "La enfermedad granulomatosa crónica se debe a defecto de la NADPH oxidasa.",
+      "Produce abscesos por catalasa positivos, Aspergillus, Nocardia y colitis granulomatosa.",
+      "Se diagnostica con la prueba de dihidrorrodamina. Los anticuerpos son normales.",
+      "La infección diseminada por BCG o micobacterias atípicas sugiere defecto del receptor de interferón gamma o de IL-12."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La actualización IUIS de 2024 recoge 508 genes de errores innatos de la inmunidad y 17 fenocopias. Añade 67 defectos monogénicos nuevos desde 2022.",
+     "fuente": "IUIS 2025 · Human inborn errors of immunity: 2024 update (J Hum Immun)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829761/",
+     "anio": 2025
+    },
+    {
+     "texto": "Esa clasificación incluye fenocopias por autoanticuerpos neutralizantes anticitocina o mutaciones somáticas. Una clínica de inmunodeficiencia no siempre es germinal.",
+     "fuente": "IUIS 2025 · Human inborn errors of immunity: 2024 update (J Hum Immun)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829761/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué gen está mutado en la agammaglobulinemia de Bruton?",
+     "r": "BTK. Faltan linfocitos B CD19+ con linfocitos T normales."
+    },
+    {
+     "p": "¿Qué se pide en un lactante con linfopenia y sin sombra tímica?",
+     "r": "Subpoblaciones linfocitarias T, B y NK, ante sospecha de inmunodeficiencia combinada severa."
+    },
+    {
+     "p": "¿Qué tríada define el síndrome de Wiskott-Aldrich?",
+     "r": "Infecciones, trombopenia y eccema, con herencia ligada a X."
+    },
+    {
+     "p": "¿Qué sugieren infecciones sin pus y mala cicatrización?",
+     "r": "Déficit de adherencia leucocitaria."
+    },
+    {
+     "p": "¿Cuál es hoy la inmunodeficiencia primaria más frecuente?",
+     "r": "El déficit selectivo de IgA. La IDVC es la sintomática más frecuente."
+    },
+    {
+     "p": "¿Cuántos genes recoge la clasificación IUIS 2024 de errores innatos de la inmunidad?",
+     "r": "508 genes, más 17 fenocopias."
+    }
+   ]
   },
   {
    "id": "inmuno-05",
    "nombre": "Hipersensibilidad y alergia",
    "resumen": "Tipos de hipersensibilidad, anafilaxia, rinitis alérgica, alergia a Anisakis e inmunoterapia específica. El MIR pregunta sobre todo la adrenalina intramuscular en la anafilaxia.",
    "hechos": [
-    {"texto": "La anafilaxia se trata primero con adrenalina 1/1000 intramuscular.", "preguntas": ["2014-180", "2022-038", "2025-038"], "nota": ""},
-    {"texto": "Tras la adrenalina se dan SABA inhalado y antihistamínico. Después se pide triptasa sérica.", "preguntas": ["2022-038"], "nota": ""},
-    {"texto": "IL-4 e IL-13 favorecen la síntesis de IgE en el asma alérgica.", "preguntas": ["2018-058", "2024-039"], "nota": ""},
-    {"texto": "En la alergia a Anisakis se puede comer pescado ultracongelado o congelado a -20 ºC durante 72 horas.", "preguntas": ["2022-039", "2025-039"], "nota": ""},
-    {"texto": "La rinitis alérgica se trata con antihistamínico oral de segunda generación y corticoide intranasal.", "preguntas": ["2020-048", "2026-201"], "nota": ""},
-    {"texto": "La rinoconjuntivitis no controlada indica inmunoterapia específica sublingual o subcutánea durante al menos 3 años.", "preguntas": ["2022-040"], "nota": ""},
-    {"texto": "La anafilaxia por veneno de abeja indica inmunoterapia subcutánea con extracto de Apis mellifera.", "preguntas": ["2023-039"], "nota": ""},
-    {"texto": "En la hipersensibilidad mediada por IgE participan eosinófilos y mastocitos.", "preguntas": ["2015-218"], "nota": ""},
-    {"texto": "La enfermedad hemolítica del recién nacido está mediada por IgG materna.", "preguntas": ["2018-056"], "nota": ""},
-    {"texto": "En la enfermedad de Graves los anticuerpos van contra el receptor de TSH, no contra el de T3 y T4.", "preguntas": ["2024-038"], "nota": ""},
-    {"texto": "El lupus neonatal se asocia a anticuerpos anti-Ro y anti-La, no a anti-Sm.", "preguntas": ["2025-036"], "nota": ""},
-    {"texto": "La urticaria por fármacos puede ser IgE, por inmunocomplejos o no inmunológica.", "preguntas": ["2018-059"], "nota": ""}
+    {
+     "texto": "La anafilaxia se trata primero con adrenalina 1/1000 intramuscular.",
+     "preguntas": [
+      "2014-180",
+      "2022-038",
+      "2025-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras la adrenalina se dan SABA inhalado y antihistamínico. Después se pide triptasa sérica.",
+     "preguntas": [
+      "2022-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "IL-4 e IL-13 favorecen la síntesis de IgE en el asma alérgica.",
+     "preguntas": [
+      "2018-058",
+      "2024-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la alergia a Anisakis se puede comer pescado ultracongelado o congelado a -20 ºC durante 72 horas.",
+     "preguntas": [
+      "2022-039",
+      "2025-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rinitis alérgica se trata con antihistamínico oral de segunda generación y corticoide intranasal.",
+     "preguntas": [
+      "2020-048",
+      "2026-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rinoconjuntivitis no controlada indica inmunoterapia específica sublingual o subcutánea durante al menos 3 años.",
+     "preguntas": [
+      "2022-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anafilaxia por veneno de abeja indica inmunoterapia subcutánea con extracto de Apis mellifera.",
+     "preguntas": [
+      "2023-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la hipersensibilidad mediada por IgE participan eosinófilos y mastocitos.",
+     "preguntas": [
+      "2015-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad hemolítica del recién nacido está mediada por IgG materna.",
+     "preguntas": [
+      "2018-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la enfermedad de Graves los anticuerpos van contra el receptor de TSH, no contra el de T3 y T4.",
+     "preguntas": [
+      "2024-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El lupus neonatal se asocia a anticuerpos anti-Ro y anti-La, no a anti-Sm.",
+     "preguntas": [
+      "2025-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La urticaria por fármacos puede ser IgE, por inmunocomplejos o no inmunológica.",
+     "preguntas": [
+      "2018-059"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de hipersensibilidad",
+     "puntos": [
+      "Tipo I: mediada por IgE, inmediata. Ejemplos: anafilaxia, rinitis y asma alérgica.",
+      "Tipo II: anticuerpos IgG o IgM contra antígenos celulares. Ejemplo: enfermedad hemolítica del recién nacido.",
+      "La enfermedad de Graves es tipo II estimulante, con anticuerpos contra el receptor de TSH.",
+      "Tipo III: inmunocomplejos. Ejemplos: enfermedad del suero y vasculitis por inmunocomplejos.",
+      "Tipo IV: celular, retardada, mediada por linfocitos T. Ejemplo: dermatitis de contacto.",
+      "El lupus neonatal se debe al paso placentario de anti-Ro y anti-La."
+     ]
+    },
+    {
+     "titulo": "Mecanismo de la alergia IgE",
+     "puntos": [
+      "Los TH2 producen IL-4 e IL-13, que inducen el cambio de isotipo a IgE.",
+      "La IL-5 recluta y activa eosinófilos.",
+      "La IgE se fija a mastocitos. Una nueva exposición al alérgeno los degranula.",
+      "Se liberan histamina, triptasa y leucotrienos. Después llegan los eosinófilos de la fase tardía.",
+      "La urticaria por fármacos puede ser IgE, por inmunocomplejos o no inmunológica."
+     ]
+    },
+    {
+     "titulo": "Anafilaxia",
+     "puntos": [
+      "Es una reacción sistémica grave y rápida con afectación cutánea, respiratoria, cardiovascular o digestiva.",
+      "El primer fármaco es la adrenalina 1/1000 intramuscular en la cara anterolateral del muslo.",
+      "La dosis es 0,01 mg/kg, hasta 0,5 mg en el adulto. Se repite a los 5-15 minutos si hace falta.",
+      "Después se dan oxígeno, fluidos, SABA inhalado si hay broncoespasmo y antihistamínico.",
+      "Los antihistamínicos y los corticoides no sustituyen a la adrenalina.",
+      "La triptasa sérica se extrae en las primeras horas para confirmar la degranulación mastocitaria."
+     ]
+    },
+    {
+     "titulo": "Rinitis alérgica e inmunoterapia",
+     "puntos": [
+      "La rinitis alérgica se trata con antihistamínico oral de segunda generación y corticoide intranasal.",
+      "El corticoide intranasal es el fármaco más eficaz para la obstrucción nasal.",
+      "La inmunoterapia específica se indica en rinoconjuntivitis no controlada con sensibilización demostrada.",
+      "Puede ser sublingual o subcutánea y dura al menos 3 años.",
+      "La anafilaxia por veneno de himenópteros indica inmunoterapia subcutánea con el veneno causal, como Apis mellifera."
+     ]
+    },
+    {
+     "titulo": "Alergia a Anisakis",
+     "puntos": [
+      "Es una alergia IgE a un parásito del pescado crudo o poco cocinado.",
+      "La cocción y la congelación matan la larva, pero algunos alérgenos resisten el calor.",
+      "Se puede comer pescado ultracongelado o congelado a -20 ºC durante 72 horas.",
+      "Trampa MIR: no hace falta suprimir todo el pescado."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía EAACI 2021 recomienda adrenalina intramuscular inmediata como primera línea. Pide extraer sangre para medir triptasa más tarde.",
+     "fuente": "EAACI 2021 · Guidelines: Anaphylaxis (2021 update)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34343358/",
+     "anio": 2021
+    },
+    {
+     "texto": "La EAACI 2021 recomienda que los pacientes en riesgo dispongan de autoinyectores de adrenalina y reciban formación estructurada.",
+     "fuente": "EAACI 2021 · Guidelines: Anaphylaxis (2021 update)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34343358/",
+     "anio": 2021
+    },
+    {
+     "texto": "La UE autorizó en 2024 un espray nasal de adrenalina para la anafilaxia. Se usa en adultos y niños desde 4 años y 15 kg.",
+     "fuente": "EMA 2024 · EPAR de EURneffy",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eurneffy",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el primer tratamiento de la anafilaxia?",
+     "r": "Adrenalina 1/1000 intramuscular."
+    },
+    {
+     "p": "¿Qué se pide después para confirmar una anafilaxia?",
+     "r": "Triptasa sérica."
+    },
+    {
+     "p": "¿Qué citocinas favorecen la síntesis de IgE?",
+     "r": "IL-4 e IL-13."
+    },
+    {
+     "p": "¿Qué pescado puede comer un alérgico a Anisakis?",
+     "r": "Ultracongelado o congelado a -20 ºC durante 72 horas."
+    },
+    {
+     "p": "¿Cuánto dura la inmunoterapia específica en la rinoconjuntivitis?",
+     "r": "Al menos 3 años, por vía sublingual o subcutánea."
+    },
+    {
+     "p": "¿Qué alternativa a la adrenalina inyectada autorizó la UE en 2024?",
+     "r": "Un espray nasal de adrenalina, desde 4 años y 15 kg."
+    }
+   ]
   },
   {
    "id": "inmuno-06",
    "nombre": "Inmunoterapia, vacunas, trasplante y tumores",
    "resumen": "Vacunas timodependientes, inmunización pasiva, gammaglobulinas, rechazo del trasplante e inmunoterapia antitumoral. El MIR pregunta las vacunas conjugadas y las CAR-T.",
    "hechos": [
-    {"texto": "Las vacunas conjugadas unen polisacárido a proteína para lograr respuesta T-dependiente y memoria.", "preguntas": ["2023-051", "2025-035"], "nota": ""},
-    {"texto": "Las CAR-T anti-CD19 reconocen el antígeno sin restricción HLA. Su efecto grave es el síndrome de liberación de citocinas.", "preguntas": ["2021-037", "2023-038"], "nota": ""},
-    {"texto": "Las gammaglobulinas se usan en la PTI. No se usan para prevenir la MGUS.", "preguntas": ["2012-217", "2014-054"], "nota": ""},
-    {"texto": "La vacuna PPSV23 es timoindependiente y no genera memoria.", "preguntas": ["2021-036"], "nota": ""},
-    {"texto": "La vacuna ARNm frente a SARS-CoV-2 requiere colaboración de linfocitos T.", "preguntas": ["2024-037"], "nota": ""},
-    {"texto": "La vacuna de tosferina en el embarazo genera IgG materna que inmuniza de forma pasiva al bebé.", "preguntas": ["2020-047"], "nota": ""},
-    {"texto": "Los monoclonales frente a la proteína S están indicados en inmunodeprimidos, como los trasplantados.", "preguntas": ["2023-035"], "nota": ""},
-    {"texto": "El rechazo hiperagudo lo median anticuerpos preformados, no linfocitos T citotóxicos.", "preguntas": ["2024-036"], "nota": ""},
-    {"texto": "Los anticuerpos anti-CD3 previenen el rechazo de injertos alogénicos.", "preguntas": ["2011-214"], "nota": ""},
-    {"texto": "Los anticuerpos frente a PD-1 o sus ligandos contrarrestan la evasión inmune tumoral.", "preguntas": ["2024-035"], "nota": ""},
-    {"texto": "Las Treg tumorales producen IL-10 y crean un microambiente inmunosupresor.", "preguntas": ["2023-036"], "nota": ""}
+    {
+     "texto": "Las vacunas conjugadas unen polisacárido a proteína para lograr respuesta T-dependiente y memoria.",
+     "preguntas": [
+      "2023-051",
+      "2025-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las CAR-T anti-CD19 reconocen el antígeno sin restricción HLA. Su efecto grave es el síndrome de liberación de citocinas.",
+     "preguntas": [
+      "2021-037",
+      "2023-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las gammaglobulinas se usan en la PTI. No se usan para prevenir la MGUS.",
+     "preguntas": [
+      "2012-217",
+      "2014-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vacuna PPSV23 es timoindependiente y no genera memoria.",
+     "preguntas": [
+      "2021-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vacuna ARNm frente a SARS-CoV-2 requiere colaboración de linfocitos T.",
+     "preguntas": [
+      "2024-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vacuna de tosferina en el embarazo genera IgG materna que inmuniza de forma pasiva al bebé.",
+     "preguntas": [
+      "2020-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los monoclonales frente a la proteína S están indicados en inmunodeprimidos, como los trasplantados.",
+     "preguntas": [
+      "2023-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rechazo hiperagudo lo median anticuerpos preformados, no linfocitos T citotóxicos.",
+     "preguntas": [
+      "2024-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anticuerpos anti-CD3 previenen el rechazo de injertos alogénicos.",
+     "preguntas": [
+      "2011-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anticuerpos frente a PD-1 o sus ligandos contrarrestan la evasión inmune tumoral.",
+     "preguntas": [
+      "2024-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las Treg tumorales producen IL-10 y crean un microambiente inmunosupresor.",
+     "preguntas": [
+      "2023-036"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vacunas timodependientes y timoindependientes",
+     "puntos": [
+      "Los antígenos polisacáridos activan linfocitos B sin ayuda T. Son timoindependientes.",
+      "Inducen sobre todo IgM, poca memoria y mala respuesta en menores de 2 años.",
+      "La PPSV23 es polisacárida y no genera memoria.",
+      "Las vacunas conjugadas unen el polisacárido a una proteína transportadora.",
+      "Así logran ayuda T, cambio de isotipo, memoria y eficacia en el lactante.",
+      "Las vacunas ARNm frente a SARS-CoV-2 expresan la proteína S y requieren colaboración T."
+     ]
+    },
+    {
+     "titulo": "Inmunización pasiva",
+     "puntos": [
+      "La inmunización pasiva aporta anticuerpos ya formados. Protege de inmediato, pero sin memoria.",
+      "La vacuna de tosferina en el embarazo genera IgG materna que pasa por la placenta al feto.",
+      "Los monoclonales frente a la proteína S se reservan para inmunodeprimidos, como los trasplantados.",
+      "Las gammaglobulinas intravenosas se usan en la PTI y en inmunodeficiencias humorales.",
+      "No se usan para prevenir la evolución de una MGUS."
+     ]
+    },
+    {
+     "titulo": "Rechazo del trasplante",
+     "puntos": [
+      "El rechazo hiperagudo aparece en minutos por anticuerpos preformados contra ABO o HLA del donante.",
+      "Activa el complemento y trombosa el injerto. Se previene con la prueba cruzada.",
+      "El rechazo agudo celular lo median linfocitos T y responde a corticoides.",
+      "El rechazo crónico es lento y causa fibrosis y vasculopatía del injerto.",
+      "Los anticuerpos anti-CD3 eliminan o bloquean linfocitos T y previenen el rechazo de injertos alogénicos."
+     ]
+    },
+    {
+     "titulo": "Inmunología tumoral",
+     "puntos": [
+      "Los tumores evaden la respuesta inmune expresando PD-L1, que frena al linfocito T con PD-1.",
+      "Los anticuerpos anti-PD-1 o anti-PD-L1 liberan ese freno. Los anti-CTLA-4 actúan sobre la fase de activación.",
+      "Las Treg tumorales producen IL-10 y TGF-beta y crean un microambiente inmunosupresor.",
+      "Sus efectos adversos son autoinmunes: colitis, hepatitis, tiroiditis o neumonitis."
+     ]
+    },
+    {
+     "titulo": "CAR-T",
+     "puntos": [
+      "Las CAR-T son linfocitos T del paciente modificados con un receptor quimérico.",
+      "El CAR une un fragmento de anticuerpo a dominios de señal T. Reconoce el antígeno sin restricción HLA.",
+      "Las CAR-T anti-CD19 se usan en leucemia linfoblástica B y linfomas B.",
+      "El efecto grave típico es el síndrome de liberación de citocinas. Se trata con tocilizumab, un anti-IL-6.",
+      "También causan neurotoxicidad y aplasia B prolongada con hipogammaglobulinemia."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EMA recomendó en 2023 la vacuna Abrysvo frente al VRS en el embarazo. Los anticuerpos maternos cruzan la placenta y protegen al bebé hasta 6 meses.",
+     "fuente": "EMA 2023 · First RSV vaccine to protect infants up to 6 months of age and older adults",
+     "url": "https://www.ema.europa.eu/fr/news/first-rsv-vaccine-protect-infants-6-months-age-and-older-adults",
+     "anio": 2023
+    },
+    {
+     "texto": "El PRAC de la EMA exigió en 2024 advertir del riesgo de neoplasias T secundarias tras CAR-T. Revisó 38 casos en unos 42 500 pacientes.",
+     "fuente": "EMA PRAC 2024 · Advertencia de neoplasias T secundarias con CAR-T (AABB)",
+     "url": "https://www.aabb.org/news-resources/news/article/2024/06/24/ema-to-require-secondary-cancer-risk-warning-for-car-t-cell-therapies",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Por qué las vacunas conjugadas generan memoria?",
+     "r": "Porque la proteína transportadora logra una respuesta T-dependiente."
+    },
+    {
+     "p": "¿Genera memoria la vacuna PPSV23?",
+     "r": "No. Es polisacárida y timoindependiente."
+    },
+    {
+     "p": "¿Necesitan las CAR-T restricción HLA para reconocer el antígeno?",
+     "r": "No. Su efecto grave típico es el síndrome de liberación de citocinas."
+    },
+    {
+     "p": "¿Qué media el rechazo hiperagudo?",
+     "r": "Anticuerpos preformados, no linfocitos T citotóxicos."
+    },
+    {
+     "p": "¿Cómo protege al bebé la vacuna de tosferina en el embarazo?",
+     "r": "Con IgG materna que cruza la placenta: inmunización pasiva."
+    },
+    {
+     "p": "¿Qué riesgo tardío de las CAR-T advirtió la EMA en 2024?",
+     "r": "Neoplasias T secundarias."
+    }
+   ]
   }
  ],
  "asignacion": {
-  "2009-241": "inmuno-01", "2009-242": "inmuno-03", "2009-243": "inmuno-04", "2009-244": "inmuno-04", "2009-245": "inmuno-02",
-  "2010-214": "inmuno-01", "2010-215": "inmuno-02", "2010-216": "inmuno-02", "2010-217": "inmuno-01",
-  "2011-212": "inmuno-01", "2011-213": "inmuno-02", "2011-214": "inmuno-06",
-  "2012-139": "inmuno-04", "2012-215": "inmuno-01", "2012-216": "inmuno-02", "2012-217": "inmuno-06", "2012-218": "inmuno-03",
-  "2013-212": "inmuno-02", "2013-215": "inmuno-02",
-  "2014-053": "inmuno-02", "2014-054": "inmuno-06", "2014-056": "inmuno-02", "2014-180": "inmuno-05",
-  "2015-217": "inmuno-02", "2015-218": "inmuno-05", "2015-220": "inmuno-04",
-  "2016-047": "inmuno-02", "2016-048": "inmuno-03", "2016-049": "inmuno-02",
-  "2017-049": "inmuno-01", "2017-050": "inmuno-02", "2017-051": "inmuno-03", "2017-052": "inmuno-04", "2017-100": "inmuno-04",
-  "2018-056": "inmuno-05", "2018-057": "inmuno-02", "2018-058": "inmuno-05", "2018-059": "inmuno-05", "2018-060": "inmuno-01",
-  "2019-054": "inmuno-03", "2019-055": "inmuno-02", "2019-056": "inmuno-04", "2019-057": "inmuno-04", "2019-058": "inmuno-01", "2019-180": "inmuno-04",
-  "2020-046": "inmuno-01", "2020-047": "inmuno-06", "2020-048": "inmuno-05",
-  "2021-034": "inmuno-01", "2021-035": "inmuno-02", "2021-036": "inmuno-06", "2021-037": "inmuno-06", "2021-038": "inmuno-03",
-  "2022-033": "inmuno-02", "2022-036": "inmuno-01", "2022-037": "inmuno-02", "2022-038": "inmuno-05", "2022-039": "inmuno-05", "2022-040": "inmuno-05",
-  "2023-034": "inmuno-02", "2023-035": "inmuno-06", "2023-036": "inmuno-06", "2023-037": "inmuno-04", "2023-038": "inmuno-06", "2023-039": "inmuno-05", "2023-051": "inmuno-06",
-  "2024-035": "inmuno-06", "2024-036": "inmuno-06", "2024-037": "inmuno-06", "2024-038": "inmuno-05", "2024-039": "inmuno-05",
-  "2025-035": "inmuno-06", "2025-036": "inmuno-05", "2025-037": "inmuno-04", "2025-038": "inmuno-05", "2025-039": "inmuno-05",
-  "2026-174": "inmuno-04", "2026-201": "inmuno-05"
+  "2009-241": "inmuno-01",
+  "2009-242": "inmuno-03",
+  "2009-243": "inmuno-04",
+  "2009-244": "inmuno-04",
+  "2009-245": "inmuno-02",
+  "2010-214": "inmuno-01",
+  "2010-215": "inmuno-02",
+  "2010-216": "inmuno-02",
+  "2010-217": "inmuno-01",
+  "2011-212": "inmuno-01",
+  "2011-213": "inmuno-02",
+  "2011-214": "inmuno-06",
+  "2012-139": "inmuno-04",
+  "2012-215": "inmuno-01",
+  "2012-216": "inmuno-02",
+  "2012-217": "inmuno-06",
+  "2012-218": "inmuno-03",
+  "2013-212": "inmuno-02",
+  "2013-215": "inmuno-02",
+  "2014-053": "inmuno-02",
+  "2014-054": "inmuno-06",
+  "2014-056": "inmuno-02",
+  "2014-180": "inmuno-05",
+  "2015-217": "inmuno-02",
+  "2015-218": "inmuno-05",
+  "2015-220": "inmuno-04",
+  "2016-047": "inmuno-02",
+  "2016-048": "inmuno-03",
+  "2016-049": "inmuno-02",
+  "2017-049": "inmuno-01",
+  "2017-050": "inmuno-02",
+  "2017-051": "inmuno-03",
+  "2017-052": "inmuno-04",
+  "2017-100": "inmuno-04",
+  "2018-056": "inmuno-05",
+  "2018-057": "inmuno-02",
+  "2018-058": "inmuno-05",
+  "2018-059": "inmuno-05",
+  "2018-060": "inmuno-01",
+  "2019-054": "inmuno-03",
+  "2019-055": "inmuno-02",
+  "2019-056": "inmuno-04",
+  "2019-057": "inmuno-04",
+  "2019-058": "inmuno-01",
+  "2019-180": "inmuno-04",
+  "2020-046": "inmuno-01",
+  "2020-047": "inmuno-06",
+  "2020-048": "inmuno-05",
+  "2021-034": "inmuno-01",
+  "2021-035": "inmuno-02",
+  "2021-036": "inmuno-06",
+  "2021-037": "inmuno-06",
+  "2021-038": "inmuno-03",
+  "2022-033": "inmuno-02",
+  "2022-036": "inmuno-01",
+  "2022-037": "inmuno-02",
+  "2022-038": "inmuno-05",
+  "2022-039": "inmuno-05",
+  "2022-040": "inmuno-05",
+  "2023-034": "inmuno-02",
+  "2023-035": "inmuno-06",
+  "2023-036": "inmuno-06",
+  "2023-037": "inmuno-04",
+  "2023-038": "inmuno-06",
+  "2023-039": "inmuno-05",
+  "2023-051": "inmuno-06",
+  "2024-035": "inmuno-06",
+  "2024-036": "inmuno-06",
+  "2024-037": "inmuno-06",
+  "2024-038": "inmuno-05",
+  "2024-039": "inmuno-05",
+  "2025-035": "inmuno-06",
+  "2025-036": "inmuno-05",
+  "2025-037": "inmuno-04",
+  "2025-038": "inmuno-05",
+  "2025-039": "inmuno-05",
+  "2026-174": "inmuno-04",
+  "2026-201": "inmuno-05"
  }
 }
