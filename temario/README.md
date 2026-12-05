@@ -33,6 +33,29 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Tumores de páncreas y periampulares](digestivo/digestivo-25.md) · 21 preguntas · 1.2 previstas
 - [Cirugía general y miscelánea](digestivo/digestivo-26.md) · 15 preguntas · 1.0 previstas
 
+## Enfermedades infecciosas y Microbiología · 10.0 preguntas previstas en 2027
+
+- [Antimicrobianos y resistencias](infecciosas/infecciosas-01.md) · 12 preguntas · 0.4 previstas
+- [Sepsis e infección nosocomial](infecciosas/infecciosas-02.md) · 6 preguntas · 0.2 previstas
+- [Prevención: aislamiento, vacunas y profilaxis quirúrgica](infecciosas/infecciosas-03.md) · 10 preguntas · 0.7 previstas
+- [Faringoamigdalitis y tosferina](infecciosas/infecciosas-04.md) · 8 preguntas · 0.4 previstas
+- [Neumonía](infecciosas/infecciosas-05.md) · 8 preguntas · 0.2 previstas
+- [Endocarditis infecciosa](infecciosas/infecciosas-06.md) · 5 preguntas · 0.2 previstas
+- [Infecciones del sistema nervioso central](infecciosas/infecciosas-07.md) · 16 preguntas · 0.6 previstas
+- [Infección urinaria](infecciosas/infecciosas-08.md) · 12 preguntas · 0.4 previstas
+- [Infecciones gastrointestinales y toxiinfecciones](infecciosas/infecciosas-09.md) · 12 preguntas · 0.5 previstas
+- [Infecciones osteoarticulares y de partes blandas](infecciosas/infecciosas-10.md) · 10 preguntas · 0.3 previstas
+- [Infecciones de transmisión sexual](infecciosas/infecciosas-11.md) · 15 preguntas · 0.6 previstas
+- [Tuberculosis y micobacterias](infecciosas/infecciosas-12.md) · 18 preguntas · 0.7 previstas
+- [Infección por VIH](infecciosas/infecciosas-13.md) · 23 preguntas · 1.0 previstas
+- [Herpesvirus](infecciosas/infecciosas-14.md) · 13 preguntas · 0.6 previstas
+- [Hepatitis víricas](infecciosas/infecciosas-15.md) · 10 preguntas · 0.2 previstas
+- [Otras infecciones víricas](infecciosas/infecciosas-16.md) · 8 preguntas · 0.3 previstas
+- [Micosis e infecciones del inmunodeprimido](infecciosas/infecciosas-17.md) · 24 preguntas · 1.0 previstas
+- [Zoonosis y enfermedades transmitidas por garrapatas](infecciosas/infecciosas-18.md) · 17 preguntas · 0.7 previstas
+- [Paludismo y fiebre del viajero](infecciosas/infecciosas-19.md) · 10 preguntas · 0.2 previstas
+- [Parasitosis](infecciosas/infecciosas-20.md) · 17 preguntas · 0.7 previstas
+
 ## Nefrología · 6.9 preguntas previstas en 2027
 
 - [Fisiología renal](nefro/nefro-01.md) · 9 preguntas · 0.5 previstas

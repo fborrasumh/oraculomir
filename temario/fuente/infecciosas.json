@@ -1,0 +1,421 @@
+{
+ "asig": "infecciosas",
+ "temas": [
+  {
+   "id": "infecciosas-01",
+   "nombre": "Antimicrobianos y resistencias",
+   "resumen": "Espectro de los antibióticos, CMI y mecanismos de resistencia. El MIR pregunta sobre todo el tratamiento de E. coli BLEE y de SARM.",
+   "hechos": [
+    {"texto": "E. coli productor de BLEE se trata con ertapenem.", "preguntas": ["2017-053", "2023-164"], "nota": ""},
+    {"texto": "El gen mecA indica SARM: resistencia a todos los betalactámicos y carbapenémicos, salvo ceftarolina.", "preguntas": ["2019-062"], "nota": ""},
+    {"texto": "La ceftarolina sirve en monoterapia empírica frente a SARM en la neumonía grave.", "preguntas": ["2024-097"], "nota": ""},
+    {"texto": "La vancomicina no cubre Pseudomonas. Ceftazidima, ciprofloxacino, piperacilina-tazobactam e imipenem sí la cubren.", "preguntas": ["2009-228"], "nota": ""},
+    {"texto": "Ante bacteriemia por Pseudomonas con cefotaxima, se cambia a piperacilina-tazobactam.", "preguntas": ["2019-061"], "nota": ""},
+    {"texto": "La CMI es la concentración mínima de antibiótico que inhibe el crecimiento visible en caldo.", "preguntas": ["2019-060"], "nota": ""},
+    {"texto": "Pseudomonas aeruginosa no es una enterobacteria.", "preguntas": ["2015-223"], "nota": ""},
+    {"texto": "La gentamicina no sirve como tratamiento secuencial oral al alta.", "preguntas": ["2017-057"], "nota": ""},
+    {"texto": "La fiebre inhibe el crecimiento bacteriano y secuestra hierro. No estimula la vía alternativa del complemento.", "preguntas": ["2014-055"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-02",
+   "nombre": "Sepsis e infección nosocomial",
+   "resumen": "Criterios de sepsis grave, bacteriemia por catéter y bacterias nosocomiales multirresistentes. El MIR pregunta el germen y el tratamiento empírico de la bacteriemia por catéter.",
+   "hechos": [
+    {"texto": "Bacteriemia por catéter con cocos grampositivos: el germen más probable es S. aureus.", "preguntas": ["2013-218"], "nota": ""},
+    {"texto": "Cocos grampositivos en racimos en hemocultivos de un portador de catéter: vancomicina empírica.", "preguntas": ["2018-117"], "nota": ""},
+    {"texto": "La PCR y la procalcitonina elevadas no son criterio de disfunción orgánica en la sepsis grave.", "preguntas": ["2012-119"], "nota": ""},
+    {"texto": "Hipotensión, oliguria, hipoxemia e hiperlactacidemia sí indican disfunción orgánica.", "preguntas": ["2012-119"], "nota": ""},
+    {"texto": "Acinetobacter baumannii adquiere resistencias con facilidad e infecta a inmunodeprimidos.", "preguntas": ["2012-204"], "nota": ""},
+    {"texto": "Acinetobacter resistente a carbapenems se trata con colistina.", "preguntas": ["2013-216"], "nota": ""},
+    {"texto": "Shock séptico de origen biliar que empeora con piperacilina-tazobactam: cambiar a meropenem.", "preguntas": ["2026-035"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-03",
+   "nombre": "Prevención: aislamiento, vacunas y profilaxis quirúrgica",
+   "resumen": "Tipos de aislamiento, vacunas en grupos de riesgo y profilaxis antibiótica en cirugía. El MIR pregunta la monodosis en la inducción y el tipo de aislamiento.",
+   "hechos": [
+    {"texto": "La profilaxis antibiótica quirúrgica es una monodosis en la inducción anestésica.", "preguntas": ["2009-122"], "nota": ""},
+    {"texto": "En cirugía cardíaca no se recomienda mantener la profilaxis 48 horas.", "preguntas": ["2025-171"], "nota": ""},
+    {"texto": "Diabetes, obesidad, malnutrición e inmunosupresión aumentan la infección de herida quirúrgica. El control de la glucemia la previene.", "preguntas": ["2025-171"], "nota": ""},
+    {"texto": "La neumonía por Legionella solo requiere precauciones estándar.", "preguntas": ["2022-042"], "nota": ""},
+    {"texto": "La gripe requiere precauciones exclusivamente de gotas.", "preguntas": ["2026-034"], "nota": ""},
+    {"texto": "Las fiebres hemorrágicas virales requieren aislamiento de contacto y gotas.", "preguntas": ["2022-047"], "nota": ""},
+    {"texto": "La vacuna conjugada antineumocócica infantil redujo más la enfermedad neumocócica invasiva.", "preguntas": ["2011-196"], "nota": ""},
+    {"texto": "VIH con CD4 mayor de 200: vacunas de gripe, neumococo, meningococo tetravalente y hepatitis A.", "preguntas": ["2014-189"], "nota": ""},
+    {"texto": "La vacuna de la hepatitis A se indica en VIH, hepatopatía crónica y trasplante hepático. La asplenia no la indica.", "preguntas": ["2026-031"], "nota": ""},
+    {"texto": "Meningococo: se transmite por gotas y hay vacunas frente a más de 4 serogrupos. La vacuna B está en el calendario.", "preguntas": ["2025-043"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-04",
+   "nombre": "Faringoamigdalitis y tosferina",
+   "resumen": "Faringitis estreptocócica y tosferina en niños y adultos. El MIR pregunta los criterios de Centor y el manejo de los contactos de tosferina.",
+   "hechos": [
+    {"texto": "Faringitis con 3 criterios de Centor: test rápido de estreptococo y amoxicilina si es positivo.", "preguntas": ["2026-111"], "nota": ""},
+    {"texto": "La faringitis estreptocócica se trata con penicilina V o amoxicilina.", "preguntas": ["2014-116", "2026-111"], "nota": ""},
+    {"texto": "Las vesículas o úlceras orofaríngeas no sugieren etiología estreptocócica.", "preguntas": ["2009-184"], "nota": ""},
+    {"texto": "El antibiótico reduce la fiebre reumática, pero no la GN postestreptocócica.", "preguntas": ["2023-168"], "nota": ""},
+    {"texto": "La tosferina por Bordetella pertussis cursa con tos paroxística, apneas, cianosis y linfocitosis intensa.", "preguntas": ["2009-183"], "nota": ""},
+    {"texto": "La tosferina es causa frecuente de tos prolongada en adolescentes y adultos.", "preguntas": ["2017-180"], "nota": ""},
+    {"texto": "Contactos de tosferina: tratar a toda la familia, vacunar a los adultos y aislar al niño 5 días. No se trata a todo el personal sanitario sin criterio.", "preguntas": ["2025-069"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-05",
+   "nombre": "Neumonía",
+   "resumen": "Etiología, diagnóstico y tratamiento empírico de la neumonía comunitaria. El MIR pregunta que el neumococo es el agente más frecuente.",
+   "hechos": [
+    {"texto": "S. pneumoniae es el agente más frecuente de NAC en adultos y niños.", "preguntas": ["2011-109", "2018-064", "2014-114"], "nota": ""},
+    {"texto": "La neumonía por Legionella se confirma con antígeno en orina.", "preguntas": ["2009-124"], "nota": ""},
+    {"texto": "NAC con antígeno de neumococo positivo: ceftriaxona empírica.", "preguntas": ["2015-124"], "nota": ""},
+    {"texto": "NAC en VIH bien controlado: ceftriaxona y azitromicina, como en la población general.", "preguntas": ["2018-121"], "nota": ""},
+    {"texto": "Si persiste la fiebre con neumococo sensible y tratamiento correcto, hay que descartar empiema.", "preguntas": ["2014-115"], "nota": ""},
+    {"texto": "Condensación con fiebre y esputo purulento en un neutropénico: lo más probable es neumonía neumocócica.", "preguntas": ["2014-114"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-06",
+   "nombre": "Endocarditis infecciosa",
+   "resumen": "Diagnóstico, tratamiento e indicación quirúrgica de la endocarditis. El MIR pregunta la insuficiencia cardíaca como indicación de cirugía.",
+   "hechos": [
+    {"texto": "Endocarditis con insuficiencia cardíaca: mantener el antibiótico y valorar cirugía cardíaca.", "preguntas": ["2013-110"], "nota": ""},
+    {"texto": "Ictus con fiebre y S. viridans en hemocultivos: endocarditis con embolia séptica. Se confirma con ecocardiograma.", "preguntas": ["2025-081"], "nota": ""},
+    {"texto": "La daptomicina es el antibiótico más activo en endocarditis y bacteriemia por SARM.", "preguntas": ["2017-106"], "nota": ""},
+    {"texto": "La endocarditis tricuspídea causa émbolos sépticos pulmonares.", "preguntas": ["2012-024"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-07",
+   "nombre": "Infecciones del sistema nervioso central",
+   "resumen": "Meningitis bacteriana, Listeria, meningitis linfocitarias y encefalitis herpética. El MIR pregunta sobre todo el tratamiento empírico de la meningitis.",
+   "hechos": [
+    {"texto": "Meningitis en mayores de 50 años o alcohólicos: cefalosporina de 3.ª generación, vancomicina y ampicilina.", "preguntas": ["2021-093", "2016-105", "2015-221"], "nota": ""},
+    {"texto": "Listeria es un bacilo grampositivo pequeño que causa meningitis en inmunodeprimidos y trasplantados.", "preguntas": ["2009-126", "2019-059"], "nota": ""},
+    {"texto": "La meningitis por Listeria no se trata con cefalosporinas. Listeria es catalasa positiva y vive en el suelo.", "preguntas": ["2020-109"], "nota": ""},
+    {"texto": "Meningitis con shock: hemocultivos, sueros, dexametasona y antibiótico antes de la TC y la punción lumbar.", "preguntas": ["2016-105"], "nota": ""},
+    {"texto": "Meningitis tras otitis en un adulto joven: ceftriaxona y vancomicina.", "preguntas": ["2023-167"], "nota": ""},
+    {"texto": "Meningitis neumocócica: menos del 50 % es resistente a penicilina. La dexametasona y el tratamiento precoz mejoran el pronóstico.", "preguntas": ["2021-125"], "nota": ""},
+    {"texto": "La meningitis meningocócica exige quimioprofilaxis en los contactos íntimos.", "preguntas": ["2024-093"], "nota": ""},
+    {"texto": "La encefalitis herpética da afasia, lesión temporal y LCR linfocitario con glucosa normal. Se trata con aciclovir.", "preguntas": ["2016-101", "2021-100"], "nota": ""},
+    {"texto": "Meningitis por enterovirus: LCR claro, linfocitos, glucosa normal y ADA bajo.", "preguntas": ["2013-116"], "nota": ""},
+    {"texto": "La meningitis tuberculosa da LCR linfocitario con glucosa baja y proteínas altas.", "preguntas": ["2012-140"], "nota": ""},
+    {"texto": "En un inmunocompetente, el antígeno de Cryptococcus en LCR es la prueba menos útil al inicio.", "preguntas": ["2009-230"], "nota": ""}
+   ],
+   "diagrama": "flowchart TD\n  A[\"Meningitis bacteriana empírica\"] --> B[\"Adulto joven\"]\n  A --> C[\"Mayor de 50 años, alcohol, inmunodeprimido\"]\n  B --> D[\"Ceftriaxona más vancomicina\"]\n  C --> E[\"Cefalosporina, vancomicina y ampicilina\"]\n  E --> F[\"Ampicilina cubre Listeria\"]"
+  },
+  {
+   "id": "infecciosas-08",
+   "nombre": "Infección urinaria",
+   "resumen": "Etiología, cistitis, bacteriuria asintomática e ITU complicada. El MIR pregunta Proteus en la litiasis coraliforme y cuándo tratar la bacteriuria.",
+   "hechos": [
+    {"texto": "Proteus mirabilis causa litiasis coraliforme de estruvita.", "preguntas": ["2011-114", "2017-054"], "nota": ""},
+    {"texto": "E. coli es la causa más frecuente de ITU en la gestante.", "preguntas": ["2012-203"], "nota": ""},
+    {"texto": "En la gestante con síntomas no hace falta un urocultivo mayor de 10^5 UFC/ml para tratar. La fosfomicina es segura.", "preguntas": ["2009-104"], "nota": ""},
+    {"texto": "Cistitis no complicada en mujer joven: tratamiento empírico sin cultivo.", "preguntas": ["2019-107"], "nota": ""},
+    {"texto": "La bacteriuria asintomática no se trata en ancianos institucionalizados. Sí en neutropénicos y antes de cirugía urológica.", "preguntas": ["2021-170"], "nota": ""},
+    {"texto": "Enterococcus faecalis se trata con ampicilina.", "preguntas": ["2011-207"], "nota": ""},
+    {"texto": "ITU con nitritos negativos que no responde a cefalosporina: cubrir Enterococcus.", "preguntas": ["2018-061"], "nota": ""},
+    {"texto": "Si E. coli es resistente a quinolonas, ninguna quinolona sirve, tampoco norfloxacino.", "preguntas": ["2015-224"], "nota": ""},
+    {"texto": "Clostridium perfringens no es causa habitual de ITU.", "preguntas": ["2026-203"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-09",
+   "nombre": "Infecciones gastrointestinales y toxiinfecciones",
+   "resumen": "C. difficile, Salmonella, toxiinfecciones, diarrea del viajero, SHU y botulismo. El MIR pregunta sobre todo el tratamiento de C. difficile.",
+   "hechos": [
+    {"texto": "La diarrea en un hospitalizado con antibióticos se debe sobre todo a C. difficile.", "preguntas": ["2011-210"], "nota": ""},
+    {"texto": "C. difficile se trata con metronidazol oral.", "preguntas": ["2015-044"], "nota": "Las guías actuales prefieren vancomicina oral o fidaxomicina."},
+    {"texto": "Si C. difficile no responde a metronidazol, se pasa a vancomicina oral.", "preguntas": ["2021-153"], "nota": ""},
+    {"texto": "La fidaxomicina es la más eficaz para evitar recurrencias de C. difficile.", "preguntas": ["2023-170"], "nota": ""},
+    {"texto": "Salmonella enteritidis es el patógeno intestinal que más causa bacteriemia.", "preguntas": ["2009-226"], "nota": ""},
+    {"texto": "La gastroenteritis por Salmonella en un sano se trata con hidratación, sin antibiótico.", "preguntas": ["2016-077"], "nota": ""},
+    {"texto": "El reservorio del portador de Salmonella typhi es la vesícula biliar.", "preguntas": ["2016-052"], "nota": ""},
+    {"texto": "Vómitos y diarrea pocas horas tras comer mayonesa, sin fiebre: toxiinfección por S. aureus.", "preguntas": ["2012-206"], "nota": ""},
+    {"texto": "En la diarrea del viajero, la quinolona acorta la duración.", "preguntas": ["2019-083"], "nota": ""},
+    {"texto": "En el SHU por E. coli productor de toxina Shiga no se dan antibióticos.", "preguntas": ["2025-166"], "nota": ""},
+    {"texto": "El botulismo da parálisis flácida simétrica que empieza en pares craneales. No da hiperreflexia. Se trata con antitoxina.", "preguntas": ["2024-195"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-10",
+   "nombre": "Infecciones osteoarticulares y de partes blandas",
+   "resumen": "Espondilodiscitis, artritis séptica, fascitis, shock tóxico, mordeduras y tétanos. El MIR pregunta la espondilodiscitis ante lumbalgia con fiebre.",
+   "hechos": [
+    {"texto": "Lumbalgia progresiva con febrícula obliga a descartar espondilodiscitis u osteomielitis vertebral.", "preguntas": ["2009-125", "2020-122", "2012-011"], "nota": ""},
+    {"texto": "La espondilodiscitis se estudia con RM.", "preguntas": ["2020-122"], "nota": ""},
+    {"texto": "La espondilodiscitis se confirma con biopsia y se trata con antibioterapia parenteral.", "preguntas": ["2012-011", "2012-012"], "nota": ""},
+    {"texto": "Artritis con líquido sinovial inflamatorio sin cristales: ingreso y antibiótico IV hasta el cultivo.", "preguntas": ["2017-191"], "nota": ""},
+    {"texto": "S. aureus es la causa más frecuente de bursitis séptica.", "preguntas": ["2016-051"], "nota": ""},
+    {"texto": "Fascitis necrotizante estreptocócica: dolor intenso sin signos locales claros, con sepsis.", "preguntas": ["2016-104"], "nota": ""},
+    {"texto": "Hipotensión, exantema y fallo multiorgánico con estreptococo del grupo A: shock tóxico estreptocócico.", "preguntas": ["2024-074"], "nota": ""},
+    {"texto": "La mordedura humana se trata con amoxicilina-clavulánico.", "preguntas": ["2015-222"], "nota": ""},
+    {"texto": "El tétanos cursa con rigidez generalizada y espasmos musculares.", "preguntas": ["2009-121"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-11",
+   "nombre": "Infecciones de transmisión sexual",
+   "resumen": "Sífilis, gonococia, Chlamydia y mpox. El MIR pregunta sobre todo el tratamiento de la sífilis con penicilina benzatina.",
+   "hechos": [
+    {"texto": "La sífilis primaria, secundaria o latente precoz se trata con penicilina benzatina 2,4 MU IM en dosis única.", "preguntas": ["2014-110", "2016-016"], "nota": ""},
+    {"texto": "Sífilis secundaria: exantema no pruriginoso con palmas y plantas, tras un chancro indoloro.", "preguntas": ["2012-120", "2016-016", "2024-171"], "nota": ""},
+    {"texto": "Sífilis con uveítis: penicilina acuosa IV 24 MU al día durante 2 semanas.", "preguntas": ["2019-105"], "nota": ""},
+    {"texto": "La azitromicina no es buena opción en la sífilis por resistencias a macrólidos.", "preguntas": ["2024-171"], "nota": ""},
+    {"texto": "Tras tratar la sífilis se controla la RPR a los 6 y 12 meses.", "preguntas": ["2025-025"], "nota": ""},
+    {"texto": "La gonococia diseminada da artritis y pústulas cutáneas. Se diagnostica con cultivo de endocérvix.", "preguntas": ["2015-120", "2009-127"], "nota": ""},
+    {"texto": "Uretritis sin muestra: cefixima y doxiciclina empíricas.", "preguntas": ["2017-102"], "nota": ""},
+    {"texto": "En la uretritis no se repiten cultivos sistemáticos para confirmar curación.", "preguntas": ["2018-114"], "nota": ""},
+    {"texto": "El linfogranuloma venéreo se trata con doxiciclina 21 días.", "preguntas": ["2023-166"], "nota": ""},
+    {"texto": "El chancroide no lo causa Chlamydia trachomatis.", "preguntas": ["2018-229"], "nota": ""},
+    {"texto": "Proctalgia, fiebre, adenopatías y lesiones perianales en un usuario de PrEP: viruela del mono.", "preguntas": ["2023-011"], "nota": ""},
+    {"texto": "Adenopatías inguinales pequeñas, blandas, móviles e indoloras son normales.", "preguntas": ["2016-232"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-12",
+   "nombre": "Tuberculosis y micobacterias",
+   "resumen": "Infección latente, tuberculina, IGRA y pautas de tratamiento con resistencias. El MIR pregunta sobre todo el tratamiento de la infección latente.",
+   "hechos": [
+    {"texto": "La infección tuberculosa latente se trata con isoniazida 9 meses.", "preguntas": ["2011-115", "2013-113", "2022-175"], "nota": ""},
+    {"texto": "Pauta estándar: isoniazida, rifampicina, pirazinamida y etambutol 2 meses, y luego isoniazida y rifampicina 4 meses.", "preguntas": ["2018-120"], "nota": ""},
+    {"texto": "Se usan 4 fármacos de inicio por la resistencia primaria a isoniazida.", "preguntas": ["2015-126"], "nota": ""},
+    {"texto": "El complejo M. tuberculosis incluye M. bovis, M. africanum y BCG. No incluye M. avium ni M. kansasii.", "preguntas": ["2014-061", "2018-063", "2026-039"], "nota": ""},
+    {"texto": "Efecto booster: si la segunda tuberculina a los 10 días es positiva, es un verdadero positivo.", "preguntas": ["2020-116"], "nota": ""},
+    {"texto": "En un viraje tuberculínico, el Mantoux negativo previo era un verdadero negativo.", "preguntas": ["2021-185"], "nota": ""},
+    {"texto": "Contacto joven con Mantoux negativo: quimioprofilaxis y repetir la prueba a los 3 meses.", "preguntas": ["2012-115"], "nota": ""},
+    {"texto": "El IGRA evita los falsos positivos por vacunación BCG.", "preguntas": ["2017-108"], "nota": ""},
+    {"texto": "Resistencia a isoniazida: rifampicina, pirazinamida, etambutol y levofloxacino 6 meses.", "preguntas": ["2024-181"], "nota": ""},
+    {"texto": "Resistencia a rifampicina: isoniazida, etambutol, pirazinamida y una quinolona 18 meses.", "preguntas": ["2014-118"], "nota": "Las pautas actuales para TB resistente a rifampicina son distintas y más cortas."},
+    {"texto": "La bedaquilina se indica en la tuberculosis multirresistente, no en la multisensible.", "preguntas": ["2019-108"], "nota": ""},
+    {"texto": "La hiperuricemia asintomática por pirazinamida no obliga a cambiar el tratamiento.", "preguntas": ["2021-143"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-13",
+   "nombre": "Infección por VIH",
+   "resumen": "Diagnóstico, seguimiento, TAR, profilaxis, reconstitución inmune y complicaciones oportunistas. El MIR pregunta sobre todo la carga viral como control del TAR.",
+   "hechos": [
+    {"texto": "La carga viral plasmática es la prueba que mide la eficacia del TAR a corto plazo.", "preguntas": ["2014-058", "2017-056", "2015-127"], "nota": ""},
+    {"texto": "Una infección oportunista que aparece semanas después de iniciar el TAR es un síndrome de reconstitución inmune.", "preguntas": ["2013-112", "2021-124"], "nota": ""},
+    {"texto": "Si el ELISA es negativo en sospecha de infección aguda, se pide carga viral por PCR.", "preguntas": ["2014-119"], "nota": ""},
+    {"texto": "Una serología positiva poco después de iniciar PrEP indica que se inició en el periodo ventana.", "preguntas": ["2024-172"], "nota": ""},
+    {"texto": "La profilaxis postexposición dura 28 días y combina 3 fármacos, no solo tenofovir y emtricitabina.", "preguntas": ["2021-123"], "nota": ""},
+    {"texto": "Si la fuente tiene carga viral indetectable mantenida, el riesgo es insignificante y no se da profilaxis.", "preguntas": ["2023-165"], "nota": ""},
+    {"texto": "Una carga viral baja aislada con buena adherencia se repite en semanas para descartar un blip.", "preguntas": ["2020-166"], "nota": ""},
+    {"texto": "Tras abandonar el TAR, se reinicia la pauta previa o una basada en inhibidores de proteasa potenciados.", "preguntas": ["2025-172", "2020-159"], "nota": ""},
+    {"texto": "El TAR en la gestación reduce la transmisión vertical. La orina no es fluido infeccioso.", "preguntas": ["2011-116", "2013-115"], "nota": ""},
+    {"texto": "La trombocitopenia autoinmune obliga a descartar VIH. Al recién nacido de madre con VIH no se le pide serología.", "preguntas": ["2009-130", "2019-109"], "nota": ""},
+    {"texto": "La candidiasis oral no es definitoria de SIDA. La LMP no suele causar crisis; el linfoma primario del SNC sí.", "preguntas": ["2012-113", "2016-107", "2022-019"], "nota": ""},
+    {"texto": "Neumonía por Pneumocystis: trimetoprim-sulfametoxazol, corticoides y oxígeno, no ceftriaxona. VIH con CD4 550: solo tratar la infección tuberculosa latente.", "preguntas": ["2025-192", "2009-128"], "nota": "Hoy se recomienda TAR en todos los pacientes con VIH, sea cual sea la cifra de CD4."}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-14",
+   "nombre": "Herpesvirus",
+   "resumen": "CMV, VEB y virus varicela-zóster. El MIR pregunta las neoplasias asociadas al VEB y el CMV en el trasplante.",
+   "hechos": [
+    {"texto": "El VEB se asocia a Burkitt, Hodgkin, carcinoma nasofaríngeo y linfoma B del inmunodeprimido. No a cáncer de cérvix ni a Kaposi.", "preguntas": ["2012-205", "2015-205", "2019-110"], "nota": ""},
+    {"texto": "La mononucleosis da fiebre, faringitis, adenopatías, hepatoesplenomegalia y exantema con amoxicilina.", "preguntas": ["2012-116", "2023-086"], "nota": ""},
+    {"texto": "El CMV queda latente y se reactiva en el trasplantado. El mayor riesgo es donante positivo y receptor negativo.", "preguntas": ["2013-217", "2017-055"], "nota": ""},
+    {"texto": "La enfermedad por CMV en el inmunodeprimido se diagnostica con PCR cuantitativa en sangre.", "preguntas": ["2014-057", "2026-038"], "nota": ""},
+    {"texto": "La IgM frente a CMV no se negativiza en menos de 30 días.", "preguntas": ["2026-038"], "nota": ""},
+    {"texto": "La inmunidad celular controla la infección por CMV.", "preguntas": ["2009-227"], "nota": ""},
+    {"texto": "Herpes zóster facial con afectación ocular en inmunodeprimido: ingreso y aciclovir.", "preguntas": ["2011-110"], "nota": ""},
+    {"texto": "En el zóster se tratan los síntomas con analgésicos además del antivírico.", "preguntas": ["2024-168"], "nota": ""},
+    {"texto": "Gestante sin inmunidad expuesta a varicela: gammaglobulina.", "preguntas": ["2025-044"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-15",
+   "nombre": "Hepatitis víricas",
+   "resumen": "Serología de la hepatitis B, VHC, VHD y profilaxis postexposición. El MIR pregunta la interpretación de los marcadores del VHB.",
+   "hechos": [
+    {"texto": "Anti-HBc IgM positivo con HBsAg negativo indica hepatitis B aguda.", "preguntas": ["2011-039"], "nota": ""},
+    {"texto": "HBsAg positivo con anti-HBc IgG y DNA positivos indica infección crónica. HBsAg más de 6 meses define portador crónico.", "preguntas": ["2016-075", "2016-054"], "nota": ""},
+    {"texto": "El virus defectivo que usa el HBsAg es el VHD, no el VHE.", "preguntas": ["2016-054"], "nota": ""},
+    {"texto": "El VHC se puede erradicar con antivirales de acción directa.", "preguntas": ["2012-207"], "nota": ""},
+    {"texto": "La mayoría de los infectados crónicos por VHC tienen anti-VHC positivo.", "preguntas": ["2018-122"], "nota": ""},
+    {"texto": "El VHC es un virus RNA, causa cirrosis y no se trata con ribavirina en monoterapia.", "preguntas": ["2013-041"], "nota": ""},
+    {"texto": "El sofosbuvir no se usa en la hepatitis B. Entecavir y tenofovir sí.", "preguntas": ["2016-108"], "nota": ""},
+    {"texto": "Pinchazo en no vacunado: gammaglobulina anti-VHB y vacunación completa.", "preguntas": ["2019-233"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-16",
+   "nombre": "Otras infecciones víricas",
+   "resumen": "Sarampión, COVID-19, poliomavirus BK y molusco contagioso. El MIR pregunta las manchas de Koplik y el tratamiento de la COVID-19.",
+   "hechos": [
+    {"texto": "Las manchas de Koplik orientan a sarampión. Se confirma con IgM de sarampión.", "preguntas": ["2013-021", "2013-022"], "nota": ""},
+    {"texto": "COVID-19 con hipoxemia en inmunodeprimido: ingreso con remdesivir y dexametasona.", "preguntas": ["2025-163"], "nota": ""},
+    {"texto": "COVID-19 que progresa pese a dexametasona y oxígeno: añadir tocilizumab.", "preguntas": ["2022-176"], "nota": ""},
+    {"texto": "El poliomavirus BK es el virus más implicado en la cistitis hemorrágica del paciente hematológico.", "preguntas": ["2016-053"], "nota": ""},
+    {"texto": "El molusco contagioso lo causa un poxvirus.", "preguntas": ["2017-110"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-17",
+   "nombre": "Micosis e infecciones del inmunodeprimido",
+   "resumen": "Aspergilosis, mucormicosis, candidiasis, hongos dimórficos, Nocardia, Actinomyces y asplenia. El MIR pregunta sobre todo la aspergilosis invasiva en el neutropénico.",
+   "hechos": [
+    {"texto": "Nódulos con signo del halo en un neutropénico sugieren aspergilosis invasiva.", "preguntas": ["2011-111", "2014-111", "2018-115", "2021-016"], "nota": ""},
+    {"texto": "La aspergilosis invasiva se diagnostica con antígeno circulante y TC de tórax, y se trata con voriconazol.", "preguntas": ["2017-103", "2014-111"], "nota": ""},
+    {"texto": "La mucormicosis da sinusitis con afectación periorbitaria en neutropénicos y diabéticos. Se trata con anfotericina B.", "preguntas": ["2015-232", "2019-106"], "nota": ""},
+    {"texto": "La nocardiosis da nódulos pulmonares cavitados, abscesos cerebrales y cutáneos. Se trata con trimetoprim-sulfametoxazol.", "preguntas": ["2009-120", "2016-100"], "nota": ""},
+    {"texto": "Nocardia grave en UCI: trimetoprim-sulfametoxazol, imipenem y amikacina.", "preguntas": ["2026-036"], "nota": ""},
+    {"texto": "Candida krusei es resistente a fluconazol. C. albicans suele responder a azoles.", "preguntas": ["2015-121", "2018-062"], "nota": ""},
+    {"texto": "Nutrición parenteral por vía central, fiebre y pérdida visual: endoftalmitis por Candida. La candidiasis orofaríngea no es factor de riesgo de candidemia.", "preguntas": ["2019-174", "2013-219"], "nota": ""},
+    {"texto": "La candidemia no complicada se trata hasta 2 semanas tras el primer hemocultivo negativo.", "preguntas": ["2026-040"], "nota": ""},
+    {"texto": "Histoplasma es un hongo dimórfico patógeno primario. Se adquiere en cuevas del valle del Ohio y Mississippi.", "preguntas": ["2011-208", "2025-168"], "nota": ""},
+    {"texto": "Lesiones nodulares en línea por el brazo tras jardinería: esporotricosis. Tumefacción mandibular recurrente tras extracción dental: actinomicosis.", "preguntas": ["2016-050", "2013-114"], "nota": ""},
+    {"texto": "El esplenectomizado con sepsis tiene sobre todo neumococo. Tras mordedura de perro con fiebre: moxifloxacino y derivar al hospital.", "preguntas": ["2011-113", "2018-118"], "nota": ""},
+    {"texto": "Trasplantado con disnea e infiltrado difuso: neumonía por Pneumocystis. Antes de anti-TNF no hace falta recuento linfocitario.", "preguntas": ["2024-010", "2014-093"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-18",
+   "nombre": "Zoonosis y enfermedades transmitidas por garrapatas",
+   "resumen": "Fiebre botonosa, fiebre Q, brucelosis, bartonelosis, leptospirosis, Lyme y babesiosis. El MIR pregunta sobre todo la fiebre botonosa y su tratamiento.",
+   "hechos": [
+    {"texto": "Fiebre, exantema con palmas y plantas y mancha negra: fiebre botonosa por Rickettsia conorii.", "preguntas": ["2012-027", "2025-161"], "nota": ""},
+    {"texto": "La fiebre botonosa se trata con doxiciclina. La transmite la garrapata del perro Rhipicephalus sanguineus.", "preguntas": ["2012-028", "2015-026", "2015-025"], "nota": ""},
+    {"texto": "La fiebre botonosa es enfermedad de declaración obligatoria.", "preguntas": ["2025-161"], "nota": ""},
+    {"texto": "La fiebre Q aguda causa neumonía y hepatitis. Coxiella no tiene vector.", "preguntas": ["2019-235", "2025-169", "2019-063"], "nota": ""},
+    {"texto": "La mortalidad de la fiebre Q aguda es casi nula.", "preguntas": ["2018-119"], "nota": ""},
+    {"texto": "La brucelosis se diagnostica rápido con rosa de Bengala. Los hemocultivos sí son rentables.", "preguntas": ["2009-229", "2019-191"], "nota": ""},
+    {"texto": "La enfermedad por arañazo de gato la causa Bartonella henselae. Suele curar sola y no exige serología.", "preguntas": ["2014-060", "2025-201"], "nota": ""},
+    {"texto": "Fiebre, ictericia e inyección conjuntival tras agua dulce: leptospirosis.", "preguntas": ["2016-103"], "nota": ""},
+    {"texto": "Parálisis facial bilateral tras un cuadro febril con artromialgias: enfermedad de Lyme.", "preguntas": ["2020-160"], "nota": ""},
+    {"texto": "Babesia se transmite por garrapatas y se confunde con malaria en el frotis.", "preguntas": ["2017-107"], "nota": ""},
+    {"texto": "El tifus exantemático no se transmite por garrapatas.", "preguntas": ["2014-117"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-19",
+   "nombre": "Paludismo y fiebre del viajero",
+   "resumen": "Paludismo, dengue, chikungunya, zika y ébola. El MIR pregunta los hipnozoítos de P. vivax y P. ovale y el cuadro del dengue.",
+   "hechos": [
+    {"texto": "P. vivax y P. ovale forman hipnozoítos hepáticos. Requieren tratamiento erradicador de las formas hepáticas.", "preguntas": ["2011-211", "2013-024"], "nota": ""},
+    {"texto": "Fiebre, artromialgias, exantema petequial y trombopenia tras viaje al trópico: dengue.", "preguntas": ["2011-117", "2014-112"], "nota": ""},
+    {"texto": "El paludismo grave por P. falciparum se trata con artesunato IV.", "preguntas": ["2018-116"], "nota": ""},
+    {"texto": "La infección mixta por plasmodios sí influye en el tratamiento.", "preguntas": ["2012-117"], "nota": ""},
+    {"texto": "La extensión de sangre puede mostrar trofozoítos de P. vivax pese a profilaxis con mefloquina.", "preguntas": ["2013-023"], "nota": ""},
+    {"texto": "La chikungunya da poliartralgia debilitante que puede durar meses.", "preguntas": ["2016-102", "2017-104"], "nota": ""},
+    {"texto": "Anopheles no transmite zika, chikungunya ni dengue. El zika se asocia a Guillain-Barré.", "preguntas": ["2017-104"], "nota": ""},
+    {"texto": "El tratamiento del ébola se basa en soporte hidroelectrolítico y antibióticos.", "preguntas": ["2015-129"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "infecciosas-20",
+   "nombre": "Parasitosis",
+   "resumen": "Leishmaniasis visceral, Chagas, hidatidosis, toxoplasmosis y otras parasitosis. El MIR pregunta sobre todo la leishmaniasis visceral.",
+   "hechos": [
+    {"texto": "Fiebre prolongada, gran esplenomegalia, pancitopenia e hipergammaglobulinemia: leishmaniasis visceral.", "preguntas": ["2009-123", "2013-162", "2014-113"], "nota": ""},
+    {"texto": "La leishmaniasis visceral se confirma con amastigotes en médula ósea.", "preguntas": ["2019-018", "2014-113"], "nota": ""},
+    {"texto": "En VIH con inmunodeficiencia grave, la leishmaniasis visceral se trata con anfotericina B liposomal.", "preguntas": ["2024-170"], "nota": ""},
+    {"texto": "La enfermedad de Chagas la causa Trypanosoma cruzi. La procedencia orienta el diagnóstico.", "preguntas": ["2012-118", "2022-178"], "nota": ""},
+    {"texto": "Chagas se transmite por vía transplacentaria y vectorial, no sexual.", "preguntas": ["2018-223"], "nota": ""},
+    {"texto": "En la miocardiopatía chagásica establecida, el benznidazol no modifica la evolución.", "preguntas": ["2025-164"], "nota": ""},
+    {"texto": "El quiste hidatídico se confirma con serología de Echinococcus y cursa con eosinofilia. Tiene membranas acelulares.", "preguntas": ["2013-005", "2013-006", "2023-012"], "nota": ""},
+    {"texto": "Un quiste hidatídico inactivo no requiere tratamiento salvo complicación.", "preguntas": ["2019-015"], "nota": ""},
+    {"texto": "En un paciente de Bolivia con eosinofilia, Schistosoma haematobium es improbable.", "preguntas": ["2015-122"], "nota": ""},
+    {"texto": "Ooquistes rojos de unas 9 micras con tinción de Kinyoun: Cyclospora.", "preguntas": ["2017-109"], "nota": ""},
+    {"texto": "En la toxoplasmosis gestacional, el riesgo de transmisión vertical aumenta con la edad gestacional.", "preguntas": ["2019-169"], "nota": ""}
+   ],
+   "diagrama": ""
+  }
+ ],
+ "asignacion": {
+  "2009-104": "infecciosas-08", "2009-120": "infecciosas-17", "2009-121": "infecciosas-10", "2009-122": "infecciosas-03",
+  "2009-123": "infecciosas-20", "2009-124": "infecciosas-05", "2009-125": "infecciosas-10", "2009-126": "infecciosas-07",
+  "2009-127": "infecciosas-11", "2009-128": "infecciosas-13", "2009-130": "infecciosas-13", "2009-183": "infecciosas-04",
+  "2009-184": "infecciosas-04", "2009-226": "infecciosas-09", "2009-227": "infecciosas-14", "2009-228": "infecciosas-01",
+  "2009-229": "infecciosas-18", "2009-230": "infecciosas-07",
+  "2010-012": "infecciosas-06", "2010-034": "infecciosas-15", "2010-080": "infecciosas-16", "2010-101": "infecciosas-08",
+  "2010-113": "infecciosas-16", "2010-114": "infecciosas-07", "2010-115": "infecciosas-05", "2010-116": "infecciosas-01",
+  "2010-117": "infecciosas-03", "2010-118": "infecciosas-20", "2010-119": "infecciosas-12", "2010-120": "infecciosas-11",
+  "2010-121": "infecciosas-13", "2010-122": "infecciosas-13", "2010-173": "infecciosas-04", "2010-203": "infecciosas-01",
+  "2010-206": "infecciosas-17", "2010-207": "infecciosas-09", "2010-208": "infecciosas-07", "2010-209": "infecciosas-08",
+  "2011-039": "infecciosas-15", "2011-109": "infecciosas-05", "2011-110": "infecciosas-14", "2011-111": "infecciosas-17",
+  "2011-113": "infecciosas-17", "2011-114": "infecciosas-08", "2011-115": "infecciosas-12", "2011-116": "infecciosas-13",
+  "2011-117": "infecciosas-19", "2011-196": "infecciosas-03", "2011-207": "infecciosas-08", "2011-208": "infecciosas-17",
+  "2011-210": "infecciosas-09", "2011-211": "infecciosas-19",
+  "2012-011": "infecciosas-10", "2012-012": "infecciosas-10", "2012-024": "infecciosas-06", "2012-027": "infecciosas-18",
+  "2012-028": "infecciosas-18", "2012-113": "infecciosas-13", "2012-114": "infecciosas-12", "2012-115": "infecciosas-12",
+  "2012-116": "infecciosas-14", "2012-117": "infecciosas-19", "2012-118": "infecciosas-20", "2012-119": "infecciosas-02",
+  "2012-120": "infecciosas-11", "2012-140": "infecciosas-07", "2012-203": "infecciosas-08", "2012-204": "infecciosas-02",
+  "2012-205": "infecciosas-14", "2012-206": "infecciosas-09", "2012-207": "infecciosas-15",
+  "2013-005": "infecciosas-20", "2013-006": "infecciosas-20", "2013-021": "infecciosas-16", "2013-022": "infecciosas-16",
+  "2013-023": "infecciosas-19", "2013-024": "infecciosas-19", "2013-041": "infecciosas-15", "2013-110": "infecciosas-06",
+  "2013-112": "infecciosas-13", "2013-113": "infecciosas-12", "2013-114": "infecciosas-17", "2013-115": "infecciosas-13",
+  "2013-116": "infecciosas-07", "2013-162": "infecciosas-20", "2013-216": "infecciosas-02", "2013-217": "infecciosas-14",
+  "2013-218": "infecciosas-02", "2013-219": "infecciosas-17",
+  "2014-055": "infecciosas-01", "2014-057": "infecciosas-14", "2014-058": "infecciosas-13", "2014-059": "infecciosas-15",
+  "2014-060": "infecciosas-18", "2014-061": "infecciosas-12", "2014-093": "infecciosas-17", "2014-110": "infecciosas-11",
+  "2014-111": "infecciosas-17", "2014-112": "infecciosas-19", "2014-113": "infecciosas-20", "2014-114": "infecciosas-05",
+  "2014-115": "infecciosas-05", "2014-116": "infecciosas-04", "2014-117": "infecciosas-18", "2014-118": "infecciosas-12",
+  "2014-119": "infecciosas-13", "2014-189": "infecciosas-03",
+  "2015-025": "infecciosas-18", "2015-026": "infecciosas-18", "2015-044": "infecciosas-09", "2015-120": "infecciosas-11",
+  "2015-121": "infecciosas-17", "2015-122": "infecciosas-20", "2015-124": "infecciosas-05", "2015-126": "infecciosas-12",
+  "2015-127": "infecciosas-13", "2015-129": "infecciosas-19", "2015-205": "infecciosas-14", "2015-221": "infecciosas-07",
+  "2015-222": "infecciosas-10", "2015-223": "infecciosas-01", "2015-224": "infecciosas-08", "2015-232": "infecciosas-17",
+  "2016-016": "infecciosas-11", "2016-050": "infecciosas-17", "2016-051": "infecciosas-10", "2016-052": "infecciosas-09",
+  "2016-053": "infecciosas-16", "2016-054": "infecciosas-15", "2016-075": "infecciosas-15", "2016-077": "infecciosas-09",
+  "2016-100": "infecciosas-17", "2016-101": "infecciosas-07", "2016-102": "infecciosas-19", "2016-103": "infecciosas-18",
+  "2016-104": "infecciosas-10", "2016-105": "infecciosas-07", "2016-107": "infecciosas-13", "2016-108": "infecciosas-15",
+  "2016-232": "infecciosas-11",
+  "2017-053": "infecciosas-01", "2017-054": "infecciosas-08", "2017-055": "infecciosas-14", "2017-056": "infecciosas-13",
+  "2017-057": "infecciosas-01", "2017-102": "infecciosas-11", "2017-103": "infecciosas-17", "2017-104": "infecciosas-19",
+  "2017-106": "infecciosas-06", "2017-107": "infecciosas-18", "2017-108": "infecciosas-12", "2017-109": "infecciosas-20",
+  "2017-110": "infecciosas-16", "2017-180": "infecciosas-04", "2017-191": "infecciosas-10",
+  "2018-061": "infecciosas-08", "2018-062": "infecciosas-17", "2018-063": "infecciosas-12", "2018-064": "infecciosas-05",
+  "2018-114": "infecciosas-11", "2018-115": "infecciosas-17", "2018-116": "infecciosas-19", "2018-117": "infecciosas-02",
+  "2018-118": "infecciosas-17", "2018-119": "infecciosas-18", "2018-120": "infecciosas-12", "2018-121": "infecciosas-05",
+  "2018-122": "infecciosas-15", "2018-223": "infecciosas-20", "2018-229": "infecciosas-11",
+  "2019-015": "infecciosas-20", "2019-018": "infecciosas-20", "2019-059": "infecciosas-07", "2019-060": "infecciosas-01",
+  "2019-061": "infecciosas-01", "2019-062": "infecciosas-01", "2019-063": "infecciosas-18", "2019-083": "infecciosas-09",
+  "2019-105": "infecciosas-11", "2019-106": "infecciosas-17", "2019-107": "infecciosas-08", "2019-108": "infecciosas-12",
+  "2019-109": "infecciosas-13", "2019-110": "infecciosas-14", "2019-169": "infecciosas-20", "2019-174": "infecciosas-17",
+  "2019-191": "infecciosas-18", "2019-233": "infecciosas-15", "2019-235": "infecciosas-18",
+  "2020-109": "infecciosas-07", "2020-116": "infecciosas-12", "2020-122": "infecciosas-10", "2020-159": "infecciosas-13",
+  "2020-160": "infecciosas-18", "2020-166": "infecciosas-13",
+  "2021-016": "infecciosas-17", "2021-093": "infecciosas-07", "2021-100": "infecciosas-07", "2021-123": "infecciosas-13",
+  "2021-124": "infecciosas-13", "2021-125": "infecciosas-07", "2021-143": "infecciosas-12", "2021-153": "infecciosas-09",
+  "2021-170": "infecciosas-08", "2021-185": "infecciosas-12",
+  "2022-019": "infecciosas-13", "2022-042": "infecciosas-03", "2022-047": "infecciosas-03", "2022-175": "infecciosas-12",
+  "2022-176": "infecciosas-16", "2022-178": "infecciosas-20",
+  "2023-011": "infecciosas-11", "2023-012": "infecciosas-20", "2023-086": "infecciosas-14", "2023-164": "infecciosas-01",
+  "2023-165": "infecciosas-13", "2023-166": "infecciosas-11", "2023-167": "infecciosas-07", "2023-168": "infecciosas-04",
+  "2023-170": "infecciosas-09",
+  "2024-010": "infecciosas-17", "2024-074": "infecciosas-10", "2024-093": "infecciosas-07", "2024-097": "infecciosas-01",
+  "2024-168": "infecciosas-14", "2024-170": "infecciosas-20", "2024-171": "infecciosas-11", "2024-172": "infecciosas-13",
+  "2024-181": "infecciosas-12", "2024-195": "infecciosas-09",
+  "2025-025": "infecciosas-11", "2025-043": "infecciosas-03", "2025-044": "infecciosas-14", "2025-069": "infecciosas-04",
+  "2025-081": "infecciosas-06", "2025-161": "infecciosas-18", "2025-163": "infecciosas-16", "2025-164": "infecciosas-20",
+  "2025-166": "infecciosas-09", "2025-168": "infecciosas-17", "2025-169": "infecciosas-18", "2025-171": "infecciosas-03",
+  "2025-172": "infecciosas-13", "2025-192": "infecciosas-13", "2025-201": "infecciosas-18",
+  "2026-031": "infecciosas-03", "2026-034": "infecciosas-03", "2026-035": "infecciosas-02", "2026-036": "infecciosas-17",
+  "2026-038": "infecciosas-14", "2026-039": "infecciosas-12", "2026-040": "infecciosas-17", "2026-111": "infecciosas-04",
+  "2026-203": "infecciosas-08"
+ }
+}
