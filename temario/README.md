@@ -76,6 +76,27 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Paludismo y fiebre del viajero](infecciosas/infecciosas-19.md) · 10 preguntas · 0.2 previstas
 - [Parasitosis](infecciosas/infecciosas-20.md) · 17 preguntas · 0.7 previstas
 
+## Neumología · 9.9 preguntas previstas en 2027
+
+- [Fisiología respiratoria](neumo/neumo-01.md) · 7 preguntas · 0.5 previstas
+- [Semiología respiratoria](neumo/neumo-02.md) · 13 preguntas · 0.4 previstas
+- [Pruebas funcionales y broncoscopia](neumo/neumo-03.md) · 7 preguntas · 0.2 previstas
+- [Gasometría e insuficiencia respiratoria](neumo/neumo-04.md) · 13 preguntas · 0.5 previstas
+- [EPOC: concepto, diagnóstico y gravedad](neumo/neumo-05.md) · 12 preguntas · 0.4 previstas
+- [EPOC: tratamiento y exacerbaciones](neumo/neumo-06.md) · 19 preguntas · 1.1 previstas
+- [Asma](neumo/neumo-07.md) · 15 preguntas · 0.7 previstas
+- [Bronquiectasias y fibrosis quística](neumo/neumo-08.md) · 5 preguntas · 0.5 previstas
+- [Neumonía y absceso pulmonar](neumo/neumo-09.md) · 13 preguntas · 0.7 previstas
+- [Enfermedades pulmonares intersticiales](neumo/neumo-10.md) · 23 preguntas · 1.2 previstas
+- [Sarcoidosis](neumo/neumo-11.md) · 9 preguntas · 0.2 previstas
+- [Enfermedades por asbesto](neumo/neumo-12.md) · 4 preguntas · 0.2 previstas
+- [Tromboembolismo pulmonar e hipertensión pulmonar](neumo/neumo-13.md) · 20 preguntas · 1.0 previstas
+- [Derrame pleural](neumo/neumo-14.md) · 16 preguntas · 0.5 previstas
+- [Neumotórax](neumo/neumo-15.md) · 8 preguntas · 0.3 previstas
+- [Cáncer de pulmón y mediastino](neumo/neumo-16.md) · 15 preguntas · 0.5 previstas
+- [Síndrome de distrés respiratorio agudo](neumo/neumo-17.md) · 6 preguntas · 0.4 previstas
+- [Trastornos respiratorios del sueño y neuromusculares](neumo/neumo-18.md) · 8 preguntas · 0.6 previstas
+
 ## Nefrología · 6.9 preguntas previstas en 2027
 
 - [Fisiología renal](nefro/nefro-01.md) · 9 preguntas · 0.5 previstas
