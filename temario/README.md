@@ -293,3 +293,12 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Cardiovascular y antitrombóticos](farmaco/farmaco-07.md) · 14 preguntas · 0.4 previstas
 - [Neuropsicofármacos y analgésicos](farmaco/farmaco-08.md) · 15 preguntas · 0.7 previstas
 - [Digestivo, endocrino y otros grupos](farmaco/farmaco-09.md) · 11 preguntas · 0.5 previstas
+
+## Urología · 4.1 preguntas previstas en 2027
+
+- [Uropatía obstructiva e infección urinaria](uro/uro-01.md) · 14 preguntas · 0.6 previstas
+- [Litiasis urinaria](uro/uro-02.md) · 8 preguntas · 0.4 previstas
+- [HBP y disfunción vesical](uro/uro-03.md) · 14 preguntas · 0.5 previstas
+- [Cáncer de próstata](uro/uro-04.md) · 9 preguntas · 0.8 previstas
+- [Tumores renales y uroteliales](uro/uro-05.md) · 19 preguntas · 1.1 previstas
+- [Testículo, pene y urología pediátrica](uro/uro-06.md) · 17 preguntas · 0.7 previstas

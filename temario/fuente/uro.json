@@ -1,0 +1,128 @@
+{
+ "asig": "uro",
+ "temas": [
+  {
+   "id": "uro-01",
+   "nombre": "Uropatía obstructiva e infección urinaria",
+   "resumen": "Obstrucción de la vía urinaria, pielonefritis complicada, pielonefritis xantogranulomatosa y enfisematosa, tuberculosis y prostatitis. El MIR pregunta sobre todo la derivación urinaria urgente.",
+   "hechos": [
+    {"texto": "La hidronefrosis con infección o deterioro de la función renal exige derivación urinaria. El tratamiento definitivo depende de la causa.", "preguntas": ["2014-022", "2025-136"], "nota": ""},
+    {"texto": "La anuria con dilatación pielocalicial bilateral se trata con derivación bilateral de la vía urinaria.", "preguntas": ["2025-136"], "nota": ""},
+    {"texto": "Pielonefritis con antecedente de cólico: se pide imagen urgente para descartar obstrucción que requiera drenaje.", "preguntas": ["2015-108"], "nota": ""},
+    {"texto": "Si la fiebre persiste tras 3 días de antibiótico en una pielonefritis, la primera prueba es la ecografía urológica.", "preguntas": ["2020-111"], "nota": ""},
+    {"texto": "La uropatía obstructiva infectada consulta con fiebre, dolor y orinas oscuras. La ecografía muestra dilatación de la vía urinaria.", "preguntas": ["2014-021", "2015-023", "2015-024"], "nota": ""},
+    {"texto": "La pielonefritis xantogranulomatosa se asocia a obstrucción litiásica. Cursa con fiebre, anemia, VSG alta y macrófagos espumosos en orina.", "preguntas": ["2016-019", "2017-145"], "nota": ""},
+    {"texto": "Diabético con hiperglucemia grave, dolor en flanco y gas renal en la TC: pielonefritis enfisematosa obstructiva.", "preguntas": ["2025-020"], "nota": ""},
+    {"texto": "Piuria ácida con urocultivo negativo, hematuria y polaquiuria sugieren tuberculosis urogenital.", "preguntas": ["2011-105"], "nota": ""},
+    {"texto": "Litiasis, reflujo vesicoureteral, riñón en herradura y tumor urotelial favorecen la pielonefritis. El quiste renal simple no.", "preguntas": ["2012-105"], "nota": ""},
+    {"texto": "La prostatitis aguda eleva el PSA. Se trata con antibiótico 3 semanas y se repite el PSA a los 3 meses.", "preguntas": ["2018-137"], "nota": ""},
+    {"texto": "En la obstrucción, la intensidad del dolor depende de la velocidad de la distensión.", "preguntas": ["2022-154"], "nota": ""}
+   ],
+   "diagrama": "flowchart TD\n  A[\"Obstrucción urinaria\"] --> B[\"Con infección o deterioro renal\"]\n  B --> C[\"Derivación urgente: doble J o nefrostomía\"]\n  C --> D[\"Tratamiento diferido de la causa\"]\n  A --> E[\"Bilateral con anuria\"]\n  E --> F[\"Derivación bilateral\"]"
+  },
+  {
+   "id": "uro-02",
+   "nombre": "Litiasis urinaria",
+   "resumen": "Diagnóstico, tratamiento y prevención de la litiasis. El MIR pregunta la derivación del cólico complicado y las contraindicaciones de la LEOC.",
+   "hechos": [
+    {"texto": "El cólico con fiebre u obstrucción complicada se trata con antibiótico y derivación urgente: catéter doble J o nefrostomía.", "preguntas": ["2018-138", "2024-019"], "nota": ""},
+    {"texto": "El embarazo es contraindicación absoluta de la LEOC.", "preguntas": ["2009-102"], "nota": ""},
+    {"texto": "La LEOC no se usa en la pionefrosis.", "preguntas": ["2011-107"], "nota": ""},
+    {"texto": "La TC sin contraste es la prueba más sensible para diagnosticar la litiasis.", "preguntas": ["2017-230"], "nota": ""},
+    {"texto": "En la hipercalciuria no se reduce la ingesta de calcio. Se recomienda perder peso, diuresis mayor de 2 litros y limitar proteínas.", "preguntas": ["2019-144"], "nota": ""},
+    {"texto": "El sodio urinario favorece la litiasis. Citrato y magnesio la inhiben.", "preguntas": ["2021-169"], "nota": ""},
+    {"texto": "La estenosis de la unión pieloureteral es la causa más frecuente de litiasis en niños.", "preguntas": ["2019-181"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "uro-03",
+   "nombre": "HBP y disfunción vesical",
+   "resumen": "Hiperplasia benigna de próstata, retención, incontinencia y vejiga hiperactiva. El MIR pregunta el tratamiento médico de la HBP y que los síntomas no dependen del tamaño.",
+   "hechos": [
+    {"texto": "En la HBP el tamaño de la próstata no se correlaciona con los síntomas ni con el grado de obstrucción.", "preguntas": ["2009-103", "2019-141"], "nota": ""},
+    {"texto": "El tratamiento inicial de la HBP sintomática con próstata pequeña es un alfabloqueante.", "preguntas": ["2015-107", "2020-110"], "nota": ""},
+    {"texto": "Los inhibidores de la 5-alfa-reductasa reducen el tamaño prostático, los síntomas y el riesgo de retención aguda.", "preguntas": ["2013-124", "2016-117", "2014-128"], "nota": ""},
+    {"texto": "La HBP no es una lesión precancerosa. Puede elevar el PSA.", "preguntas": ["2014-128"], "nota": ""},
+    {"texto": "Las ITU de repetición, la litiasis vesical y la hematuria recidivante son indicación absoluta de cirugía en la HBP.", "preguntas": ["2017-143"], "nota": ""},
+    {"texto": "Anciano con pérdidas sin aviso y globo vesical: incontinencia por rebosamiento por HBP. La actitud inicial es el sondaje vesical.", "preguntas": ["2011-106", "2024-194"], "nota": ""},
+    {"texto": "En la hipocontractilidad del detrusor no están indicados los anticolinérgicos.", "preguntas": ["2009-105"], "nota": ""},
+    {"texto": "La vejiga hiperactiva refractaria a anticolinérgicos y agonista beta 3 se trata con toxina botulínica intradetrusor.", "preguntas": ["2026-087"], "nota": ""},
+    {"texto": "La disinergia vesicoesfinteriana no es mecanismo de incontinencia tras prostatectomía radical.", "preguntas": ["2012-110"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "uro-04",
+   "nombre": "Cáncer de próstata",
+   "resumen": "Factores de riesgo, indicación de biopsia y tratamiento por estadio. El MIR pregunta la biopsia ante tacto sospechoso y el tratamiento del metastásico.",
+   "hechos": [
+    {"texto": "Cáncer metastásico de alto volumen: análogos de LHRH con antiandrógeno inicial, enzalutamida y docetaxel.", "preguntas": ["2025-203", "2026-085"], "nota": ""},
+    {"texto": "Un tacto rectal sospechoso indica biopsia prostática, aunque el PSA sea bajo.", "preguntas": ["2014-131", "2018-135"], "nota": ""},
+    {"texto": "Con lesión sospechosa en RM multiparamétrica se hace biopsia transperineal sistemática y dirigida por fusión.", "preguntas": ["2025-138"], "nota": ""},
+    {"texto": "La enfermedad localizada se trata con prostatectomía radical, radioterapia o vigilancia activa.", "preguntas": ["2023-142"], "nota": ""},
+    {"texto": "El principal factor de riesgo es la edad. Es más frecuente en varones de raza negra, no en caucásicos.", "preguntas": ["2024-146"], "nota": ""},
+    {"texto": "Un PSA mayor de 0,01 tras prostatectomía radical no define recidiva bioquímica.", "preguntas": ["2023-141"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "uro-05",
+   "nombre": "Tumores renales y uroteliales",
+   "resumen": "Carcinoma renal, tumor vesical y tumor del tracto urinario superior. El MIR pregunta la hematuria del fumador y los paraneoplásicos del cáncer renal.",
+   "hechos": [
+    {"texto": "La hematuria macroscópica asintomática en adulto mayor o fumador sugiere tumor vesical. Se estudia con cistoscopia.", "preguntas": ["2013-126", "2017-020", "2019-145", "2026-088"], "nota": ""},
+    {"texto": "El cáncer renal puede alterar la función hepática sin metástasis: síndrome de Stauffer.", "preguntas": ["2014-132", "2026-084", "2009-101"], "nota": ""},
+    {"texto": "La tríada dolor, hematuria y masa no es la forma más frecuente del carcinoma renal.", "preguntas": ["2009-101"], "nota": ""},
+    {"texto": "Masa renal sólida con realce sugiere carcinoma de células claras. Se programa nefrectomía radical tras estudio de extensión.", "preguntas": ["2011-023", "2011-024", "2018-015"], "nota": ""},
+    {"texto": "Con riñón contralateral dañado se prefiere la nefrectomía parcial.", "preguntas": ["2025-135"], "nota": ""},
+    {"texto": "La variedad sarcomatoide es la más agresiva de los tumores renales.", "preguntas": ["2013-127"], "nota": ""},
+    {"texto": "La esclerosis tuberosa se asocia a angiomiolipomas renales.", "preguntas": ["2020-020"], "nota": ""},
+    {"texto": "El carcinoma in situ vesical se trata con BCG intravesical.", "preguntas": ["2012-108"], "nota": ""},
+    {"texto": "La cistectomía radical extirpa vejiga, próstata en el varón y ganglios ilioobturadores.", "preguntas": ["2026-086"], "nota": ""},
+    {"texto": "La citología de orina sirve para el carcinoma vesical y del tracto urinario superior.", "preguntas": ["2011-108"], "nota": ""},
+    {"texto": "Hematuria indolora: la primera prueba es la ecografía. Una lesión en pelvis renal se completa con TC sin y con contraste.", "preguntas": ["2020-153", "2024-147"], "nota": ""}
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "uro-06",
+   "nombre": "Testículo, pene y urología pediátrica",
+   "resumen": "Tumores testiculares, torsión, disfunción eréctil, pene y malformaciones pediátricas. El MIR pregunta los marcadores tumorales y el manejo del reflujo vesicoureteral.",
+   "hechos": [
+    {"texto": "Suelta de globos pulmonar con beta-HCG muy alta sugiere coriocarcinoma testicular.", "preguntas": ["2014-130"], "nota": ""},
+    {"texto": "El carcinoma embrionario secreta alfafetoproteína.", "preguntas": ["2009-100"], "nota": ""},
+    {"texto": "El tumor testicular sólido se trata con orquiectomía radical por vía inguinal.", "preguntas": ["2013-128"], "nota": ""},
+    {"texto": "Tumor no seminomatoso con marcadores elevados y adenopatías mayores de 3 cm: quimioterapia BEP.", "preguntas": ["2018-185"], "nota": ""},
+    {"texto": "Reflujo vesicoureteral de grado bajo o medio: observación y profilaxis antibiótica. Tras pielonefritis se añade DMSA.", "preguntas": ["2017-181", "2018-136"], "nota": ""},
+    {"texto": "La cistouretrografía miccional confirma el reflujo vesicoureteral.", "preguntas": ["2019-143"], "nota": ""},
+    {"texto": "Sospecha de torsión testicular sin urólogo: detorsión manual en rotación externa y exploración quirúrgica.", "preguntas": ["2024-148"], "nota": ""},
+    {"texto": "El testículo no descendido al año requiere orquidopexia sin demora.", "preguntas": ["2016-150"], "nota": ""},
+    {"texto": "El hipospadias asocia exceso de prepucio dorsal y fibrosis de la placa uretral distal.", "preguntas": ["2019-142"], "nota": ""},
+    {"texto": "La disfunción eréctil se trata primero con inhibidores de la fosfodiesterasa 5.", "preguntas": ["2018-134"], "nota": ""},
+    {"texto": "La DE neurógena responde mejor a la inyección intracavernosa. La testosterona no distingue DE psicógena de vascular.", "preguntas": ["2016-116", "2019-146"], "nota": ""},
+    {"texto": "En la sospecha de fractura de pene no se hace gasometría cavernosa. Se hace ecografía y revisión quirúrgica sin sondaje.", "preguntas": ["2025-137"], "nota": ""},
+    {"texto": "El cáncer de pene es escamoso en el 95 % y se asocia a VPH 16 y 18. La vacuna VPH en varones no estaba en el calendario.", "preguntas": ["2016-118"], "nota": "Desde 2023 el calendario español incluye la vacuna VPH en varones."}
+   ],
+   "diagrama": ""
+  }
+ ],
+ "asignacion": {
+  "2009-100": "uro-06", "2009-101": "uro-05", "2009-102": "uro-02", "2009-103": "uro-03", "2009-105": "uro-03",
+  "2010-098": "uro-04", "2010-099": "uro-05", "2010-100": "uro-03", "2010-102": "uro-06", "2010-174": "uro-06",
+  "2011-023": "uro-05", "2011-024": "uro-05", "2011-105": "uro-01", "2011-106": "uro-03", "2011-107": "uro-02", "2011-108": "uro-05",
+  "2012-105": "uro-01", "2012-108": "uro-05", "2012-110": "uro-03",
+  "2013-124": "uro-03", "2013-126": "uro-05", "2013-127": "uro-05", "2013-128": "uro-06",
+  "2014-021": "uro-01", "2014-022": "uro-01", "2014-128": "uro-03", "2014-130": "uro-06", "2014-131": "uro-04", "2014-132": "uro-05",
+  "2015-023": "uro-01", "2015-024": "uro-01", "2015-107": "uro-03", "2015-108": "uro-01",
+  "2016-019": "uro-01", "2016-116": "uro-06", "2016-117": "uro-03", "2016-118": "uro-06", "2016-150": "uro-06",
+  "2017-020": "uro-05", "2017-143": "uro-03", "2017-145": "uro-01", "2017-181": "uro-06", "2017-230": "uro-02",
+  "2018-015": "uro-05", "2018-134": "uro-06", "2018-135": "uro-04", "2018-136": "uro-06", "2018-137": "uro-01", "2018-138": "uro-02", "2018-185": "uro-06",
+  "2019-141": "uro-03", "2019-142": "uro-06", "2019-143": "uro-06", "2019-144": "uro-02", "2019-145": "uro-05", "2019-146": "uro-06", "2019-181": "uro-02",
+  "2020-020": "uro-05", "2020-110": "uro-03", "2020-111": "uro-01", "2020-153": "uro-05",
+  "2021-169": "uro-02", "2022-154": "uro-01", "2023-141": "uro-04", "2023-142": "uro-04",
+  "2024-019": "uro-02", "2024-146": "uro-04", "2024-147": "uro-05", "2024-148": "uro-06", "2024-194": "uro-03",
+  "2025-020": "uro-01", "2025-135": "uro-05", "2025-136": "uro-01", "2025-137": "uro-06", "2025-138": "uro-04", "2025-203": "uro-04",
+  "2026-084": "uro-05", "2026-085": "uro-04", "2026-086": "uro-05", "2026-087": "uro-03", "2026-088": "uro-05"
+ }
+}
