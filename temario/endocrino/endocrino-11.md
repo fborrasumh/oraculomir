@@ -32,5 +32,66 @@ flowchart TD
   C --> F["Evitar pioglitazona"]
 ```
 
+## Desarrollo
+
+### Metformina
+
+- La metformina es el fármaco inicial en la DM2.
+- No causa hipoglucemia y es neutra o favorable en peso.
+- Se suspende con contraste yodado, hipoxia, alcoholismo o deterioro renal, por riesgo de acidosis láctica.
+- No se suspende al añadir insulina.
+- Puede causar déficit de vitamina B12 y molestias digestivas.
+
+### Segundo fármaco según el paciente
+
+- Con cardiopatía isquémica, insuficiencia cardiaca o ERC se añade un iSGLT2 por su beneficio cardiovascular y renal.
+- Con obesidad y prevención secundaria cardiovascular se prefieren los arGLP1.
+- Insulina, iDPP4 y sulfonilureas no reducen las complicaciones cardiovasculares. Metformina, iSGLT2 y arGLP1 sí.
+- Los iSGLT2 son la opción menos adecuada con infecciones urinarias de repetición.
+
+### Efectos adversos clave
+
+- iSGLT2: infecciones genitales, depleción de volumen y cetoacidosis euglucémica.
+- arGLP1: náuseas y vómitos. Se evitan con antecedente de carcinoma medular o MEN 2.
+- Pioglitazona: aumento de peso y edemas. Se evita en obesidad e insuficiencia cardiaca.
+- Sulfonilureas: hipoglucemias. La glibenclamida se evita en mayores.
+- Las hipoglucemias con buen control obligan a suspender la sulfonilurea.
+- Los iDPP4 son bien tolerados y no se desaconsejan en mayores.
+
+### Insulina
+
+- Pérdida de peso y mal control con dos orales indican insulinopenia. Se añade insulina basal.
+- Con FG muy bajo y bajo peso se usa insulina basal.
+- En el hospitalizado con enfermedad aguda se suspenden los orales y se pauta insulina basal-bolo.
+
+### Objetivos de control
+
+- HbA1c menor de 7 % en la mayoría de adultos.
+- En el anciano frágil el objetivo es HbA1c de 8 a 8,5 %.
+- Glucemia posprandial menor de 180 mg/dl.
+- La respuesta MIR fija LDL menor de 70 mg/dl en cardiopatía isquémica. Las guías europeas lo bajan a 55.
+- Con buen control la HbA1c se pide cada 6 meses.
+
+## Novedades que aún no han caído
+
+- El ensayo FLOW de 2024 mostró que la semaglutida reduce un 24 % los eventos renales mayores en DM2 con ERC. <sub>([NEJM 2024 · Ensayo FLOW (resumen del ACC)](https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2024/07/16/15/58/effects-of-semaglutide-on))</sub>
+- Los Standards ADA 2026 prefieren arGLP1 o tirzepatida para el control del peso en DM2 y citan beneficio cardiovascular de semaglutida oral y tirzepatida. <sub>([ADA 2026 · Standards of Care in Diabetes (resumen farmacológico)](https://www.rosalindfranklin.edu/academics/college-of-pharmacy/helixtalk/helixtalk-197-sweet-deal-of-updates-in-diabetes-pharmacotherapy-from-the-ada-2026-standards-of-care/))</sub>
+- Los mismos Standards recomiendan semaglutida subcutánea o tirzepatida en la insuficiencia cardiaca con FEVI preservada y obesidad sintomática. <sub>([ADA 2026 · Standards of Care in Diabetes (resumen farmacológico)](https://www.rosalindfranklin.edu/academics/college-of-pharmacy/helixtalk/helixtalk-197-sweet-deal-of-updates-in-diabetes-pharmacotherapy-from-the-ada-2026-standards-of-care/))</sub>
+
+## Tarjetas de repaso
+
+<details><summary>DM2 con metformina y cardiopatía isquémica: ¿qué añadir?</summary>Un iSGLT2.</details>
+
+<details><summary>DM2 con obesidad y prevención secundaria: ¿fármaco preferido?</summary>Un arGLP1.</details>
+
+<details><summary>¿Qué antidiabético aumenta el peso y se evita en obesidad?</summary>La pioglitazona.</details>
+
+<details><summary>¿Objetivo de HbA1c en el anciano frágil?</summary>8 a 8,5 %.</details>
+
+<details><summary>Paciente hospitalizado con enfermedad aguda: ¿manejo de los orales?</summary>Suspenderlos y pautar insulina.</details>
+
+<details><summary>¿Qué arGLP1 redujo los eventos renales en DM2 con ERC en el ensayo FLOW?</summary>La semaglutida.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._

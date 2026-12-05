@@ -6,313 +6,2728 @@
    "nombre": "Hipófisis: prolactina, apoplejía y tumores",
    "resumen": "Hiperprolactinemia, prolactinomas, apoplejía hipofisaria, acromegalia y compresión del quiasma. El MIR pregunta sobre todo las causas de hiperprolactinemia y su tratamiento con agonistas dopaminérgicos.",
    "hechos": [
-    {"texto": "Los agonistas dopaminérgicos son el tratamiento de elección del prolactinoma, también del macroprolactinoma con compresión del quiasma.", "preguntas": ["2016-086", "2020-101", "2023-158", "2019-091"], "nota": ""},
-    {"texto": "El hipertiroidismo no causa hiperprolactinemia. El hipotiroidismo primario sí la causa.", "preguntas": ["2013-062", "2023-158", "2019-091"], "nota": ""},
-    {"texto": "La hiperprolactinemia causa amenorrea hipogonadotropa, no hipergonadotropa.", "preguntas": ["2019-091", "2023-158"], "nota": ""},
-    {"texto": "Ante galactorrea con prolactina poco elevada, primero se descartan fármacos antagonistas de la dopamina y embarazo.", "preguntas": ["2025-154"], "nota": ""},
-    {"texto": "Fármacos como la paroxetina y los antagonistas del calcio causan galactorrea.", "preguntas": ["2013-062"], "nota": ""},
-    {"texto": "Apoplejía hipofisaria con alteración visual: corticoides a dosis altas y cirugía transesfenoidal urgente.", "preguntas": ["2011-070", "2014-098"], "nota": ""},
-    {"texto": "En la apoplejía la oftalmoplejía puede remitir de forma espontánea. Tras el cuadro agudo es frecuente el panhipopituitarismo.", "preguntas": ["2021-163", "2014-098"], "nota": ""},
-    {"texto": "La acromegalia obliga a descartar periódicamente pólipos y carcinoma de colon.", "preguntas": ["2017-090"], "nota": ""},
-    {"texto": "Talla baja, retraso puberal, cefalea y hemianopsia sugieren déficit hormonal y compresión del quiasma.", "preguntas": ["2011-076"], "nota": ""},
-    {"texto": "La prolactina sérica confirma el diagnóstico de sospecha de prolactinoma.", "preguntas": ["2012-020"], "nota": ""}
+    {
+     "texto": "Los agonistas dopaminérgicos son el tratamiento de elección del prolactinoma, también del macroprolactinoma con compresión del quiasma.",
+     "preguntas": [
+      "2016-086",
+      "2020-101",
+      "2023-158",
+      "2019-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hipertiroidismo no causa hiperprolactinemia. El hipotiroidismo primario sí la causa.",
+     "preguntas": [
+      "2013-062",
+      "2023-158",
+      "2019-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiperprolactinemia causa amenorrea hipogonadotropa, no hipergonadotropa.",
+     "preguntas": [
+      "2019-091",
+      "2023-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante galactorrea con prolactina poco elevada, primero se descartan fármacos antagonistas de la dopamina y embarazo.",
+     "preguntas": [
+      "2025-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fármacos como la paroxetina y los antagonistas del calcio causan galactorrea.",
+     "preguntas": [
+      "2013-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Apoplejía hipofisaria con alteración visual: corticoides a dosis altas y cirugía transesfenoidal urgente.",
+     "preguntas": [
+      "2011-070",
+      "2014-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la apoplejía la oftalmoplejía puede remitir de forma espontánea. Tras el cuadro agudo es frecuente el panhipopituitarismo.",
+     "preguntas": [
+      "2021-163",
+      "2014-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acromegalia obliga a descartar periódicamente pólipos y carcinoma de colon.",
+     "preguntas": [
+      "2017-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Talla baja, retraso puberal, cefalea y hemianopsia sugieren déficit hormonal y compresión del quiasma.",
+     "preguntas": [
+      "2011-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prolactina sérica confirma el diagnóstico de sospecha de prolactinoma.",
+     "preguntas": [
+      "2012-020"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Regulación de la prolactina",
+     "puntos": [
+      "La dopamina hipotalámica inhibe de forma tónica la secreción de prolactina.",
+      "Todo lo que bloquea la dopamina o corta el tallo hipofisario eleva la prolactina.",
+      "La TRH estimula la prolactina. Por eso el hipotiroidismo primario causa hiperprolactinemia y el hipertiroidismo no.",
+      "La prolactina alta frena los pulsos de GnRH. El resultado es un hipogonadismo hipogonadotropo con amenorrea, galactorrea e infertilidad."
+     ]
+    },
+    {
+     "titulo": "Causas de hiperprolactinemia",
+     "puntos": [
+      "Primero se descartan el embarazo y los fármacos, sobre todo si la prolactina está poco elevada.",
+      "Fármacos típicos: antipsicóticos, metoclopramida, domperidona, ISRS como la paroxetina, antagonistas del calcio como el verapamilo y estrógenos.",
+      "Otras causas: hipotiroidismo primario, insuficiencia renal crónica, cirrosis y compresión del tallo por masas selares.",
+      "La compresión del tallo da prolactina moderada, en general menor de 100-150 ng/ml.",
+      "Una prolactina mayor de 200 ng/ml sugiere macroprolactinoma."
+     ]
+    },
+    {
+     "titulo": "Prolactinoma",
+     "puntos": [
+      "La prolactina sérica confirma la sospecha. La RM selar define el tamaño del adenoma.",
+      "Los agonistas dopaminérgicos son el tratamiento de elección, incluso en el macroprolactinoma con compresión del quiasma.",
+      "La cabergolina es el agonista preferido por su eficacia y tolerancia. Reduce la prolactina y el tamaño tumoral.",
+      "La cirugía transesfenoidal queda para intolerancia, resistencia o deterioro visual que no mejora."
+     ]
+    },
+    {
+     "titulo": "Apoplejía hipofisaria",
+     "puntos": [
+      "Es el infarto o la hemorragia brusca de un adenoma hipofisario.",
+      "Cursa con cefalea súbita, alteración visual, oftalmoplejía y a veces bajo nivel de conciencia.",
+      "Lo urgente es la insuficiencia suprarrenal aguda. Se tratan con corticoides a dosis altas.",
+      "Con alteración visual grave o progresiva se indica cirugía transesfenoidal urgente.",
+      "La oftalmoplejía puede remitir sola. Tras el cuadro agudo es frecuente el panhipopituitarismo."
+     ]
+    },
+    {
+     "titulo": "Acromegalia y masas selares",
+     "puntos": [
+      "La acromegalia se debe a un adenoma productor de GH. El cribado es la IGF-1.",
+      "La confirmación es la falta de supresión de la GH tras sobrecarga oral de glucosa.",
+      "Aumenta el riesgo de pólipos y carcinoma de colon. Obliga a colonoscopias periódicas.",
+      "En el niño, talla baja, retraso puberal, cefalea y hemianopsia bitemporal sugieren craneofaringioma.",
+      "La compresión del quiasma da hemianopsia bitemporal."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El consenso de la Pituitary Society de 2023 plantea la cirugía por un neurocirujano experto como alternativa en microprolactinomas y macroprolactinomas bien delimitados.",
+     "fuente": "Pituitary Society 2023 · Consenso sobre diagnóstico y manejo del prolactinoma (Nat Rev Endocrinol)",
+     "url": "https://research.birmingham.ac.uk/files/202928260/Article_Nat_Revs_Prolactinomas.pdf",
+     "anio": 2023
+    },
+    {
+     "texto": "El mismo consenso pide descartar macroprolactina cuando la prolactina es moderada, menor de 200 ng/ml, y no encaja con la clínica.",
+     "fuente": "Pituitary Society 2023 · Consenso sobre diagnóstico y manejo del prolactinoma (Nat Rev Endocrinol)",
+     "url": "https://research.birmingham.ac.uk/files/202928260/Article_Nat_Revs_Prolactinomas.pdf",
+     "anio": 2023
+    },
+    {
+     "texto": "Con cabergolina a dosis altas, más de 2 mg por semana, recomienda ecocardiograma basal y cada 2-3 años por riesgo valvular.",
+     "fuente": "Pituitary Society 2023 · Consenso sobre diagnóstico y manejo del prolactinoma (Nat Rev Endocrinol)",
+     "url": "https://research.birmingham.ac.uk/files/202928260/Article_Nat_Revs_Prolactinomas.pdf",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Tratamiento de elección del macroprolactinoma con compresión del quiasma?",
+     "r": "Agonistas dopaminérgicos, de preferencia cabergolina."
+    },
+    {
+     "p": "¿Causa la hiperprolactinemia el hipertiroidismo?",
+     "r": "No. La causa el hipotiroidismo primario, por exceso de TRH."
+    },
+    {
+     "p": "¿Qué tipo de amenorrea produce la hiperprolactinemia?",
+     "r": "Hipogonadotropa, porque la prolactina frena la GnRH."
+    },
+    {
+     "p": "Apoplejía hipofisaria con pérdida visual: ¿tratamiento?",
+     "r": "Corticoides a dosis altas y cirugía transesfenoidal urgente."
+    },
+    {
+     "p": "¿Qué cribado digestivo exige la acromegalia?",
+     "r": "Colonoscopias periódicas por riesgo de pólipos y carcinoma de colon."
+    },
+    {
+     "p": "¿Cuándo pide el consenso de 2023 buscar macroprolactina?",
+     "r": "Con prolactina moderada, menor de 200 ng/ml, que no encaja con la clínica."
+    }
+   ]
   },
   {
    "id": "endocrino-02",
    "nombre": "Diabetes insípida y SIADH",
    "resumen": "Diagnóstico de la diabetes insípida central y manejo del SIADH. El MIR pregunta el perfil analítico y la prueba de desmopresina.",
    "hechos": [
-    {"texto": "La diabetes insípida central cursa con osmolalidad plasmática y natremia altas y orina hipotónica.", "preguntas": ["2016-109", "2021-160"], "nota": ""},
-    {"texto": "Si la orina no se concentra tras restricción hídrica pero sí tras desmopresina, el diagnóstico es diabetes insípida central.", "preguntas": ["2015-091"], "nota": ""},
-    {"texto": "Con poliuria, hipernatremia y orina diluida, la siguiente prueba es la desmopresina con osmolalidad urinaria seriada.", "preguntas": ["2018-092"], "nota": ""},
-    {"texto": "El traumatismo craneal puede causar diabetes insípida central.", "preguntas": ["2015-091"], "nota": ""},
-    {"texto": "La hiponatremia euvolémica con natriuria alta por sertralina sugiere SIADH. Se trata con restricción hídrica.", "preguntas": ["2022-170"], "nota": ""}
+    {
+     "texto": "La diabetes insípida central cursa con osmolalidad plasmática y natremia altas y orina hipotónica.",
+     "preguntas": [
+      "2016-109",
+      "2021-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la orina no se concentra tras restricción hídrica pero sí tras desmopresina, el diagnóstico es diabetes insípida central.",
+     "preguntas": [
+      "2015-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con poliuria, hipernatremia y orina diluida, la siguiente prueba es la desmopresina con osmolalidad urinaria seriada.",
+     "preguntas": [
+      "2018-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El traumatismo craneal puede causar diabetes insípida central.",
+     "preguntas": [
+      "2015-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiponatremia euvolémica con natriuria alta por sertralina sugiere SIADH. Se trata con restricción hídrica.",
+     "preguntas": [
+      "2022-170"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Poliuria con orina hipotónica\"] --> B[\"Restricción hídrica sin respuesta\"]\n  B --> C[\"Desmopresina\"]\n  C --> D[\"Orina se concentra: DI central\"]\n  C --> E[\"Orina no se concentra: DI nefrogénica\"]"
+   "diagrama": "flowchart TD\n  A[\"Poliuria con orina hipotónica\"] --> B[\"Restricción hídrica sin respuesta\"]\n  B --> C[\"Desmopresina\"]\n  C --> D[\"Orina se concentra: DI central\"]\n  C --> E[\"Orina no se concentra: DI nefrogénica\"]",
+   "desarrollo": [
+    {
+     "titulo": "Fisiología de la ADH",
+     "puntos": [
+      "La ADH se sintetiza en el hipotálamo y se libera en la neurohipófisis.",
+      "El estímulo principal es el aumento de la osmolalidad plasmática. La hipovolemia también la estimula.",
+      "La ADH inserta acuaporina-2 en el túbulo colector y concentra la orina."
+     ]
+    },
+    {
+     "titulo": "Diabetes insípida: perfil y causas",
+     "puntos": [
+      "La DI cursa con poliuria de orina hipotónica, osmolalidad urinaria menor de 300 mOsm/kg.",
+      "Si el paciente no bebe lo suficiente, sube la natremia y la osmolalidad plasmática.",
+      "La DI central se debe a falta de ADH: traumatismo craneal, cirugía hipofisaria, tumores, histiocitosis o causa idiopática.",
+      "La DI nefrogénica se debe a resistencia renal a la ADH: litio, hipercalcemia, hipopotasemia o causas genéticas.",
+      "La polidipsia primaria cursa con orina diluida pero natremia normal o baja."
+     ]
+    },
+    {
+     "titulo": "Pruebas diagnósticas",
+     "puntos": [
+      "La restricción hídrica muestra si el riñón concentra la orina.",
+      "Si la orina no se concentra, se administra desmopresina y se mide la osmolalidad urinaria seriada.",
+      "Si la orina se concentra tras desmopresina, el diagnóstico es DI central.",
+      "Si no se concentra, el diagnóstico es DI nefrogénica.",
+      "Con poliuria, hipernatremia y orina diluida ya hay deshidratación. Se pasa directo a la desmopresina."
+     ]
+    },
+    {
+     "titulo": "Tratamiento de la diabetes insípida",
+     "puntos": [
+      "La DI central se trata con desmopresina.",
+      "La DI nefrogénica se trata corrigiendo la causa, con tiazidas, dieta baja en sal y AINE.",
+      "Las tiazidas reducen la poliuria porque aumentan la reabsorción proximal de agua."
+     ]
+    },
+    {
+     "titulo": "SIADH",
+     "puntos": [
+      "Es una hiponatremia hipotónica euvolémica con orina inapropiadamente concentrada y natriuria alta.",
+      "Exige función tiroidea y suprarrenal normales.",
+      "Causas: carcinoma microcítico de pulmón, patología del SNC, neumopatías y fármacos como ISRS, carbamazepina o ciclofosfamida.",
+      "El tratamiento base es la restricción hídrica. Otras opciones son la urea y el tolvaptán.",
+      "La hiponatremia grave sintomática se trata con suero salino hipertónico al 3 %.",
+      "La natremia no debe subir más de 10 mmol/l en 24 horas por riesgo de desmielinización osmótica."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Un grupo de trabajo con apoyo de las principales sociedades endocrinas propuso en 2022 renombrar la DI central como deficiencia de AVP y la nefrogénica como resistencia a la AVP.",
+     "fuente": "Working Group for Renaming Diabetes Insipidus 2022 · Declaración de posición",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10534955/",
+     "anio": 2022
+    },
+    {
+     "texto": "Un ensayo aleatorizado de 2023 mostró que la copeptina tras salino hipertónico diagnostica mejor la deficiencia de AVP que la copeptina tras arginina.",
+     "fuente": "NEJM 2023 · Ensayo de Refardt et al. sobre copeptina estimulada",
+     "url": "https://dkf.unibas.ch/en/news/harmless-or-hormonal-disorder/",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Perfil analítico de la DI central.",
+     "r": "Natremia y osmolalidad plasmática altas con orina hipotónica."
+    },
+    {
+     "p": "La orina no se concentra con restricción hídrica pero sí con desmopresina. ¿Diagnóstico?",
+     "r": "Diabetes insípida central."
+    },
+    {
+     "p": "Poliuria, hipernatremia y orina diluida: ¿siguiente prueba?",
+     "r": "Desmopresina con osmolalidad urinaria seriada."
+    },
+    {
+     "p": "Hiponatremia euvolémica con natriuria alta en tratamiento con sertralina: ¿diagnóstico y tratamiento?",
+     "r": "SIADH. Restricción hídrica."
+    },
+    {
+     "p": "¿Qué fármaco causa con frecuencia DI nefrogénica?",
+     "r": "El litio."
+    },
+    {
+     "p": "¿Nuevo nombre propuesto para la DI central?",
+     "r": "Deficiencia de arginina vasopresina (AVP-D)."
+    }
+   ]
   },
   {
    "id": "endocrino-03",
    "nombre": "Hipertiroidismo y tiroiditis",
    "resumen": "Graves, bocio multinodular tóxico, tirotoxicosis facticia y tiroiditis subaguda. El MIR pregunta el diagnóstico diferencial por tiroglobulina y gammagrafía.",
    "hechos": [
-    {"texto": "TSH suprimida, T4 alta, tiroglobulina baja y captación nula en la gammagrafía indican tirotoxicosis facticia.", "preguntas": ["2016-081", "2024-165"], "nota": ""},
-    {"texto": "La tiroiditis subaguda de De Quervain cursa tras una infección viral con fiebre, dolor cervical anterior y tirotoxicosis.", "preguntas": ["2009-065", "2023-160"], "nota": ""},
-    {"texto": "En la tiroiditis subaguda la VSG está alta y la gammagrafía no capta. Puede seguirse de una fase hipotiroidea.", "preguntas": ["2018-008", "2015-096"], "nota": ""},
-    {"texto": "La ecografía de Graves muestra glándula grande, hipoecogénica y muy vascularizada, sin nódulos.", "preguntas": ["2017-015"], "nota": ""},
-    {"texto": "Hipertiroidismo con bocio de múltiples nódulos y anticuerpos negativos indica bocio multinodular tóxico.", "preguntas": ["2021-012"], "nota": ""},
-    {"texto": "El bocio multinodular tóxico grande, con disfagia y componente intratorácico, se trata con tiroidectomía total.", "preguntas": ["2017-086"], "nota": ""},
-    {"texto": "El adenoma tóxico solitario que requiere cirugía se trata con hemitiroidectomía del lado afecto.", "preguntas": ["2024-164"], "nota": ""},
-    {"texto": "Fiebre y odinofagia con metimazol obligan a suspenderlo y pedir hemograma por riesgo de agranulocitosis.", "preguntas": ["2022-173"], "nota": ""},
-    {"texto": "Graves en la gestación: antitiroideos a la dosis mínima eficaz.", "preguntas": ["2009-066"], "nota": ""},
-    {"texto": "El adenoma hipofisario productor de TSH causa hipertiroidismo con TSH normal o alta.", "preguntas": ["2025-158"], "nota": ""}
+    {
+     "texto": "TSH suprimida, T4 alta, tiroglobulina baja y captación nula en la gammagrafía indican tirotoxicosis facticia.",
+     "preguntas": [
+      "2016-081",
+      "2024-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tiroiditis subaguda de De Quervain cursa tras una infección viral con fiebre, dolor cervical anterior y tirotoxicosis.",
+     "preguntas": [
+      "2009-065",
+      "2023-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la tiroiditis subaguda la VSG está alta y la gammagrafía no capta. Puede seguirse de una fase hipotiroidea.",
+     "preguntas": [
+      "2018-008",
+      "2015-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecografía de Graves muestra glándula grande, hipoecogénica y muy vascularizada, sin nódulos.",
+     "preguntas": [
+      "2017-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hipertiroidismo con bocio de múltiples nódulos y anticuerpos negativos indica bocio multinodular tóxico.",
+     "preguntas": [
+      "2021-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bocio multinodular tóxico grande, con disfagia y componente intratorácico, se trata con tiroidectomía total.",
+     "preguntas": [
+      "2017-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El adenoma tóxico solitario que requiere cirugía se trata con hemitiroidectomía del lado afecto.",
+     "preguntas": [
+      "2024-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre y odinofagia con metimazol obligan a suspenderlo y pedir hemograma por riesgo de agranulocitosis.",
+     "preguntas": [
+      "2022-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Graves en la gestación: antitiroideos a la dosis mínima eficaz.",
+     "preguntas": [
+      "2009-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El adenoma hipofisario productor de TSH causa hipertiroidismo con TSH normal o alta.",
+     "preguntas": [
+      "2025-158"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Tirotoxicosis con TSH baja\"] --> B[\"Captación gammagráfica alta\"]\n  A --> C[\"Captación nula\"]\n  B --> D[\"Graves, BMN tóxico, adenoma tóxico\"]\n  C --> E[\"Tiroglobulina baja: facticia\"]\n  C --> F[\"Dolor y VSG alta: tiroiditis subaguda\"]"
+   "diagrama": "flowchart TD\n  A[\"Tirotoxicosis con TSH baja\"] --> B[\"Captación gammagráfica alta\"]\n  A --> C[\"Captación nula\"]\n  B --> D[\"Graves, BMN tóxico, adenoma tóxico\"]\n  C --> E[\"Tiroglobulina baja: facticia\"]\n  C --> F[\"Dolor y VSG alta: tiroiditis subaguda\"]",
+   "desarrollo": [
+    {
+     "titulo": "Enfoque de la tirotoxicosis",
+     "puntos": [
+      "TSH suprimida con T4 libre alta confirma la tirotoxicosis primaria.",
+      "La gammagrafía separa dos grupos: captación alta por hiperfunción y captación nula por destrucción o aporte externo.",
+      "Captación alta: Graves, bocio multinodular tóxico y adenoma tóxico.",
+      "Captación nula: tiroiditis subaguda, tiroiditis silente o posparto y tirotoxicosis facticia.",
+      "La tiroglobulina baja con captación nula indica toma de hormona tiroidea exógena."
+     ]
+    },
+    {
+     "titulo": "Enfermedad de Graves",
+     "puntos": [
+      "Es autoinmune. Los anticuerpos estimulantes del receptor de TSH activan la glándula.",
+      "Asocia bocio difuso, oftalmopatía y mixedema pretibial.",
+      "La ecografía muestra glándula grande, hipoecogénica y muy vascularizada, sin nódulos.",
+      "Tratamientos: antitiroideos, radioyodo o cirugía. Los betabloqueantes controlan los síntomas adrenérgicos.",
+      "El radioyodo puede empeorar la oftalmopatía y está contraindicado en embarazo y lactancia."
+     ]
+    },
+    {
+     "titulo": "Antitiroideos y embarazo",
+     "puntos": [
+      "La agranulocitosis es el efecto grave de metimazol y propiltiouracilo.",
+      "Fiebre u odinofagia obligan a suspender el fármaco y pedir hemograma urgente.",
+      "En la gestación se usa la dosis mínima eficaz de antitiroideos, porque atraviesan la placenta.",
+      "En el primer trimestre se prefiere propiltiouracilo, porque el metimazol es teratógeno."
+     ]
+    },
+    {
+     "titulo": "Bocio multinodular y adenoma tóxico",
+     "puntos": [
+      "Hipertiroidismo con bocio de varios nódulos y anticuerpos negativos indica bocio multinodular tóxico.",
+      "El bocio grande, con disfagia o componente intratorácico, se trata con tiroidectomía total.",
+      "El adenoma tóxico es un nódulo caliente que suprime el resto de la glándula.",
+      "Si requiere cirugía, basta la hemitiroidectomía del lado afecto."
+     ]
+    },
+    {
+     "titulo": "Tiroiditis subaguda y otras causas",
+     "puntos": [
+      "La tiroiditis de De Quervain sigue a una infección viral.",
+      "Cursa con fiebre, dolor cervical anterior, VSG alta y captación nula.",
+      "Puede seguirse de una fase hipotiroidea transitoria.",
+      "Se trata con AINE o corticoides y betabloqueantes. Los antitiroideos no sirven.",
+      "El adenoma hipofisario productor de TSH causa hipertiroidismo con TSH normal o alta."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía de la ETA de 2022 para Graves pediátrico usa metimazol o carbimazol como primera línea y desaconseja el propiltiouracilo.",
+     "fuente": "ETA 2022 · Guía de manejo de la enfermedad de Graves pediátrica",
+     "url": "https://www.bsped.org.uk/media/ud1d2gaz/etj-etj-21-0073-graves-disease-guildelines-2022.pdf",
+     "anio": 2022
+    },
+    {
+     "texto": "Esa guía recomienda mantener el antitiroideo al menos 3 años en el niño y evitar el radioyodo antes de los 5 años.",
+     "fuente": "ETA 2022 · Guía de manejo de la enfermedad de Graves pediátrica",
+     "url": "https://www.bsped.org.uk/media/ud1d2gaz/etj-etj-21-0073-graves-disease-guildelines-2022.pdf",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "TSH suprimida, T4 alta, tiroglobulina baja y captación nula: ¿diagnóstico?",
+     "r": "Tirotoxicosis facticia."
+    },
+    {
+     "p": "Tirotoxicosis con fiebre, dolor cervical y VSG alta tras un catarro: ¿diagnóstico?",
+     "r": "Tiroiditis subaguda de De Quervain."
+    },
+    {
+     "p": "Fiebre y odinofagia con metimazol: ¿qué hacer?",
+     "r": "Suspenderlo y pedir hemograma por riesgo de agranulocitosis."
+    },
+    {
+     "p": "Adenoma tóxico solitario que requiere cirugía: ¿técnica?",
+     "r": "Hemitiroidectomía del lado afecto."
+    },
+    {
+     "p": "Hipertiroidismo con TSH normal o alta: ¿sospecha?",
+     "r": "Adenoma hipofisario productor de TSH."
+    },
+    {
+     "p": "¿Antitiroideo de primera línea en el Graves pediátrico según la ETA 2022?",
+     "r": "Metimazol o carbimazol. El propiltiouracilo no se usa."
+    }
+   ]
   },
   {
    "id": "endocrino-04",
    "nombre": "Hipotiroidismo",
    "resumen": "Hipotiroidismo primario, tiroiditis de Hashimoto e hipotiroidismo congénito. El MIR pregunta la causa del congénito y el manejo con levotiroxina.",
    "hechos": [
-    {"texto": "La causa más frecuente de hipotiroidismo congénito permanente es la disgenesia tiroidea, no la dishormonogénesis.", "preguntas": ["2020-078", "2017-178"], "nota": ""},
-    {"texto": "El retraso del tratamiento del hipotiroidismo congénito puede causar lesión cerebral definitiva.", "preguntas": ["2009-188"], "nota": ""},
-    {"texto": "El hipotiroidismo primario se trata con levotiroxina y se piden anticuerpos antitiroideos.", "preguntas": ["2012-083"], "nota": ""},
-    {"texto": "En el embarazo la dosis de levotiroxina suele subir unos 50 microgramos al día.", "preguntas": ["2015-097"], "nota": ""},
-    {"texto": "El hipotiroidismo no es indicación de ecografía tiroidea.", "preguntas": ["2019-017"], "nota": ""},
-    {"texto": "Ante bocio difuso indoloro en una niña, primero se piden TSH, T4 libre y anticuerpos antiperoxidasa y antitiroglobulina.", "preguntas": ["2025-064"], "nota": ""},
-    {"texto": "Turner, Klinefelter y Down tienen mayor incidencia de tiroiditis autoinmune.", "preguntas": ["2020-079"], "nota": ""},
-    {"texto": "Ante una facies sugestiva de hipotiroidismo, la prueba que mejor orienta es la TSH.", "preguntas": ["2014-017"], "nota": ""}
+    {
+     "texto": "La causa más frecuente de hipotiroidismo congénito permanente es la disgenesia tiroidea, no la dishormonogénesis.",
+     "preguntas": [
+      "2020-078",
+      "2017-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El retraso del tratamiento del hipotiroidismo congénito puede causar lesión cerebral definitiva.",
+     "preguntas": [
+      "2009-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hipotiroidismo primario se trata con levotiroxina y se piden anticuerpos antitiroideos.",
+     "preguntas": [
+      "2012-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el embarazo la dosis de levotiroxina suele subir unos 50 microgramos al día.",
+     "preguntas": [
+      "2015-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hipotiroidismo no es indicación de ecografía tiroidea.",
+     "preguntas": [
+      "2019-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante bocio difuso indoloro en una niña, primero se piden TSH, T4 libre y anticuerpos antiperoxidasa y antitiroglobulina.",
+     "preguntas": [
+      "2025-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Turner, Klinefelter y Down tienen mayor incidencia de tiroiditis autoinmune.",
+     "preguntas": [
+      "2020-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante una facies sugestiva de hipotiroidismo, la prueba que mejor orienta es la TSH.",
+     "preguntas": [
+      "2014-017"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Causas y diagnóstico",
+     "puntos": [
+      "En zonas con yodo suficiente la causa más frecuente es la tiroiditis de Hashimoto.",
+      "La TSH es la prueba que mejor orienta ante sospecha de hipotiroidismo primario.",
+      "TSH alta con T4 libre baja confirma el hipotiroidismo primario.",
+      "Los anticuerpos antiperoxidasa y antitiroglobulina confirman el origen autoinmune.",
+      "En el hipotiroidismo central la TSH no sirve. Se sigue con T4 libre."
+     ]
+    },
+    {
+     "titulo": "Tiroiditis autoinmune",
+     "puntos": [
+      "Turner, Klinefelter y Down tienen más tiroiditis autoinmune.",
+      "Ante bocio difuso indoloro en una niña se piden TSH, T4 libre y anticuerpos.",
+      "El hipotiroidismo no es indicación de ecografía tiroidea. La ecografía se reserva para nódulos."
+     ]
+    },
+    {
+     "titulo": "Tratamiento con levotiroxina",
+     "puntos": [
+      "La levotiroxina se toma en ayunas y se ajusta según la TSH a las 6-8 semanas.",
+      "En ancianos y cardiópatas se empieza con dosis bajas y se sube despacio.",
+      "En el embarazo aumentan los requerimientos. La dosis suele subir unos 50 microgramos al día.",
+      "El coma mixedematoso se trata con levotiroxina intravenosa e hidrocortisona."
+     ]
+    },
+    {
+     "titulo": "Hipotiroidismo subclínico",
+     "puntos": [
+      "Es la TSH alta con T4 libre normal.",
+      "Se trata si la TSH supera 10 mU/l, en el embarazo o en la mujer que busca gestación.",
+      "Los anticuerpos positivos aumentan el riesgo de progresión a hipotiroidismo franco.",
+      "Antes de tratar se repite la TSH, porque puede normalizarse sola."
+     ]
+    },
+    {
+     "titulo": "Hipotiroidismo congénito",
+     "puntos": [
+      "Se detecta con el cribado neonatal de TSH en la prueba del talón.",
+      "La causa más frecuente del congénito permanente es la disgenesia tiroidea. La ectopia es la forma típica.",
+      "La dishormonogénesis es menos frecuente y suele heredarse de forma autosómica recesiva.",
+      "Signos: ictericia prolongada, hernia umbilical, macroglosia, estreñimiento y fontanela posterior amplia.",
+      "El retraso del tratamiento puede causar lesión cerebral definitiva."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El consenso internacional de 2021 sobre hipotiroidismo congénito pide iniciar levotiroxina lo antes posible y nunca después de las 2 semanas de vida.",
+     "fuente": "ESPE y sociedades asociadas 2021 · Hipotiroidismo congénito: actualización de las guías de consenso 2020-2021 (Thyroid)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8001676",
+     "anio": 2021
+    },
+    {
+     "texto": "Ese consenso propone dosis inicial de 10-15 microgramos/kg/día en las formas graves y reevaluar el eje a los 2-3 años si no hay diagnóstico de forma permanente.",
+     "fuente": "ESPE y sociedades asociadas 2021 · Hipotiroidismo congénito: actualización de las guías de consenso 2020-2021 (Thyroid)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8001676",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Causa más frecuente de hipotiroidismo congénito permanente?",
+     "r": "La disgenesia tiroidea, sobre todo la ectopia."
+    },
+    {
+     "p": "¿Cuánto suele subir la levotiroxina en el embarazo?",
+     "r": "Unos 50 microgramos al día."
+    },
+    {
+     "p": "¿Está indicada la ecografía tiroidea en el hipotiroidismo?",
+     "r": "No."
+    },
+    {
+     "p": "Facies sugestiva de hipotiroidismo: ¿prueba que mejor orienta?",
+     "r": "La TSH."
+    },
+    {
+     "p": "¿Qué síndromes cromosómicos asocian más tiroiditis autoinmune?",
+     "r": "Turner, Klinefelter y Down."
+    },
+    {
+     "p": "¿Plazo máximo para iniciar levotiroxina en el hipotiroidismo congénito según el consenso de 2021?",
+     "r": "Dos semanas de vida."
+    }
+   ]
   },
   {
    "id": "endocrino-05",
    "nombre": "Nódulo y cáncer de tiroides",
    "resumen": "Estudio del nódulo tiroideo, carcinoma diferenciado y carcinoma medular. El MIR pregunta sobre todo el manejo del carcinoma medular.",
    "hechos": [
-    {"texto": "En todo carcinoma medular se estudia el protooncogén RET, porque puede estar mutado en formas hereditarias y esporádicas.", "preguntas": ["2023-162"], "nota": ""},
-    {"texto": "Ante un carcinoma medular, antes de operar se descarta un feocromocitoma asociado.", "preguntas": ["2009-067"], "nota": ""},
-    {"texto": "El carcinoma medular con ganglios afectos se trata con tiroidectomía total y linfadenectomía cervical.", "preguntas": ["2025-123"], "nota": ""},
-    {"texto": "El primer estudio de un nódulo tiroideo palpable es la PAAF.", "preguntas": ["2013-068"], "nota": ""},
-    {"texto": "El carcinoma papilar es el tumor maligno de tiroides más frecuente.", "preguntas": ["2015-204"], "nota": ""},
-    {"texto": "El I-131 ablativo tras la tiroidectomía facilita el seguimiento con tiroglobulina.", "preguntas": ["2024-163"], "nota": ""},
-    {"texto": "Carcinoma papilar de alto riesgo con tiroglobulina detectable tras cirugía: dosis ablativa de I-131 antes de la levotiroxina.", "preguntas": ["2016-090"], "nota": ""},
-    {"texto": "Un patrón folicular con invasión vascular es carcinoma folicular y obliga a completar la tiroidectomía.", "preguntas": ["2011-071"], "nota": ""}
+    {
+     "texto": "En todo carcinoma medular se estudia el protooncogén RET, porque puede estar mutado en formas hereditarias y esporádicas.",
+     "preguntas": [
+      "2023-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante un carcinoma medular, antes de operar se descarta un feocromocitoma asociado.",
+     "preguntas": [
+      "2009-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carcinoma medular con ganglios afectos se trata con tiroidectomía total y linfadenectomía cervical.",
+     "preguntas": [
+      "2025-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El primer estudio de un nódulo tiroideo palpable es la PAAF.",
+     "preguntas": [
+      "2013-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carcinoma papilar es el tumor maligno de tiroides más frecuente.",
+     "preguntas": [
+      "2015-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El I-131 ablativo tras la tiroidectomía facilita el seguimiento con tiroglobulina.",
+     "preguntas": [
+      "2024-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Carcinoma papilar de alto riesgo con tiroglobulina detectable tras cirugía: dosis ablativa de I-131 antes de la levotiroxina.",
+     "preguntas": [
+      "2016-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un patrón folicular con invasión vascular es carcinoma folicular y obliga a completar la tiroidectomía.",
+     "preguntas": [
+      "2011-071"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estudio del nódulo tiroideo",
+     "puntos": [
+      "Se pide TSH. Si está suprimida, la gammagrafía busca un nódulo caliente, casi nunca maligno.",
+      "La ecografía define el riesgo por sus rasgos: hipoecogenicidad, microcalcificaciones, bordes irregulares o forma más alta que ancha.",
+      "La PAAF es la prueba clave para el diagnóstico del nódulo palpable.",
+      "La citología se informa con el sistema Bethesda."
+     ]
+    },
+    {
+     "titulo": "Carcinoma papilar y folicular",
+     "puntos": [
+      "El papilar es el tumor maligno de tiroides más frecuente. Se disemina por vía linfática y tiene buen pronóstico.",
+      "Su citología muestra núcleos en vidrio esmerilado y cuerpos de psamoma.",
+      "El folicular se disemina por vía hematógena, a hueso y pulmón.",
+      "La PAAF no distingue adenoma de carcinoma folicular. Hace falta ver invasión capsular o vascular.",
+      "Un patrón folicular con invasión vascular es carcinoma y obliga a completar la tiroidectomía."
+     ]
+    },
+    {
+     "titulo": "Yodo radiactivo y seguimiento",
+     "puntos": [
+      "Tras la tiroidectomía total, el I-131 elimina el tejido tiroideo restante.",
+      "Así la tiroglobulina se vuelve un marcador fiable de recidiva.",
+      "En el papilar de alto riesgo con tiroglobulina detectable, la dosis ablativa va antes de la levotiroxina.",
+      "El I-131 necesita TSH alta, por retirada de levotiroxina o TSH recombinante."
+     ]
+    },
+    {
+     "titulo": "Carcinoma medular",
+     "puntos": [
+      "Nace de las células C y produce calcitonina y CEA.",
+      "En todo medular se estudia RET, porque puede estar mutado en formas hereditarias y esporádicas.",
+      "Antes de operar se descarta un feocromocitoma. Si existe, se opera primero.",
+      "Con ganglios afectos se trata con tiroidectomía total y linfadenectomía cervical.",
+      "No capta yodo. El I-131 y la supresión de TSH no son útiles."
+     ]
+    },
+    {
+     "titulo": "Carcinoma anaplásico",
+     "puntos": [
+      "Aparece en ancianos como masa cervical de crecimiento muy rápido.",
+      "Tiene muy mal pronóstico."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ATA de 2025 recomienda lobectomía en el carcinoma diferenciado unilobular de 2 cm o menos sin extensión.",
+     "fuente": "ATA 2025 · Guía de manejo del carcinoma diferenciado de tiroides del adulto",
+     "url": "https://www.thyroid.org/patient-thyroid-information/ct-for-patients/december-2025/vol-18-issue-12-p-4-5/",
+     "anio": 2025
+    },
+    {
+     "texto": "Entre 2 y 4 cm sin extensión permite lobectomía o tiroidectomía total. Por encima de 4 cm o con extensión indica tiroidectomía total.",
+     "fuente": "ATA 2025 · Guía de manejo del carcinoma diferenciado de tiroides del adulto",
+     "url": "https://www.thyroid.org/patient-thyroid-information/ct-for-patients/december-2025/vol-18-issue-12-p-4-5/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué gen se estudia en todo carcinoma medular?",
+     "r": "El protooncogén RET."
+    },
+    {
+     "p": "¿Qué hay que descartar antes de operar un carcinoma medular?",
+     "r": "Un feocromocitoma asociado."
+    },
+    {
+     "p": "¿Tumor maligno de tiroides más frecuente?",
+     "r": "El carcinoma papilar."
+    },
+    {
+     "p": "¿Para qué sirve el I-131 ablativo tras la tiroidectomía?",
+     "r": "Facilita el seguimiento con tiroglobulina."
+    },
+    {
+     "p": "¿Por qué la PAAF no diagnostica el carcinoma folicular?",
+     "r": "Porque hace falta ver invasión capsular o vascular en la pieza."
+    },
+    {
+     "p": "Carcinoma diferenciado unilobular de 1,5 cm sin extensión: ¿cirugía según la ATA 2025?",
+     "r": "Lobectomía."
+    }
+   ]
   },
   {
    "id": "endocrino-06",
    "nombre": "Síndrome de Cushing",
    "resumen": "Cribado, diagnóstico etiológico y tratamiento del hipercortisolismo. El MIR pregunta la secuencia de pruebas y el papel de la ACTH.",
    "hechos": [
-    {"texto": "Tras confirmar el Cushing, la ACTH plasmática basal orienta la causa y la prueba de imagen.", "preguntas": ["2021-162", "2013-067"], "nota": ""},
-    {"texto": "El cortisol libre en orina de 24 horas es una prueba inicial ante sospecha de Cushing.", "preguntas": ["2012-084", "2013-067", "2017-014"], "nota": ""},
-    {"texto": "Ante clínica de exceso de glucocorticoides se descarta primero el aporte externo de corticoides.", "preguntas": ["2017-014"], "nota": ""},
-    {"texto": "El Cushing ACTH independiente se estudia con TC de suprarrenales.", "preguntas": ["2011-072"], "nota": ""},
-    {"texto": "La supresión con dosis bajas de dexametasona no sirve para el diagnóstico etiológico del Cushing ACTH dependiente.", "preguntas": ["2009-069"], "nota": ""},
-    {"texto": "La enfermedad de Cushing por macroadenoma se trata con resección selectiva del adenoma.", "preguntas": ["2018-088"], "nota": ""},
-    {"texto": "El ketoconazol frena el hipercortisolismo endógeno.", "preguntas": ["2014-102"], "nota": ""}
+    {
+     "texto": "Tras confirmar el Cushing, la ACTH plasmática basal orienta la causa y la prueba de imagen.",
+     "preguntas": [
+      "2021-162",
+      "2013-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cortisol libre en orina de 24 horas es una prueba inicial ante sospecha de Cushing.",
+     "preguntas": [
+      "2012-084",
+      "2013-067",
+      "2017-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante clínica de exceso de glucocorticoides se descarta primero el aporte externo de corticoides.",
+     "preguntas": [
+      "2017-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Cushing ACTH independiente se estudia con TC de suprarrenales.",
+     "preguntas": [
+      "2011-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La supresión con dosis bajas de dexametasona no sirve para el diagnóstico etiológico del Cushing ACTH dependiente.",
+     "preguntas": [
+      "2009-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Cushing por macroadenoma se trata con resección selectiva del adenoma.",
+     "preguntas": [
+      "2018-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ketoconazol frena el hipercortisolismo endógeno.",
+     "preguntas": [
+      "2014-102"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Sospecha de Cushing\"] --> B[\"Descartar corticoides exógenos\"]\n  B --> C[\"Cortisol libre urinario\"]\n  C --> D[\"ACTH basal\"]\n  D --> E[\"ACTH baja: TC suprarrenal\"]\n  D --> F[\"ACTH alta: origen hipofisario o ectópico\"]"
+   "diagrama": "flowchart TD\n  A[\"Sospecha de Cushing\"] --> B[\"Descartar corticoides exógenos\"]\n  B --> C[\"Cortisol libre urinario\"]\n  C --> D[\"ACTH basal\"]\n  D --> E[\"ACTH baja: TC suprarrenal\"]\n  D --> F[\"ACTH alta: origen hipofisario o ectópico\"]",
+   "desarrollo": [
+    {
+     "titulo": "Causas",
+     "puntos": [
+      "La causa más frecuente de Cushing es el aporte externo de corticoides. Se descarta primero.",
+      "La causa endógena más frecuente es el adenoma hipofisario productor de ACTH, o enfermedad de Cushing.",
+      "Otras causas son la secreción ectópica de ACTH y los tumores suprarrenales.",
+      "El Cushing ectópico suele dar hipopotasemia, hiperpigmentación y evolución rápida."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Obesidad central, cara de luna llena y giba dorsal.",
+      "Estrías rojo-vinosas anchas, equimosis y miopatía proximal son los datos más específicos.",
+      "Asocia HTA, hiperglucemia, osteoporosis e infecciones.",
+      "El alcohol, la depresión y la obesidad causan pseudocushing."
+     ]
+    },
+    {
+     "titulo": "Confirmar el hipercortisolismo",
+     "puntos": [
+      "Pruebas iniciales: cortisol libre en orina de 24 horas, cortisol salival nocturno y supresión con 1 mg de dexametasona.",
+      "La supresión con dosis bajas confirma el hipercortisolismo. No sirve para buscar la causa."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico etiológico",
+     "puntos": [
+      "Tras confirmar el Cushing se mide la ACTH plasmática basal.",
+      "ACTH baja indica origen suprarrenal. Se estudia con TC de suprarrenales.",
+      "ACTH normal o alta indica origen hipofisario o ectópico. Se pide RM hipofisaria.",
+      "La supresión con dosis altas y el estímulo con CRH ayudan a separar hipófisis de ectópico.",
+      "Si las pruebas no son concluyentes, se hace cateterismo de senos petrosos inferiores."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "La enfermedad de Cushing se trata con resección transesfenoidal selectiva del adenoma.",
+      "El adenoma suprarrenal se trata con adrenalectomía.",
+      "El ketoconazol, la metirapona y el osilodrostat frenan la síntesis de cortisol.",
+      "Tras la cirugía suele haber insuficiencia suprarrenal transitoria. Se cubre con hidrocortisona."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El consenso de la Pituitary Society de 2021 acepta cualquiera de las tres pruebas de cribado y pide repetir cortisol urinario o salival 2-3 veces.",
+     "fuente": "Pituitary Society 2021 · Consenso sobre diagnóstico y manejo de la enfermedad de Cushing (Lancet Diabetes Endocrinol)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/8743006/",
+     "anio": 2021
+    },
+    {
+     "texto": "Ese consenso permite omitir el cateterismo de senos petrosos si hay un adenoma de 10 mm o más con pruebas dinámicas concordantes.",
+     "fuente": "Pituitary Society 2021 · Consenso sobre diagnóstico y manejo de la enfermedad de Cushing (Lancet Diabetes Endocrinol)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/8743006/",
+     "anio": 2021
+    },
+    {
+     "texto": "El osilodrostat y la metirapona actúan rápido por vía oral. El osilodrostat logra altas tasas de normalización del cortisol.",
+     "fuente": "Pituitary Society 2021 · Consenso sobre diagnóstico y manejo de la enfermedad de Cushing (Lancet Diabetes Endocrinol)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/8743006/",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Tras confirmar el Cushing, ¿qué prueba orienta la causa?",
+     "r": "La ACTH plasmática basal."
+    },
+    {
+     "p": "Cushing ACTH independiente: ¿prueba de imagen?",
+     "r": "TC de suprarrenales."
+    },
+    {
+     "p": "¿Qué se descarta primero ante clínica de exceso de glucocorticoides?",
+     "r": "El aporte externo de corticoides."
+    },
+    {
+     "p": "¿Sirve la supresión con dosis bajas de dexametasona para el diagnóstico etiológico?",
+     "r": "No. Solo confirma el hipercortisolismo."
+    },
+    {
+     "p": "¿Qué fármaco antifúngico frena el hipercortisolismo?",
+     "r": "El ketoconazol."
+    },
+    {
+     "p": "¿Cuándo se puede omitir el cateterismo de senos petrosos según la Pituitary Society 2021?",
+     "r": "Con adenoma hipofisario de 10 mm o más y pruebas dinámicas concordantes."
+    }
+   ]
   },
   {
    "id": "endocrino-07",
    "nombre": "Insuficiencia suprarrenal",
    "resumen": "Enfermedad de Addison e insuficiencia suprarrenal por corticoides. El MIR pregunta la clínica de Addison y el test de ACTH.",
    "hechos": [
-    {"texto": "Astenia, hipotensión, hiperpigmentación cutaneomucosa e hiponatremia sugieren enfermedad de Addison.", "preguntas": ["2025-156", "2009-068"], "nota": ""},
-    {"texto": "Cortisol bajo o normal-bajo con ACTH alta indica insuficiencia suprarrenal primaria.", "preguntas": ["2015-095", "2022-171"], "nota": ""},
-    {"texto": "Ante sospecha de insuficiencia suprarrenal primaria se pide test de estimulación con ACTH. El cortisol y la ACTH basales no son lo más sensible.", "preguntas": ["2022-171", "2009-068"], "nota": ""},
-    {"texto": "La supresión del eje por corticoides es la causa más frecuente de insuficiencia suprarrenal.", "preguntas": ["2021-161"], "nota": ""}
+    {
+     "texto": "Astenia, hipotensión, hiperpigmentación cutaneomucosa e hiponatremia sugieren enfermedad de Addison.",
+     "preguntas": [
+      "2025-156",
+      "2009-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cortisol bajo o normal-bajo con ACTH alta indica insuficiencia suprarrenal primaria.",
+     "preguntas": [
+      "2015-095",
+      "2022-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante sospecha de insuficiencia suprarrenal primaria se pide test de estimulación con ACTH. El cortisol y la ACTH basales no son lo más sensible.",
+     "preguntas": [
+      "2022-171",
+      "2009-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La supresión del eje por corticoides es la causa más frecuente de insuficiencia suprarrenal.",
+     "preguntas": [
+      "2021-161"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Primaria y secundaria",
+     "puntos": [
+      "La primaria, o enfermedad de Addison, destruye la corteza suprarrenal. Faltan cortisol y aldosterona.",
+      "En nuestro medio la causa más frecuente de Addison es la autoinmune. La tuberculosis es otra causa clásica.",
+      "La secundaria se debe a falta de ACTH. La aldosterona se conserva porque depende de la renina.",
+      "La supresión del eje por corticoides es la causa más frecuente de insuficiencia suprarrenal."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Astenia, pérdida de peso, hipotensión e hiponatremia son comunes a ambas formas.",
+      "La hiperpigmentación cutaneomucosa es propia de la primaria. Se debe al exceso de ACTH y péptidos relacionados.",
+      "La hiperpotasemia es propia de la primaria, por falta de aldosterona.",
+      "También pueden aparecer hipoglucemia y eosinofilia."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Cortisol bajo o normal-bajo con ACTH alta indica insuficiencia primaria.",
+      "La prueba más sensible es el test de estimulación con ACTH.",
+      "Una respuesta insuficiente del cortisol tras ACTH confirma el diagnóstico.",
+      "El cortisol y la ACTH basales aislados son menos sensibles."
+     ]
+    },
+    {
+     "titulo": "Tratamiento y crisis",
+     "puntos": [
+      "La primaria se trata con hidrocortisona y fludrocortisona. La secundaria no necesita fludrocortisona.",
+      "Ante estrés o enfermedad intercurrente se duplica o triplica la dosis de hidrocortisona.",
+      "La crisis suprarrenal se trata con hidrocortisona intravenosa y suero salino.",
+      "No se retrasa el tratamiento de la crisis para hacer pruebas."
+     ]
+    },
+    {
+     "titulo": "Asociaciones",
+     "puntos": [
+      "El Addison autoinmune puede asociarse a tiroiditis autoinmune y DM1. Es el síndrome poliglandular tipo 2.",
+      "Si coexisten Addison e hipotiroidismo, se empieza por los corticoides."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía conjunta ESE y Endocrine Society de 2024 desaconseja estudiar el eje mientras el paciente toma dosis suprafisiológicas de corticoides.",
+     "fuente": "ESE y Endocrine Society 2024 · Diagnóstico y tratamiento de la insuficiencia suprarrenal inducida por glucocorticoides",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11180513",
+     "anio": 2024
+    },
+    {
+     "texto": "Al llegar a dosis fisiológica propone cortisol matutino. Con más de 300 nmol/l el corticoide puede retirarse con seguridad.",
+     "fuente": "ESE y Endocrine Society 2024 · Diagnóstico y tratamiento de la insuficiencia suprarrenal inducida por glucocorticoides",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11180513",
+     "anio": 2024
+    },
+    {
+     "texto": "La misma guía desaconseja la fludrocortisona en la insuficiencia suprarrenal inducida por corticoides.",
+     "fuente": "ESE y Endocrine Society 2024 · Diagnóstico y tratamiento de la insuficiencia suprarrenal inducida por glucocorticoides",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11180513",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Astenia, hipotensión, hiperpigmentación e hiponatremia: ¿sospecha?",
+     "r": "Enfermedad de Addison."
+    },
+    {
+     "p": "Cortisol bajo con ACTH alta: ¿diagnóstico?",
+     "r": "Insuficiencia suprarrenal primaria."
+    },
+    {
+     "p": "¿Prueba más sensible ante sospecha de insuficiencia suprarrenal primaria?",
+     "r": "Test de estimulación con ACTH."
+    },
+    {
+     "p": "¿Causa más frecuente de insuficiencia suprarrenal?",
+     "r": "La supresión del eje por corticoides."
+    },
+    {
+     "p": "¿Por qué no hay hiperpotasemia en la insuficiencia secundaria?",
+     "r": "Porque la aldosterona depende de la renina y se conserva."
+    },
+    {
+     "p": "¿Qué cortisol matutino permite retirar el corticoide según la guía ESE y Endocrine Society 2024?",
+     "r": "Más de 300 nmol/l (10 microgramos/dl)."
+    }
+   ]
   },
   {
    "id": "endocrino-08",
    "nombre": "Hiperaldosteronismo, incidentaloma e hiperplasia suprarrenal congénita",
    "resumen": "Estudio del incidentaloma suprarrenal, hiperaldosteronismo primario y déficit de 21-hidroxilasa. El MIR pregunta el estudio hormonal del incidentaloma.",
    "hechos": [
-    {"texto": "El incidentaloma suprarrenal se estudia con metanefrinas, supresión con 1 mg de dexametasona y cociente aldosterona/renina.", "preguntas": ["2025-159", "2021-025"], "nota": ""},
-    {"texto": "La TC sin contraste es la imagen inicial para caracterizar el incidentaloma.", "preguntas": ["2026-185", "2025-159"], "nota": ""},
-    {"texto": "HTA resistente con nódulo suprarrenal indica determinar renina y aldosterona.", "preguntas": ["2021-025"], "nota": ""},
-    {"texto": "Si el cociente aldosterona/renina es alto, la sobrecarga salina que no suprime la aldosterona confirma el hiperaldosteronismo. Después va la imagen.", "preguntas": ["2019-094"], "nota": ""},
-    {"texto": "La 17-OH-progesterona es el metabolito clave del déficit tardío de 21-hidroxilasa.", "preguntas": ["2016-089"], "nota": ""},
-    {"texto": "Sin tratamiento, la hiperplasia suprarrenal congénita clásica causa virilización postnatal progresiva.", "preguntas": ["2014-176"], "nota": ""},
-    {"texto": "Una masa suprarrenal incidental en la TC puede completarse con resonancia magnética.", "preguntas": ["2018-007"], "nota": ""}
+    {
+     "texto": "El incidentaloma suprarrenal se estudia con metanefrinas, supresión con 1 mg de dexametasona y cociente aldosterona/renina.",
+     "preguntas": [
+      "2025-159",
+      "2021-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La TC sin contraste es la imagen inicial para caracterizar el incidentaloma.",
+     "preguntas": [
+      "2026-185",
+      "2025-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "HTA resistente con nódulo suprarrenal indica determinar renina y aldosterona.",
+     "preguntas": [
+      "2021-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el cociente aldosterona/renina es alto, la sobrecarga salina que no suprime la aldosterona confirma el hiperaldosteronismo. Después va la imagen.",
+     "preguntas": [
+      "2019-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La 17-OH-progesterona es el metabolito clave del déficit tardío de 21-hidroxilasa.",
+     "preguntas": [
+      "2016-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sin tratamiento, la hiperplasia suprarrenal congénita clásica causa virilización postnatal progresiva.",
+     "preguntas": [
+      "2014-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una masa suprarrenal incidental en la TC puede completarse con resonancia magnética.",
+     "preguntas": [
+      "2018-007"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Incidentaloma: imagen",
+     "puntos": [
+      "Es una masa suprarrenal hallada en una imagen hecha por otro motivo.",
+      "La TC sin contraste es la imagen inicial para caracterizarlo.",
+      "Una densidad de 10 UH o menos indica adenoma rico en lípidos, benigno.",
+      "La RM con desplazamiento químico puede completar el estudio.",
+      "Se operan las masas funcionantes, las de rasgos sospechosos y las grandes, clásicamente de más de 4 cm."
+     ]
+    },
+    {
+     "titulo": "Incidentaloma: estudio hormonal",
+     "puntos": [
+      "Se busca hipersecreción de cortisol con la supresión con 1 mg de dexametasona.",
+      "Se descartan feocromocitoma con metanefrinas e hiperaldosteronismo con el cociente aldosterona/renina.",
+      "El feocromocitoma se descarta antes de cualquier cirugía o biopsia, por riesgo de crisis hipertensiva."
+     ]
+    },
+    {
+     "titulo": "Hiperaldosteronismo primario",
+     "puntos": [
+      "Es la causa endocrina más frecuente de HTA secundaria.",
+      "Cursa con HTA, a menudo resistente, y a veces hipopotasemia con alcalosis metabólica.",
+      "El cribado es el cociente aldosterona/renina. Está indicado en HTA resistente o con nódulo suprarrenal.",
+      "Si el cociente es alto, la sobrecarga salina que no suprime la aldosterona confirma el diagnóstico.",
+      "Después va la TC. El cateterismo de venas suprarrenales confirma la lateralización antes de operar.",
+      "El adenoma se trata con adrenalectomía. La hiperplasia bilateral se trata con espironolactona o eplerenona."
+     ]
+    },
+    {
+     "titulo": "Hiperplasia suprarrenal congénita",
+     "puntos": [
+      "La forma más frecuente es el déficit de 21-hidroxilasa, autosómico recesivo.",
+      "Faltan cortisol y aldosterona. Sube la ACTH y se desvía la síntesis hacia andrógenos.",
+      "La 17-OH-progesterona es el metabolito clave, también en la forma tardía.",
+      "La forma clásica da genitales ambiguos en niñas y crisis pierde sal en las primeras semanas.",
+      "Sin tratamiento causa virilización postnatal progresiva. Se trata con hidrocortisona y, si pierde sal, fludrocortisona.",
+      "La forma tardía simula un ovario poliquístico con hirsutismo y oligomenorrea."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESE de 2023 indica que un incidentaloma homogéneo de 10 UH o menos en TC sin contraste no necesita más imagen.",
+     "fuente": "ESE 2023 · Guía de manejo del incidentaloma suprarrenal (presentación ECE 2023)",
+     "url": "https://www.ese-hormones.org/media/5435/adrenal-incidentaloma-guideline-presentation-ece-2023.pdf",
+     "anio": 2023
+    },
+    {
+     "texto": "Esa guía reserva las metanefrinas a lesiones sin aspecto típico de adenoma benigno y adopta el término secreción autónoma leve de cortisol.",
+     "fuente": "ESE 2023 · Guía de manejo del incidentaloma suprarrenal (presentación ECE 2023)",
+     "url": "https://www.ese-hormones.org/media/5435/adrenal-incidentaloma-guideline-presentation-ece-2023.pdf",
+     "anio": 2023
+    },
+    {
+     "texto": "La guía de la Endocrine Society de 2025 sugiere cribar el hiperaldosteronismo primario en todos los hipertensos, con aldosterona, renina y potasio.",
+     "fuente": "Endocrine Society 2025 · Guía de práctica clínica del hiperaldosteronismo primario",
+     "url": "https://www.endocrine.org/news-and-advocacy/news-room/2025/endocrine-society-guideline-calls-for-increased-screening-for-common-cause-of-high-blood-pressure",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Estudio hormonal clásico del incidentaloma suprarrenal.",
+     "r": "Metanefrinas, supresión con 1 mg de dexametasona y cociente aldosterona/renina."
+    },
+    {
+     "p": "¿Imagen inicial para caracterizar un incidentaloma?",
+     "r": "TC sin contraste."
+    },
+    {
+     "p": "Cociente aldosterona/renina alto: ¿siguiente paso?",
+     "r": "Prueba de confirmación, como la sobrecarga salina. Después, imagen."
+    },
+    {
+     "p": "¿Metabolito clave del déficit tardío de 21-hidroxilasa?",
+     "r": "La 17-OH-progesterona."
+    },
+    {
+     "p": "¿Qué densidad en TC indica adenoma benigno?",
+     "r": "10 UH o menos."
+    },
+    {
+     "p": "¿A quién sugiere cribar la Endocrine Society 2025 para hiperaldosteronismo primario?",
+     "r": "A todos los pacientes con HTA."
+    }
+   ]
   },
   {
    "id": "endocrino-09",
    "nombre": "Calcio, paratiroides y hueso",
    "resumen": "Hipercalcemia, hiperparatiroidismo, hipocalcemia, osteoporosis, osteomalacia y Paget. El MIR pregunta la indicación de paratiroidectomía y el tratamiento de la osteoporosis.",
    "hechos": [
-    {"texto": "La enfermedad de Paget cursa con aumento del tamaño del cráneo y fosfatasa alcalina muy alta.", "preguntas": ["2013-104", "2011-018"], "nota": ""},
-    {"texto": "La osteoporosis se trata con fármaco aunque la densitometría muestre osteopenia si hay fractura vertebral por fragilidad.", "preguntas": ["2017-195", "2016-229"], "nota": ""},
-    {"texto": "Hiperparatiroidismo primario con litiasis renal: gammagrafía Sesta-MIBI y paratiroidectomía.", "preguntas": ["2019-093"], "nota": ""},
-    {"texto": "La hipercalcemia grave se trata con suero salino, furosemida y bisfosfonatos.", "preguntas": ["2009-074"], "nota": ""},
-    {"texto": "Hipocalcemia sintomática tras tiroidectomía: calcio y vitamina D.", "preguntas": ["2019-087"], "nota": ""},
-    {"texto": "Hipocalcemia intensa tras paratiroidectomía con buena respuesta al calcio sugiere síndrome del hueso hambriento.", "preguntas": ["2012-090"], "nota": ""},
-    {"texto": "Calcio y fósforo bajos, fosfatasa alcalina alta y bandas de Looser indican osteomalacia.", "preguntas": ["2013-066"], "nota": ""},
-    {"texto": "La hipercalcemia hipocalciúrica familiar se confirma con el cociente calcio/creatinina en orina.", "preguntas": ["2014-101"], "nota": ""},
-    {"texto": "Hipercalcemia con masa cervical y calcio de 15 sugiere carcinoma paratiroideo.", "preguntas": ["2018-095"], "nota": ""},
-    {"texto": "La teriparatida no causa osteonecrosis mandibular ni fractura atípica de fémur.", "preguntas": ["2021-116"], "nota": ""},
-    {"texto": "Todo paciente con glucocorticoides debe recibir calcio y vitamina D. La vitamina D sola no reduce fracturas en mayores no institucionalizados.", "preguntas": ["2015-094", "2022-121"], "nota": ""},
-    {"texto": "Las tiazidas deben considerarse al evaluar un hiperparatiroidismo. La hidroxiprolinuria no es útil en el estudio inicial de hipercalcemia.", "preguntas": ["2025-157", "2016-088"], "nota": ""}
+    {
+     "texto": "La enfermedad de Paget cursa con aumento del tamaño del cráneo y fosfatasa alcalina muy alta.",
+     "preguntas": [
+      "2013-104",
+      "2011-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La osteoporosis se trata con fármaco aunque la densitometría muestre osteopenia si hay fractura vertebral por fragilidad.",
+     "preguntas": [
+      "2017-195",
+      "2016-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hiperparatiroidismo primario con litiasis renal: gammagrafía Sesta-MIBI y paratiroidectomía.",
+     "preguntas": [
+      "2019-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipercalcemia grave se trata con suero salino, furosemida y bisfosfonatos.",
+     "preguntas": [
+      "2009-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hipocalcemia sintomática tras tiroidectomía: calcio y vitamina D.",
+     "preguntas": [
+      "2019-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hipocalcemia intensa tras paratiroidectomía con buena respuesta al calcio sugiere síndrome del hueso hambriento.",
+     "preguntas": [
+      "2012-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Calcio y fósforo bajos, fosfatasa alcalina alta y bandas de Looser indican osteomalacia.",
+     "preguntas": [
+      "2013-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipercalcemia hipocalciúrica familiar se confirma con el cociente calcio/creatinina en orina.",
+     "preguntas": [
+      "2014-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hipercalcemia con masa cervical y calcio de 15 sugiere carcinoma paratiroideo.",
+     "preguntas": [
+      "2018-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La teriparatida no causa osteonecrosis mandibular ni fractura atípica de fémur.",
+     "preguntas": [
+      "2021-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Todo paciente con glucocorticoides debe recibir calcio y vitamina D. La vitamina D sola no reduce fracturas en mayores no institucionalizados.",
+     "preguntas": [
+      "2015-094",
+      "2022-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las tiazidas deben considerarse al evaluar un hiperparatiroidismo. La hidroxiprolinuria no es útil en el estudio inicial de hipercalcemia.",
+     "preguntas": [
+      "2025-157",
+      "2016-088"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hipercalcemia: causas y tratamiento",
+     "puntos": [
+      "En el paciente ambulatorio la causa más frecuente es el hiperparatiroidismo primario. En el hospitalizado, la neoplasia.",
+      "Las tiazidas y el litio elevan el calcio y deben considerarse en el estudio.",
+      "La hidroxiprolinuria no es útil en el estudio inicial.",
+      "La hipercalcemia grave se trata con suero salino, furosemida tras hidratar y bisfosfonatos intravenosos.",
+      "La calcitonina actúa rápido. Los corticoides sirven en linfomas, granulomatosis e intoxicación por vitamina D."
+     ]
+    },
+    {
+     "titulo": "Hiperparatiroidismo primario",
+     "puntos": [
+      "La causa más frecuente es el adenoma único.",
+      "Cursa con calcio alto, fósforo bajo y PTH alta o inapropiadamente normal.",
+      "La litiasis renal es indicación de paratiroidectomía.",
+      "La gammagrafía Sesta-MIBI localiza el adenoma una vez decidida la cirugía.",
+      "Calcio cercano a 15 con masa cervical sugiere carcinoma paratiroideo.",
+      "La hipercalcemia hipocalciúrica familiar se confirma con el cociente calcio/creatinina en orina bajo. No se opera."
+     ]
+    },
+    {
+     "titulo": "Hipocalcemia",
+     "puntos": [
+      "La causa típica es el hipoparatiroidismo tras tiroidectomía.",
+      "Da parestesias, tetania, signos de Chvostek y Trousseau y QT largo.",
+      "La sintomática se trata con calcio y vitamina D. La grave, con gluconato cálcico intravenoso.",
+      "Tras paratiroidectomía, una hipocalcemia intensa con buena respuesta al calcio sugiere síndrome del hueso hambriento."
+     ]
+    },
+    {
+     "titulo": "Osteoporosis",
+     "puntos": [
+      "Se diagnostica con T-score de -2,5 o menos, o con fractura por fragilidad.",
+      "Una fractura vertebral por fragilidad obliga a tratar aunque la densitometría muestre osteopenia.",
+      "Los bisfosfonatos son la primera línea. Otras opciones: denosumab y teriparatida.",
+      "La osteonecrosis mandibular y la fractura atípica de fémur se asocian a antirresortivos, no a teriparatida.",
+      "Todo paciente con glucocorticoides debe recibir calcio y vitamina D.",
+      "La vitamina D sola no reduce fracturas en mayores no institucionalizados."
+     ]
+    },
+    {
+     "titulo": "Paget y osteomalacia",
+     "puntos": [
+      "El Paget cursa con aumento del tamaño del cráneo, dolor óseo y fosfatasa alcalina muy alta.",
+      "Se trata con bisfosfonatos, como el zoledronato.",
+      "La osteomalacia se debe casi siempre a déficit de vitamina D.",
+      "Cursa con calcio y fósforo bajos, fosfatasa alcalina alta y bandas de Looser."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El quinto taller internacional de 2022 mantiene la cirugía del hiperparatiroidismo asintomático con calcio 1 mg/dl sobre el límite, osteoporosis, fractura vertebral, FG menor de 60, litiasis o edad menor de 50.",
+     "fuente": "Fifth International Workshop 2022 · Evaluación y manejo del hiperparatiroidismo primario (J Bone Miner Res)",
+     "url": "https://eprints.whiterose.ac.uk/207937/1/J%20of%20Bone%20%20%20Mineral%20Res%20-%202022%20-%20Bilezikian%20-%20Evaluation%20and%20Management%20of%20Primary%20Hyperparathyroidism%20%20Summary%20Statement.pdf",
+     "anio": 2022
+    },
+    {
+     "texto": "Ese taller añade la hipercalciuria mayor de 250 mg/día en mujeres o 300 en varones, y no fija criterios quirúrgicos para la forma normocalcémica.",
+     "fuente": "Fifth International Workshop 2022 · Evaluación y manejo del hiperparatiroidismo primario (J Bone Miner Res)",
+     "url": "https://eprints.whiterose.ac.uk/207937/1/J%20of%20Bone%20%20%20Mineral%20Res%20-%202022%20-%20Bilezikian%20-%20Evaluation%20and%20Management%20of%20Primary%20Hyperparathyroidism%20%20Summary%20Statement.pdf",
+     "anio": 2022
+    },
+    {
+     "texto": "La guía de vitamina D de la Endocrine Society de 2024 desaconseja medir de rutina la 25-hidroxivitamina D en población general.",
+     "fuente": "Endocrine Society 2024 · Vitamina D para la prevención de enfermedades",
+     "url": "https://endocrinenews.endocrine.org/endocrine-society-guideline-recommends-healthy-adults-under-the-age-of-75-take-the-recommended-daily-allowance-of-vitamin-d",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Hiperparatiroidismo primario con litiasis renal: ¿manejo?",
+     "r": "Gammagrafía Sesta-MIBI y paratiroidectomía."
+    },
+    {
+     "p": "Calcio y fósforo bajos, fosfatasa alcalina alta y bandas de Looser: ¿diagnóstico?",
+     "r": "Osteomalacia."
+    },
+    {
+     "p": "¿Causa la teriparatida osteonecrosis mandibular?",
+     "r": "No. Se asocia a antirresortivos."
+    },
+    {
+     "p": "¿Cómo se confirma la hipercalcemia hipocalciúrica familiar?",
+     "r": "Con el cociente calcio/creatinina en orina, que es bajo."
+    },
+    {
+     "p": "Hipocalcemia intensa tras paratiroidectomía con buena respuesta al calcio: ¿diagnóstico?",
+     "r": "Síndrome del hueso hambriento."
+    },
+    {
+     "p": "¿Edad que basta para operar un hiperparatiroidismo asintomático según el taller de 2022?",
+     "r": "Menos de 50 años."
+    }
+   ]
   },
   {
    "id": "endocrino-10",
    "nombre": "Diabetes: diagnóstico, tipos y fisiopatología",
    "resumen": "Criterios diagnósticos, prediabetes, DM1 por estadios, MODY y bases metabólicas. El MIR pregunta los estadios de la DM1 y los criterios diagnósticos.",
    "hechos": [
-    {"texto": "Estadio 1 de DM1: autoinmunidad contra los islotes con glucemia normal. Se deriva a endocrinología pediátrica.", "preguntas": ["2025-153", "2026-189"], "nota": ""},
-    {"texto": "Dos glucemias basales de 126 o más confirman la diabetes.", "preguntas": ["2022-168"], "nota": ""},
-    {"texto": "La prediabetes se trata con modificación intensiva del estilo de vida.", "preguntas": ["2009-072"], "nota": ""},
-    {"texto": "La DM1 puede asociarse a otras enfermedades endocrinas autoinmunes.", "preguntas": ["2017-087"], "nota": ""},
-    {"texto": "La MODY es autosómica dominante y no comparte el HLA de riesgo de la DM1.", "preguntas": ["2015-173"], "nota": ""},
-    {"texto": "En la diabetes aumenta la síntesis hepática de triglicéridos.", "preguntas": ["2024-027"], "nota": ""},
-    {"texto": "La secreción de insulina usa GLUT, glucoquinasa y canales de calcio.", "preguntas": ["2016-039"], "nota": ""},
-    {"texto": "En el embarazo el tiempo en rango es 63-140 mg/dl.", "preguntas": ["2026-188"], "nota": ""}
+    {
+     "texto": "Estadio 1 de DM1: autoinmunidad contra los islotes con glucemia normal. Se deriva a endocrinología pediátrica.",
+     "preguntas": [
+      "2025-153",
+      "2026-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos glucemias basales de 126 o más confirman la diabetes.",
+     "preguntas": [
+      "2022-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prediabetes se trata con modificación intensiva del estilo de vida.",
+     "preguntas": [
+      "2009-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La DM1 puede asociarse a otras enfermedades endocrinas autoinmunes.",
+     "preguntas": [
+      "2017-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La MODY es autosómica dominante y no comparte el HLA de riesgo de la DM1.",
+     "preguntas": [
+      "2015-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la diabetes aumenta la síntesis hepática de triglicéridos.",
+     "preguntas": [
+      "2024-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La secreción de insulina usa GLUT, glucoquinasa y canales de calcio.",
+     "preguntas": [
+      "2016-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el embarazo el tiempo en rango es 63-140 mg/dl.",
+     "preguntas": [
+      "2026-188"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Criterios diagnósticos",
+     "puntos": [
+      "Glucemia basal de 126 mg/dl o más en dos ocasiones confirma la diabetes.",
+      "También valen HbA1c de 6,5 % o más y glucemia de 200 o más a las 2 horas de la sobrecarga oral.",
+      "Una glucemia al azar de 200 o más con síntomas basta para el diagnóstico.",
+      "Prediabetes: glucemia basal 100-125, glucemia a las 2 horas 140-199 o HbA1c 5,7-6,4 %.",
+      "La prediabetes se trata con modificación intensiva del estilo de vida."
+     ]
+    },
+    {
+     "titulo": "DM1 por estadios",
+     "puntos": [
+      "La DM1 es autoinmune. Los anticuerpos típicos son anti-GAD, anti-IA2, antiinsulina y anti-ZnT8.",
+      "Estadio 1: autoinmunidad contra los islotes con glucemia normal.",
+      "Estadio 2: autoinmunidad con disglucemia, sin síntomas.",
+      "Estadio 3: diabetes clínica con síntomas.",
+      "El niño en estadio 1 se deriva a endocrinología pediátrica para seguimiento.",
+      "La DM1 se asocia a tiroiditis autoinmune, enfermedad celíaca, Addison y anemia perniciosa."
+     ]
+    },
+    {
+     "titulo": "MODY",
+     "puntos": [
+      "La MODY es monogénica y autosómica dominante.",
+      "Aparece en jóvenes sin obesidad ni autoinmunidad. No comparte el HLA de riesgo de la DM1.",
+      "La MODY por glucoquinasa da hiperglucemia leve y estable que no suele requerir tratamiento.",
+      "La MODY por HNF1A responde bien a sulfonilureas."
+     ]
+    },
+    {
+     "titulo": "Secreción de insulina",
+     "puntos": [
+      "La glucosa entra en la célula beta por transportadores GLUT.",
+      "La glucoquinasa actúa como sensor de glucosa y aumenta el ATP.",
+      "El ATP cierra los canales de potasio, despolariza la célula y abre canales de calcio.",
+      "La entrada de calcio libera la insulina."
+     ]
+    },
+    {
+     "titulo": "Metabolismo y embarazo",
+     "puntos": [
+      "En la diabetes llegan más ácidos grasos al hígado. Aumenta la síntesis hepática de triglicéridos.",
+      "En el embarazo con DM1 el tiempo en rango objetivo es 63-140 mg/dl.",
+      "La diabetes gestacional se criba entre las semanas 24 y 28."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La FDA aprobó en 2022 el teplizumab para retrasar el paso a DM1 estadio 3 en personas de 8 años o más en estadio 2.",
+     "fuente": "FDA 2022 · Aprobación del teplizumab (Tzield)",
+     "url": "https://content.govdelivery.com/accounts/usfda/bulletins/3389478",
+     "anio": 2022
+    },
+    {
+     "texto": "El teplizumab se administra en infusión intravenosa diaria durante 14 días y modula las células inmunes que atacan los islotes.",
+     "fuente": "FDA 2022 · Aprobación del teplizumab (Tzield)",
+     "url": "https://content.govdelivery.com/accounts/usfda/bulletins/3389478",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Autoinmunidad contra los islotes con glucemia normal: ¿estadio de DM1?",
+     "r": "Estadio 1."
+    },
+    {
+     "p": "¿Cuántas glucemias basales de 126 o más confirman la diabetes?",
+     "r": "Dos."
+    },
+    {
+     "p": "¿Tratamiento de la prediabetes?",
+     "r": "Modificación intensiva del estilo de vida."
+    },
+    {
+     "p": "¿Herencia de la MODY?",
+     "r": "Autosómica dominante. No comparte el HLA de la DM1."
+    },
+    {
+     "p": "¿Tiempo en rango objetivo en el embarazo con DM1?",
+     "r": "63-140 mg/dl."
+    },
+    {
+     "p": "¿Qué fármaco aprobó la FDA en 2022 para retrasar la DM1 en estadio 2?",
+     "r": "El teplizumab."
+    }
+   ]
   },
   {
    "id": "endocrino-11",
    "nombre": "Diabetes: tratamiento",
    "resumen": "Elección de antidiabéticos, objetivos de control y manejo hospitalario. El MIR pregunta sobre todo qué fármaco añadir a metformina según el riesgo cardiovascular, renal y el peso.",
    "hechos": [
-    {"texto": "Tras metformina, con cardiopatía isquémica o ERC, se añade un iSGLT2 por su beneficio cardiovascular.", "preguntas": ["2021-164", "2022-050", "2026-187"], "nota": ""},
-    {"texto": "Con obesidad y prevención secundaria cardiovascular se prefieren los arGLP1.", "preguntas": ["2024-190", "2025-184"], "nota": ""},
-    {"texto": "La pioglitazona aumenta el peso. Se evita en pacientes con obesidad.", "preguntas": ["2021-165", "2025-188"], "nota": ""},
-    {"texto": "La metformina es el fármaco inicial en la DM2.", "preguntas": ["2009-071"], "nota": ""},
-    {"texto": "La metformina se suspende con contraste yodado, hipoxia, alcoholismo o deterioro renal. No se suspende al añadir insulina.", "preguntas": ["2015-088"], "nota": ""},
-    {"texto": "En el paciente hospitalizado con enfermedad aguda se suspenden los antidiabéticos orales y se pauta insulina.", "preguntas": ["2019-088"], "nota": ""},
-    {"texto": "La insulina no reduce las complicaciones cardiovasculares. iSGLT2, arGLP1 y metformina sí.", "preguntas": ["2023-194"], "nota": ""},
-    {"texto": "La glibenclamida se evita en mayores. Las hipoglucemias con buen control obligan a suspender la sulfonilurea.", "preguntas": ["2024-188", "2016-083"], "nota": ""},
-    {"texto": "Los iDPP4 son bien tolerados y no se desaconsejan en mayores.", "preguntas": ["2026-112"], "nota": ""},
-    {"texto": "Pérdida de peso y mal control con dos orales: añadir insulina basal. Con FG muy bajo y bajo peso se usa insulina basal.", "preguntas": ["2014-096", "2015-087"], "nota": ""},
-    {"texto": "Objetivos: HbA1c menor de 7 %, LDL menor de 70 en cardiopatía isquémica y glucemia posprandial menor de 180. En el anciano frágil, HbA1c de 8 a 8,5 %.", "preguntas": ["2016-084", "2023-193", "2020-163"], "nota": ""},
-    {"texto": "Los iSGLT2 son la opción menos adecuada si hay infecciones urinarias de repetición. La HbA1c se pide cada 6 meses con buen control.", "preguntas": ["2018-089", "2022-192"], "nota": ""}
+    {
+     "texto": "Tras metformina, con cardiopatía isquémica o ERC, se añade un iSGLT2 por su beneficio cardiovascular.",
+     "preguntas": [
+      "2021-164",
+      "2022-050",
+      "2026-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con obesidad y prevención secundaria cardiovascular se prefieren los arGLP1.",
+     "preguntas": [
+      "2024-190",
+      "2025-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pioglitazona aumenta el peso. Se evita en pacientes con obesidad.",
+     "preguntas": [
+      "2021-165",
+      "2025-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metformina es el fármaco inicial en la DM2.",
+     "preguntas": [
+      "2009-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metformina se suspende con contraste yodado, hipoxia, alcoholismo o deterioro renal. No se suspende al añadir insulina.",
+     "preguntas": [
+      "2015-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el paciente hospitalizado con enfermedad aguda se suspenden los antidiabéticos orales y se pauta insulina.",
+     "preguntas": [
+      "2019-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insulina no reduce las complicaciones cardiovasculares. iSGLT2, arGLP1 y metformina sí.",
+     "preguntas": [
+      "2023-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glibenclamida se evita en mayores. Las hipoglucemias con buen control obligan a suspender la sulfonilurea.",
+     "preguntas": [
+      "2024-188",
+      "2016-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los iDPP4 son bien tolerados y no se desaconsejan en mayores.",
+     "preguntas": [
+      "2026-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pérdida de peso y mal control con dos orales: añadir insulina basal. Con FG muy bajo y bajo peso se usa insulina basal.",
+     "preguntas": [
+      "2014-096",
+      "2015-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Objetivos: HbA1c menor de 7 %, LDL menor de 70 en cardiopatía isquémica y glucemia posprandial menor de 180. En el anciano frágil, HbA1c de 8 a 8,5 %.",
+     "preguntas": [
+      "2016-084",
+      "2023-193",
+      "2020-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los iSGLT2 son la opción menos adecuada si hay infecciones urinarias de repetición. La HbA1c se pide cada 6 meses con buen control.",
+     "preguntas": [
+      "2018-089",
+      "2022-192"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"DM2 con metformina y mal control\"] --> B[\"Cardiopatía o ERC\"]\n  A --> C[\"Obesidad\"]\n  B --> D[\"Añadir iSGLT2\"]\n  C --> E[\"Añadir arGLP1\"]\n  C --> F[\"Evitar pioglitazona\"]"
+   "diagrama": "flowchart TD\n  A[\"DM2 con metformina y mal control\"] --> B[\"Cardiopatía o ERC\"]\n  A --> C[\"Obesidad\"]\n  B --> D[\"Añadir iSGLT2\"]\n  C --> E[\"Añadir arGLP1\"]\n  C --> F[\"Evitar pioglitazona\"]",
+   "desarrollo": [
+    {
+     "titulo": "Metformina",
+     "puntos": [
+      "La metformina es el fármaco inicial en la DM2.",
+      "No causa hipoglucemia y es neutra o favorable en peso.",
+      "Se suspende con contraste yodado, hipoxia, alcoholismo o deterioro renal, por riesgo de acidosis láctica.",
+      "No se suspende al añadir insulina.",
+      "Puede causar déficit de vitamina B12 y molestias digestivas."
+     ]
+    },
+    {
+     "titulo": "Segundo fármaco según el paciente",
+     "puntos": [
+      "Con cardiopatía isquémica, insuficiencia cardiaca o ERC se añade un iSGLT2 por su beneficio cardiovascular y renal.",
+      "Con obesidad y prevención secundaria cardiovascular se prefieren los arGLP1.",
+      "Insulina, iDPP4 y sulfonilureas no reducen las complicaciones cardiovasculares. Metformina, iSGLT2 y arGLP1 sí.",
+      "Los iSGLT2 son la opción menos adecuada con infecciones urinarias de repetición."
+     ]
+    },
+    {
+     "titulo": "Efectos adversos clave",
+     "puntos": [
+      "iSGLT2: infecciones genitales, depleción de volumen y cetoacidosis euglucémica.",
+      "arGLP1: náuseas y vómitos. Se evitan con antecedente de carcinoma medular o MEN 2.",
+      "Pioglitazona: aumento de peso y edemas. Se evita en obesidad e insuficiencia cardiaca.",
+      "Sulfonilureas: hipoglucemias. La glibenclamida se evita en mayores.",
+      "Las hipoglucemias con buen control obligan a suspender la sulfonilurea.",
+      "Los iDPP4 son bien tolerados y no se desaconsejan en mayores."
+     ]
+    },
+    {
+     "titulo": "Insulina",
+     "puntos": [
+      "Pérdida de peso y mal control con dos orales indican insulinopenia. Se añade insulina basal.",
+      "Con FG muy bajo y bajo peso se usa insulina basal.",
+      "En el hospitalizado con enfermedad aguda se suspenden los orales y se pauta insulina basal-bolo."
+     ]
+    },
+    {
+     "titulo": "Objetivos de control",
+     "puntos": [
+      "HbA1c menor de 7 % en la mayoría de adultos.",
+      "En el anciano frágil el objetivo es HbA1c de 8 a 8,5 %.",
+      "Glucemia posprandial menor de 180 mg/dl.",
+      "La respuesta MIR fija LDL menor de 70 mg/dl en cardiopatía isquémica. Las guías europeas lo bajan a 55.",
+      "Con buen control la HbA1c se pide cada 6 meses."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ensayo FLOW de 2024 mostró que la semaglutida reduce un 24 % los eventos renales mayores en DM2 con ERC.",
+     "fuente": "NEJM 2024 · Ensayo FLOW (resumen del ACC)",
+     "url": "https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2024/07/16/15/58/effects-of-semaglutide-on",
+     "anio": 2024
+    },
+    {
+     "texto": "Los Standards ADA 2026 prefieren arGLP1 o tirzepatida para el control del peso en DM2 y citan beneficio cardiovascular de semaglutida oral y tirzepatida.",
+     "fuente": "ADA 2026 · Standards of Care in Diabetes (resumen farmacológico)",
+     "url": "https://www.rosalindfranklin.edu/academics/college-of-pharmacy/helixtalk/helixtalk-197-sweet-deal-of-updates-in-diabetes-pharmacotherapy-from-the-ada-2026-standards-of-care/",
+     "anio": 2026
+    },
+    {
+     "texto": "Los mismos Standards recomiendan semaglutida subcutánea o tirzepatida en la insuficiencia cardiaca con FEVI preservada y obesidad sintomática.",
+     "fuente": "ADA 2026 · Standards of Care in Diabetes (resumen farmacológico)",
+     "url": "https://www.rosalindfranklin.edu/academics/college-of-pharmacy/helixtalk/helixtalk-197-sweet-deal-of-updates-in-diabetes-pharmacotherapy-from-the-ada-2026-standards-of-care/",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "DM2 con metformina y cardiopatía isquémica: ¿qué añadir?",
+     "r": "Un iSGLT2."
+    },
+    {
+     "p": "DM2 con obesidad y prevención secundaria: ¿fármaco preferido?",
+     "r": "Un arGLP1."
+    },
+    {
+     "p": "¿Qué antidiabético aumenta el peso y se evita en obesidad?",
+     "r": "La pioglitazona."
+    },
+    {
+     "p": "¿Objetivo de HbA1c en el anciano frágil?",
+     "r": "8 a 8,5 %."
+    },
+    {
+     "p": "Paciente hospitalizado con enfermedad aguda: ¿manejo de los orales?",
+     "r": "Suspenderlos y pautar insulina."
+    },
+    {
+     "p": "¿Qué arGLP1 redujo los eventos renales en DM2 con ERC en el ensayo FLOW?",
+     "r": "La semaglutida."
+    }
+   ]
   },
   {
    "id": "endocrino-12",
    "nombre": "Complicaciones agudas y crónicas de la diabetes e hipoglucemia",
    "resumen": "Cetoacidosis, estado hiperosmolar, hipoglucemia y complicaciones crónicas. El MIR pregunta el tratamiento de la cetoacidosis y la definición del estado hiperosmolar.",
    "hechos": [
-    {"texto": "La cetoacidosis se trata con insulina intravenosa, sueroterapia y búsqueda del desencadenante. El bicarbonato no está indicado con pH 7,15.", "preguntas": ["2011-073", "2013-059"], "nota": ""},
-    {"texto": "En la cetoacidosis aumenta el aporte de ácidos grasos libres al hígado.", "preguntas": ["2011-074"], "nota": ""},
-    {"texto": "El coma hiperosmolar cursa con osmolaridad eficaz mayor de 320 y glucemia muy alta en ancianos con DM2.", "preguntas": ["2017-088", "2012-086"], "nota": ""},
-    {"texto": "La causa más frecuente de hipoglucemia en el adulto es la iatrogénica.", "preguntas": ["2012-085"], "nota": ""},
-    {"texto": "La hipoglucemia aumenta glucagón, GH, cortisol y adrenalina.", "preguntas": ["2024-201"], "nota": ""},
-    {"texto": "En la hipoglucemia por tumores no insulinomas la insulina, la proinsulina y el péptido C están suprimidos.", "preguntas": ["2020-102"], "nota": ""},
-    {"texto": "La macroangiopatía es la principal causa de muerte en los diabéticos.", "preguntas": ["2009-254"], "nota": ""},
-    {"texto": "La neuropatía diabética dolorosa se trata en primera línea con duloxetina.", "preguntas": ["2016-082"], "nota": ""},
-    {"texto": "La insuficiencia renal no aumenta los requerimientos de insulina.", "preguntas": ["2013-058"], "nota": ""}
+    {
+     "texto": "La cetoacidosis se trata con insulina intravenosa, sueroterapia y búsqueda del desencadenante. El bicarbonato no está indicado con pH 7,15.",
+     "preguntas": [
+      "2011-073",
+      "2013-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la cetoacidosis aumenta el aporte de ácidos grasos libres al hígado.",
+     "preguntas": [
+      "2011-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coma hiperosmolar cursa con osmolaridad eficaz mayor de 320 y glucemia muy alta en ancianos con DM2.",
+     "preguntas": [
+      "2017-088",
+      "2012-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La causa más frecuente de hipoglucemia en el adulto es la iatrogénica.",
+     "preguntas": [
+      "2012-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipoglucemia aumenta glucagón, GH, cortisol y adrenalina.",
+     "preguntas": [
+      "2024-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la hipoglucemia por tumores no insulinomas la insulina, la proinsulina y el péptido C están suprimidos.",
+     "preguntas": [
+      "2020-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La macroangiopatía es la principal causa de muerte en los diabéticos.",
+     "preguntas": [
+      "2009-254"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La neuropatía diabética dolorosa se trata en primera línea con duloxetina.",
+     "preguntas": [
+      "2016-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insuficiencia renal no aumenta los requerimientos de insulina.",
+     "preguntas": [
+      "2013-058"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cetoacidosis diabética",
+     "puntos": [
+      "Se debe a déficit de insulina con exceso de hormonas contrarreguladoras.",
+      "Aumenta la lipólisis y llegan más ácidos grasos libres al hígado. El hígado produce cuerpos cetónicos.",
+      "Cursa con hiperglucemia, acidosis metabólica con anión gap alto y cetonemia.",
+      "Es típica de la DM1. Los desencadenantes más comunes son infecciones y abandono de la insulina."
+     ]
+    },
+    {
+     "titulo": "Tratamiento de la cetoacidosis",
+     "puntos": [
+      "Pilares: sueroterapia, insulina intravenosa, potasio y búsqueda del desencadenante.",
+      "Si el potasio es menor de 3,3 mmol/l, se repone antes de iniciar la insulina.",
+      "Cuando la glucemia baja a 200-250 mg/dl se añade suero glucosado sin parar la insulina.",
+      "El bicarbonato solo se plantea con acidosis extrema, pH menor de 7. No está indicado con pH 7,15."
+     ]
+    },
+    {
+     "titulo": "Estado hiperosmolar",
+     "puntos": [
+      "Aparece en ancianos con DM2, a menudo tras infección o deshidratación.",
+      "Cursa con glucemia muy alta, más de 600 mg/dl, y osmolaridad eficaz mayor de 320.",
+      "No hay cetosis importante, porque queda algo de insulina.",
+      "La deshidratación es mayor que en la cetoacidosis. El tratamiento clave es la reposición de volumen."
+     ]
+    },
+    {
+     "titulo": "Hipoglucemia",
+     "puntos": [
+      "La causa más frecuente en el adulto es la iatrogénica, por insulina o sulfonilureas.",
+      "La respuesta contrarreguladora eleva glucagón, adrenalina, GH y cortisol.",
+      "Insulinoma: insulina, proinsulina y péptido C altos.",
+      "Insulina exógena: insulina alta con péptido C bajo.",
+      "En los tumores no insulinomas que producen IGF-2, insulina, proinsulina y péptido C están suprimidos.",
+      "La insuficiencia renal reduce el aclaramiento de insulina. No aumenta los requerimientos, más bien los reduce."
+     ]
+    },
+    {
+     "titulo": "Complicaciones crónicas",
+     "puntos": [
+      "La macroangiopatía es la principal causa de muerte en los diabéticos.",
+      "La microangiopatía incluye retinopatía, nefropatía y neuropatía. Depende sobre todo del control glucémico.",
+      "La neuropatía diabética dolorosa se trata en primera línea con duloxetina. Otras opciones son pregabalina y amitriptilina.",
+      "Se criban con fondo de ojo y cociente albúmina/creatinina en orina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El consenso ADA de 2024 sobre crisis hiperglucémicas define la cetoacidosis con glucemia de 200 o más o diabetes conocida, cetonemia de 3 mmol/l o más y acidosis.",
+     "fuente": "ADA, EASD y otras 2024 · Consenso sobre crisis hiperglucémicas en adultos (revisión CCJM)",
+     "url": "https://www.ccjm.org/content/92/3/152",
+     "anio": 2024
+    },
+    {
+     "texto": "Ese consenso ya no exige alteración mental en el estado hiperosmolar. Acepta osmolalidad eficaz mayor de 300 o total mayor de 320.",
+     "fuente": "ADA, EASD y otras 2024 · Consenso sobre crisis hiperglucémicas en adultos (revisión CCJM)",
+     "url": "https://www.ccjm.org/content/92/3/152",
+     "anio": 2024
+    },
+    {
+     "texto": "Sugiere cristaloides balanceados y acepta insulina rápida subcutánea en la cetoacidosis leve o moderada no complicada.",
+     "fuente": "ADA, EASD y otras 2024 · Consenso sobre crisis hiperglucémicas en adultos (revisión CCJM)",
+     "url": "https://www.ccjm.org/content/92/3/152",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Está indicado el bicarbonato en una cetoacidosis con pH 7,15?",
+     "r": "No."
+    },
+    {
+     "p": "¿Causa más frecuente de hipoglucemia en el adulto?",
+     "r": "La iatrogénica."
+    },
+    {
+     "p": "¿Principal causa de muerte en los diabéticos?",
+     "r": "La macroangiopatía."
+    },
+    {
+     "p": "¿Primera línea de la neuropatía diabética dolorosa?",
+     "r": "Duloxetina."
+    },
+    {
+     "p": "Hipoglucemia con insulina alta y péptido C bajo: ¿causa?",
+     "r": "Insulina exógena."
+    },
+    {
+     "p": "¿Por qué el consenso de 2024 acepta diabetes conocida en lugar de glucemia alta para la cetoacidosis?",
+     "r": "Para captar la cetoacidosis euglucémica, ligada a los iSGLT2."
+    }
+   ]
   },
   {
    "id": "endocrino-13",
    "nombre": "Gónadas y pubertad",
    "resumen": "Hipogonadismo masculino, Klinefelter, amenorrea, ovario poliquístico y pubertad. El MIR pregunta la adrenarquia precoz y el estudio del hipogonadismo.",
    "hechos": [
-    {"texto": "Vello púbico sin crecimiento genital ni aceleración del crecimiento indica adrenarquia precoz.", "preguntas": ["2019-179", "2020-080"], "nota": ""},
-    {"texto": "La pubarquia prematura se asocia a más hiperandrogenismo después de la pubertad.", "preguntas": ["2012-138"], "nota": ""},
-    {"texto": "Hipogonadismo con LH y FSH altas y testes pequeños: se pide cariotipo.", "preguntas": ["2023-157"], "nota": ""},
-    {"texto": "El Klinefelter tiene mayor incidencia de lupus. Es el trastorno cromosómico más común con infertilidad masculina.", "preguntas": ["2022-172", "2019-090"], "nota": ""},
-    {"texto": "En la hemocromatosis el hipogonadismo se debe sobre todo al hierro hipofisario, no testicular.", "preguntas": ["2019-090"], "nota": ""},
-    {"texto": "La testosterona no aumenta la fertilidad. En el Kallmann la fertilidad se busca con bomba de GnRH.", "preguntas": ["2015-090", "2016-085"], "nota": ""},
-    {"texto": "La resistencia a la insulina no es criterio de Rotterdam del ovario poliquístico.", "preguntas": ["2017-164"], "nota": ""},
-    {"texto": "Amenorrea con estradiol bajo y prolactina normal: la primera prueba es la FSH basal.", "preguntas": ["2018-091"], "nota": ""},
-    {"texto": "La causa más frecuente de nódulo retroareolar en un adolescente es la ginecomastia puberal.", "preguntas": ["2016-168"], "nota": ""}
+    {
+     "texto": "Vello púbico sin crecimiento genital ni aceleración del crecimiento indica adrenarquia precoz.",
+     "preguntas": [
+      "2019-179",
+      "2020-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pubarquia prematura se asocia a más hiperandrogenismo después de la pubertad.",
+     "preguntas": [
+      "2012-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hipogonadismo con LH y FSH altas y testes pequeños: se pide cariotipo.",
+     "preguntas": [
+      "2023-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Klinefelter tiene mayor incidencia de lupus. Es el trastorno cromosómico más común con infertilidad masculina.",
+     "preguntas": [
+      "2022-172",
+      "2019-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la hemocromatosis el hipogonadismo se debe sobre todo al hierro hipofisario, no testicular.",
+     "preguntas": [
+      "2019-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La testosterona no aumenta la fertilidad. En el Kallmann la fertilidad se busca con bomba de GnRH.",
+     "preguntas": [
+      "2015-090",
+      "2016-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La resistencia a la insulina no es criterio de Rotterdam del ovario poliquístico.",
+     "preguntas": [
+      "2017-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Amenorrea con estradiol bajo y prolactina normal: la primera prueba es la FSH basal.",
+     "preguntas": [
+      "2018-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La causa más frecuente de nódulo retroareolar en un adolescente es la ginecomastia puberal.",
+     "preguntas": [
+      "2016-168"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pubertad y adrenarquia",
+     "puntos": [
+      "La pubertad precoz empieza antes de los 8 años en niñas y de los 9 en niños.",
+      "Vello púbico sin crecimiento genital ni aceleración del crecimiento indica adrenarquia precoz.",
+      "La adrenarquia precoz es benigna y se debe a andrógenos suprarrenales.",
+      "La pubarquia prematura se asocia a más hiperandrogenismo y ovario poliquístico tras la pubertad.",
+      "La ginecomastia puberal es la causa más frecuente de nódulo retroareolar en el adolescente. Suele remitir sola."
+     ]
+    },
+    {
+     "titulo": "Hipogonadismo masculino",
+     "puntos": [
+      "LH y FSH altas indican fallo testicular primario.",
+      "Con testes pequeños y gonadotropinas altas se pide cariotipo.",
+      "LH y FSH bajas o normales indican origen hipotálamo-hipofisario.",
+      "En la hemocromatosis el hipogonadismo se debe sobre todo al hierro hipofisario."
+     ]
+    },
+    {
+     "titulo": "Klinefelter y Kallmann",
+     "puntos": [
+      "El Klinefelter, 47 XXY, es el trastorno cromosómico más común con infertilidad masculina.",
+      "Asocia testes pequeños y duros, azoospermia, ginecomastia y talla alta.",
+      "Tiene más riesgo de lupus y cáncer de mama.",
+      "El Kallmann es un hipogonadismo hipogonadotropo con anosmia.",
+      "La testosterona viriliza pero no aumenta la fertilidad. Frena la espermatogénesis.",
+      "En el Kallmann la fertilidad se busca con bomba de GnRH o gonadotropinas."
+     ]
+    },
+    {
+     "titulo": "Ovario poliquístico",
+     "puntos": [
+      "Los criterios de Rotterdam exigen dos de tres: oligoanovulación, hiperandrogenismo y ovario poliquístico.",
+      "La resistencia a la insulina es frecuente pero no es criterio diagnóstico.",
+      "Antes hay que excluir otras causas, como la hiperplasia suprarrenal tardía o la hiperprolactinemia."
+     ]
+    },
+    {
+     "titulo": "Estudio de la amenorrea",
+     "puntos": [
+      "Lo primero es descartar embarazo. Después se piden TSH y prolactina.",
+      "Con estradiol bajo y prolactina normal, la primera prueba es la FSH basal.",
+      "FSH alta indica fallo ovárico. FSH baja o normal indica origen hipotálamo-hipofisario."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía internacional de ovario poliquístico de 2023 permite usar la AMH en adultas para definir morfología poliquística, en lugar de la ecografía.",
+     "fuente": "International PCOS Network 2023 · Guía internacional basada en la evidencia sobre ovario poliquístico",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/",
+     "anio": 2023
+    },
+    {
+     "texto": "Esa guía desaconseja la AMH y la ecografía para el diagnóstico en adolescentes. Tampoco recomienda medir insulina en la práctica habitual.",
+     "fuente": "International PCOS Network 2023 · Guía internacional basada en la evidencia sobre ovario poliquístico",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Vello púbico sin crecimiento genital ni aceleración del crecimiento: ¿diagnóstico?",
+     "r": "Adrenarquia precoz."
+    },
+    {
+     "p": "Hipogonadismo con LH y FSH altas y testes pequeños: ¿prueba?",
+     "r": "Cariotipo."
+    },
+    {
+     "p": "¿Aumenta la testosterona la fertilidad?",
+     "r": "No. Frena la espermatogénesis."
+    },
+    {
+     "p": "¿Es la resistencia a la insulina criterio de Rotterdam?",
+     "r": "No."
+    },
+    {
+     "p": "Amenorrea con estradiol bajo y prolactina normal: ¿primera prueba?",
+     "r": "FSH basal."
+    },
+    {
+     "p": "¿Qué marcador puede sustituir a la ecografía en adultas según la guía de ovario poliquístico de 2023?",
+     "r": "La AMH sérica."
+    }
+   ]
   },
   {
    "id": "endocrino-14",
    "nombre": "MEN y tumores neuroendocrinos pancreáticos",
    "resumen": "MEN 1, MEN 2 e insulinoma, glucagonoma y VIPoma. El MIR pregunta qué tumores forman el MEN 1.",
    "hechos": [
-    {"texto": "El MEN 1 asocia hiperparatiroidismo, tumores hipofisarios y tumores pancreáticos como el gastrinoma.", "preguntas": ["2011-075", "2014-099", "2017-091", "2023-203"], "nota": ""},
-    {"texto": "El feocromocitoma no forma parte del MEN 1.", "preguntas": ["2022-169"], "nota": ""},
-    {"texto": "En el MEN 2 el estudio de RET es clave. Si es positivo se hace tiroidectomía profiláctica.", "preguntas": ["2013-063", "2011-159"], "nota": ""},
-    {"texto": "Masa suprarrenal con historia familiar de carcinoma medular: catecolaminas para descartar feocromocitoma.", "preguntas": ["2015-231"], "nota": ""},
-    {"texto": "Eritema necrolítico migratorio con diabetes y pérdida de peso indica glucagonoma.", "preguntas": ["2015-086"], "nota": ""},
-    {"texto": "Diarrea acuosa profusa con hipopotasemia y masa pancreática indica VIPoma.", "preguntas": ["2022-146"], "nota": ""},
-    {"texto": "La resección quirúrgica del insulinoma cura la mayoría de los casos.", "preguntas": ["2013-049"], "nota": ""}
+    {
+     "texto": "El MEN 1 asocia hiperparatiroidismo, tumores hipofisarios y tumores pancreáticos como el gastrinoma.",
+     "preguntas": [
+      "2011-075",
+      "2014-099",
+      "2017-091",
+      "2023-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El feocromocitoma no forma parte del MEN 1.",
+     "preguntas": [
+      "2022-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el MEN 2 el estudio de RET es clave. Si es positivo se hace tiroidectomía profiláctica.",
+     "preguntas": [
+      "2013-063",
+      "2011-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa suprarrenal con historia familiar de carcinoma medular: catecolaminas para descartar feocromocitoma.",
+     "preguntas": [
+      "2015-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Eritema necrolítico migratorio con diabetes y pérdida de peso indica glucagonoma.",
+     "preguntas": [
+      "2015-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diarrea acuosa profusa con hipopotasemia y masa pancreática indica VIPoma.",
+     "preguntas": [
+      "2022-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La resección quirúrgica del insulinoma cura la mayoría de los casos.",
+     "preguntas": [
+      "2013-049"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart LR\n  A[\"MEN 1\"] --> B[\"Hiperparatiroidismo\"]\n  A --> C[\"Hipófisis\"]\n  A --> D[\"Páncreas: gastrinoma\"]\n  E[\"MEN 2\"] --> F[\"Carcinoma medular\"]\n  E --> G[\"Feocromocitoma\"]\n  E --> H[\"Mutación RET\"]"
+   "diagrama": "flowchart LR\n  A[\"MEN 1\"] --> B[\"Hiperparatiroidismo\"]\n  A --> C[\"Hipófisis\"]\n  A --> D[\"Páncreas: gastrinoma\"]\n  E[\"MEN 2\"] --> F[\"Carcinoma medular\"]\n  E --> G[\"Feocromocitoma\"]\n  E --> H[\"Mutación RET\"]",
+   "desarrollo": [
+    {
+     "titulo": "MEN 1",
+     "puntos": [
+      "Se debe a mutación del gen MEN1, que codifica la menina. Es autosómico dominante.",
+      "Asocia hiperparatiroidismo, tumores hipofisarios y tumores neuroendocrinos pancreáticos.",
+      "El hiperparatiroidismo es la manifestación más frecuente. Suele ser por hiperplasia de varias glándulas.",
+      "El gastrinoma es el tumor pancreático funcionante más frecuente del MEN 1.",
+      "El feocromocitoma no forma parte del MEN 1."
+     ]
+    },
+    {
+     "titulo": "MEN 2",
+     "puntos": [
+      "Se debe a mutación activadora del protooncogén RET.",
+      "MEN 2A: carcinoma medular, feocromocitoma e hiperparatiroidismo.",
+      "MEN 2B: carcinoma medular, feocromocitoma, neuromas mucosos y hábito marfanoide.",
+      "Si RET es positivo se hace tiroidectomía profiláctica. La edad depende de la mutación.",
+      "Masa suprarrenal con historia familiar de medular obliga a medir catecolaminas o metanefrinas."
+     ]
+    },
+    {
+     "titulo": "Insulinoma y gastrinoma",
+     "puntos": [
+      "El insulinoma es el tumor pancreático funcionante más frecuente. Suele ser único, pequeño y benigno.",
+      "Cursa con hipoglucemias de ayuno y tríada de Whipple.",
+      "El diagnóstico se confirma con el ayuno vigilado de 72 horas.",
+      "La resección quirúrgica cura la mayoría de los casos.",
+      "El gastrinoma causa úlceras pépticas múltiples o atípicas y diarrea. Se trata con IBP a dosis altas y cirugía."
+     ]
+    },
+    {
+     "titulo": "Glucagonoma y VIPoma",
+     "puntos": [
+      "Eritema necrolítico migratorio, diabetes y pérdida de peso indican glucagonoma.",
+      "Diarrea acuosa profusa con hipopotasemia y masa pancreática indica VIPoma.",
+      "Los análogos de somatostatina controlan los síntomas de ambos."
+     ]
+    },
+    {
+     "titulo": "Feocromocitoma en el MEN 2",
+     "puntos": [
+      "Suele ser bilateral en el MEN 2.",
+      "Se diagnostica con metanefrinas en plasma o en orina, y después imagen.",
+      "Antes de operarlo se bloquea con alfabloqueantes. El betabloqueante va después, nunca antes.",
+      "Si coexiste con carcinoma medular, se opera primero el feocromocitoma."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ENETS de 2023 recomienda en el insulinoma cirugía conservadora de parénquima, como la enucleación, y abordaje mínimamente invasivo si es posible.",
+     "fuente": "ENETS 2023 · Guía de síndromes por tumores neuroendocrinos pancreáticos funcionantes (J Neuroendocrinol)",
+     "url": "https://boris.unibe.ch/185465/1/J_Neuroendocrinology_-_2023_-_Hofland.pdf",
+     "anio": 2023
+    },
+    {
+     "texto": "Esa guía permite la ablación por radiofrecuencia guiada por ecoendoscopia en insulinomas de 2 cm o menos si el paciente no es candidato a cirugía.",
+     "fuente": "ENETS 2023 · Guía de síndromes por tumores neuroendocrinos pancreáticos funcionantes (J Neuroendocrinol)",
+     "url": "https://boris.unibe.ch/185465/1/J_Neuroendocrinology_-_2023_-_Hofland.pdf",
+     "anio": 2023
+    },
+    {
+     "texto": "Si la imagen convencional no localiza el insulinoma, propone PET-TC con análogos de GLP-1.",
+     "fuente": "ENETS 2023 · Guía de síndromes por tumores neuroendocrinos pancreáticos funcionantes (J Neuroendocrinol)",
+     "url": "https://boris.unibe.ch/185465/1/J_Neuroendocrinology_-_2023_-_Hofland.pdf",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué tres órganos afecta el MEN 1?",
+     "r": "Paratiroides, hipófisis y páncreas."
+    },
+    {
+     "p": "¿Forma parte el feocromocitoma del MEN 1?",
+     "r": "No. Es del MEN 2."
+    },
+    {
+     "p": "Portador de mutación RET: ¿conducta?",
+     "r": "Tiroidectomía profiláctica."
+    },
+    {
+     "p": "Eritema necrolítico migratorio con diabetes: ¿tumor?",
+     "r": "Glucagonoma."
+    },
+    {
+     "p": "Diarrea acuosa profusa con hipopotasemia y masa pancreática: ¿tumor?",
+     "r": "VIPoma."
+    },
+    {
+     "p": "Insulinoma no localizado con imagen convencional: ¿qué prueba propone la ENETS 2023?",
+     "r": "PET-TC con análogos de GLP-1."
+    }
+   ]
   },
   {
    "id": "endocrino-15",
    "nombre": "Nutrición y obesidad",
    "resumen": "Síndrome de realimentación, desnutrición, soporte nutricional y tratamiento de la obesidad. El MIR pregunta el perfil del síndrome de realimentación.",
    "hechos": [
-    {"texto": "El síndrome de realimentación cursa con hipofosforemia e hipopotasemia.", "preguntas": ["2019-092", "2013-064"], "nota": ""},
-    {"texto": "La obesidad no mórbida no es factor de riesgo de síndrome de realimentación.", "preguntas": ["2013-064"], "nota": ""},
-    {"texto": "La cirugía bariátrica logra más pérdida de peso y mejora de comorbilidades que los fármacos en obesidad grave.", "preguntas": ["2026-186"], "nota": ""},
-    {"texto": "En DM2 con obesidad grave la mejor opción para la obesidad es la semaglutida.", "preguntas": ["2023-159"], "nota": ""},
-    {"texto": "El orlistat es una opción farmacológica para la obesidad.", "preguntas": ["2013-065"], "nota": "Respuesta de 2013, anterior a los arGLP1 para obesidad."},
-    {"texto": "Pérdida de peso importante con baja ingesta indica desnutrición grave aunque el IMC sea alto.", "preguntas": ["2023-161"], "nota": ""},
-    {"texto": "El íleo paralítico prolongado obliga a usar nutrición parenteral.", "preguntas": ["2016-087"], "nota": ""},
-    {"texto": "La hipomagnesemia grave se corrige primero, antes que el potasio y el calcio.", "preguntas": ["2014-100"], "nota": ""},
-    {"texto": "Un gramo de grasa aporta 9 kcal.", "preguntas": ["2019-047"], "nota": ""},
-    {"texto": "Los vómitos de la anorexia nerviosa causan hipocloremia.", "preguntas": ["2016-043"], "nota": ""},
-    {"texto": "Retraso del crecimiento, intolerancia al ejercicio, hepatomegalia y debilidad sugieren glucogenosis tipo III.", "preguntas": ["2023-174"], "nota": ""}
+    {
+     "texto": "El síndrome de realimentación cursa con hipofosforemia e hipopotasemia.",
+     "preguntas": [
+      "2019-092",
+      "2013-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La obesidad no mórbida no es factor de riesgo de síndrome de realimentación.",
+     "preguntas": [
+      "2013-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cirugía bariátrica logra más pérdida de peso y mejora de comorbilidades que los fármacos en obesidad grave.",
+     "preguntas": [
+      "2026-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En DM2 con obesidad grave la mejor opción para la obesidad es la semaglutida.",
+     "preguntas": [
+      "2023-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El orlistat es una opción farmacológica para la obesidad.",
+     "preguntas": [
+      "2013-065"
+     ],
+     "nota": "Respuesta de 2013, anterior a los arGLP1 para obesidad."
+    },
+    {
+     "texto": "Pérdida de peso importante con baja ingesta indica desnutrición grave aunque el IMC sea alto.",
+     "preguntas": [
+      "2023-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El íleo paralítico prolongado obliga a usar nutrición parenteral.",
+     "preguntas": [
+      "2016-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipomagnesemia grave se corrige primero, antes que el potasio y el calcio.",
+     "preguntas": [
+      "2014-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un gramo de grasa aporta 9 kcal.",
+     "preguntas": [
+      "2019-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los vómitos de la anorexia nerviosa causan hipocloremia.",
+     "preguntas": [
+      "2016-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Retraso del crecimiento, intolerancia al ejercicio, hepatomegalia y debilidad sugieren glucogenosis tipo III.",
+     "preguntas": [
+      "2023-174"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Síndrome de realimentación",
+     "puntos": [
+      "Aparece al reintroducir la nutrición en un paciente desnutrido.",
+      "La insulina mete fósforo, potasio y magnesio en la célula. Caen sus niveles en sangre.",
+      "La alteración típica es la hipofosforemia, con hipopotasemia e hipomagnesemia.",
+      "Riesgo alto: IMC muy bajo, pérdida de peso intensa, ayuno prolongado, alcoholismo y anorexia nerviosa.",
+      "La obesidad no mórbida no es factor de riesgo.",
+      "Se previene con aporte calórico inicial bajo, tiamina y control de electrolitos."
+     ]
+    },
+    {
+     "titulo": "Desnutrición y soporte",
+     "puntos": [
+      "Una pérdida de peso importante con baja ingesta indica desnutrición grave aunque el IMC sea alto.",
+      "La vía enteral es de elección si el intestino funciona.",
+      "La nutrición parenteral se reserva para intestino no funcionante, como el íleo paralítico prolongado.",
+      "La hipomagnesemia grave se corrige primero. Sin magnesio no se corrigen bien el potasio ni el calcio."
+     ]
+    },
+    {
+     "titulo": "Obesidad: tratamiento",
+     "puntos": [
+      "La base es la dieta, el ejercicio y el cambio de conducta.",
+      "Fármacos actuales: arGLP1 como semaglutida y liraglutida, tirzepatida, orlistat y naltrexona-bupropión.",
+      "El orlistat inhibe la lipasa intestinal. Fue la respuesta clásica antes de los arGLP1.",
+      "En DM2 con obesidad grave la mejor opción farmacológica es la semaglutida.",
+      "La cirugía bariátrica logra más pérdida de peso y mejora de comorbilidades que los fármacos en obesidad grave."
+     ]
+    },
+    {
+     "titulo": "Datos de nutrición y metabolismo",
+     "puntos": [
+      "Un gramo de grasa aporta 9 kcal. Proteínas e hidratos de carbono aportan 4 y el alcohol 7.",
+      "Los vómitos de la anorexia nerviosa causan hipocloremia, alcalosis metabólica e hipopotasemia.",
+      "La glucogenosis tipo III cursa con retraso del crecimiento, hepatomegalia, hipoglucemia y debilidad muscular."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La comisión de The Lancet de 2025 distingue obesidad clínica, con disfunción orgánica, y preclínica, con función normal, y desaconseja diagnosticar solo por IMC.",
+     "fuente": "Lancet Diabetes & Endocrinology Commission 2025 · Definición y criterios diagnósticos de obesidad clínica",
+     "url": "https://www.gla.ac.uk/news/headline_1138232_en.html",
+     "anio": 2025
+    },
+    {
+     "texto": "El ensayo SURMOUNT-5 de 2025 mostró en obesidad sin diabetes más pérdida de peso con tirzepatida que con semaglutida: 20,2 % frente a 13,7 %.",
+     "fuente": "NEJM 2025 · Ensayo SURMOUNT-5 (resumen del ACC)",
+     "url": "https://www.acc.org/latest-in-cardiology/journal-scans/2025/07/10/09/09/surmount-5",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Alteraciones típicas del síndrome de realimentación?",
+     "r": "Hipofosforemia e hipopotasemia."
+    },
+    {
+     "p": "¿Es la obesidad no mórbida factor de riesgo de realimentación?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué ión se corrige primero en la hipomagnesemia grave con hipopotasemia?",
+     "r": "El magnesio."
+    },
+    {
+     "p": "¿Cuántas kcal aporta un gramo de grasa?",
+     "r": "9 kcal."
+    },
+    {
+     "p": "Íleo paralítico prolongado: ¿tipo de nutrición?",
+     "r": "Parenteral."
+    },
+    {
+     "p": "¿Qué fármaco logró más pérdida de peso que la semaglutida en el ensayo SURMOUNT-5?",
+     "r": "La tirzepatida."
+    }
+   ]
   },
   {
    "id": "endocrino-16",
    "nombre": "Lípidos y síndrome metabólico",
    "resumen": "Dislipemias primarias y secundarias y criterios del síndrome metabólico. El MIR pregunta la hiperlipemia familiar combinada y las causas secundarias.",
    "hechos": [
-    {"texto": "Hiperlipemia mixta familiar con apoB alta y cardiopatía precoz sugiere hiperlipemia familiar combinada.", "preguntas": ["2019-089"], "nota": ""},
-    {"texto": "La colestasis causa hipercolesterolemia secundaria con xantomas.", "preguntas": ["2022-196"], "nota": ""},
-    {"texto": "El LDL alto no es criterio de síndrome metabólico.", "preguntas": ["2013-060"], "nota": ""},
-    {"texto": "Con hipertrigliceridemia grave el cHDL es un dato poco fiable.", "preguntas": ["2025-170"], "nota": ""},
-    {"texto": "Glucemia basal de 120 con HbA1c alta obliga a estudiar si hay DM2 antes de decidir tratamiento hipolipemiante.", "preguntas": ["2011-079"], "nota": "Criterio de 2011; las guías actuales valoran el riesgo de otra forma."}
+    {
+     "texto": "Hiperlipemia mixta familiar con apoB alta y cardiopatía precoz sugiere hiperlipemia familiar combinada.",
+     "preguntas": [
+      "2019-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La colestasis causa hipercolesterolemia secundaria con xantomas.",
+     "preguntas": [
+      "2022-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El LDL alto no es criterio de síndrome metabólico.",
+     "preguntas": [
+      "2013-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con hipertrigliceridemia grave el cHDL es un dato poco fiable.",
+     "preguntas": [
+      "2025-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Glucemia basal de 120 con HbA1c alta obliga a estudiar si hay DM2 antes de decidir tratamiento hipolipemiante.",
+     "preguntas": [
+      "2011-079"
+     ],
+     "nota": "Criterio de 2011; las guías actuales valoran el riesgo de otra forma."
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Dislipemias primarias",
+     "puntos": [
+      "La hiperlipemia familiar combinada es la dislipemia genética más frecuente.",
+      "Su fenotipo varía dentro de la familia: colesterol alto, triglicéridos altos o ambos.",
+      "Asocia apoB alta y cardiopatía isquémica precoz. No suele dar xantomas.",
+      "La hipercolesterolemia familiar da LDL muy alto, xantomas tendinosos y arco corneal precoz."
+     ]
+    },
+    {
+     "titulo": "Dislipemias secundarias",
+     "puntos": [
+      "Causas de hipercolesterolemia: hipotiroidismo, síndrome nefrótico y colestasis.",
+      "La colestasis causa hipercolesterolemia con xantomas.",
+      "Causas de hipertrigliceridemia: diabetes mal controlada, obesidad, alcohol, estrógenos y corticoides.",
+      "Antes de tratar una dislipemia se descartan las causas secundarias."
+     ]
+    },
+    {
+     "titulo": "Síndrome metabólico",
+     "puntos": [
+      "Se diagnostica con tres de cinco criterios.",
+      "Criterios: perímetro de cintura alto, triglicéridos de 150 o más, HDL bajo, PA de 130/85 o más y glucemia basal de 100 o más.",
+      "El LDL alto no es criterio de síndrome metabólico."
+     ]
+    },
+    {
+     "titulo": "Hipertrigliceridemia grave",
+     "puntos": [
+      "Con triglicéridos muy altos aumenta el riesgo de pancreatitis aguda.",
+      "Con hipertrigliceridemia grave el cHDL es un dato poco fiable.",
+      "La fórmula de Friedewald no es válida con triglicéridos de más de 400 mg/dl.",
+      "Los fibratos son el tratamiento base de la hipertrigliceridemia grave."
+     ]
+    },
+    {
+     "titulo": "Tratamiento y objetivos",
+     "puntos": [
+      "Las estatinas son la base del tratamiento hipolipemiante.",
+      "Si no se llega al objetivo se añade ezetimiba y después un inhibidor de PCSK9.",
+      "Las guías europeas fijan LDL menor de 55 mg/dl en muy alto riesgo y menor de 70 en alto riesgo.",
+      "Con glucemia basal de 120 y HbA1c alta se estudia primero si hay DM2, porque cambia el riesgo."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La actualización ESC/EAS de 2025 recomienda ácido bempedoico si no se toleran estatinas o como añadido en alto o muy alto riesgo.",
+     "fuente": "ESC/EAS 2025 · Actualización focalizada de la guía de dislipemias",
+     "url": "https://www.escardio.org/news/news-room/congress-news/2025-focused-update-dyslipidaemias/",
+     "anio": 2025
+    },
+    {
+     "texto": "Esa actualización propone considerar la Lp(a) mayor de 50 mg/dl para afinar el riesgo y usar SCORE2 y SCORE2-OP entre 40 y 89 años.",
+     "fuente": "ESC/EAS 2025 · Actualización focalizada de la guía de dislipemias",
+     "url": "https://www.escardio.org/news/news-room/congress-news/2025-focused-update-dyslipidaemias/",
+     "anio": 2025
+    },
+    {
+     "texto": "También desaconseja suplementos dietéticos sin eficacia demostrada para bajar el LDL.",
+     "fuente": "ESC/EAS 2025 · Actualización focalizada de la guía de dislipemias",
+     "url": "https://www.escardio.org/news/news-room/congress-news/2025-focused-update-dyslipidaemias/",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Hiperlipemia mixta familiar con apoB alta y cardiopatía precoz: ¿diagnóstico?",
+     "r": "Hiperlipemia familiar combinada."
+    },
+    {
+     "p": "¿Qué hepatopatía causa hipercolesterolemia con xantomas?",
+     "r": "La colestasis."
+    },
+    {
+     "p": "¿Es el LDL alto criterio de síndrome metabólico?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué dato lipídico es poco fiable con hipertrigliceridemia grave?",
+     "r": "El cHDL."
+    },
+    {
+     "p": "¿Objetivo de LDL en muy alto riesgo según las guías europeas?",
+     "r": "Menos de 55 mg/dl."
+    },
+    {
+     "p": "¿Qué fármaco recomienda la ESC/EAS 2025 en intolerancia a estatinas?",
+     "r": "El ácido bempedoico."
+    }
+   ]
   }
  ],
  "asignacion": {
-  "2009-065": "endocrino-03", "2009-066": "endocrino-03", "2009-067": "endocrino-05", "2009-068": "endocrino-07",
-  "2009-069": "endocrino-06", "2009-071": "endocrino-11", "2009-072": "endocrino-10", "2009-074": "endocrino-09",
-  "2009-188": "endocrino-04", "2009-254": "endocrino-12",
-  "2010-004": "endocrino-11", "2010-019": "endocrino-03", "2010-020": "endocrino-03", "2010-071": "endocrino-05",
-  "2010-072": "endocrino-07", "2010-073": "endocrino-01", "2010-074": "endocrino-12", "2010-075": "endocrino-11",
-  "2010-077": "endocrino-09", "2010-134": "endocrino-07",
-  "2011-018": "endocrino-09", "2011-070": "endocrino-01", "2011-071": "endocrino-05", "2011-072": "endocrino-06",
-  "2011-073": "endocrino-12", "2011-074": "endocrino-12", "2011-075": "endocrino-14", "2011-076": "endocrino-01",
-  "2011-079": "endocrino-16", "2011-159": "endocrino-14",
-  "2012-020": "endocrino-01", "2012-083": "endocrino-04", "2012-084": "endocrino-06", "2012-085": "endocrino-12",
-  "2012-086": "endocrino-12", "2012-090": "endocrino-09", "2012-138": "endocrino-13",
-  "2013-032": "endocrino-09", "2013-049": "endocrino-14", "2013-058": "endocrino-12", "2013-059": "endocrino-12",
-  "2013-060": "endocrino-16", "2013-062": "endocrino-01", "2013-063": "endocrino-14", "2013-064": "endocrino-15",
-  "2013-065": "endocrino-15", "2013-066": "endocrino-09", "2013-067": "endocrino-06", "2013-068": "endocrino-05",
+  "2009-065": "endocrino-03",
+  "2009-066": "endocrino-03",
+  "2009-067": "endocrino-05",
+  "2009-068": "endocrino-07",
+  "2009-069": "endocrino-06",
+  "2009-071": "endocrino-11",
+  "2009-072": "endocrino-10",
+  "2009-074": "endocrino-09",
+  "2009-188": "endocrino-04",
+  "2009-254": "endocrino-12",
+  "2010-004": "endocrino-11",
+  "2010-019": "endocrino-03",
+  "2010-020": "endocrino-03",
+  "2010-071": "endocrino-05",
+  "2010-072": "endocrino-07",
+  "2010-073": "endocrino-01",
+  "2010-074": "endocrino-12",
+  "2010-075": "endocrino-11",
+  "2010-077": "endocrino-09",
+  "2010-134": "endocrino-07",
+  "2011-018": "endocrino-09",
+  "2011-070": "endocrino-01",
+  "2011-071": "endocrino-05",
+  "2011-072": "endocrino-06",
+  "2011-073": "endocrino-12",
+  "2011-074": "endocrino-12",
+  "2011-075": "endocrino-14",
+  "2011-076": "endocrino-01",
+  "2011-079": "endocrino-16",
+  "2011-159": "endocrino-14",
+  "2012-020": "endocrino-01",
+  "2012-083": "endocrino-04",
+  "2012-084": "endocrino-06",
+  "2012-085": "endocrino-12",
+  "2012-086": "endocrino-12",
+  "2012-090": "endocrino-09",
+  "2012-138": "endocrino-13",
+  "2013-032": "endocrino-09",
+  "2013-049": "endocrino-14",
+  "2013-058": "endocrino-12",
+  "2013-059": "endocrino-12",
+  "2013-060": "endocrino-16",
+  "2013-062": "endocrino-01",
+  "2013-063": "endocrino-14",
+  "2013-064": "endocrino-15",
+  "2013-065": "endocrino-15",
+  "2013-066": "endocrino-09",
+  "2013-067": "endocrino-06",
+  "2013-068": "endocrino-05",
   "2013-104": "endocrino-09",
-  "2014-017": "endocrino-04", "2014-095": "endocrino-11", "2014-096": "endocrino-11", "2014-098": "endocrino-01",
-  "2014-099": "endocrino-14", "2014-100": "endocrino-15", "2014-101": "endocrino-09", "2014-102": "endocrino-06",
+  "2014-017": "endocrino-04",
+  "2014-095": "endocrino-11",
+  "2014-096": "endocrino-11",
+  "2014-098": "endocrino-01",
+  "2014-099": "endocrino-14",
+  "2014-100": "endocrino-15",
+  "2014-101": "endocrino-09",
+  "2014-102": "endocrino-06",
   "2014-176": "endocrino-08",
-  "2015-086": "endocrino-14", "2015-087": "endocrino-11", "2015-088": "endocrino-11", "2015-090": "endocrino-13",
-  "2015-091": "endocrino-02", "2015-094": "endocrino-09", "2015-095": "endocrino-07", "2015-096": "endocrino-03",
-  "2015-097": "endocrino-04", "2015-173": "endocrino-10", "2015-204": "endocrino-05", "2015-231": "endocrino-14",
-  "2016-039": "endocrino-10", "2016-043": "endocrino-15", "2016-081": "endocrino-03", "2016-082": "endocrino-12",
-  "2016-083": "endocrino-11", "2016-084": "endocrino-11", "2016-085": "endocrino-13", "2016-086": "endocrino-01",
-  "2016-087": "endocrino-15", "2016-088": "endocrino-09", "2016-089": "endocrino-08", "2016-090": "endocrino-05",
-  "2016-109": "endocrino-02", "2016-168": "endocrino-13", "2016-229": "endocrino-09",
-  "2017-014": "endocrino-06", "2017-015": "endocrino-03", "2017-086": "endocrino-03", "2017-087": "endocrino-10",
-  "2017-088": "endocrino-12", "2017-090": "endocrino-01", "2017-091": "endocrino-14", "2017-164": "endocrino-13",
-  "2017-178": "endocrino-04", "2017-195": "endocrino-09", "2017-228": "endocrino-09",
-  "2018-007": "endocrino-08", "2018-008": "endocrino-03", "2018-088": "endocrino-06", "2018-089": "endocrino-11",
-  "2018-091": "endocrino-13", "2018-092": "endocrino-02", "2018-095": "endocrino-09",
-  "2019-017": "endocrino-04", "2019-047": "endocrino-15", "2019-087": "endocrino-09", "2019-088": "endocrino-11",
-  "2019-089": "endocrino-16", "2019-090": "endocrino-13", "2019-091": "endocrino-01", "2019-092": "endocrino-15",
-  "2019-093": "endocrino-09", "2019-094": "endocrino-08", "2019-179": "endocrino-13",
-  "2020-078": "endocrino-04", "2020-079": "endocrino-04", "2020-080": "endocrino-13", "2020-101": "endocrino-01",
-  "2020-102": "endocrino-12", "2020-163": "endocrino-11",
-  "2021-012": "endocrino-03", "2021-025": "endocrino-08", "2021-116": "endocrino-09", "2021-160": "endocrino-02",
-  "2021-161": "endocrino-07", "2021-162": "endocrino-06", "2021-163": "endocrino-01", "2021-164": "endocrino-11",
+  "2015-086": "endocrino-14",
+  "2015-087": "endocrino-11",
+  "2015-088": "endocrino-11",
+  "2015-090": "endocrino-13",
+  "2015-091": "endocrino-02",
+  "2015-094": "endocrino-09",
+  "2015-095": "endocrino-07",
+  "2015-096": "endocrino-03",
+  "2015-097": "endocrino-04",
+  "2015-173": "endocrino-10",
+  "2015-204": "endocrino-05",
+  "2015-231": "endocrino-14",
+  "2016-039": "endocrino-10",
+  "2016-043": "endocrino-15",
+  "2016-081": "endocrino-03",
+  "2016-082": "endocrino-12",
+  "2016-083": "endocrino-11",
+  "2016-084": "endocrino-11",
+  "2016-085": "endocrino-13",
+  "2016-086": "endocrino-01",
+  "2016-087": "endocrino-15",
+  "2016-088": "endocrino-09",
+  "2016-089": "endocrino-08",
+  "2016-090": "endocrino-05",
+  "2016-109": "endocrino-02",
+  "2016-168": "endocrino-13",
+  "2016-229": "endocrino-09",
+  "2017-014": "endocrino-06",
+  "2017-015": "endocrino-03",
+  "2017-086": "endocrino-03",
+  "2017-087": "endocrino-10",
+  "2017-088": "endocrino-12",
+  "2017-090": "endocrino-01",
+  "2017-091": "endocrino-14",
+  "2017-164": "endocrino-13",
+  "2017-178": "endocrino-04",
+  "2017-195": "endocrino-09",
+  "2017-228": "endocrino-09",
+  "2018-007": "endocrino-08",
+  "2018-008": "endocrino-03",
+  "2018-088": "endocrino-06",
+  "2018-089": "endocrino-11",
+  "2018-091": "endocrino-13",
+  "2018-092": "endocrino-02",
+  "2018-095": "endocrino-09",
+  "2019-017": "endocrino-04",
+  "2019-047": "endocrino-15",
+  "2019-087": "endocrino-09",
+  "2019-088": "endocrino-11",
+  "2019-089": "endocrino-16",
+  "2019-090": "endocrino-13",
+  "2019-091": "endocrino-01",
+  "2019-092": "endocrino-15",
+  "2019-093": "endocrino-09",
+  "2019-094": "endocrino-08",
+  "2019-179": "endocrino-13",
+  "2020-078": "endocrino-04",
+  "2020-079": "endocrino-04",
+  "2020-080": "endocrino-13",
+  "2020-101": "endocrino-01",
+  "2020-102": "endocrino-12",
+  "2020-163": "endocrino-11",
+  "2021-012": "endocrino-03",
+  "2021-025": "endocrino-08",
+  "2021-116": "endocrino-09",
+  "2021-160": "endocrino-02",
+  "2021-161": "endocrino-07",
+  "2021-162": "endocrino-06",
+  "2021-163": "endocrino-01",
+  "2021-164": "endocrino-11",
   "2021-165": "endocrino-11",
-  "2022-050": "endocrino-11", "2022-121": "endocrino-09", "2022-146": "endocrino-14", "2022-168": "endocrino-10",
-  "2022-169": "endocrino-14", "2022-170": "endocrino-02", "2022-171": "endocrino-07", "2022-172": "endocrino-13",
-  "2022-173": "endocrino-03", "2022-192": "endocrino-11", "2022-196": "endocrino-16",
-  "2023-157": "endocrino-13", "2023-158": "endocrino-01", "2023-159": "endocrino-15", "2023-160": "endocrino-03",
-  "2023-161": "endocrino-15", "2023-162": "endocrino-05", "2023-174": "endocrino-15", "2023-193": "endocrino-11",
-  "2023-194": "endocrino-11", "2023-203": "endocrino-14",
-  "2024-027": "endocrino-10", "2024-163": "endocrino-05", "2024-164": "endocrino-03", "2024-165": "endocrino-03",
-  "2024-188": "endocrino-11", "2024-190": "endocrino-11", "2024-201": "endocrino-12",
-  "2025-064": "endocrino-04", "2025-123": "endocrino-05", "2025-153": "endocrino-10", "2025-154": "endocrino-01",
-  "2025-156": "endocrino-07", "2025-157": "endocrino-09", "2025-158": "endocrino-03", "2025-159": "endocrino-08",
-  "2025-170": "endocrino-16", "2025-184": "endocrino-11", "2025-188": "endocrino-11",
-  "2026-112": "endocrino-11", "2026-185": "endocrino-08", "2026-186": "endocrino-15", "2026-187": "endocrino-11",
-  "2026-188": "endocrino-10", "2026-189": "endocrino-10"
+  "2022-050": "endocrino-11",
+  "2022-121": "endocrino-09",
+  "2022-146": "endocrino-14",
+  "2022-168": "endocrino-10",
+  "2022-169": "endocrino-14",
+  "2022-170": "endocrino-02",
+  "2022-171": "endocrino-07",
+  "2022-172": "endocrino-13",
+  "2022-173": "endocrino-03",
+  "2022-192": "endocrino-11",
+  "2022-196": "endocrino-16",
+  "2023-157": "endocrino-13",
+  "2023-158": "endocrino-01",
+  "2023-159": "endocrino-15",
+  "2023-160": "endocrino-03",
+  "2023-161": "endocrino-15",
+  "2023-162": "endocrino-05",
+  "2023-174": "endocrino-15",
+  "2023-193": "endocrino-11",
+  "2023-194": "endocrino-11",
+  "2023-203": "endocrino-14",
+  "2024-027": "endocrino-10",
+  "2024-163": "endocrino-05",
+  "2024-164": "endocrino-03",
+  "2024-165": "endocrino-03",
+  "2024-188": "endocrino-11",
+  "2024-190": "endocrino-11",
+  "2024-201": "endocrino-12",
+  "2025-064": "endocrino-04",
+  "2025-123": "endocrino-05",
+  "2025-153": "endocrino-10",
+  "2025-154": "endocrino-01",
+  "2025-156": "endocrino-07",
+  "2025-157": "endocrino-09",
+  "2025-158": "endocrino-03",
+  "2025-159": "endocrino-08",
+  "2025-170": "endocrino-16",
+  "2025-184": "endocrino-11",
+  "2025-188": "endocrino-11",
+  "2026-112": "endocrino-11",
+  "2026-185": "endocrino-08",
+  "2026-186": "endocrino-15",
+  "2026-187": "endocrino-11",
+  "2026-188": "endocrino-10",
+  "2026-189": "endocrino-10"
  }
 }
