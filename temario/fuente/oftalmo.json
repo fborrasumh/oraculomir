@@ -6,117 +6,1032 @@
    "nombre": "Párpados, órbita, conjuntiva y córnea",
    "resumen": "Conjuntivitis, ojo seco, queratitis, causticaciones, fracturas orbitarias y tumores palpebrales. El MIR pregunta sobre todo la queratitis herpética dendrítica y la fractura del suelo orbitario.",
    "hechos": [
-    {"texto": "Una úlcera corneal dendrítica con fluoresceína indica queratitis herpética.", "preguntas": ["2009-149", "2012-168"], "nota": ""},
-    {"texto": "Un traumatismo orbitario puede romper el suelo de la órbita. Cursa con diplopia y enoftalmos.", "preguntas": ["2016-207", "2018-199"], "nota": ""},
-    {"texto": "En la fractura del suelo orbitario se atrapa el recto inferior y se limita la mirada superior.", "preguntas": ["2016-207"], "nota": ""},
-    {"texto": "Ante una causticación ocular se lava de inmediato con suero o agua 15 a 30 minutos, sin anamnesis ni exploración previas.", "preguntas": ["2009-148"], "nota": ""},
-    {"texto": "Arenilla y quemazón bilateral que empeoran con el viento y el aire acondicionado indican queratoconjuntivitis seca.", "preguntas": ["2023-062"], "nota": ""},
-    {"texto": "La conjuntivitis alérgica no da adenopatía preauricular. La adenovírica, la de Chlamydia y el síndrome de Parinaud sí la dan.", "preguntas": ["2022-063"], "nota": ""},
-    {"texto": "Edema palpebral, quemosis, lagrimeo y picor bilateral tras un colirio indican reacción alérgica. Se trata con colirio antihistamínico o corticoide suave.", "preguntas": ["2025-052"], "nota": ""},
-    {"texto": "La uveítis anterior aguda no produce conjuntivitis papilar crónica. La blefaritis, las lentes de contacto y la vernal sí la producen.", "preguntas": ["2013-147"], "nota": ""},
-    {"texto": "La diabetes no deja depósitos corneales. La hipercalcemia, la gota, la cistinosis y la enfermedad de Fabry sí los dejan.", "preguntas": ["2011-134"], "nota": ""},
-    {"texto": "Una lesión ulcerada del párpado inferior en un anciano sugiere carcinoma basocelular.", "preguntas": ["2024-023"], "nota": ""}
+    {
+     "texto": "Una úlcera corneal dendrítica con fluoresceína indica queratitis herpética.",
+     "preguntas": [
+      "2009-149",
+      "2012-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un traumatismo orbitario puede romper el suelo de la órbita. Cursa con diplopia y enoftalmos.",
+     "preguntas": [
+      "2016-207",
+      "2018-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fractura del suelo orbitario se atrapa el recto inferior y se limita la mirada superior.",
+     "preguntas": [
+      "2016-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante una causticación ocular se lava de inmediato con suero o agua 15 a 30 minutos, sin anamnesis ni exploración previas.",
+     "preguntas": [
+      "2009-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Arenilla y quemazón bilateral que empeoran con el viento y el aire acondicionado indican queratoconjuntivitis seca.",
+     "preguntas": [
+      "2023-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conjuntivitis alérgica no da adenopatía preauricular. La adenovírica, la de Chlamydia y el síndrome de Parinaud sí la dan.",
+     "preguntas": [
+      "2022-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Edema palpebral, quemosis, lagrimeo y picor bilateral tras un colirio indican reacción alérgica. Se trata con colirio antihistamínico o corticoide suave.",
+     "preguntas": [
+      "2025-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La uveítis anterior aguda no produce conjuntivitis papilar crónica. La blefaritis, las lentes de contacto y la vernal sí la producen.",
+     "preguntas": [
+      "2013-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diabetes no deja depósitos corneales. La hipercalcemia, la gota, la cistinosis y la enfermedad de Fabry sí los dejan.",
+     "preguntas": [
+      "2011-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una lesión ulcerada del párpado inferior en un anciano sugiere carcinoma basocelular.",
+     "preguntas": [
+      "2024-023"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Conjuntivitis: folículos, papilas y ganglio",
+     "puntos": [
+      "La conjuntivitis da ojo rojo superficial, con secreción y sin baja visual ni dolor intenso.",
+      "Los folículos son agregados linfoides. Sugieren virus o Chlamydia.",
+      "Las papilas tienen un eje vascular central. Aparecen en alergia, blefaritis, lentes de contacto y conjuntivitis vernal.",
+      "La uveítis anterior aguda no produce papilas: es una inflamación intraocular, no conjuntival.",
+      "La adenopatía preauricular aparece en la adenovírica, en la de inclusión por Chlamydia y en el síndrome oculoglandular de Parinaud. La alérgica no la da.",
+      "La reacción alérgica a un colirio da edema palpebral, quemosis, lagrimeo y picor. Se retira el colirio y se pauta antihistamínico o corticoide suave."
+     ]
+    },
+    {
+     "titulo": "Ojo seco",
+     "puntos": [
+      "La queratoconjuntivitis seca da arenilla, quemazón y sensación de cuerpo extraño bilaterales.",
+      "Los síntomas empeoran con viento, aire acondicionado, pantallas y al final del día.",
+      "Se valora con el test de Schirmer, el tiempo de rotura lagrimal y la tinción con fluoresceína.",
+      "Se asocia a la edad, al síndrome de Sjögren y a la disfunción de las glándulas de Meibomio.",
+      "El tratamiento base son las lágrimas artificiales. En casos inflamatorios se añade ciclosporina tópica."
+     ]
+    },
+    {
+     "titulo": "Queratitis herpética",
+     "puntos": [
+      "El VHS-1 produce una úlcera epitelial dendrítica que tiñe con fluoresceína.",
+      "La queratitis epitelial se trata con antivíricos tópicos u orales, como aciclovir o ganciclovir.",
+      "Los corticoides tópicos están contraindicados en la forma epitelial porque la empeoran.",
+      "En la queratitis estromal sí se usan corticoides, siempre con cobertura antivírica."
+     ]
+    },
+    {
+     "titulo": "Causticaciones y fractura orbitaria",
+     "puntos": [
+      "Ante una causticación se lava primero con suero o agua durante 15 a 30 minutos. La anamnesis y la exploración esperan.",
+      "Los álcalis son más graves que los ácidos porque saponifican las grasas y penetran en el ojo.",
+      "Un golpe sobre el globo eleva la presión orbitaria y rompe el suelo de la órbita hacia el seno maxilar.",
+      "El recto inferior queda atrapado y limita la mirada hacia arriba. Hay diplopía vertical y enoftalmos.",
+      "La hipoestesia infraorbitaria indica afectación del nervio infraorbitario. La TC confirma la fractura."
+     ]
+    },
+    {
+     "titulo": "Depósitos corneales y tumores palpebrales",
+     "puntos": [
+      "La hipercalcemia produce queratopatía en banda. La cistinosis deja cristales y la gota, uratos.",
+      "La enfermedad de Fabry y la amiodarona dan córnea verticilata. La enfermedad de Wilson deja el anillo de Kayser-Fleischer.",
+      "La diabetes no produce depósitos corneales.",
+      "El carcinoma basocelular es el tumor maligno palpebral más frecuente. Asienta en el párpado inferior y el canto interno del anciano."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El informe TFOS DEWS III define el ojo seco como enfermedad multifactorial sintomática. Hay pérdida de la homeostasis de la película lagrimal o de la superficie ocular.",
+     "fuente": "TFOS 2025 · TFOS DEWS III, resumen ejecutivo",
+     "url": "https://publications.aston.ac.uk/id/eprint/48154/1/tfos_dews_executive_summary.pdf",
+     "anio": 2025
+    },
+    {
+     "texto": "Para el diagnóstico pide síntomas con el cuestionario OSDI-6 y al menos un signo. Valen la rotura lagrimal no invasiva menor de 10 s, la hiperosmolaridad o la tinción.",
+     "fuente": "TFOS 2025 · TFOS DEWS III, resumen ejecutivo",
+     "url": "https://publications.aston.ac.uk/id/eprint/48154/1/tfos_dews_executive_summary.pdf",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué indica una úlcera corneal dendrítica que tiñe con fluoresceína?",
+     "r": "Queratitis herpética epitelial."
+    },
+    {
+     "p": "¿Qué fármaco está contraindicado en la queratitis herpética epitelial?",
+     "r": "Los corticoides tópicos."
+    },
+    {
+     "p": "¿Qué músculo se atrapa en la fractura del suelo orbitario?",
+     "r": "El recto inferior. Limita la mirada hacia arriba y da diplopía."
+    },
+    {
+     "p": "¿Qué se hace primero ante una causticación ocular?",
+     "r": "Lavado inmediato con suero o agua 15-30 minutos, antes de explorar."
+    },
+    {
+     "p": "¿Qué conjuntivitis no da adenopatía preauricular?",
+     "r": "La alérgica."
+    },
+    {
+     "p": "¿Qué cuestionario de síntomas recomienda TFOS DEWS III?",
+     "r": "El OSDI-6."
+    }
+   ]
   },
   {
    "id": "oftalmo-02",
    "nombre": "Refracción, cristalino y glaucoma",
    "resumen": "Defectos refractivos, catarata y glaucoma de ángulo abierto, cerrado y de tensión normal. El MIR pregunta el glaucoma agudo y el tratamiento del glaucoma crónico.",
    "hechos": [
-    {"texto": "Un hipermétrope con dolor ocular, cefalea y visión borrosa en penumbra sugiere glaucoma por cierre angular primario.", "preguntas": ["2022-064"], "nota": ""},
-    {"texto": "Un colirio midriático de tapón rojo puede desencadenar un glaucoma agudo: dolor intenso, ojo rojo y baja visual brusca.", "preguntas": ["2019-173"], "nota": ""},
-    {"texto": "Los análogos de prostaglandinas son la primera elección hipotensora en el glaucoma primario de ángulo abierto.", "preguntas": ["2018-200"], "nota": ""},
-    {"texto": "La hipermetropía no es factor de riesgo de glaucoma de ángulo abierto. La raza negra y los antecedentes familiares sí lo son.", "preguntas": ["2021-061"], "nota": ""},
-    {"texto": "Un ángulo cerrado en la gonioscopia descarta el glaucoma de tensión normal.", "preguntas": ["2026-106"], "nota": ""},
-    {"texto": "Si la agudeza visual mejora con agujero estenopeico, se hace un estudio refractivo.", "preguntas": ["2024-059"], "nota": ""},
-    {"texto": "Pérdida visual meses o años después de la cirugía de catarata indica opacificación de la cápsula posterior.", "preguntas": ["2015-234"], "nota": ""},
-    {"texto": "Los alfabloqueantes como la tamsulosina causan complicaciones durante la cirugía de catarata.", "preguntas": ["2025-053"], "nota": ""}
+    {
+     "texto": "Un hipermétrope con dolor ocular, cefalea y visión borrosa en penumbra sugiere glaucoma por cierre angular primario.",
+     "preguntas": [
+      "2022-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un colirio midriático de tapón rojo puede desencadenar un glaucoma agudo: dolor intenso, ojo rojo y baja visual brusca.",
+     "preguntas": [
+      "2019-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los análogos de prostaglandinas son la primera elección hipotensora en el glaucoma primario de ángulo abierto.",
+     "preguntas": [
+      "2018-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipermetropía no es factor de riesgo de glaucoma de ángulo abierto. La raza negra y los antecedentes familiares sí lo son.",
+     "preguntas": [
+      "2021-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un ángulo cerrado en la gonioscopia descarta el glaucoma de tensión normal.",
+     "preguntas": [
+      "2026-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la agudeza visual mejora con agujero estenopeico, se hace un estudio refractivo.",
+     "preguntas": [
+      "2024-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pérdida visual meses o años después de la cirugía de catarata indica opacificación de la cápsula posterior.",
+     "preguntas": [
+      "2015-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los alfabloqueantes como la tamsulosina causan complicaciones durante la cirugía de catarata.",
+     "preguntas": [
+      "2025-053"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Defectos de refracción",
+     "puntos": [
+      "Si la agudeza visual mejora con el agujero estenopeico, la causa es refractiva. Se hace un estudio de refracción.",
+      "El ojo hipermétrope es corto y enfoca detrás de la retina. Tiene la cámara anterior estrecha.",
+      "El ojo miope es largo y enfoca delante de la retina. Tiene más riesgo de desprendimiento de retina.",
+      "La presbicia es la pérdida de acomodación con la edad. Empieza hacia los 40-45 años."
+     ]
+    },
+    {
+     "titulo": "Glaucoma por cierre angular",
+     "puntos": [
+      "En el hipermétrope, el iris dilatado cierra un ángulo estrecho y bloquea la salida del humor acuoso.",
+      "La penumbra y los midriáticos de tapón rojo desencadenan la crisis.",
+      "La crisis da dolor intenso, ojo rojo, baja visual brusca, halos, náuseas y vómitos.",
+      "La córnea está edematosa, la pupila en midriasis media arreactiva y la PIO muy alta.",
+      "Se baja la PIO con acetazolamida, manitol y colirios hipotensores. Después se usa pilocarpina.",
+      "El tratamiento definitivo es la iridotomía láser en ambos ojos."
+     ]
+    },
+    {
+     "titulo": "Glaucoma primario de ángulo abierto",
+     "puntos": [
+      "Es una neuropatía óptica progresiva con aumento de la excavación papilar y pérdida de campo visual.",
+      "Es asintomático hasta fases avanzadas. Por eso se detecta con cribado.",
+      "Los factores de riesgo son la PIO alta, la edad, la raza negra, los antecedentes familiares y la miopía. La hipermetropía no lo es.",
+      "Los análogos de prostaglandinas son la primera elección. Aumentan la salida uveoescleral.",
+      "Oscurecen el iris y alargan las pestañas. Los betabloqueantes tópicos se evitan en asma y bradicardia."
+     ]
+    },
+    {
+     "titulo": "Glaucoma de tensión normal",
+     "puntos": [
+      "Hay daño glaucomatoso del nervio óptico con PIO dentro de valores normales.",
+      "El ángulo debe estar abierto. Un ángulo cerrado en la gonioscopia lo descarta.",
+      "Se trata bajando la PIO, igual que el glaucoma de ángulo abierto."
+     ]
+    },
+    {
+     "titulo": "Catarata y su cirugía",
+     "puntos": [
+      "La catarata es la principal causa de ceguera reversible en el mundo. La mayoría es senil.",
+      "Los corticoides y la diabetes favorecen la catarata subcapsular posterior.",
+      "La tamsulosina y otros alfabloqueantes causan el síndrome del iris flácido intraoperatorio. La pupila se dilata mal y el iris prolapsa.",
+      "La opacificación de la cápsula posterior es la complicación tardía más frecuente. Se trata con capsulotomía láser Nd:YAG.",
+      "Dolor y baja visual pocos días después de operar sugieren endoftalmitis aguda."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "En el ensayo LiGHT, la trabeculoplastia láser selectiva inicial mantuvo la PIO en objetivo sin tratamiento en un 70 % de ojos a 6 años.",
+     "fuente": "Gazzard et al. 2022 · LiGHT trial, resultados a 6 años (Ophthalmology)",
+     "url": "https://discovery-pp.ucl.ac.uk/id/eprint/10156203",
+     "anio": 2022
+    },
+    {
+     "texto": "Frente a los colirios iniciales, el láser se asoció a menos progresión y a menos trabeculectomías y cirugías de catarata.",
+     "fuente": "Gazzard et al. 2022 · LiGHT trial, resultados a 6 años (Ophthalmology)",
+     "url": "https://discovery-pp.ucl.ac.uk/id/eprint/10156203",
+     "anio": 2022
+    },
+    {
+     "texto": "La EMA autorizó en 2025 un colirio de atropina, Ryjunea, para frenar la progresión de la miopía en niños desde 3 años.",
+     "fuente": "EMA 2025 · EPAR de Ryjunea",
+     "url": "https://www.ema.europa.eu/es/medicines/human/EPAR/ryjunea",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué refracción predispone al glaucoma por cierre angular?",
+     "r": "La hipermetropía, por ojo corto y cámara anterior estrecha."
+    },
+    {
+     "p": "¿Qué colirio es de primera elección en el glaucoma de ángulo abierto?",
+     "r": "Un análogo de prostaglandinas, como latanoprost."
+    },
+    {
+     "p": "¿Qué descarta un ángulo cerrado en la gonioscopia?",
+     "r": "El glaucoma de tensión normal."
+    },
+    {
+     "p": "¿Qué complicación quirúrgica produce la tamsulosina?",
+     "r": "El síndrome del iris flácido intraoperatorio en la cirugía de catarata."
+    },
+    {
+     "p": "¿Cómo se trata la opacificación de la cápsula posterior?",
+     "r": "Con capsulotomía láser Nd:YAG."
+    },
+    {
+     "p": "¿Qué mostró el ensayo LiGHT a 6 años?",
+     "r": "La trabeculoplastia láser inicial controla la PIO sin colirios en unos 70 % de ojos."
+    }
+   ]
   },
   {
    "id": "oftalmo-03",
    "nombre": "Uveítis",
    "resumen": "Uveítis anterior, intermedia y posterior infecciosa, con sus asociaciones sistémicas. El MIR pregunta el diagnóstico y tratamiento de la uveítis anterior aguda.",
    "hechos": [
-    {"texto": "Ojo rojo doloroso con baja visual y PIO baja, sobre todo con HLA-B27, sugiere uveítis anterior aguda.", "preguntas": ["2012-025", "2018-028"], "nota": ""},
-    {"texto": "La uveítis anterior se trata con corticoides tópicos y midriáticos como la atropina.", "preguntas": ["2012-026", "2011-135"], "nota": ""},
-    {"texto": "La uveítis intermedia o pars planitis muestra bolas o bancos de nieve en el vítreo inferior. Se asocia a esclerosis múltiple.", "preguntas": ["2013-145", "2026-204"], "nota": ""},
-    {"texto": "La retinitis por CMV aparece en VIH avanzado con CD4 menores de 100.", "preguntas": ["2009-129", "2017-027"], "nota": ""},
-    {"texto": "La enfermedad de Marfan no causa uveítis. La sarcoidosis, la AIJ, el Behçet y la esclerosis múltiple sí.", "preguntas": ["2015-147"], "nota": ""},
-    {"texto": "La coriorretinopatía central serosa no da ojo rojo doloroso con fotofobia.", "preguntas": ["2015-148"], "nota": ""},
-    {"texto": "Antecedente herpético con PIO alta, turbidez de cámara anterior y fluoresceína negativa sugiere uveítis hipertensiva.", "preguntas": ["2024-058"], "nota": ""}
+    {
+     "texto": "Ojo rojo doloroso con baja visual y PIO baja, sobre todo con HLA-B27, sugiere uveítis anterior aguda.",
+     "preguntas": [
+      "2012-025",
+      "2018-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La uveítis anterior se trata con corticoides tópicos y midriáticos como la atropina.",
+     "preguntas": [
+      "2012-026",
+      "2011-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La uveítis intermedia o pars planitis muestra bolas o bancos de nieve en el vítreo inferior. Se asocia a esclerosis múltiple.",
+     "preguntas": [
+      "2013-145",
+      "2026-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La retinitis por CMV aparece en VIH avanzado con CD4 menores de 100.",
+     "preguntas": [
+      "2009-129",
+      "2017-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Marfan no causa uveítis. La sarcoidosis, la AIJ, el Behçet y la esclerosis múltiple sí.",
+     "preguntas": [
+      "2015-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coriorretinopatía central serosa no da ojo rojo doloroso con fotofobia.",
+     "preguntas": [
+      "2015-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Antecedente herpético con PIO alta, turbidez de cámara anterior y fluoresceína negativa sugiere uveítis hipertensiva.",
+     "preguntas": [
+      "2024-058"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clasificación",
+     "puntos": [
+      "La uveítis se clasifica por su localización: anterior, intermedia, posterior o panuveítis.",
+      "La anterior es la más frecuente. La causa más frecuente de uveítis posterior es la toxoplasmosis.",
+      "Puede ser infecciosa o no infecciosa. Antes de inmunosuprimir hay que descartar infección."
+     ]
+    },
+    {
+     "titulo": "Uveítis anterior aguda",
+     "puntos": [
+      "Da ojo rojo doloroso, fotofobia, miosis y baja visual.",
+      "La inyección es ciliar o periquerática. Hay Tyndall y precipitados queráticos.",
+      "La PIO suele estar baja porque el cuerpo ciliar inflamado produce menos humor acuoso.",
+      "La forma HLA-B27 es aguda, unilateral, recurrente y alternante. Se asocia a espondilitis anquilosante.",
+      "En la AIJ es crónica, bilateral y con ojo blanco. Por eso se hace cribado con lámpara de hendidura."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "La base son los corticoides tópicos.",
+      "Se añaden ciclopléjicos o midriáticos como la atropina.",
+      "Calman el dolor por espasmo ciliar y evitan las sinequias posteriores.",
+      "Si hay PIO alta y antecedente herpético, se sospecha uveítis hipertensiva. Se añaden antivírico e hipotensores."
+     ]
+    },
+    {
+     "titulo": "Uveítis intermedia y asociaciones sistémicas",
+     "puntos": [
+      "La pars planitis muestra bolas de nieve en el vítreo y bancos de nieve en la pars plana inferior.",
+      "Se asocia a esclerosis múltiple y sarcoidosis. El edema macular quístico es la causa de baja visual.",
+      "Causan uveítis la sarcoidosis, la AIJ, el Behçet y la esclerosis múltiple. El Marfan no; produce luxación del cristalino.",
+      "El Behçet da panuveítis con hipopion y vasculitis retiniana oclusiva."
+     ]
+    },
+    {
+     "titulo": "Uveítis posterior infecciosa y diagnóstico diferencial",
+     "puntos": [
+      "La retinitis por CMV aparece en el VIH avanzado con CD4 menores de 100, sobre todo menores de 50.",
+      "Muestra necrosis retiniana blanca con hemorragias. Se trata con ganciclovir o valganciclovir y tratamiento antirretroviral.",
+      "La toxoplasmosis da un foco de retinocoroiditis junto a una cicatriz pigmentada antigua.",
+      "La coriorretinopatía central serosa afecta a varones jóvenes con estrés o corticoides. Da ojo blanco, indoloro y metamorfopsia."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El grupo SUN publicó en 2021 criterios de clasificación para 25 uveítis. Los derivó con aprendizaje automático sobre miles de casos.",
+     "fuente": "NEI 2021 · Clasificación SUN de 25 uveítis",
+     "url": "https://www.nei.nih.gov/about/news-and-events/news/international-coalition-classifies-25-subtypes-uveitis-inflammatory-eye-disease",
+     "anio": 2021
+    },
+    {
+     "texto": "Según SUN, la pars planitis exige bolas o bancos de nieve y excluye la esclerosis múltiple, la sarcoidosis y la sífilis. Con EM ya no se etiqueta como pars planitis.",
+     "fuente": "SUN Working Group 2021 · Classification criteria for pars planitis (Am J Ophthalmol)",
+     "url": "https://research-information.bris.ac.uk/en/publications/classification-criteria-for-pars-planitis/",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo está la PIO en la uveítis anterior aguda típica?",
+     "r": "Baja, por hiposecreción del cuerpo ciliar."
+    },
+    {
+     "p": "¿Cuál es el tratamiento de la uveítis anterior aguda?",
+     "r": "Corticoides tópicos y ciclopléjicos como la atropina."
+    },
+    {
+     "p": "¿Qué hallazgo vítreo define la pars planitis?",
+     "r": "Bolas o bancos de nieve en el vítreo inferior."
+    },
+    {
+     "p": "¿Con qué cifra de CD4 aparece la retinitis por CMV?",
+     "r": "Por debajo de 100, sobre todo por debajo de 50."
+    },
+    {
+     "p": "¿Por qué se cribra la uveítis en la AIJ?",
+     "r": "Porque es crónica, con ojo blanco y asintomática."
+    },
+    {
+     "p": "¿Qué enfermedad excluyen los criterios SUN 2021 de pars planitis?",
+     "r": "La esclerosis múltiple, además de sarcoidosis y sífilis."
+    }
+   ]
   },
   {
    "id": "oftalmo-04",
    "nombre": "Mácula, vítreo y retina periférica",
    "resumen": "DMAE, maculopatías, desprendimiento de vítreo y de retina, distrofias y tumores. El MIR pregunta sobre todo el diagnóstico y tratamiento de la DMAE exudativa.",
    "hechos": [
-    {"texto": "Metamorfopsia y baja visual central en un anciano con drusas blandas sugieren DMAE exudativa.", "preguntas": ["2012-169", "2014-029", "2016-217", "2022-065"], "nota": ""},
-    {"texto": "La DMAE exudativa se trata con inyecciones intravítreas de antiangiogénicos como ranibizumab.", "preguntas": ["2013-144", "2015-149"], "nota": ""},
-    {"texto": "La DMAE seca con drusas grandes se trata con suplementos vitamínicos específicos.", "preguntas": ["2025-054"], "nota": ""},
-    {"texto": "La DMAE es la causa más frecuente de pérdida visual irreversible en mayores de 50 años en Occidente.", "preguntas": ["2014-218"], "nota": ""},
-    {"texto": "Ante sospecha de DMAE exudativa, la siguiente prueba es la angiofluoresceingrafía.", "preguntas": ["2014-030"], "nota": ""},
-    {"texto": "Fosfenos y miodesopsias sugieren desprendimiento de vítreo posterior. Se explora el fondo de ojo para descartar rotura retiniana.", "preguntas": ["2020-070", "2023-063"], "nota": ""},
-    {"texto": "El signo de Shaffer o polvo de tabaco es de mal pronóstico: indica rotura retiniana.", "preguntas": ["2023-063"], "nota": ""},
-    {"texto": "Pérdida visual brusca e indolora en un miope operado de catarata sugiere desprendimiento de retina.", "preguntas": ["2016-215", "2021-001"], "nota": ""},
-    {"texto": "En el desprendimiento de retina inferior la visión mejora al despertar y empeora durante el día.", "preguntas": ["2021-001"], "nota": ""},
-    {"texto": "La vasculopatía coroidea polipoidea no es típica de la miopía grave.", "preguntas": ["2016-234"], "nota": ""},
-    {"texto": "Ceguera nocturna con visión central conservada en un joven sugiere retinosis pigmentaria.", "preguntas": ["2023-064"], "nota": ""},
-    {"texto": "La metástasis coroidea suele ser una lesión amarillenta subretiniana.", "preguntas": ["2026-107"], "nota": ""}
+    {
+     "texto": "Metamorfopsia y baja visual central en un anciano con drusas blandas sugieren DMAE exudativa.",
+     "preguntas": [
+      "2012-169",
+      "2014-029",
+      "2016-217",
+      "2022-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La DMAE exudativa se trata con inyecciones intravítreas de antiangiogénicos como ranibizumab.",
+     "preguntas": [
+      "2013-144",
+      "2015-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La DMAE seca con drusas grandes se trata con suplementos vitamínicos específicos.",
+     "preguntas": [
+      "2025-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La DMAE es la causa más frecuente de pérdida visual irreversible en mayores de 50 años en Occidente.",
+     "preguntas": [
+      "2014-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante sospecha de DMAE exudativa, la siguiente prueba es la angiofluoresceingrafía.",
+     "preguntas": [
+      "2014-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fosfenos y miodesopsias sugieren desprendimiento de vítreo posterior. Se explora el fondo de ojo para descartar rotura retiniana.",
+     "preguntas": [
+      "2020-070",
+      "2023-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El signo de Shaffer o polvo de tabaco es de mal pronóstico: indica rotura retiniana.",
+     "preguntas": [
+      "2023-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pérdida visual brusca e indolora en un miope operado de catarata sugiere desprendimiento de retina.",
+     "preguntas": [
+      "2016-215",
+      "2021-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el desprendimiento de retina inferior la visión mejora al despertar y empeora durante el día.",
+     "preguntas": [
+      "2021-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vasculopatía coroidea polipoidea no es típica de la miopía grave.",
+     "preguntas": [
+      "2016-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ceguera nocturna con visión central conservada en un joven sugiere retinosis pigmentaria.",
+     "preguntas": [
+      "2023-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metástasis coroidea suele ser una lesión amarillenta subretiniana.",
+     "preguntas": [
+      "2026-107"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "DMAE: concepto y formas",
+     "puntos": [
+      "Es la causa más frecuente de pérdida visual irreversible en mayores de 50 años en Occidente.",
+      "Los factores de riesgo son la edad, el tabaco y la genética.",
+      "La forma seca muestra drusas y atrofia geográfica. Progresa lentamente.",
+      "La forma exudativa tiene neovasos coroideos que exudan y sangran. Causa la pérdida visual grave."
+     ]
+    },
+    {
+     "titulo": "DMAE exudativa: clínica y diagnóstico",
+     "puntos": [
+      "Da metamorfopsia y baja visual central en un anciano con drusas blandas.",
+      "La rejilla de Amsler detecta la metamorfopsia.",
+      "La OCT muestra el líquido macular y guía el seguimiento.",
+      "Ante la sospecha, la angiofluoresceingrafía confirma y clasifica la membrana neovascular."
+     ]
+    },
+    {
+     "titulo": "DMAE: tratamiento",
+     "puntos": [
+      "La forma exudativa se trata con antiangiogénicos intravítreos: ranibizumab, aflibercept o bevacizumab.",
+      "Las inyecciones se repiten según la actividad en la OCT.",
+      "La forma seca con drusas grandes se trata con suplementos tipo AREDS: vitaminas C y E, zinc, cobre, luteína y zeaxantina.",
+      "Se aconseja dejar de fumar."
+     ]
+    },
+    {
+     "titulo": "Desprendimiento de vítreo y de retina",
+     "puntos": [
+      "Fosfenos y miodesopsias sugieren desprendimiento de vítreo posterior.",
+      "Se explora el fondo de ojo dilatado para descartar una rotura retiniana.",
+      "El signo de Shaffer es pigmento en polvo de tabaco en el vítreo anterior. Indica rotura retiniana.",
+      "El desprendimiento regmatógeno da pérdida visual brusca e indolora, como una cortina. Predisponen la miopía y la cirugía de catarata.",
+      "En el desprendimiento inferior la visión mejora al despertar y empeora durante el día.",
+      "Las roturas sin desprendimiento se tratan con láser. El desprendimiento requiere cirugía."
+     ]
+    },
+    {
+     "titulo": "Miopía, distrofias y tumores",
+     "puntos": [
+      "La miopía grave da estafiloma posterior, estrías de laca, mancha de Fuchs y neovasos. La vasculopatía coroidea polipoidea no es típica.",
+      "La retinosis pigmentaria afecta primero a los bastones. Da ceguera nocturna y campo tubular con visión central conservada.",
+      "El fondo muestra pigmento en espículas óseas, vasos finos y papila pálida. El ERG está abolido.",
+      "La metástasis coroidea es el tumor intraocular más frecuente del adulto. Es una lesión amarillenta subretiniana.",
+      "Suele venir de mama en la mujer y de pulmón en el varón."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EMA autorizó en 2022 el faricimab, anticuerpo que bloquea VEGF-A y angiopoyetina-2. Está indicado en DMAE exudativa, edema macular diabético y oclusión venosa.",
+     "fuente": "EMA 2022 · EPAR de Vabysmo (faricimab)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vabysmo",
+     "anio": 2022
+    },
+    {
+     "texto": "La UE denegó en 2024 el pegcetacoplan para la atrofia geográfica. Frenaba la lesión, pero sin beneficio funcional claro y con riesgos de las inyecciones.",
+     "fuente": "EMA 2024 · EPAR de Syfovre (denegación)",
+     "url": "https://www.ema.europa.eu/es/medicines/human/EPAR/syfovre",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué sugieren metamorfopsia y baja visual central en un anciano con drusas blandas?",
+     "r": "DMAE exudativa."
+    },
+    {
+     "p": "¿Cómo se trata la DMAE exudativa?",
+     "r": "Con antiangiogénicos intravítreos, como ranibizumab."
+    },
+    {
+     "p": "¿Qué indica el signo de Shaffer?",
+     "r": "Rotura retiniana."
+    },
+    {
+     "p": "¿Qué síntoma inicial da la retinosis pigmentaria?",
+     "r": "Ceguera nocturna con visión central conservada."
+    },
+    {
+     "p": "¿Cuál es el tumor intraocular más frecuente del adulto?",
+     "r": "La metástasis coroidea."
+    },
+    {
+     "p": "¿Qué dianas bloquea el faricimab?",
+     "r": "VEGF-A y angiopoyetina-2."
+    }
+   ]
   },
   {
    "id": "oftalmo-05",
    "nombre": "Retina vascular",
    "resumen": "Retinopatía diabética e hipertensiva, oclusiones vasculares y retinopatía del prematuro. El MIR pregunta el edema macular diabético y el fondo de ojo de la oclusión venosa.",
    "hechos": [
-    {"texto": "El edema macular es la causa principal de baja visual en la retinopatía diabética.", "preguntas": ["2019-172"], "nota": ""},
-    {"texto": "Microaneurismas, hemorragias y exudados alrededor de la mácula sugieren retinopatía diabética.", "preguntas": ["2009-150"], "nota": ""},
-    {"texto": "La retinopatía diabética proliferativa puede causar pérdida progresiva de visión.", "preguntas": ["2019-029"], "nota": ""},
-    {"texto": "La trombosis de la vena central de la retina causa pérdida visual brusca con hemorragias en los cuatro cuadrantes.", "preguntas": ["2022-011"], "nota": ""},
-    {"texto": "El glaucoma es factor de riesgo de oclusión venosa retiniana. Se trata con latanoprost y timolol.", "preguntas": ["2025-002"], "nota": ""},
-    {"texto": "Ante un fondo de ojo hipertensivo se miden PA y creatinina y se busca soplo abdominal. La PIO no aporta.", "preguntas": ["2017-029"], "nota": ""},
-    {"texto": "La mácula rojo cereza aparece en la oclusión de arteria central, Tay-Sachs y Niemann-Pick. No en la distrofia coroidea areolar central.", "preguntas": ["2026-007"], "nota": ""},
-    {"texto": "La retinopatía del prematuro se correlaciona con el oxígeno.", "preguntas": ["2015-176"], "nota": ""}
+    {
+     "texto": "El edema macular es la causa principal de baja visual en la retinopatía diabética.",
+     "preguntas": [
+      "2019-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Microaneurismas, hemorragias y exudados alrededor de la mácula sugieren retinopatía diabética.",
+     "preguntas": [
+      "2009-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La retinopatía diabética proliferativa puede causar pérdida progresiva de visión.",
+     "preguntas": [
+      "2019-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La trombosis de la vena central de la retina causa pérdida visual brusca con hemorragias en los cuatro cuadrantes.",
+     "preguntas": [
+      "2022-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El glaucoma es factor de riesgo de oclusión venosa retiniana. Se trata con latanoprost y timolol.",
+     "preguntas": [
+      "2025-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante un fondo de ojo hipertensivo se miden PA y creatinina y se busca soplo abdominal. La PIO no aporta.",
+     "preguntas": [
+      "2017-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mácula rojo cereza aparece en la oclusión de arteria central, Tay-Sachs y Niemann-Pick. No en la distrofia coroidea areolar central.",
+     "preguntas": [
+      "2026-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La retinopatía del prematuro se correlaciona con el oxígeno.",
+     "preguntas": [
+      "2015-176"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Retinopatía diabética: lesiones",
+     "puntos": [
+      "La hiperglucemia daña los capilares, con pérdida de pericitos, oclusión e isquemia.",
+      "Los microaneurismas son el primer signo. Siguen hemorragias, exudados duros y exudados algodonosos.",
+      "La isquemia libera VEGF y produce neovasos. Así nace la forma proliferativa.",
+      "Los neovasos causan hemorragia vítrea, desprendimiento traccional y glaucoma neovascular.",
+      "La forma proliferativa produce pérdida visual grave y progresiva."
+     ]
+    },
+    {
+     "titulo": "Edema macular diabético",
+     "puntos": [
+      "Es la causa principal de baja visual en la retinopatía diabética.",
+      "Puede aparecer en cualquier estadio de la retinopatía.",
+      "La OCT lo diagnostica y mide su grosor.",
+      "Si afecta al centro y baja la visión, el tratamiento inicial son los antiangiogénicos intravítreos."
+     ]
+    },
+    {
+     "titulo": "Cribado y tratamiento de la retinopatía",
+     "puntos": [
+      "En la diabetes tipo 2 se explora el fondo de ojo al diagnóstico. En la tipo 1, a los 5 años.",
+      "La forma proliferativa se trata con panfotocoagulación láser o antiangiogénicos.",
+      "La hemorragia vítrea que no se reabsorbe requiere vitrectomía.",
+      "Un buen control de glucemia, PA y lípidos frena la progresión."
+     ]
+    },
+    {
+     "titulo": "Oclusiones vasculares",
+     "puntos": [
+      "La trombosis de la vena central da pérdida visual brusca e indolora con hemorragias en los cuatro cuadrantes.",
+      "Sus factores de riesgo son la edad, la HTA, la diabetes y el glaucoma.",
+      "Si hay glaucoma, se baja la PIO con latanoprost y timolol. El edema macular se trata con antiangiogénicos.",
+      "La oclusión de la arteria central da retina pálida con mancha rojo cereza.",
+      "La mancha rojo cereza también aparece en Tay-Sachs y Niemann-Pick. No en la distrofia coroidea areolar central.",
+      "En un anciano con oclusión arterial se pide VSG para descartar arteritis de células gigantes."
+     ]
+    },
+    {
+     "titulo": "Retinopatía hipertensiva y del prematuro",
+     "puntos": [
+      "La HTA estrecha las arteriolas y produce cruces arteriovenosos, hemorragias en llama y exudados.",
+      "El edema de papila define la HTA maligna.",
+      "Ante un fondo hipertensivo se miden PA y creatinina y se busca soplo abdominal de estenosis renal. La PIO no aporta.",
+      "La retinopatía del prematuro se correlaciona con el oxígeno, el bajo peso y la prematuridad.",
+      "Se cribra a los prematuros de riesgo. Se trata con láser o antiangiogénicos."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La ADA admite la retinografía con lectura remota o algoritmos de IA aprobados como cribado. Exige una vía rápida de derivación al oftalmólogo.",
+     "fuente": "ADA 2026 · Standards of Care in Diabetes, sección 12 (recomendación 12.6)",
+     "url": "https://aotinc.net/wp-content/uploads/2026/02/Retinopathy-Neuropathy-and-Foot-Care-Standards-of-Care-in-Diabetes-2026.pdf",
+     "anio": 2026
+    },
+    {
+     "texto": "La ADA señala que los arGLP-1 pueden empeorar levemente la retinopatía. Pide valorarla si la HbA1c baja rápido al intensificar el tratamiento.",
+     "fuente": "ADA 2026 · Standards of Care in Diabetes, sección 12",
+     "url": "https://aotinc.net/wp-content/uploads/2026/02/Retinopathy-Neuropathy-and-Foot-Care-Standards-of-Care-in-Diabetes-2026.pdf",
+     "anio": 2026
+    },
+    {
+     "texto": "El faricimab, que bloquea VEGF-A y angiopoyetina-2, está autorizado en la UE para el edema macular diabético y el de la oclusión venosa.",
+     "fuente": "EMA 2022 · EPAR de Vabysmo (faricimab)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vabysmo",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la causa principal de baja visual en la retinopatía diabética?",
+     "r": "El edema macular."
+    },
+    {
+     "p": "¿Cuál es el primer signo de retinopatía diabética?",
+     "r": "Los microaneurismas."
+    },
+    {
+     "p": "¿Qué fondo de ojo da la trombosis de la vena central?",
+     "r": "Hemorragias en los cuatro cuadrantes con venas dilatadas."
+    },
+    {
+     "p": "¿Qué prueba no aporta ante un fondo de ojo hipertensivo?",
+     "r": "La PIO."
+    },
+    {
+     "p": "¿Con qué factor se correlaciona la retinopatía del prematuro?",
+     "r": "Con el oxígeno."
+    },
+    {
+     "p": "¿Acepta la ADA la IA para el cribado de retinopatía?",
+     "r": "Sí, con algoritmos aprobados y vía rápida de derivación."
+    }
+   ]
   },
   {
    "id": "oftalmo-06",
    "nombre": "Neurooftalmología",
    "resumen": "Neuropatía óptica isquémica, papiledema, defecto pupilar aferente, parálisis oculomotoras y vía óptica. El MIR pregunta la neuropatía óptica isquémica y la VSG.",
    "hechos": [
-    {"texto": "Pérdida visual brusca e indolora con papila pálida y edematosa y defecto altitudinal indica neuropatía óptica isquémica anterior.", "preguntas": ["2009-151"], "nota": ""},
-    {"texto": "Ante pérdida visual brusca con edema papilar en un anciano, la prueba clave es la VSG.", "preguntas": ["2011-136"], "nota": ""},
-    {"texto": "Parálisis del III par con pupila respetada en diabético hipertenso sugiere isquemia microvascular.", "preguntas": ["2013-146"], "nota": ""},
-    {"texto": "La catarata no produce defecto pupilar aferente relativo. Retina y nervio óptico sí lo producen.", "preguntas": ["2017-173"], "nota": ""},
-    {"texto": "En la hipertensión intracraneal idiopática la agudeza visual suele estar conservada. Hay mancha ciega aumentada, RM y LCR normales.", "preguntas": ["2018-029"], "nota": ""},
-    {"texto": "Tropiezos con agudeza visual y PIO normales sugieren hemianopsia homónima cortical. Se pide campo visual.", "preguntas": ["2020-069"], "nota": ""}
+    {
+     "texto": "Pérdida visual brusca e indolora con papila pálida y edematosa y defecto altitudinal indica neuropatía óptica isquémica anterior.",
+     "preguntas": [
+      "2009-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante pérdida visual brusca con edema papilar en un anciano, la prueba clave es la VSG.",
+     "preguntas": [
+      "2011-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Parálisis del III par con pupila respetada en diabético hipertenso sugiere isquemia microvascular.",
+     "preguntas": [
+      "2013-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La catarata no produce defecto pupilar aferente relativo. Retina y nervio óptico sí lo producen.",
+     "preguntas": [
+      "2017-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la hipertensión intracraneal idiopática la agudeza visual suele estar conservada. Hay mancha ciega aumentada, RM y LCR normales.",
+     "preguntas": [
+      "2018-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tropiezos con agudeza visual y PIO normales sugieren hemianopsia homónima cortical. Se pide campo visual.",
+     "preguntas": [
+      "2020-069"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Neuropatía óptica isquémica anterior",
+     "puntos": [
+      "Da pérdida visual brusca e indolora, con papila edematosa y defecto campimétrico altitudinal.",
+      "La forma no arterítica es la más frecuente. Se asocia a papila pequeña, HTA, diabetes y apnea del sueño.",
+      "La forma arterítica se debe a arteritis de células gigantes. Da papila pálida y edematosa con pérdida visual grave.",
+      "En un anciano con pérdida visual y edema de papila, la prueba clave es la VSG.",
+      "Ante la sospecha de arteritis se inician corticoides a dosis altas sin esperar a la biopsia. Así se protege el otro ojo."
+     ]
+    },
+    {
+     "titulo": "Defecto pupilar aferente relativo",
+     "puntos": [
+      "Se explora con la linterna oscilante. La pupila del ojo afecto se dilata al iluminarla.",
+      "Lo producen las lesiones del nervio óptico y las lesiones retinianas extensas.",
+      "La catarata no lo produce, porque la luz sigue llegando a la retina."
+     ]
+    },
+    {
+     "titulo": "Parálisis del III par",
+     "puntos": [
+      "Da ptosis y ojo desviado hacia abajo y afuera.",
+      "Con pupila respetada en un diabético hipertenso sugiere isquemia microvascular. Suele recuperarse en unos 3 meses.",
+      "Con midriasis sugiere compresión por aneurisma de comunicante posterior. Requiere angio-TC o angio-RM urgente.",
+      "Las fibras pupilares van por fuera del nervio. Por eso la compresión las afecta antes que la isquemia."
+     ]
+    },
+    {
+     "titulo": "Papiledema e hipertensión intracraneal idiopática",
+     "puntos": [
+      "El papiledema es el edema de papila bilateral por presión intracraneal alta.",
+      "La hipertensión intracraneal idiopática afecta a mujeres jóvenes obesas. Da cefalea y oscurecimientos visuales.",
+      "La agudeza visual suele estar conservada. El campo muestra la mancha ciega aumentada.",
+      "La RM es normal. La presión de apertura del LCR está alta con composición normal.",
+      "Se trata con pérdida de peso y acetazolamida."
+     ]
+    },
+    {
+     "titulo": "Vía óptica",
+     "puntos": [
+      "La lesión del quiasma, como un adenoma hipofisario, da hemianopsia bitemporal.",
+      "La lesión retroquiasmática da hemianopsia homónima contralateral.",
+      "La lesión occipital da hemianopsia homónima congruente, a menudo con respeto macular.",
+      "Un paciente que tropieza con agudeza visual y PIO normales puede tener una hemianopsia cortical. Se pide campo visual."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El PRAC de la EMA concluyó en 2025 que la NOIA no arterítica es un efecto adverso muy raro de la semaglutida. Si se confirma, se suspende el fármaco.",
+     "fuente": "EMA 2025 · PRAC: NAION y semaglutida",
+     "url": "https://www.ema.europa.eu/en/news/prac-concludes-eye-condition-naion-very-rare-side-effect-semaglutide-medicines-ozempic-rybelsus-wegovy",
+     "anio": 2025
+    },
+    {
+     "texto": "La actualización EULAR 2023 propone la ecografía de arterias temporales y axilares como primera prueba de imagen ante sospecha de arteritis de células gigantes.",
+     "fuente": "Ni y Kohler 2024 · Revisión de imagen tras EULAR 2023 (Front Med)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11560424",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué defecto campimétrico da la neuropatía óptica isquémica anterior?",
+     "r": "Un defecto altitudinal."
+    },
+    {
+     "p": "¿Qué prueba se pide ante pérdida visual con edema de papila en un anciano?",
+     "r": "La VSG, para descartar arteritis de células gigantes."
+    },
+    {
+     "p": "¿Qué sugiere un III par con pupila respetada en un diabético?",
+     "r": "Isquemia microvascular."
+    },
+    {
+     "p": "¿Produce la catarata defecto pupilar aferente?",
+     "r": "No. Lo producen la retina y el nervio óptico."
+    },
+    {
+     "p": "¿Cómo está la agudeza visual en la hipertensión intracraneal idiopática?",
+     "r": "Suele estar conservada; la mancha ciega está aumentada."
+    },
+    {
+     "p": "¿Qué fármaco se asocia a NOIA no arterítica según la EMA en 2025?",
+     "r": "La semaglutida, como efecto adverso muy raro."
+    }
+   ]
   }
  ],
  "asignacion": {
-  "2009-129": "oftalmo-03", "2009-148": "oftalmo-01", "2009-149": "oftalmo-01", "2009-150": "oftalmo-05",
-  "2009-151": "oftalmo-06", "2010-136": "oftalmo-01", "2010-137": "oftalmo-04", "2010-138": "oftalmo-03",
-  "2010-139": "oftalmo-05", "2011-134": "oftalmo-01", "2011-135": "oftalmo-03", "2011-136": "oftalmo-06",
-  "2012-025": "oftalmo-03", "2012-026": "oftalmo-03", "2012-168": "oftalmo-01", "2012-169": "oftalmo-04",
-  "2013-144": "oftalmo-04", "2013-145": "oftalmo-03", "2013-146": "oftalmo-06", "2013-147": "oftalmo-01",
-  "2014-029": "oftalmo-04", "2014-030": "oftalmo-04", "2014-218": "oftalmo-04", "2015-147": "oftalmo-03",
-  "2015-148": "oftalmo-03", "2015-149": "oftalmo-04", "2015-176": "oftalmo-05", "2015-234": "oftalmo-02",
-  "2016-207": "oftalmo-01", "2016-215": "oftalmo-04", "2016-217": "oftalmo-04", "2016-234": "oftalmo-04",
-  "2017-027": "oftalmo-03", "2017-029": "oftalmo-05", "2017-173": "oftalmo-06", "2018-028": "oftalmo-03",
-  "2018-029": "oftalmo-06", "2018-199": "oftalmo-01", "2018-200": "oftalmo-02", "2019-029": "oftalmo-05",
-  "2019-172": "oftalmo-05", "2019-173": "oftalmo-02", "2020-069": "oftalmo-06", "2020-070": "oftalmo-04",
-  "2021-001": "oftalmo-04", "2021-061": "oftalmo-02", "2022-011": "oftalmo-05", "2022-063": "oftalmo-01",
-  "2022-064": "oftalmo-02", "2022-065": "oftalmo-04", "2023-062": "oftalmo-01", "2023-063": "oftalmo-04",
-  "2023-064": "oftalmo-04", "2024-023": "oftalmo-01", "2024-058": "oftalmo-03", "2024-059": "oftalmo-02",
-  "2025-002": "oftalmo-05", "2025-052": "oftalmo-01", "2025-053": "oftalmo-02", "2025-054": "oftalmo-04",
-  "2026-007": "oftalmo-05", "2026-106": "oftalmo-02", "2026-107": "oftalmo-04", "2026-204": "oftalmo-03"
+  "2009-129": "oftalmo-03",
+  "2009-148": "oftalmo-01",
+  "2009-149": "oftalmo-01",
+  "2009-150": "oftalmo-05",
+  "2009-151": "oftalmo-06",
+  "2010-136": "oftalmo-01",
+  "2010-137": "oftalmo-04",
+  "2010-138": "oftalmo-03",
+  "2010-139": "oftalmo-05",
+  "2011-134": "oftalmo-01",
+  "2011-135": "oftalmo-03",
+  "2011-136": "oftalmo-06",
+  "2012-025": "oftalmo-03",
+  "2012-026": "oftalmo-03",
+  "2012-168": "oftalmo-01",
+  "2012-169": "oftalmo-04",
+  "2013-144": "oftalmo-04",
+  "2013-145": "oftalmo-03",
+  "2013-146": "oftalmo-06",
+  "2013-147": "oftalmo-01",
+  "2014-029": "oftalmo-04",
+  "2014-030": "oftalmo-04",
+  "2014-218": "oftalmo-04",
+  "2015-147": "oftalmo-03",
+  "2015-148": "oftalmo-03",
+  "2015-149": "oftalmo-04",
+  "2015-176": "oftalmo-05",
+  "2015-234": "oftalmo-02",
+  "2016-207": "oftalmo-01",
+  "2016-215": "oftalmo-04",
+  "2016-217": "oftalmo-04",
+  "2016-234": "oftalmo-04",
+  "2017-027": "oftalmo-03",
+  "2017-029": "oftalmo-05",
+  "2017-173": "oftalmo-06",
+  "2018-028": "oftalmo-03",
+  "2018-029": "oftalmo-06",
+  "2018-199": "oftalmo-01",
+  "2018-200": "oftalmo-02",
+  "2019-029": "oftalmo-05",
+  "2019-172": "oftalmo-05",
+  "2019-173": "oftalmo-02",
+  "2020-069": "oftalmo-06",
+  "2020-070": "oftalmo-04",
+  "2021-001": "oftalmo-04",
+  "2021-061": "oftalmo-02",
+  "2022-011": "oftalmo-05",
+  "2022-063": "oftalmo-01",
+  "2022-064": "oftalmo-02",
+  "2022-065": "oftalmo-04",
+  "2023-062": "oftalmo-01",
+  "2023-063": "oftalmo-04",
+  "2023-064": "oftalmo-04",
+  "2024-023": "oftalmo-01",
+  "2024-058": "oftalmo-03",
+  "2024-059": "oftalmo-02",
+  "2025-002": "oftalmo-05",
+  "2025-052": "oftalmo-01",
+  "2025-053": "oftalmo-02",
+  "2025-054": "oftalmo-04",
+  "2026-007": "oftalmo-05",
+  "2026-106": "oftalmo-02",
+  "2026-107": "oftalmo-04",
+  "2026-204": "oftalmo-03"
  }
 }
