@@ -300,6 +300,21 @@ function buscaPinta() {
 $('busTexto').oninput = () => { clearTimeout(buscaPinta.t); buscaPinta.t = setTimeout(buscaPinta, 250); };
 $('busAsig').onchange = buscaPinta; $('busAnio').onchange = buscaPinta;
 $('btnBusPrac').onclick = () => { const ids = baraja(ULTIMA_BUSQUEDA, rng('b' + Date.now())).slice(0, 40); if (!ids.length) return; S.prac = {tipo: 'banco', qs: ids, resp: {}, idx: 0, fin: false}; guarda(); go(6); };
+/* ── práctica de un tema del temario (temario/temas.json): ?tema=nefro-03 ── */
+async function practicaTema(id) {
+  try {
+    const m = await (await fetch('temario/temas.json', {cache: 'no-cache'})).json();
+    let tema = null;
+    for (const a of m.asignaturas) for (const x of a.temas) if (x.id === id) tema = x;
+    if (!tema) return false;
+    const ok = new Set(DATA.preguntas.filter(utilizable).map(q => q.id));
+    const ids = baraja(tema.ids.filter(i => ok.has(i)), rng('t' + Date.now()));
+    if (!ids.length) return false;
+    S.prac = {tipo: 'banco', tema: tema.nombre, qs: ids, resp: {}, idx: 0, fin: false}; guarda();
+    toast(t('Practicando el tema «{0}»: {1} preguntas oficiales.', tema.nombre, nf(ids.length)));
+    return true;
+  } catch { return false; }
+}
 function creaExamenAnio(y, tiempo) {
   const qs = DATA.preguntas.filter(q => q.anio === +y && utilizable(q)).sort((a, b) => a.n - b.n);
   if (!qs.length) return false;
@@ -716,6 +731,7 @@ function pintaClave() {
   const q = new URLSearchParams(location.search);
   if (q.has('reto')) return go(5);
   if (q.get('anio') && creaExamenAnio(q.get('anio'), 'mir')) return go(2);
+  if (q.get('tema') && await practicaTema(q.get('tema'))) return go(6);
   if (q.get('sim')) { const a = q.get('a') || 'probable'; S.asigSim = a; if (creaSim(q.get('sim'), Math.min(200, Math.max(1, +q.get('n') || 25)), a, 'mir')) toast(t('Mismo examen que quien te ha retado. ¡Suerte!')); return go(2); }
   go(0);
 })();
