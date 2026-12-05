@@ -6,248 +6,2086 @@
    "nombre": "Generalidades: autoanticuerpos, radiología y biológicos",
    "resumen": "Utilidad de los ANA y otros autoanticuerpos, signos radiológicos de las artropatías y fármacos biológicos. El MIR pregunta qué descarta un ANA negativo y los riesgos de los anti-TNF.",
    "hechos": [
-    {"texto": "Un ANA negativo hace muy improbable el lupus, pero no lo descarta del todo.", "preguntas": ["2009-081"], "nota": ""},
-    {"texto": "El anti-DNA y el complemento sirven para seguir la actividad del lupus.", "preguntas": ["2009-081"], "nota": ""},
-    {"texto": "Los anticuerpos anti-Ro se asocian a Sjögren, lupus cutáneo subagudo y lupus neonatal con bloqueo cardiaco. No se asocian a trombosis.", "preguntas": ["2018-168"], "nota": ""},
-    {"texto": "El LES no produce erosiones óseas. La AR sí las produce.", "preguntas": ["2009-077"], "nota": ""},
-    {"texto": "La artritis psoriásica da periostitis y fusión articular. La artrosis da pinzamiento, osteofitos y esclerosis.", "preguntas": ["2009-077"], "nota": ""},
-    {"texto": "Los anti-TNF pueden reactivar una tuberculosis latente.", "preguntas": ["2013-228"], "nota": ""},
-    {"texto": "El adalimumab es un anticuerpo anti-TNF completamente humano.", "preguntas": ["2016-137"], "nota": ""}
+    {
+     "texto": "Un ANA negativo hace muy improbable el lupus, pero no lo descarta del todo.",
+     "preguntas": [
+      "2009-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El anti-DNA y el complemento sirven para seguir la actividad del lupus.",
+     "preguntas": [
+      "2009-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anticuerpos anti-Ro se asocian a Sjögren, lupus cutáneo subagudo y lupus neonatal con bloqueo cardiaco. No se asocian a trombosis.",
+     "preguntas": [
+      "2018-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El LES no produce erosiones óseas. La AR sí las produce.",
+     "preguntas": [
+      "2009-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La artritis psoriásica da periostitis y fusión articular. La artrosis da pinzamiento, osteofitos y esclerosis.",
+     "preguntas": [
+      "2009-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anti-TNF pueden reactivar una tuberculosis latente.",
+     "preguntas": [
+      "2013-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El adalimumab es un anticuerpo anti-TNF completamente humano.",
+     "preguntas": [
+      "2016-137"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "ANA: sensibles, poco específicos",
+     "puntos": [
+      "Los ANA aparecen en más del 95 % de los LES. Por eso un ANA negativo hace el lupus muy improbable.",
+      "Un ANA negativo no lo descarta del todo. Hay lupus con ANA negativo, a menudo con anti-Ro positivo.",
+      "Un ANA positivo aislado no diagnostica nada. Aparece en personas sanas, sobre todo mayores, y en muchas enfermedades.",
+      "El ANA sirve para el cribado. No sirve para seguir la actividad de la enfermedad."
+     ]
+    },
+    {
+     "titulo": "Autoanticuerpos específicos",
+     "puntos": [
+      "Anti-DNA nativo y anti-Sm son específicos del LES. El anti-DNA y el complemento siguen la actividad.",
+      "Anti-Ro: Sjögren, lupus cutáneo subagudo y lupus neonatal con bloqueo cardiaco congénito. No da trombosis.",
+      "La trombosis se asocia a los antifosfolípidos: anticoagulante lúpico, anticardiolipina y anti-β2-glucoproteína I.",
+      "Antihistona: lupus inducido por fármacos. Anti-RNP: enfermedad mixta del tejido conectivo.",
+      "Anticentrómero: esclerosis sistémica limitada. Anti-Scl70: forma difusa. Anti-Jo1: síndrome antisintetasa."
+     ]
+    },
+    {
+     "titulo": "Radiología de las artropatías",
+     "puntos": [
+      "AR: osteopenia yuxtaarticular, pinzamiento simétrico y erosiones marginales.",
+      "LES: artritis no erosiva. Puede dar deformidades reductibles (artropatía de Jaccoud).",
+      "Artritis psoriásica: erosión con neoformación ósea, periostitis, anquilosis y lápiz en copa.",
+      "Artrosis: pinzamiento asimétrico, osteofitos, esclerosis subcondral y geodas.",
+      "Gota: erosiones en sacabocados con borde colgante."
+     ]
+    },
+    {
+     "titulo": "Fármacos biológicos",
+     "puntos": [
+      "Los anti-TNF son infliximab (quimérico), adalimumab y golimumab (humanos), certolizumab (pegilado) y etanercept (proteína de fusión).",
+      "El adalimumab es un anticuerpo monoclonal completamente humano.",
+      "Otros biológicos: tocilizumab (anti-IL-6), abatacept (bloquea la coestimulación), rituximab (anti-CD20) y anti-IL-17.",
+      "Los inhibidores de JAK son fármacos sintéticos orales. No son biológicos."
+     ]
+    },
+    {
+     "titulo": "Riesgos de los anti-TNF",
+     "puntos": [
+      "El TNF mantiene el granuloma. Al bloquearlo, se puede reactivar una tuberculosis latente.",
+      "Antes del anti-TNF se hace IGRA o Mantoux y radiografía de tórax.",
+      "Si hay infección latente, se inicia la profilaxis antes del biológico.",
+      "Evita los anti-TNF en la insuficiencia cardiaca avanzada y en la enfermedad desmielinizante.",
+      "Cribar también hepatitis B y C antes de iniciar un biológico."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ACR 2022 de vacunación recomienda la vacuna recombinante del zóster en mayores de 18 años con inmunosupresores. También propone suspender el metotrexato 2 semanas tras la vacuna de la gripe, si la actividad lo permite.",
+     "fuente": "ACR 2022 · Guideline for Vaccinations in Patients With Rheumatic and Musculoskeletal Diseases",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10291822/",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Un ANA negativo descarta el lupus?",
+     "r": "No del todo, pero lo hace muy improbable."
+    },
+    {
+     "p": "¿Qué dos parámetros siguen la actividad del LES?",
+     "r": "El anti-DNA nativo y el complemento (C3 y C4)."
+    },
+    {
+     "p": "¿Con qué se asocia el anti-Ro?",
+     "r": "Sjögren, lupus cutáneo subagudo y lupus neonatal con bloqueo cardiaco. No con trombosis."
+    },
+    {
+     "p": "¿Produce erosiones el LES?",
+     "r": "No. La AR sí produce erosiones."
+    },
+    {
+     "p": "¿Qué infección hay que descartar antes de un anti-TNF?",
+     "r": "La tuberculosis latente (IGRA o Mantoux y radiografía de tórax)."
+    },
+    {
+     "p": "¿Qué vacuna frente al zóster recomienda la ACR 2022 en inmunodeprimidos?",
+     "r": "La recombinante, en mayores de 18 años con inmunosupresores."
+    }
+   ]
   },
   {
    "id": "reuma-02",
    "nombre": "Artritis reumatoide",
    "resumen": "Clínica, autoanticuerpos, manifestaciones extraarticulares y tratamiento de la AR. El MIR pregunta el metotrexato como primera elección y las manifestaciones extraarticulares.",
    "hechos": [
-    {"texto": "El metotrexato es el FAME de primera elección en la AR.", "preguntas": ["2011-088", "2014-154"], "nota": ""},
-    {"texto": "El tratamiento de la AR debe ser precoz e intensivo, con control estrecho.", "preguntas": ["2021-117", "2014-154"], "nota": ""},
-    {"texto": "Si la AR no responde a metotrexato, se valora añadir un anti-TNF.", "preguntas": ["2012-068"], "nota": ""},
-    {"texto": "La uveítis anterior y la glomerulonefritis proliferativa no son manifestaciones típicas de la AR.", "preguntas": ["2019-192", "2021-113"], "nota": ""},
-    {"texto": "La AR causa subluxación atloaxoidea, enfermedad pulmonar intersticial, nódulos, pleuritis y mononeuritis múltiple.", "preguntas": ["2019-192", "2021-113"], "nota": ""},
-    {"texto": "La anemia es la manifestación hematológica más frecuente de la AR, no la leucopenia. La pericarditis es la cardiaca más frecuente.", "preguntas": ["2024-110"], "nota": ""},
-    {"texto": "Los anti-CCP son muy específicos y se asocian a peor pronóstico. El FR no es obligado para el diagnóstico.", "preguntas": ["2013-101", "2014-154"], "nota": ""},
-    {"texto": "La AR afecta de forma simétrica a las articulaciones. El patrón radial no es característico.", "preguntas": ["2009-079"], "nota": ""},
-    {"texto": "La amiloidosis AA complica la AR de larga evolución con síndrome nefrótico o miocardiopatía restrictiva.", "preguntas": ["2015-110", "2011-093"], "nota": ""},
-    {"texto": "La amiloidosis en la AR se diagnostica con biopsia rectal.", "preguntas": ["2011-093"], "nota": "Hoy se prefiere la biopsia de grasa subcutánea."},
-    {"texto": "La ecografía detecta tanto la sinovitis como las erosiones.", "preguntas": ["2015-016"], "nota": ""},
-    {"texto": "La AR no produce dolor lumbar inflamatorio.", "preguntas": ["2018-167"], "nota": ""}
+    {
+     "texto": "El metotrexato es el FAME de primera elección en la AR.",
+     "preguntas": [
+      "2011-088",
+      "2014-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tratamiento de la AR debe ser precoz e intensivo, con control estrecho.",
+     "preguntas": [
+      "2021-117",
+      "2014-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la AR no responde a metotrexato, se valora añadir un anti-TNF.",
+     "preguntas": [
+      "2012-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La uveítis anterior y la glomerulonefritis proliferativa no son manifestaciones típicas de la AR.",
+     "preguntas": [
+      "2019-192",
+      "2021-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La AR causa subluxación atloaxoidea, enfermedad pulmonar intersticial, nódulos, pleuritis y mononeuritis múltiple.",
+     "preguntas": [
+      "2019-192",
+      "2021-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anemia es la manifestación hematológica más frecuente de la AR, no la leucopenia. La pericarditis es la cardiaca más frecuente.",
+     "preguntas": [
+      "2024-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anti-CCP son muy específicos y se asocian a peor pronóstico. El FR no es obligado para el diagnóstico.",
+     "preguntas": [
+      "2013-101",
+      "2014-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La AR afecta de forma simétrica a las articulaciones. El patrón radial no es característico.",
+     "preguntas": [
+      "2009-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amiloidosis AA complica la AR de larga evolución con síndrome nefrótico o miocardiopatía restrictiva.",
+     "preguntas": [
+      "2015-110",
+      "2011-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amiloidosis en la AR se diagnostica con biopsia rectal.",
+     "preguntas": [
+      "2011-093"
+     ],
+     "nota": "Hoy se prefiere la biopsia de grasa subcutánea."
+    },
+    {
+     "texto": "La ecografía detecta tanto la sinovitis como las erosiones.",
+     "preguntas": [
+      "2015-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La AR no produce dolor lumbar inflamatorio.",
+     "preguntas": [
+      "2018-167"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clínica articular",
+     "puntos": [
+      "La AR es una poliartritis crónica, simétrica y erosiva de pequeñas articulaciones.",
+      "Afecta a MCF, IFP, carpos y MTF. Respeta las IFD.",
+      "La rigidez matutina dura más de una hora.",
+      "No produce dolor lumbar inflamatorio. La columna cervical sí se afecta.",
+      "La subluxación atloaxoidea obliga a estudiar el cuello antes de una intubación."
+     ]
+    },
+    {
+     "titulo": "Autoanticuerpos y diagnóstico",
+     "puntos": [
+      "Los anti-CCP son muy específicos y se asocian a enfermedad erosiva y peor pronóstico.",
+      "El FR es sensible pero poco específico. No es obligado para el diagnóstico.",
+      "Los criterios ACR/EULAR 2010 suman articulaciones, serología, reactantes y duración. Se clasifica con 6 puntos o más.",
+      "La ecografía detecta sinovitis y erosiones antes que la radiografía."
+     ]
+    },
+    {
+     "titulo": "Manifestaciones extraarticulares",
+     "puntos": [
+      "Son más frecuentes con FR o anti-CCP positivos: nódulos, pleuritis, enfermedad pulmonar intersticial y mononeuritis múltiple.",
+      "La anemia de trastorno crónico es la alteración hematológica más frecuente.",
+      "La pericarditis es la manifestación cardiaca más frecuente, a menudo asintomática.",
+      "Ojo: la queratoconjuntivitis seca es lo más frecuente. También escleritis y epiescleritis.",
+      "Síndrome de Felty: AR, esplenomegalia y neutropenia.",
+      "La uveítis anterior y la glomerulonefritis proliferativa no son típicas de la AR."
+     ]
+    },
+    {
+     "titulo": "Amiloidosis AA",
+     "puntos": [
+      "Complica la AR de larga evolución por inflamación crónica.",
+      "Se manifiesta con síndrome nefrótico o miocardiopatía restrictiva.",
+      "El MIR clásico pide biopsia rectal. Hoy se prefiere la aspiración de grasa subcutánea abdominal."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "El tratamiento es precoz e intensivo, con objetivo de remisión y control estrecho.",
+      "El metotrexato es el FAME de primera elección, con ácido fólico.",
+      "Se pueden añadir glucocorticoides a dosis bajas y retirarlos pronto.",
+      "Sin respuesta al metotrexato y con factores de mal pronóstico, se añade un biológico, como un anti-TNF.",
+      "El metotrexato es teratógeno y puede dar neumonitis, hepatotoxicidad y citopenias."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EULAR 2022 mantiene los inhibidores de JAK al nivel de los biológicos. Con factores de riesgo cardiovascular o de cáncer, prefiere los biológicos.",
+     "fuente": "EULAR 2022 · Recomendaciones de manejo de la AR con FAME (nota de prensa)",
+     "url": "https://www.news-medical.net/news/20221111/Updated-EULAR-recommendations-on-the-use-of-DMARDs-for-people-with-RA.aspx",
+     "anio": 2022
+    },
+    {
+     "texto": "La misma actualización insiste en reducir y suspender los glucocorticoides lo antes posible.",
+     "fuente": "EULAR 2022 · Recomendaciones de manejo de la AR con FAME (nota de prensa)",
+     "url": "https://www.news-medical.net/news/20221111/Updated-EULAR-recommendations-on-the-use-of-DMARDs-for-people-with-RA.aspx",
+     "anio": 2022
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el FAME de primera elección en la AR?",
+     "r": "El metotrexato."
+    },
+    {
+     "p": "¿Qué autoanticuerpo de la AR es muy específico y marca peor pronóstico?",
+     "r": "Los anti-CCP."
+    },
+    {
+     "p": "¿Cuál es la manifestación hematológica más frecuente de la AR?",
+     "r": "La anemia (de trastorno crónico)."
+    },
+    {
+     "p": "¿Qué complicación cervical de la AR importa antes de intubar?",
+     "r": "La subluxación atloaxoidea."
+    },
+    {
+     "p": "¿Qué complicación da síndrome nefrótico en una AR de larga evolución?",
+     "r": "La amiloidosis AA."
+    },
+    {
+     "p": "¿Qué prefiere la EULAR 2022 frente a un JAK si hay riesgo cardiovascular?",
+     "r": "Un fármaco biológico."
+    }
+   ]
   },
   {
    "id": "reuma-03",
    "nombre": "Espondiloartritis",
    "resumen": "Espondilitis anquilosante, artritis reactiva, artritis psoriásica y enteropática, y diagnóstico diferencial con la hiperostosis de Forestier. El MIR pregunta la sacroileítis, los sindesmofitos y el tratamiento con AINE.",
    "hechos": [
-    {"texto": "El dolor lumbar inflamatorio con rigidez matutina y sacroileítis sugiere espondiloartritis.", "preguntas": ["2014-009", "2016-141", "2017-193", "2024-109"], "nota": ""},
-    {"texto": "El tratamiento inicial de la espondilitis es AINE y fisioterapia. Los corticoides sistémicos no son útiles.", "preguntas": ["2025-094", "2014-010", "2020-100"], "nota": ""},
-    {"texto": "La hiperostosis de Forestier da puentes óseos gruesos en el lado derecho del raquis, sin sacroileítis. Aparece en diabéticos mayores.", "preguntas": ["2011-089", "2012-069", "2018-170"], "nota": ""},
-    {"texto": "Artritis, conjuntivitis, uretritis o balanitis tras una infección sexual o intestinal sugieren artritis reactiva.", "preguntas": ["2012-230", "2016-213", "2023-115"], "nota": ""},
-    {"texto": "Dactilitis, lesiones descamativas o erosión con neoformación ósea con FR y anti-CCP negativos sugieren artritis psoriásica.", "preguntas": ["2023-205", "2026-183", "2017-193"], "nota": ""},
-    {"texto": "La espondilitis da sindesmofitos, cuadratura vertebral y cifosis. La calcificación del ligamento común anterior no es típica.", "preguntas": ["2024-109", "2019-194"], "nota": ""},
-    {"texto": "La uveítis anterior aguda es la manifestación extraarticular más frecuente de la espondilitis anquilosante.", "preguntas": ["2009-078"], "nota": ""},
-    {"texto": "La actividad de la espondilitis no guarda relación con la actividad de la enfermedad inflamatoria intestinal.", "preguntas": ["2020-100"], "nota": ""},
-    {"texto": "Lumbalgia inflamatoria con diarrea y pérdida de peso obliga a descartar enfermedad inflamatoria intestinal.", "preguntas": ["2016-141"], "nota": ""},
-    {"texto": "La VSG tiene poca relevancia en el diagnóstico de la espondiloartritis axial. La RM y el HLA-B27 sí la tienen.", "preguntas": ["2018-232"], "nota": ""},
-    {"texto": "En la artritis psoriásica con alto riesgo cardiovascular, los inhibidores de JAK no son la mejor opción.", "preguntas": ["2026-179"], "nota": ""}
+    {
+     "texto": "El dolor lumbar inflamatorio con rigidez matutina y sacroileítis sugiere espondiloartritis.",
+     "preguntas": [
+      "2014-009",
+      "2016-141",
+      "2017-193",
+      "2024-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tratamiento inicial de la espondilitis es AINE y fisioterapia. Los corticoides sistémicos no son útiles.",
+     "preguntas": [
+      "2025-094",
+      "2014-010",
+      "2020-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiperostosis de Forestier da puentes óseos gruesos en el lado derecho del raquis, sin sacroileítis. Aparece en diabéticos mayores.",
+     "preguntas": [
+      "2011-089",
+      "2012-069",
+      "2018-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Artritis, conjuntivitis, uretritis o balanitis tras una infección sexual o intestinal sugieren artritis reactiva.",
+     "preguntas": [
+      "2012-230",
+      "2016-213",
+      "2023-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dactilitis, lesiones descamativas o erosión con neoformación ósea con FR y anti-CCP negativos sugieren artritis psoriásica.",
+     "preguntas": [
+      "2023-205",
+      "2026-183",
+      "2017-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La espondilitis da sindesmofitos, cuadratura vertebral y cifosis. La calcificación del ligamento común anterior no es típica.",
+     "preguntas": [
+      "2024-109",
+      "2019-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La uveítis anterior aguda es la manifestación extraarticular más frecuente de la espondilitis anquilosante.",
+     "preguntas": [
+      "2009-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La actividad de la espondilitis no guarda relación con la actividad de la enfermedad inflamatoria intestinal.",
+     "preguntas": [
+      "2020-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lumbalgia inflamatoria con diarrea y pérdida de peso obliga a descartar enfermedad inflamatoria intestinal.",
+     "preguntas": [
+      "2016-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La VSG tiene poca relevancia en el diagnóstico de la espondiloartritis axial. La RM y el HLA-B27 sí la tienen.",
+     "preguntas": [
+      "2018-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la artritis psoriásica con alto riesgo cardiovascular, los inhibidores de JAK no son la mejor opción.",
+     "preguntas": [
+      "2026-179"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Dolor lumbar crónico\"] --> B[\"Inflamatorio con sacroileítis\"]\n  A --> C[\"Mecánico sin sacroileítis\"]\n  B --> D[\"Espondiloartritis: sindesmofitos\"]\n  C --> E[\"Forestier: puentes óseos derechos\"]\n  D --> F[\"AINE y fisioterapia\"]"
+   "diagrama": "flowchart TD\n  A[\"Dolor lumbar crónico\"] --> B[\"Inflamatorio con sacroileítis\"]\n  A --> C[\"Mecánico sin sacroileítis\"]\n  B --> D[\"Espondiloartritis: sindesmofitos\"]\n  C --> E[\"Forestier: puentes óseos derechos\"]\n  D --> F[\"AINE y fisioterapia\"]",
+   "desarrollo": [
+    {
+     "titulo": "Concepto",
+     "puntos": [
+      "Las espondiloartritis son seronegativas: FR y anti-CCP negativos.",
+      "Comparten sacroileítis, entesitis, uveítis anterior y asociación con el HLA-B27.",
+      "Incluyen espondilitis anquilosante, artritis reactiva, psoriásica y enteropática."
+     ]
+    },
+    {
+     "titulo": "Espondilitis anquilosante",
+     "puntos": [
+      "El dolor lumbar inflamatorio empieza antes de los 40 años, es insidioso y mejora con el ejercicio.",
+      "Despierta por la noche y da rigidez matutina prolongada.",
+      "La RM detecta la sacroileítis precoz (edema óseo). El HLA-B27 apoya el diagnóstico. La VSG aporta poco.",
+      "La radiografía muestra sindesmofitos, cuadratura vertebral, columna en caña de bambú y cifosis.",
+      "La uveítis anterior aguda unilateral es la manifestación extraarticular más frecuente."
+     ]
+    },
+    {
+     "titulo": "Formas asociadas",
+     "puntos": [
+      "Artritis reactiva: oligoartritis de piernas tras infección urogenital (Chlamydia) o intestinal (Salmonella, Shigella, Yersinia, Campylobacter).",
+      "Se acompaña de conjuntivitis, uretritis, balanitis circinada y queratodermia blenorrágica.",
+      "Artritis psoriásica: IFD, dactilitis, entesitis, lesiones ungueales y erosión con neoformación ósea.",
+      "Enteropática: la artritis periférica sigue la actividad de la EII. La afectación axial es independiente.",
+      "Lumbalgia inflamatoria con diarrea y pérdida de peso obliga a descartar una EII."
+     ]
+    },
+    {
+     "titulo": "Diferencial: hiperostosis de Forestier",
+     "puntos": [
+      "Aparece en mayores, diabéticos y obesos.",
+      "Da puentes óseos gruesos en el lado derecho del raquis dorsal.",
+      "Los discos se conservan. No hay sacroileítis ni dolor inflamatorio.",
+      "La calcificación del ligamento común anterior es de Forestier, no de la espondilitis."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "La base es AINE y fisioterapia con ejercicio.",
+      "Los corticoides sistémicos no son útiles en la forma axial.",
+      "Los FAME clásicos, como sulfasalazina o metotrexato, solo sirven en la artritis periférica.",
+      "Si fallan dos AINE, se pasa a anti-TNF o anti-IL-17.",
+      "En la artritis psoriásica con alto riesgo cardiovascular se evitan los inhibidores de JAK."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La ASAS-EULAR 2022 indica biológicos o JAK si persiste alta actividad tras dos AINE. Prefiere anti-TNF monoclonales con uveítis o EII y anti-IL-17 con psoriasis extensa.",
+     "fuente": "ASAS-EULAR 2022 · Recommendations for the management of axial spondyloarthritis",
+     "url": "https://www.pubmed.gov/36270658/",
+     "anio": 2022
+    },
+    {
+     "texto": "La EULAR 2023 de artritis psoriásica desaconseja corticoides orales y reserva los JAK tras fallo de biológicos, valorando los factores de riesgo.",
+     "fuente": "EULAR 2023 · Recommendations for the management of psoriatic arthritis with pharmacological therapies",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38499325/",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el tratamiento inicial de la espondilitis anquilosante?",
+     "r": "AINE y fisioterapia."
+    },
+    {
+     "p": "¿Cuál es la manifestación extraarticular más frecuente de la espondilitis?",
+     "r": "La uveítis anterior aguda."
+    },
+    {
+     "p": "Puentes óseos derechos sin sacroileítis en un diabético mayor: ¿diagnóstico?",
+     "r": "Hiperostosis de Forestier."
+    },
+    {
+     "p": "¿Qué prueba detecta la sacroileítis precoz?",
+     "r": "La RM (edema óseo)."
+    },
+    {
+     "p": "¿Qué forma de espondiloartritis sigue la actividad de la EII?",
+     "r": "La artritis periférica, no la axial."
+    },
+    {
+     "p": "Según la ASAS-EULAR 2022, ¿qué biológico se prefiere con uveítis recurrente?",
+     "r": "Un anti-TNF monoclonal."
+    }
+   ]
   },
   {
    "id": "reuma-04",
    "nombre": "Artritis infecciosa y monoartritis aguda",
    "resumen": "Abordaje de la monoartritis aguda y de la artritis séptica. El MIR pregunta la artrocentesis como primera prueba.",
    "hechos": [
-    {"texto": "Ante una monoartritis aguda, primero se hace artrocentesis con cultivo, Gram, recuento celular y estudio de cristales.", "preguntas": ["2015-111", "2019-195", "2023-116"], "nota": ""},
-    {"texto": "Una monoartritis aguda con fiebre en un joven es probablemente una artritis bacteriana.", "preguntas": ["2014-228"], "nota": ""},
-    {"texto": "Un Gram negativo no descarta una artritis séptica.", "preguntas": ["2016-136"], "nota": ""},
-    {"texto": "La artritis séptica con líquido purulento requiere drenaje quirúrgico urgente y antibiótico IV empírico.", "preguntas": ["2013-100"], "nota": ""},
-    {"texto": "Dolor de cadera con leucocitosis en un paciente inmunodeprimido obliga a ingresar y dar antibiótico precoz.", "preguntas": ["2018-166"], "nota": ""},
-    {"texto": "Una poliartritis simétrica aguda con fiebre en una joven es probablemente viral.", "preguntas": ["2019-193"], "nota": ""}
+    {
+     "texto": "Ante una monoartritis aguda, primero se hace artrocentesis con cultivo, Gram, recuento celular y estudio de cristales.",
+     "preguntas": [
+      "2015-111",
+      "2019-195",
+      "2023-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una monoartritis aguda con fiebre en un joven es probablemente una artritis bacteriana.",
+     "preguntas": [
+      "2014-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un Gram negativo no descarta una artritis séptica.",
+     "preguntas": [
+      "2016-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La artritis séptica con líquido purulento requiere drenaje quirúrgico urgente y antibiótico IV empírico.",
+     "preguntas": [
+      "2013-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor de cadera con leucocitosis en un paciente inmunodeprimido obliga a ingresar y dar antibiótico precoz.",
+     "preguntas": [
+      "2018-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una poliartritis simétrica aguda con fiebre en una joven es probablemente viral.",
+     "preguntas": [
+      "2019-193"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Primera prueba: artrocentesis",
+     "puntos": [
+      "Ante una monoartritis aguda, la primera prueba es la artrocentesis.",
+      "El líquido se envía para recuento celular, Gram, cultivo y estudio de cristales.",
+      "También se sacan hemocultivos si hay fiebre.",
+      "Hallar cristales no descarta una infección. Ambas pueden coexistir."
+     ]
+    },
+    {
+     "titulo": "Interpretación del líquido sinovial",
+     "puntos": [
+      "No inflamatorio: menos de 2.000 leucocitos/µl, típico de la artrosis.",
+      "Inflamatorio: 2.000 a 50.000 leucocitos/µl, típico de AR y microcristales.",
+      "Séptico: más de 50.000 leucocitos/µl con predominio de neutrófilos.",
+      "El Gram es negativo en una parte de las artritis sépticas. Un Gram negativo no descarta infección."
+     ]
+    },
+    {
+     "titulo": "Etiología",
+     "puntos": [
+      "Staphylococcus aureus es la causa más frecuente de artritis séptica.",
+      "En jóvenes con vida sexual activa, piensa en gonococo: tenosinovitis, pústulas cutáneas y poliartralgias migratorias.",
+      "Una monoartritis aguda con fiebre en un joven es probablemente bacteriana.",
+      "Una poliartritis simétrica aguda con fiebre en una mujer joven suele ser viral: parvovirus B19, rubéola o hepatitis B."
+     ]
+    },
+    {
+     "titulo": "Tratamiento de la artritis séptica",
+     "puntos": [
+      "Es una urgencia: la infección destruye el cartílago en pocos días.",
+      "Se drena la articulación y se inicia antibiótico IV empírico tras tomar cultivos.",
+      "El líquido purulento requiere drenaje quirúrgico o artroscópico urgente.",
+      "La cadera se drena siempre por cirugía.",
+      "El antibiótico se ajusta después al cultivo y al antibiograma."
+     ]
+    },
+    {
+     "titulo": "Situaciones de riesgo",
+     "puntos": [
+      "Inmunodepresión, prótesis, diabetes, AR y drogas IV aumentan el riesgo.",
+      "Dolor de cadera con leucocitosis en un inmunodeprimido obliga a ingresar y dar antibiótico precoz.",
+      "En el inmunodeprimido la fiebre y los signos locales pueden faltar."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la primera prueba ante una monoartritis aguda?",
+     "r": "La artrocentesis con recuento, Gram, cultivo y cristales."
+    },
+    {
+     "p": "¿Un Gram negativo descarta una artritis séptica?",
+     "r": "No."
+    },
+    {
+     "p": "¿Cuál es el germen más frecuente de la artritis séptica?",
+     "r": "Staphylococcus aureus."
+    },
+    {
+     "p": "Artritis séptica con líquido purulento: ¿tratamiento?",
+     "r": "Drenaje urgente y antibiótico IV empírico."
+    },
+    {
+     "p": "¿Qué recuento leucocitario sugiere artritis séptica?",
+     "r": "Más de 50.000 leucocitos/µl con predominio de neutrófilos."
+    },
+    {
+     "p": "Poliartritis simétrica aguda con fiebre en una mujer joven: ¿causa probable?",
+     "r": "Viral (parvovirus B19, entre otros)."
+    }
+   ]
   },
   {
    "id": "reuma-05",
    "nombre": "Artropatías por microcristales",
    "resumen": "Gota y enfermedad por depósito de pirofosfato. El MIR pregunta cuándo iniciar el hipouricemiante y cómo tratar la crisis.",
    "hechos": [
-    {"texto": "El hipouricemiante no se inicia durante la crisis. Se inicia cuando el paciente está asintomático.", "preguntas": ["2009-083", "2021-115", "2012-091", "2026-181"], "nota": "Guías actuales permiten iniciarlo durante la crisis con profilaxis."},
-    {"texto": "Si el paciente ya toma alopurinol, no se suspende en la crisis. Se añade un AINE.", "preguntas": ["2012-073"], "nota": ""},
-    {"texto": "La crisis de gota se trata con AINE, que se pueden asociar a colchicina.", "preguntas": ["2014-016", "2026-181"], "nota": ""},
-    {"texto": "El alopurinol es el fármaco de elección, empezando a dosis bajas, con objetivo de uricemia menor de 6 mg/dl.", "preguntas": ["2021-115", "2012-091"], "nota": ""},
-    {"texto": "Los primeros meses de alopurinol se asocian a colchicina a dosis bajas. Los tofos obligan a tratamiento prolongado.", "preguntas": ["2012-091"], "nota": ""},
-    {"texto": "La hiperuricemia asintomática no se trata como norma general.", "preguntas": ["2021-115"], "nota": ""},
-    {"texto": "La gota se confirma con estudio del líquido sinovial.", "preguntas": ["2013-102", "2014-015"], "nota": ""},
-    {"texto": "En la gota con ERC se prefiere la prednisona para la crisis.", "preguntas": ["2017-194"], "nota": ""},
-    {"texto": "Si hay alergia grave al alopurinol, se usa febuxostat.", "preguntas": ["2018-171"], "nota": ""},
-    {"texto": "La pseudogota tiene cristales romboidales con birrefringencia débil positiva. No se trata con alopurinol.", "preguntas": ["2016-142"], "nota": ""},
-    {"texto": "Para buscar condrocalcinosis se piden radiografías de rodillas y sínfisis del pubis.", "preguntas": ["2025-095"], "nota": ""}
+    {
+     "texto": "El hipouricemiante no se inicia durante la crisis. Se inicia cuando el paciente está asintomático.",
+     "preguntas": [
+      "2009-083",
+      "2021-115",
+      "2012-091",
+      "2026-181"
+     ],
+     "nota": "Guías actuales permiten iniciarlo durante la crisis con profilaxis."
+    },
+    {
+     "texto": "Si el paciente ya toma alopurinol, no se suspende en la crisis. Se añade un AINE.",
+     "preguntas": [
+      "2012-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La crisis de gota se trata con AINE, que se pueden asociar a colchicina.",
+     "preguntas": [
+      "2014-016",
+      "2026-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El alopurinol es el fármaco de elección, empezando a dosis bajas, con objetivo de uricemia menor de 6 mg/dl.",
+     "preguntas": [
+      "2021-115",
+      "2012-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los primeros meses de alopurinol se asocian a colchicina a dosis bajas. Los tofos obligan a tratamiento prolongado.",
+     "preguntas": [
+      "2012-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiperuricemia asintomática no se trata como norma general.",
+     "preguntas": [
+      "2021-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La gota se confirma con estudio del líquido sinovial.",
+     "preguntas": [
+      "2013-102",
+      "2014-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la gota con ERC se prefiere la prednisona para la crisis.",
+     "preguntas": [
+      "2017-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si hay alergia grave al alopurinol, se usa febuxostat.",
+     "preguntas": [
+      "2018-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pseudogota tiene cristales romboidales con birrefringencia débil positiva. No se trata con alopurinol.",
+     "preguntas": [
+      "2016-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para buscar condrocalcinosis se piden radiografías de rodillas y sínfisis del pubis.",
+     "preguntas": [
+      "2025-095"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Gota: concepto y diagnóstico",
+     "puntos": [
+      "La gota se debe al depósito de cristales de urato monosódico.",
+      "La crisis típica es una monoartritis aguda de la primera MTF (podagra).",
+      "Se confirma con el líquido sinovial: cristales en aguja con birrefringencia negativa intensa.",
+      "La uricemia puede ser normal durante la crisis. No sirve para descartarla.",
+      "La radiografía crónica muestra erosiones en sacabocados con borde colgante."
+     ]
+    },
+    {
+     "titulo": "Tratamiento de la crisis",
+     "puntos": [
+      "Se usan AINE, colchicina o glucocorticoides. Los AINE se pueden asociar a colchicina.",
+      "En la ERC se evitan los AINE y se prefiere la prednisona.",
+      "Si el paciente ya toma alopurinol, no se suspende en la crisis.",
+      "La infiltración intraarticular de corticoides es útil en la monoartritis."
+     ]
+    },
+    {
+     "titulo": "Tratamiento hipouricemiante",
+     "puntos": [
+      "El alopurinol es de elección. Se empieza a dosis bajas y se sube según uricemia.",
+      "El objetivo es uricemia menor de 6 mg/dl. Con tofos, menor de 5 mg/dl.",
+      "Los primeros meses se asocia colchicina a dosis bajas para evitar crisis.",
+      "Los tofos obligan a tratamiento prolongado.",
+      "El alopurinol aumenta la toxicidad de la azatioprina. Es una interacción clásica."
+     ]
+    },
+    {
+     "titulo": "Alternativas y matices",
+     "puntos": [
+      "Si hay alergia grave al alopurinol, se usa febuxostat.",
+      "La hiperuricemia asintomática no se trata como norma general.",
+      "El MIR clásico dice no iniciar el hipouricemiante en la crisis. Las guías actuales lo permiten con profilaxis."
+     ]
+    },
+    {
+     "titulo": "Enfermedad por pirofosfato cálcico",
+     "puntos": [
+      "Los cristales son romboidales con birrefringencia débil positiva.",
+      "Afecta a rodilla y muñeca en mayores. No se trata con alopurinol.",
+      "La condrocalcinosis se busca en radiografías de rodillas, muñecas y sínfisis del pubis.",
+      "En jóvenes, descarta hemocromatosis, hiperparatiroidismo e hipomagnesemia.",
+      "La crisis se trata con AINE, colchicina o corticoide intraarticular."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía NICE 2022 de gota aconseja iniciar el hipouricemiante 2 a 4 semanas tras la crisis. Con crisis frecuentes, permite iniciarlo durante la crisis.",
+     "fuente": "NICE 2022 · NG219 Gout: diagnosis and management",
+     "url": "https://nice.org.uk/guidance/ng219/resources/gout-diagnosis-and-management-pdf-66143783599045",
+     "anio": 2022
+    },
+    {
+     "texto": "NICE 2022 ofrece alopurinol o febuxostat como primera línea. Con enfermedad cardiovascular mayor, recomienda alopurinol.",
+     "fuente": "NICE 2022 · NG219 Gout: diagnosis and management",
+     "url": "https://nice.org.uk/guidance/ng219/resources/gout-diagnosis-and-management-pdf-66143783599045",
+     "anio": 2022
+    },
+    {
+     "texto": "Los criterios ACR/EULAR 2023 de enfermedad por pirofosfato clasifican directamente con el síndrome de la apófisis odontoides coronada o cristales en el líquido sinovial.",
+     "fuente": "ACR/EULAR 2023 · Classification criteria for calcium pyrophosphate deposition disease",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10543651",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuándo se inicia clásicamente el hipouricemiante en la gota?",
+     "r": "Con el paciente asintomático, no durante la crisis."
+    },
+    {
+     "p": "Paciente con alopurinol que sufre una crisis de gota: ¿qué haces?",
+     "r": "Mantener el alopurinol y añadir un AINE."
+    },
+    {
+     "p": "¿Qué uricemia objetivo se busca con el alopurinol?",
+     "r": "Menor de 6 mg/dl (menor de 5 mg/dl si hay tofos)."
+    },
+    {
+     "p": "¿Cómo son los cristales de pirofosfato?",
+     "r": "Romboidales, con birrefringencia débil positiva."
+    },
+    {
+     "p": "Crisis de gota con ERC: ¿qué fármaco se prefiere?",
+     "r": "La prednisona."
+    },
+    {
+     "p": "Según NICE 2022, ¿qué hipouricemiante se elige con enfermedad cardiovascular mayor?",
+     "r": "El alopurinol."
+    }
+   ]
   },
   {
    "id": "reuma-06",
    "nombre": "Artrosis, fibromialgia, hueso y otras artropatías",
    "resumen": "Artrosis, fibromialgia, osteoporosis y artropatías menos frecuentes. El MIR pregunta la clínica de la artrosis y el tratamiento de la fibromialgia.",
    "hechos": [
-    {"texto": "En la artrosis la rigidez matutina dura menos de 30 minutos.", "preguntas": ["2015-114"], "nota": ""},
-    {"texto": "La artrosis de manos afecta a IFD e IFP con dolor mecánico y deformidad. La AR no entra en el diferencial de los nódulos de Heberden.", "preguntas": ["2017-032", "2009-080"], "nota": ""},
-    {"texto": "La coxartrosis se trata con paracetamol. La cirugía depende de la función y del dolor.", "preguntas": ["2016-140"], "nota": ""},
-    {"texto": "La fibromialgia no responde a glucocorticoides ni se trata con mórficos.", "preguntas": ["2018-169", "2011-092"], "nota": ""},
-    {"texto": "En la fibromialgia la fatiga aparece en más del 70 % de los pacientes.", "preguntas": ["2021-114"], "nota": ""},
-    {"texto": "Con corticoides a dosis altas durante un año se inicia bisfosfonato y vitamina D sin esperar la DXA.", "preguntas": ["2014-155"], "nota": ""},
-    {"texto": "Ante dolor dorsolumbar agudo tras caída con corticoides se piden radiografías urgentes y analgesia.", "preguntas": ["2023-117"], "nota": ""},
-    {"texto": "La actividad física es la medida más eficaz para prevenir la fractura de cadera.", "preguntas": ["2012-074"], "nota": "Respuesta discutible frente a la evidencia actual de los bisfosfonatos."},
-    {"texto": "Pigmento ocular y artropatía con lumbalgia crónica sugieren alcaptonuria.", "preguntas": ["2024-174"], "nota": ""},
-    {"texto": "Las acropaquias son un signo de las manos que se reconoce en imagen.", "preguntas": ["2011-013"], "nota": ""},
-    {"texto": "La radiografía de rodillas en el LES no muestra signos de artritis psoriásica.", "preguntas": ["2016-027"], "nota": ""}
+    {
+     "texto": "En la artrosis la rigidez matutina dura menos de 30 minutos.",
+     "preguntas": [
+      "2015-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La artrosis de manos afecta a IFD e IFP con dolor mecánico y deformidad. La AR no entra en el diferencial de los nódulos de Heberden.",
+     "preguntas": [
+      "2017-032",
+      "2009-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La coxartrosis se trata con paracetamol. La cirugía depende de la función y del dolor.",
+     "preguntas": [
+      "2016-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fibromialgia no responde a glucocorticoides ni se trata con mórficos.",
+     "preguntas": [
+      "2018-169",
+      "2011-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fibromialgia la fatiga aparece en más del 70 % de los pacientes.",
+     "preguntas": [
+      "2021-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con corticoides a dosis altas durante un año se inicia bisfosfonato y vitamina D sin esperar la DXA.",
+     "preguntas": [
+      "2014-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante dolor dorsolumbar agudo tras caída con corticoides se piden radiografías urgentes y analgesia.",
+     "preguntas": [
+      "2023-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La actividad física es la medida más eficaz para prevenir la fractura de cadera.",
+     "preguntas": [
+      "2012-074"
+     ],
+     "nota": "Respuesta discutible frente a la evidencia actual de los bisfosfonatos."
+    },
+    {
+     "texto": "Pigmento ocular y artropatía con lumbalgia crónica sugieren alcaptonuria.",
+     "preguntas": [
+      "2024-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las acropaquias son un signo de las manos que se reconoce en imagen.",
+     "preguntas": [
+      "2011-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La radiografía de rodillas en el LES no muestra signos de artritis psoriásica.",
+     "preguntas": [
+      "2016-027"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Artrosis: clínica",
+     "puntos": [
+      "El dolor es mecánico: empeora con el uso y mejora con el reposo.",
+      "La rigidez matutina dura menos de 30 minutos.",
+      "En la mano afecta a IFD (Heberden), IFP (Bouchard) y base del pulgar.",
+      "La afectación de MCF segunda y tercera sugiere hemocromatosis.",
+      "La AR no entra en el diferencial de los nódulos de Heberden porque respeta las IFD."
+     ]
+    },
+    {
+     "titulo": "Artrosis: tratamiento",
+     "puntos": [
+      "La base es ejercicio, pérdida de peso y educación.",
+      "El paracetamol y los AINE tópicos son los fármacos iniciales.",
+      "En la coxartrosis la prótesis depende del dolor y de la limitación funcional, no de la radiografía."
+     ]
+    },
+    {
+     "titulo": "Fibromialgia",
+     "puntos": [
+      "Es dolor crónico generalizado con fatiga, mal sueño y alteraciones cognitivas.",
+      "La fatiga aparece en más del 70 % de los pacientes.",
+      "La exploración y la analítica son normales.",
+      "El ejercicio aeróbico es la medida más eficaz. También ayudan la terapia cognitivo-conductual, amitriptilina, duloxetina o pregabalina.",
+      "No responde a glucocorticoides y no se trata con mórficos."
+     ]
+    },
+    {
+     "titulo": "Osteoporosis por glucocorticoides",
+     "puntos": [
+      "Los corticoides reducen la formación ósea y aumentan las fracturas vertebrales desde las primeras semanas.",
+      "Con dosis altas durante un año se inicia bisfosfonato con calcio y vitamina D sin esperar la DXA.",
+      "Dolor dorsolumbar agudo tras una caída con corticoides exige radiografía urgente y analgesia.",
+      "El MIR dio la actividad física como medida más eficaz para prevenir la fractura de cadera. Es una respuesta discutible."
+     ]
+    },
+    {
+     "titulo": "Otras artropatías",
+     "puntos": [
+      "Alcaptonuria: déficit de homogentisato oxidasa con pigmento ocular, orina oscura y artropatía con calcificación discal.",
+      "Acropaquias: dedos en palillo de tambor. Se asocian a cáncer de pulmón y a osteoartropatía hipertrófica.",
+      "El LES da artritis no erosiva. No muestra signos radiológicos de artritis psoriásica."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ACR 2022 de osteoporosis por glucocorticoides pide evaluar el riesgo de fractura pronto en adultos con corticoides más de 3 meses. Con riesgo alto propone valorar un anabólico como primer fármaco.",
+     "fuente": "ACR 2022 · Guideline for the Prevention and Treatment of Glucocorticoid-Induced Osteoporosis",
+     "url": "https://repository.escholarship.umassmed.edu/entities/publication/3bef9df8-19a2-4c1c-bcef-f86958899247",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto dura la rigidez matutina en la artrosis?",
+     "r": "Menos de 30 minutos."
+    },
+    {
+     "p": "¿Responde la fibromialgia a los glucocorticoides?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué medida es la más eficaz en la fibromialgia?",
+     "r": "El ejercicio aeróbico."
+    },
+    {
+     "p": "Corticoides a dosis altas durante un año: ¿esperas la DXA para tratar?",
+     "r": "No. Inicia bisfosfonato con calcio y vitamina D."
+    },
+    {
+     "p": "Pigmento ocular, orina oscura y lumbalgia crónica: ¿diagnóstico?",
+     "r": "Alcaptonuria (ocronosis)."
+    },
+    {
+     "p": "Según la ACR 2022, ¿cuándo se evalúa el riesgo de fractura con corticoides?",
+     "r": "Pronto, en adultos con corticoides más de 3 meses."
+    }
+   ]
   },
   {
    "id": "reuma-07",
    "nombre": "Lupus eritematoso sistémico y síndrome antifosfolípido",
    "resumen": "Clínica, autoanticuerpos, actividad y tratamiento del LES, lupus inducido y SAF. El MIR pregunta el anti-DNA con el complemento y la nefritis.",
    "hechos": [
-    {"texto": "El anti-DNA nativo se correlaciona con la nefritis lúpica.", "preguntas": ["2021-121", "2026-182"], "nota": ""},
-    {"texto": "La reactivación del LES cursa con anti-DNA elevado y complemento bajo.", "preguntas": ["2020-176"], "nota": ""},
-    {"texto": "En el LES activo el sistemático de orina es la prueba más relevante.", "preguntas": ["2011-090"], "nota": ""},
-    {"texto": "Trombosis, abortos, livedo o TTPA alargado sugieren síndrome antifosfolípido.", "preguntas": ["2009-255", "2022-183"], "nota": ""},
-    {"texto": "En LES con TTPA alargado y disnea se pide dímero D.", "preguntas": ["2025-165"], "nota": ""},
-    {"texto": "El lupus inducido por hidralazina tiene anticuerpos antihistona.", "preguntas": ["2023-171"], "nota": ""},
-    {"texto": "El LES con artritis y serositis se trata al inicio con AINE y antipalúdicos.", "preguntas": ["2016-138"], "nota": ""},
-    {"texto": "El lupus neonatal obliga a buscar anti-Ro en la madre.", "preguntas": ["2021-120"], "nota": ""},
-    {"texto": "La fertilidad no se afecta en el LES.", "preguntas": ["2021-072"], "nota": ""},
-    {"texto": "La vasculitis cutánea no es criterio clasificatorio del LES.", "preguntas": ["2015-113"], "nota": ""}
+    {
+     "texto": "El anti-DNA nativo se correlaciona con la nefritis lúpica.",
+     "preguntas": [
+      "2021-121",
+      "2026-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reactivación del LES cursa con anti-DNA elevado y complemento bajo.",
+     "preguntas": [
+      "2020-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el LES activo el sistemático de orina es la prueba más relevante.",
+     "preguntas": [
+      "2011-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Trombosis, abortos, livedo o TTPA alargado sugieren síndrome antifosfolípido.",
+     "preguntas": [
+      "2009-255",
+      "2022-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En LES con TTPA alargado y disnea se pide dímero D.",
+     "preguntas": [
+      "2025-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El lupus inducido por hidralazina tiene anticuerpos antihistona.",
+     "preguntas": [
+      "2023-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El LES con artritis y serositis se trata al inicio con AINE y antipalúdicos.",
+     "preguntas": [
+      "2016-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El lupus neonatal obliga a buscar anti-Ro en la madre.",
+     "preguntas": [
+      "2021-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fertilidad no se afecta en el LES.",
+     "preguntas": [
+      "2021-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vasculitis cutánea no es criterio clasificatorio del LES.",
+     "preguntas": [
+      "2015-113"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clínica y clasificación del LES",
+     "puntos": [
+      "Afecta sobre todo a mujeres jóvenes.",
+      "Da eritema malar, fotosensibilidad, úlceras orales, artritis no erosiva, serositis y citopenias.",
+      "Los criterios EULAR/ACR 2019 exigen ANA positivos como criterio de entrada.",
+      "La vasculitis cutánea no es criterio clasificatorio.",
+      "La fertilidad no se afecta. La ciclofosfamida sí puede dañar la función ovárica."
+     ]
+    },
+    {
+     "titulo": "Actividad y nefritis",
+     "puntos": [
+      "El anti-DNA nativo se correlaciona con la nefritis lúpica.",
+      "La reactivación cursa con anti-DNA elevado y complemento bajo.",
+      "En el LES activo, el sistemático de orina es la prueba más relevante.",
+      "La proteinuria o el sedimento activo indican biopsia renal.",
+      "Las clases III y IV (proliferativas) son las más graves."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "La hidroxicloroquina se indica en todos los pacientes salvo contraindicación.",
+      "Artritis y serositis se tratan al inicio con AINE y antipalúdicos.",
+      "Los corticoides se usan a la menor dosis y el menor tiempo posibles.",
+      "La nefritis proliferativa se induce con micofenolato o ciclofosfamida y corticoides.",
+      "Belimumab y anifrolumab son biológicos para enfermedad refractaria."
+     ]
+    },
+    {
+     "titulo": "Lupus inducido y neonatal",
+     "puntos": [
+      "Hidralazina, procainamida, isoniazida y anti-TNF lo producen.",
+      "Tiene anticuerpos antihistona. Rara vez afecta al riñón o al SNC.",
+      "Mejora al retirar el fármaco.",
+      "El lupus neonatal da bloqueo cardiaco congénito. Obliga a buscar anti-Ro en la madre."
+     ]
+    },
+    {
+     "titulo": "Síndrome antifosfolípido",
+     "puntos": [
+      "Combina trombosis arteriales o venosas, o abortos, con anticuerpos antifosfolípido persistentes.",
+      "Otros datos: livedo reticularis y trombopenia.",
+      "El anticoagulante lúpico alarga el TTPA in vitro, pero produce trombosis.",
+      "En un LES con TTPA alargado y disnea se pide dímero D para descartar embolia.",
+      "La trombosis se trata con warfarina indefinida. En el embarazo se usa heparina de bajo peso y aspirina."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EULAR 2023 de LES fija la hidroxicloroquina en 5 mg/kg/día. Pide bajar los corticoides a 5 mg/día o menos y retirarlos si se puede.",
+     "fuente": "EULAR 2023 · Recommendations for the management of SLE (resumen BMJ)",
+     "url": "https://blogs.bmj.com/rheumsummaries/2023/12/11/updated-sle-recommendations/",
+     "anio": 2023
+    },
+    {
+     "texto": "La KDIGO 2024 de nefritis lúpica III-IV añade opciones de inducción: belimumab con micofenolato o ciclofosfamida, o micofenolato con un anticalcineurínico.",
+     "fuente": "KDIGO 2024 · Lupus Nephritis Guideline (resumen Pharmacy Times)",
+     "url": "https://www.pharmacytimes.com/view/guideline-update-kdigo-2024-management-of-lupus-nephritis-includes-belimumab-for-triple-therapy",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué anticuerpo se correlaciona con la nefritis lúpica?",
+     "r": "El anti-DNA nativo."
+    },
+    {
+     "p": "¿Qué perfil analítico indica brote de LES?",
+     "r": "Anti-DNA elevado y complemento bajo."
+    },
+    {
+     "p": "¿Qué anticuerpo caracteriza al lupus por hidralazina?",
+     "r": "Los antihistona."
+    },
+    {
+     "p": "Lupus neonatal: ¿qué anticuerpo buscas en la madre?",
+     "r": "El anti-Ro."
+    },
+    {
+     "p": "¿Por qué el anticoagulante lúpico alarga el TTPA y da trombosis?",
+     "r": "Interfiere la prueba in vitro, pero in vivo es protrombótico."
+    },
+    {
+     "p": "¿Qué dosis de hidroxicloroquina fija la EULAR 2023?",
+     "r": "5 mg/kg/día."
+    }
+   ]
   },
   {
    "id": "reuma-08",
    "nombre": "Esclerosis sistémica, Raynaud y Sjögren",
    "resumen": "Esclerodermia, fenómeno de Raynaud y síndrome de Sjögren. El MIR pregunta la crisis renal esclerodérmica y el riesgo de linfoma en el Sjögren.",
    "hechos": [
-    {"texto": "Los corticoides a dosis altas precipitan la crisis renal esclerodérmica.", "preguntas": ["2015-112", "2024-173"], "nota": ""},
-    {"texto": "Los anti-RNA polimerasa III se asocian a crisis renal esclerodérmica y tienen valor pronóstico.", "preguntas": ["2021-119", "2023-175"], "nota": ""},
-    {"texto": "La crioglobulinemia y la hipocomplementemia predicen linfoma B en el Sjögren.", "preguntas": ["2022-182", "2023-176", "2024-108"], "nota": ""},
-    {"texto": "En la esclerodermia difusa reciente se controlan la función renal y la presión arterial.", "preguntas": ["2023-172"], "nota": ""},
-    {"texto": "La afectación pulmonar se cribra con pruebas funcionales y ecocardiograma Doppler cada año.", "preguntas": ["2021-118"], "nota": ""},
-    {"texto": "Raynaud con capilaroscopia alterada sugiere esclerosis sistémica. Los betabloqueantes como el atenolol no se recomiendan.", "preguntas": ["2014-011", "2014-012"], "nota": ""},
-    {"texto": "La edad menor de 20 años no sugiere Raynaud secundario. Sí lo sugieren ANA, capilaroscopia alterada y necrosis digital.", "preguntas": ["2020-167"], "nota": ""},
-    {"texto": "La isquemia digital grave se trata primero con prostaglandinas IV.", "preguntas": ["2025-022"], "nota": ""}
+    {
+     "texto": "Los corticoides a dosis altas precipitan la crisis renal esclerodérmica.",
+     "preguntas": [
+      "2015-112",
+      "2024-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anti-RNA polimerasa III se asocian a crisis renal esclerodérmica y tienen valor pronóstico.",
+     "preguntas": [
+      "2021-119",
+      "2023-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La crioglobulinemia y la hipocomplementemia predicen linfoma B en el Sjögren.",
+     "preguntas": [
+      "2022-182",
+      "2023-176",
+      "2024-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la esclerodermia difusa reciente se controlan la función renal y la presión arterial.",
+     "preguntas": [
+      "2023-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La afectación pulmonar se cribra con pruebas funcionales y ecocardiograma Doppler cada año.",
+     "preguntas": [
+      "2021-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Raynaud con capilaroscopia alterada sugiere esclerosis sistémica. Los betabloqueantes como el atenolol no se recomiendan.",
+     "preguntas": [
+      "2014-011",
+      "2014-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La edad menor de 20 años no sugiere Raynaud secundario. Sí lo sugieren ANA, capilaroscopia alterada y necrosis digital.",
+     "preguntas": [
+      "2020-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La isquemia digital grave se trata primero con prostaglandinas IV.",
+     "preguntas": [
+      "2025-022"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Esclerosis sistémica: formas y anticuerpos",
+     "puntos": [
+      "Combina vasculopatía, autoinmunidad y fibrosis de piel y órganos.",
+      "Forma limitada: piel distal, anticentrómero e hipertensión pulmonar tardía.",
+      "Forma difusa: piel proximal y tronco, anti-Scl70 y enfermedad pulmonar intersticial.",
+      "Los anti-RNA polimerasa III se asocian a piel difusa rápida, crisis renal y cáncer."
+     ]
+    },
+    {
+     "titulo": "Crisis renal esclerodérmica",
+     "puntos": [
+      "Cursa con hipertensión maligna, fracaso renal agudo y anemia hemolítica microangiopática.",
+      "Es más frecuente en la forma difusa reciente.",
+      "Los corticoides a dosis altas la precipitan.",
+      "En la difusa reciente se controlan la presión arterial y la función renal.",
+      "Se trata con IECA, como captopril, aunque suba la creatinina."
+     ]
+    },
+    {
+     "titulo": "Pulmón y corazón",
+     "puntos": [
+      "La enfermedad intersticial y la hipertensión pulmonar son las principales causas de muerte.",
+      "Se criban cada año con pruebas funcionales con DLCO y ecocardiograma Doppler.",
+      "La TC de alta resolución confirma la afectación intersticial."
+     ]
+    },
+    {
+     "titulo": "Fenómeno de Raynaud",
+     "puntos": [
+      "El primario aparece en mujeres jóvenes, con ANA negativos y capilaroscopia normal.",
+      "Sugieren Raynaud secundario: ANA positivos, capilaroscopia alterada, necrosis o úlceras digitales.",
+      "La edad menor de 20 años no sugiere Raynaud secundario.",
+      "Se trata con protección del frío y antagonistas del calcio, como nifedipino.",
+      "Los betabloqueantes, como el atenolol, no se recomiendan.",
+      "La isquemia digital grave se trata primero con prostaglandinas IV."
+     ]
+    },
+    {
+     "titulo": "Síndrome de Sjögren",
+     "puntos": [
+      "Da sequedad ocular y oral por infiltración linfocitaria de glándulas exocrinas.",
+      "Se asocia a anti-Ro y anti-La. La biopsia de glándula salival menor confirma el diagnóstico.",
+      "Aumenta el riesgo de linfoma B, sobre todo tipo MALT.",
+      "Predicen linfoma: crioglobulinemia, hipocomplementemia, púrpura y tumefacción parotídea persistente."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EULAR 2023 de esclerosis sistémica incluye nuevas recomendaciones con micofenolato, nintedanib, rituximab y tocilizumab para piel y pulmón. Propone tratamiento combinado inicial en la hipertensión arterial pulmonar.",
+     "fuente": "EULAR 2023 · Recommendations for the treatment of systemic sclerosis",
+     "url": "https://eprints.whiterose.ac.uk/218706",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué fármaco precipita la crisis renal esclerodérmica?",
+     "r": "Los corticoides a dosis altas."
+    },
+    {
+     "p": "¿Cómo se trata la crisis renal esclerodérmica?",
+     "r": "Con IECA (captopril)."
+    },
+    {
+     "p": "¿Qué anticuerpo se asocia a crisis renal esclerodérmica?",
+     "r": "El anti-RNA polimerasa III."
+    },
+    {
+     "p": "¿Qué predice linfoma en el Sjögren?",
+     "r": "Crioglobulinemia e hipocomplementemia."
+    },
+    {
+     "p": "¿Qué fármaco antihipertensivo se evita en el Raynaud?",
+     "r": "Los betabloqueantes (atenolol)."
+    },
+    {
+     "p": "¿Qué antifibrótico incluye la EULAR 2023 para la esclerosis sistémica?",
+     "r": "El nintedanib."
+    }
+   ]
   },
   {
    "id": "reuma-09",
    "nombre": "Miopatías inflamatorias",
    "resumen": "Dermatomiositis, miopatía necrosante y anticuerpos específicos. El MIR pregunta las pápulas de Gottron y el anti-MDA5 con enfermedad pulmonar grave.",
    "hechos": [
-    {"texto": "El anti-MDA5 se asocia a neumonía intersticial agresiva y úlceras cutáneas.", "preguntas": ["2025-205", "2023-177", "2024-025"], "nota": ""},
-    {"texto": "Las pápulas violáceas en el dorso de las IF son muy características de la dermatomiositis.", "preguntas": ["2022-021", "2014-013"], "nota": ""},
-    {"texto": "La debilidad proximal da dificultad para subir escaleras.", "preguntas": ["2025-175"], "nota": ""},
-    {"texto": "La aldolasa sérica ayuda al diagnóstico de la dermatomiositis.", "preguntas": ["2012-072"], "nota": ""},
-    {"texto": "La dermatomiositis se estudia con EMG, autoanticuerpos y búsqueda de neoplasia. La arteriografía renal no aporta.", "preguntas": ["2014-014"], "nota": ""},
-    {"texto": "Estatinas o arroz rojo con CK muy alta y anti-HMG-CoA reductasa indican miopatía necrosante inmunomediada.", "preguntas": ["2021-008"], "nota": ""}
+    {
+     "texto": "El anti-MDA5 se asocia a neumonía intersticial agresiva y úlceras cutáneas.",
+     "preguntas": [
+      "2025-205",
+      "2023-177",
+      "2024-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las pápulas violáceas en el dorso de las IF son muy características de la dermatomiositis.",
+     "preguntas": [
+      "2022-021",
+      "2014-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La debilidad proximal da dificultad para subir escaleras.",
+     "preguntas": [
+      "2025-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aldolasa sérica ayuda al diagnóstico de la dermatomiositis.",
+     "preguntas": [
+      "2012-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dermatomiositis se estudia con EMG, autoanticuerpos y búsqueda de neoplasia. La arteriografía renal no aporta.",
+     "preguntas": [
+      "2014-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Estatinas o arroz rojo con CK muy alta y anti-HMG-CoA reductasa indican miopatía necrosante inmunomediada.",
+     "preguntas": [
+      "2021-008"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clínica muscular",
+     "puntos": [
+      "Las miopatías inflamatorias dan debilidad proximal y simétrica.",
+      "El paciente tiene dificultad para subir escaleras o levantarse de una silla.",
+      "Pueden afectar a la deglución y a la musculatura respiratoria."
+     ]
+    },
+    {
+     "titulo": "Dermatomiositis: piel",
+     "puntos": [
+      "Las pápulas de Gottron son pápulas violáceas en el dorso de las articulaciones de los dedos.",
+      "El eritema en heliotropo afecta a los párpados.",
+      "Otros signos: eritema en chal, en V del escote y manos de mecánico."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Suben CK y aldolasa. La aldolasa ayuda al diagnóstico.",
+      "El EMG muestra un patrón miopático. La RM localiza el músculo inflamado.",
+      "La biopsia muscular confirma el diagnóstico.",
+      "En la dermatomiositis del adulto se busca una neoplasia asociada.",
+      "La arteriografía renal no aporta nada al estudio."
+     ]
+    },
+    {
+     "titulo": "Anticuerpos específicos",
+     "puntos": [
+      "Anti-MDA5: dermatomiositis con poca miopatía, neumonía intersticial rápidamente progresiva y úlceras cutáneas.",
+      "Anti-Jo1: síndrome antisintetasa con enfermedad intersticial, artritis, Raynaud y manos de mecánico.",
+      "Anti-TIF1γ y anti-NXP2: mayor riesgo de cáncer.",
+      "Anti-Mi2: dermatomiositis clásica de buen pronóstico."
+     ]
+    },
+    {
+     "titulo": "Miopatía necrosante inmunomediada",
+     "puntos": [
+      "Se asocia a estatinas o a arroz de levadura roja.",
+      "Da CK muy alta y debilidad intensa.",
+      "Tiene anticuerpos anti-HMG-CoA reductasa.",
+      "Persiste aunque se retire la estatina y exige inmunosupresión."
+     ]
+    },
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "La base son los corticoides con un ahorrador, como metotrexato o azatioprina.",
+      "Las inmunoglobulinas IV y el rituximab se usan en casos refractarios."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El ensayo ProDERM (2021) mostró que las inmunoglobulinas IV a 2 g/kg cada 4 semanas mejoran la dermatomiositis. Respondió el 79 % frente al 44 % con placebo.",
+     "fuente": "NEJM 2021 · Trial of intravenous immune globulin in dermatomyositis (ProDERM)",
+     "url": "https://pure.amsterdamumc.nl/ws/files/142444005/Trial-of-intravenous-immune-globulin-in-dermatomyositis.pdf",
+     "anio": 2021
+    },
+    {
+     "texto": "En ProDERM, las inmunoglobulinas causaron eventos tromboembólicos en algunos pacientes. El riesgo bajó al reducir la velocidad de infusión.",
+     "fuente": "NEJM 2021 · Trial of intravenous immune globulin in dermatomyositis (ProDERM)",
+     "url": "https://pure.amsterdamumc.nl/ws/files/142444005/Trial-of-intravenous-immune-globulin-in-dermatomyositis.pdf",
+     "anio": 2021
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿A qué se asocia el anti-MDA5?",
+     "r": "A neumonía intersticial agresiva y úlceras cutáneas."
+    },
+    {
+     "p": "¿Qué son las pápulas de Gottron?",
+     "r": "Pápulas violáceas en el dorso de las IF, típicas de la dermatomiositis."
+    },
+    {
+     "p": "¿Qué enzima, además de la CK, ayuda al diagnóstico de dermatomiositis?",
+     "r": "La aldolasa."
+    },
+    {
+     "p": "Estatinas, CK muy alta y anti-HMG-CoA reductasa: ¿diagnóstico?",
+     "r": "Miopatía necrosante inmunomediada."
+    },
+    {
+     "p": "¿Qué neoplasia se busca en la dermatomiositis del adulto?",
+     "r": "Cualquier neoplasia oculta (cribado de cáncer)."
+    },
+    {
+     "p": "¿Qué tratamiento mostró eficacia en el ensayo ProDERM?",
+     "r": "Inmunoglobulinas IV a 2 g/kg cada 4 semanas."
+    }
+   ]
   },
   {
    "id": "reuma-10",
    "nombre": "Arteritis de células gigantes, polimialgia y Takayasu",
    "resumen": "Vasculitis de gran vaso y polimialgia reumática. El MIR pregunta el tratamiento inmediato con corticoides ante síntomas visuales.",
    "hechos": [
-    {"texto": "Ante sospecha de ACG con síntomas visuales se inician corticoides de inmediato, sin esperar la biopsia.", "preguntas": ["2011-227", "2013-106", "2017-197"], "nota": ""},
-    {"texto": "La amaurosis por neuritis óptica isquémica es la principal complicación de la ACG.", "preguntas": ["2012-070", "2020-124"], "nota": ""},
-    {"texto": "La polimialgia da dolor y rigidez de cinturas con VSG alta. Se trata con corticoides.", "preguntas": ["2022-184", "2026-136"], "nota": ""},
-    {"texto": "La polimialgia no se trata con 60 mg de prednisona. Las dosis bajas bastan.", "preguntas": ["2011-091"], "nota": ""},
-    {"texto": "Una VSG normal no apoya ni descarta una vasculitis de gran vaso.", "preguntas": ["2025-174", "2024-179"], "nota": ""},
-    {"texto": "La afectación de la aorta en imagen es frecuente en la ACG, en un 50-70 % al diagnóstico.", "preguntas": ["2022-009", "2025-174"], "nota": ""},
-    {"texto": "En la ACG corticodependiente se usa metotrexato. El tocilizumab reduce recidivas y dosis de prednisona.", "preguntas": ["2014-157", "2021-122"], "nota": ""},
-    {"texto": "La ACG tiene su máxima incidencia por encima de los 70 años.", "preguntas": ["2020-124"], "nota": ""},
-    {"texto": "Ante pérdida visual con clínica de ACG se pide PCR en primer lugar.", "preguntas": ["2016-139"], "nota": ""},
-    {"texto": "La tromboangeítis obliterante no causa aortitis en la PET.", "preguntas": ["2019-032"], "nota": ""}
+    {
+     "texto": "Ante sospecha de ACG con síntomas visuales se inician corticoides de inmediato, sin esperar la biopsia.",
+     "preguntas": [
+      "2011-227",
+      "2013-106",
+      "2017-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amaurosis por neuritis óptica isquémica es la principal complicación de la ACG.",
+     "preguntas": [
+      "2012-070",
+      "2020-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La polimialgia da dolor y rigidez de cinturas con VSG alta. Se trata con corticoides.",
+     "preguntas": [
+      "2022-184",
+      "2026-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La polimialgia no se trata con 60 mg de prednisona. Las dosis bajas bastan.",
+     "preguntas": [
+      "2011-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una VSG normal no apoya ni descarta una vasculitis de gran vaso.",
+     "preguntas": [
+      "2025-174",
+      "2024-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La afectación de la aorta en imagen es frecuente en la ACG, en un 50-70 % al diagnóstico.",
+     "preguntas": [
+      "2022-009",
+      "2025-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la ACG corticodependiente se usa metotrexato. El tocilizumab reduce recidivas y dosis de prednisona.",
+     "preguntas": [
+      "2014-157",
+      "2021-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ACG tiene su máxima incidencia por encima de los 70 años.",
+     "preguntas": [
+      "2020-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante pérdida visual con clínica de ACG se pide PCR en primer lugar.",
+     "preguntas": [
+      "2016-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tromboangeítis obliterante no causa aortitis en la PET.",
+     "preguntas": [
+      "2019-032"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Arteritis de células gigantes: clínica",
+     "puntos": [
+      "Es la vasculitis más frecuente en mayores de 50 años. Su pico está por encima de los 70.",
+      "Da cefalea nueva, claudicación mandibular, hiperestesia del cuero cabelludo y síntomas visuales.",
+      "La amaurosis por neuritis óptica isquémica anterior es la complicación principal.",
+      "La afectación aórtica en imagen aparece en un 50-70 % al diagnóstico."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "Ante pérdida visual con clínica de ACG, pide primero PCR y VSG.",
+      "Una VSG normal no apoya ni descarta una vasculitis de gran vaso.",
+      "La biopsia de arteria temporal muestra granulomas con células gigantes.",
+      "La ecografía muestra el signo del halo."
+     ]
+    },
+    {
+     "titulo": "Tratamiento de la ACG",
+     "puntos": [
+      "Ante sospecha con síntomas visuales, los corticoides se inician de inmediato.",
+      "No se espera a la biopsia. La biopsia sigue siendo útil días después de iniciar corticoides.",
+      "Con pérdida visual se usan bolos de metilprednisolona IV.",
+      "En la ACG corticodependiente se usa metotrexato.",
+      "El tocilizumab reduce recidivas y la dosis acumulada de prednisona."
+     ]
+    },
+    {
+     "titulo": "Polimialgia reumática",
+     "puntos": [
+      "Da dolor y rigidez de cintura escapular y pelviana en mayores de 50 años, con VSG alta.",
+      "No hay debilidad y la CK es normal.",
+      "Responde de forma rápida a prednisona a dosis bajas, de 12,5 a 25 mg.",
+      "No se trata con 60 mg de prednisona.",
+      "Se asocia a ACG con frecuencia. Pregunta siempre por cefalea y síntomas visuales."
+     ]
+    },
+    {
+     "titulo": "Takayasu y diferencial",
+     "puntos": [
+      "Takayasu afecta a mujeres jóvenes. Inflama la aorta y sus ramas.",
+      "Da pulsos ausentes, diferencia de presión entre brazos y claudicación de extremidades.",
+      "La tromboangeítis obliterante afecta a vasos distales de fumadores. No causa aortitis en la PET."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EULAR 2023 de imagen en vasculitis de gran vaso recomienda la ecografía como primera prueba ante sospecha de ACG. Incluye las arterias axilares en la exploración.",
+     "fuente": "EULAR 2023 · Recommendations for the use of imaging in large vessel vasculitis",
+     "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/3736605",
+     "anio": 2023
+    },
+    {
+     "texto": "El ensayo SELECT-GCA (2025) logró más remisión mantenida con upadacitinib 15 mg y pauta corta de corticoide que con placebo. Fue un 46 % frente a un 29 % a la semana 52.",
+     "fuente": "Ensayo fase 3 SELECT-GCA 2025 (resumen MDLinx)",
+     "url": "https://www.mdlinx.com/article/what-select-gca-actually-showed-the-trial-details-hcps-are-still-missing/dBuSVDnPMmNMFTJcUAa71",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "Sospecha de ACG con síntomas visuales: ¿qué haces primero?",
+     "r": "Iniciar corticoides de inmediato, sin esperar la biopsia."
+    },
+    {
+     "p": "¿Cuál es la principal complicación de la ACG?",
+     "r": "La amaurosis por neuritis óptica isquémica anterior."
+    },
+    {
+     "p": "¿Qué dosis de prednisona necesita la polimialgia reumática?",
+     "r": "Dosis bajas (12,5-25 mg/día)."
+    },
+    {
+     "p": "¿Qué biológico reduce recidivas en la ACG?",
+     "r": "El tocilizumab."
+    },
+    {
+     "p": "¿Descarta una VSG normal una vasculitis de gran vaso?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué prueba de imagen recomienda la EULAR 2023 en primer lugar ante sospecha de ACG?",
+     "r": "La ecografía, con arterias temporales y axilares."
+    }
+   ]
   },
   {
    "id": "reuma-11",
    "nombre": "Vasculitis de pequeño y mediano vaso y Behçet",
    "resumen": "Vasculitis ANCA, PAN, crioglobulinemia y enfermedad de Behçet. El MIR pregunta la granulomatosis con poliangitis y su tratamiento.",
    "hechos": [
-    {"texto": "La granulomatosis con poliangitis afecta a la vía aérea superior y se asocia a c-ANCA anti-PR3.", "preguntas": ["2022-181", "2026-184", "2020-025"], "nota": ""},
-    {"texto": "La GPA con afectación renal se induce con prednisona y ciclofosfamida, o con rituximab.", "preguntas": ["2019-196", "2020-161"], "nota": ""},
-    {"texto": "Aftas orales, úlceras genitales, eritema nodoso, uveítis o patergia sugieren Behçet.", "preguntas": ["2017-192", "2026-135", "2025-176"], "nota": ""},
-    {"texto": "La uveítis grave del Behçet se trata con corticoides y azatioprina precoces.", "preguntas": ["2025-176"], "nota": ""},
-    {"texto": "Hemorragia alveolar con GN y p-ANCA sin anti-MBG sugiere poliangitis microscópica.", "preguntas": ["2015-229"], "nota": ""},
-    {"texto": "Asma, sinusitis y púrpura sugieren granulomatosis eosinofílica con poliangitis.", "preguntas": ["2018-172"], "nota": ""},
-    {"texto": "Un ascenso aislado de ANCA en un paciente asintomático no se trata. Se vigila.", "preguntas": ["2016-144"], "nota": ""},
-    {"texto": "Púrpura palpable con neuropatía se confirma con crioglobulinas.", "preguntas": ["2021-183"], "nota": ""},
-    {"texto": "Algunos pacientes con criterios de PAN tienen déficit de ADA2 por mutación de CECR1.", "preguntas": ["2024-204"], "nota": ""}
+    {
+     "texto": "La granulomatosis con poliangitis afecta a la vía aérea superior y se asocia a c-ANCA anti-PR3.",
+     "preguntas": [
+      "2022-181",
+      "2026-184",
+      "2020-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La GPA con afectación renal se induce con prednisona y ciclofosfamida, o con rituximab.",
+     "preguntas": [
+      "2019-196",
+      "2020-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aftas orales, úlceras genitales, eritema nodoso, uveítis o patergia sugieren Behçet.",
+     "preguntas": [
+      "2017-192",
+      "2026-135",
+      "2025-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La uveítis grave del Behçet se trata con corticoides y azatioprina precoces.",
+     "preguntas": [
+      "2025-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hemorragia alveolar con GN y p-ANCA sin anti-MBG sugiere poliangitis microscópica.",
+     "preguntas": [
+      "2015-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Asma, sinusitis y púrpura sugieren granulomatosis eosinofílica con poliangitis.",
+     "preguntas": [
+      "2018-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un ascenso aislado de ANCA en un paciente asintomático no se trata. Se vigila.",
+     "preguntas": [
+      "2016-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Púrpura palpable con neuropatía se confirma con crioglobulinas.",
+     "preguntas": [
+      "2021-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Algunos pacientes con criterios de PAN tienen déficit de ADA2 por mutación de CECR1.",
+     "preguntas": [
+      "2024-204"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Granulomatosis con poliangitis",
+     "puntos": [
+      "Afecta a vía aérea superior, pulmón y riñón.",
+      "Da sinusitis, nariz en silla de montar, nódulos pulmonares cavitados y glomerulonefritis.",
+      "Se asocia a c-ANCA anti-PR3.",
+      "Con afectación renal se induce con corticoides y ciclofosfamida, o con rituximab.",
+      "El mantenimiento usa rituximab o azatioprina. El cotrimoxazol previene la neumonía por Pneumocystis."
+     ]
+    },
+    {
+     "titulo": "Otras vasculitis ANCA",
+     "puntos": [
+      "Poliangitis microscópica: síndrome pulmón-riñón con p-ANCA anti-MPO, sin granulomas.",
+      "Hemorragia alveolar con glomerulonefritis y p-ANCA sin anti-MBG sugiere poliangitis microscópica.",
+      "Granulomatosis eosinofílica: asma, eosinofilia, sinusitis, mononeuritis y púrpura.",
+      "Un ascenso aislado de ANCA sin clínica no se trata. Se vigila."
+     ]
+    },
+    {
+     "titulo": "Poliarteritis nudosa y DADA2",
+     "puntos": [
+      "Afecta a arterias de mediano calibre. No da glomerulonefritis y los ANCA son negativos.",
+      "Da mononeuritis múltiple, infartos renales, microaneurismas y dolor testicular.",
+      "Se asocia al virus de la hepatitis B.",
+      "Algunos casos con criterios de PAN tienen déficit de ADA2 por mutación de CECR1. Se tratan con anti-TNF."
+     ]
+    },
+    {
+     "titulo": "Crioglobulinemia",
+     "puntos": [
+      "Se asocia sobre todo al virus de la hepatitis C.",
+      "Da púrpura palpable, artralgias, neuropatía y glomerulonefritis membranoproliferativa.",
+      "Se confirma con crioglobulinas. El C4 suele estar bajo."
+     ]
+    },
+    {
+     "titulo": "Enfermedad de Behçet",
+     "puntos": [
+      "Es una vasculitis de vaso variable, frecuente en la ruta de la seda y asociada al HLA-B51.",
+      "Da aftas orales recurrentes, úlceras genitales, eritema nodoso, uveítis y patergia.",
+      "También causa trombosis venosas y afectación neurológica.",
+      "La colchicina trata las lesiones mucocutáneas.",
+      "La uveítis posterior grave se trata con corticoides y azatioprina precoces. Si es refractaria, anti-TNF."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EULAR 2022 de vasculitis ANCA recomienda avacopan con rituximab o ciclofosfamida para reducir corticoides. Pide bajar la prednisona a 5 mg/día o menos en 4-5 meses.",
+     "fuente": "EULAR 2022 · Recommendations for the management of ANCA-associated vasculitis (resumen MDedge)",
+     "url": "https://mdedge.com/content/updated-eular-recommendations-aav-include-new-drugs-practices",
+     "anio": 2023
+    },
+    {
+     "texto": "La misma guía prefiere rituximab como mantenimiento durante 1-2 años. En la granulomatosis eosinofílica sin riesgo orgánico prefiere mepolizumab.",
+     "fuente": "EULAR 2022 · Recommendations for the management of ANCA-associated vasculitis (resumen MDedge)",
+     "url": "https://mdedge.com/content/updated-eular-recommendations-aav-include-new-drugs-practices",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué ANCA se asocia a la granulomatosis con poliangitis?",
+     "r": "c-ANCA anti-PR3."
+    },
+    {
+     "p": "¿Cómo se induce la remisión en la GPA con afectación renal?",
+     "r": "Corticoides con ciclofosfamida o rituximab."
+    },
+    {
+     "p": "Aftas orales, úlceras genitales y uveítis: ¿diagnóstico?",
+     "r": "Enfermedad de Behçet."
+    },
+    {
+     "p": "Asma, eosinofilia y púrpura: ¿diagnóstico?",
+     "r": "Granulomatosis eosinofílica con poliangitis."
+    },
+    {
+     "p": "Ascenso aislado de ANCA sin clínica: ¿qué haces?",
+     "r": "Vigilar, sin tratar."
+    },
+    {
+     "p": "¿Qué fármaco propone la EULAR 2022 para reducir corticoides en GPA y PAM?",
+     "r": "El avacopan."
+    }
+   ]
   },
   {
    "id": "reuma-12",
    "nombre": "Autoinflamatorias, IgG4 y otras",
    "resumen": "Fiebre mediterránea familiar, Still del adulto, enfermedad por IgG4, sarcoidosis y efectos inmunes de fármacos. El MIR pregunta la fiebre mediterránea familiar.",
    "hechos": [
-    {"texto": "La fiebre mediterránea familiar cursa con crisis breves de fiebre, serositis y dolor abdominal.", "preguntas": ["2023-173", "2021-112", "2013-103"], "nota": ""},
-    {"texto": "La fiebre mediterránea familiar se confirma con estudio genético.", "preguntas": ["2013-103"], "nota": ""},
-    {"texto": "La enfermedad por IgG4 requiere histología: fibrosis estoriforme y más de 10 células IgG4 por campo.", "preguntas": ["2020-169", "2025-096"], "nota": ""},
-    {"texto": "Fiebre en picos, exantema y artralgias sugieren Still del adulto. Se pide ferritina.", "preguntas": ["2017-031"], "nota": ""},
-    {"texto": "La sarcoidosis cutánea con adenopatías hiliares sin otros síntomas no se trata de entrada.", "preguntas": ["2015-115"], "nota": ""},
-    {"texto": "Una poliartritis tras pembrolizumab sugiere enfermedad reumática por el fármaco.", "preguntas": ["2026-180"], "nota": ""}
+    {
+     "texto": "La fiebre mediterránea familiar cursa con crisis breves de fiebre, serositis y dolor abdominal.",
+     "preguntas": [
+      "2023-173",
+      "2021-112",
+      "2013-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fiebre mediterránea familiar se confirma con estudio genético.",
+     "preguntas": [
+      "2013-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad por IgG4 requiere histología: fibrosis estoriforme y más de 10 células IgG4 por campo.",
+     "preguntas": [
+      "2020-169",
+      "2025-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fiebre en picos, exantema y artralgias sugieren Still del adulto. Se pide ferritina.",
+     "preguntas": [
+      "2017-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sarcoidosis cutánea con adenopatías hiliares sin otros síntomas no se trata de entrada.",
+     "preguntas": [
+      "2015-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una poliartritis tras pembrolizumab sugiere enfermedad reumática por el fármaco.",
+     "preguntas": [
+      "2026-180"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fiebre mediterránea familiar",
+     "puntos": [
+      "Es una enfermedad autoinflamatoria recesiva por mutaciones del gen MEFV (pirina).",
+      "Da crisis de fiebre de 1-3 días con serositis: dolor abdominal, pleuritis o artritis.",
+      "Predomina en poblaciones mediterráneas y de Oriente Próximo.",
+      "Se confirma con estudio genético.",
+      "La colchicina previene las crisis y la amiloidosis AA."
+     ]
+    },
+    {
+     "titulo": "Enfermedad de Still del adulto",
+     "puntos": [
+      "Da fiebre en picos diaria, exantema asalmonado evanescente y artralgias o artritis.",
+      "Cursa con leucocitosis con neutrofilia y FR y ANA negativos.",
+      "La ferritina está muy elevada. Es la prueba que se pide.",
+      "Su complicación grave es el síndrome de activación macrofágica.",
+      "Se trata con corticoides, metotrexato o bloqueo de IL-1 o IL-6."
+     ]
+    },
+    {
+     "titulo": "Enfermedad relacionada con IgG4",
+     "puntos": [
+      "Afecta a páncreas, vía biliar, glándulas salivales, retroperitoneo y otros órganos.",
+      "La IgG4 sérica elevada no basta para el diagnóstico.",
+      "Requiere histología: infiltrado linfoplasmocitario, fibrosis estoriforme y más de 10 células IgG4 por campo.",
+      "Responde muy bien a corticoides. El rituximab se usa en recaídas."
+     ]
+    },
+    {
+     "titulo": "Sarcoidosis",
+     "puntos": [
+      "Es una enfermedad granulomatosa no caseificante multisistémica.",
+      "El síndrome de Löfgren combina eritema nodoso, adenopatías hiliares, artritis de tobillos y fiebre. Tiene buen pronóstico.",
+      "La sarcoidosis cutánea con adenopatías hiliares sin otros síntomas no se trata de entrada.",
+      "Se trata si hay afectación cardiaca, ocular, neurológica, hipercalcemia o deterioro pulmonar."
+     ]
+    },
+    {
+     "titulo": "Efectos reumáticos de los inhibidores de checkpoint",
+     "puntos": [
+      "Pembrolizumab y nivolumab bloquean PD-1 y liberan la respuesta inmune.",
+      "Pueden causar poliartritis, cuadros de polimialgia, síndrome seco y miositis.",
+      "Una poliartritis tras pembrolizumab sugiere una enfermedad reumática por el fármaco.",
+      "La miositis por checkpoint puede asociar miocarditis grave."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La EULAR/PReS 2024 considera la artritis idiopática juvenil sistémica y el Still del adulto una sola enfermedad. Recomienda inhibidores de IL-1 o IL-6 precoces con corticoides breves.",
+     "fuente": "EULAR/PReS 2024 · Recommendations for the diagnosis and management of Still's disease",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/39317417/",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo cursa la fiebre mediterránea familiar?",
+     "r": "Crisis breves de fiebre, serositis y dolor abdominal."
+    },
+    {
+     "p": "¿Cómo se confirma la fiebre mediterránea familiar?",
+     "r": "Con estudio genético (gen MEFV)."
+    },
+    {
+     "p": "¿Qué fármaco previene las crisis y la amiloidosis en la fiebre mediterránea?",
+     "r": "La colchicina."
+    },
+    {
+     "p": "Fiebre en picos, exantema y artralgias: ¿qué pides?",
+     "r": "Ferritina (sospecha de Still del adulto)."
+    },
+    {
+     "p": "¿Qué exige el diagnóstico de enfermedad por IgG4?",
+     "r": "Histología: fibrosis estoriforme y más de 10 células IgG4 por campo."
+    },
+    {
+     "p": "Según EULAR/PReS 2024, ¿qué fármacos se prefieren pronto en el Still?",
+     "r": "Inhibidores de IL-1 o IL-6."
+    }
+   ]
   }
  ],
  "asignacion": {
-  "2009-077": "reuma-01", "2009-078": "reuma-03", "2009-079": "reuma-02", "2009-080": "reuma-06",
-  "2009-081": "reuma-01", "2009-083": "reuma-05", "2009-255": "reuma-07",
-  "2010-023": "reuma-03", "2010-024": "reuma-03", "2010-025": "reuma-03", "2010-079": "reuma-02",
-  "2010-081": "reuma-06", "2010-083": "reuma-10",
-  "2011-013": "reuma-06", "2011-088": "reuma-02", "2011-089": "reuma-03", "2011-090": "reuma-07",
-  "2011-091": "reuma-10", "2011-092": "reuma-06", "2011-093": "reuma-02", "2011-227": "reuma-10",
-  "2012-068": "reuma-02", "2012-069": "reuma-03", "2012-070": "reuma-10", "2012-072": "reuma-09",
-  "2012-073": "reuma-05", "2012-074": "reuma-06", "2012-091": "reuma-05", "2012-230": "reuma-03",
-  "2013-100": "reuma-04", "2013-101": "reuma-02", "2013-102": "reuma-05", "2013-103": "reuma-12",
-  "2013-106": "reuma-10", "2013-228": "reuma-01",
-  "2014-009": "reuma-03", "2014-010": "reuma-03", "2014-011": "reuma-08", "2014-012": "reuma-08",
-  "2014-013": "reuma-09", "2014-014": "reuma-09", "2014-015": "reuma-05", "2014-016": "reuma-05",
-  "2014-154": "reuma-02", "2014-155": "reuma-06", "2014-157": "reuma-10", "2014-228": "reuma-04",
-  "2015-015": "reuma-02", "2015-016": "reuma-02", "2015-110": "reuma-02", "2015-111": "reuma-04",
-  "2015-112": "reuma-08", "2015-113": "reuma-07", "2015-114": "reuma-06", "2015-115": "reuma-12",
+  "2009-077": "reuma-01",
+  "2009-078": "reuma-03",
+  "2009-079": "reuma-02",
+  "2009-080": "reuma-06",
+  "2009-081": "reuma-01",
+  "2009-083": "reuma-05",
+  "2009-255": "reuma-07",
+  "2010-023": "reuma-03",
+  "2010-024": "reuma-03",
+  "2010-025": "reuma-03",
+  "2010-079": "reuma-02",
+  "2010-081": "reuma-06",
+  "2010-083": "reuma-10",
+  "2011-013": "reuma-06",
+  "2011-088": "reuma-02",
+  "2011-089": "reuma-03",
+  "2011-090": "reuma-07",
+  "2011-091": "reuma-10",
+  "2011-092": "reuma-06",
+  "2011-093": "reuma-02",
+  "2011-227": "reuma-10",
+  "2012-068": "reuma-02",
+  "2012-069": "reuma-03",
+  "2012-070": "reuma-10",
+  "2012-072": "reuma-09",
+  "2012-073": "reuma-05",
+  "2012-074": "reuma-06",
+  "2012-091": "reuma-05",
+  "2012-230": "reuma-03",
+  "2013-100": "reuma-04",
+  "2013-101": "reuma-02",
+  "2013-102": "reuma-05",
+  "2013-103": "reuma-12",
+  "2013-106": "reuma-10",
+  "2013-228": "reuma-01",
+  "2014-009": "reuma-03",
+  "2014-010": "reuma-03",
+  "2014-011": "reuma-08",
+  "2014-012": "reuma-08",
+  "2014-013": "reuma-09",
+  "2014-014": "reuma-09",
+  "2014-015": "reuma-05",
+  "2014-016": "reuma-05",
+  "2014-154": "reuma-02",
+  "2014-155": "reuma-06",
+  "2014-157": "reuma-10",
+  "2014-228": "reuma-04",
+  "2015-015": "reuma-02",
+  "2015-016": "reuma-02",
+  "2015-110": "reuma-02",
+  "2015-111": "reuma-04",
+  "2015-112": "reuma-08",
+  "2015-113": "reuma-07",
+  "2015-114": "reuma-06",
+  "2015-115": "reuma-12",
   "2015-229": "reuma-11",
-  "2016-027": "reuma-06", "2016-136": "reuma-04", "2016-137": "reuma-01", "2016-138": "reuma-07",
-  "2016-139": "reuma-10", "2016-140": "reuma-06", "2016-141": "reuma-03", "2016-142": "reuma-05",
-  "2016-144": "reuma-11", "2016-213": "reuma-03",
-  "2017-031": "reuma-12", "2017-032": "reuma-06", "2017-192": "reuma-11", "2017-193": "reuma-03",
-  "2017-194": "reuma-05", "2017-197": "reuma-10",
-  "2018-166": "reuma-04", "2018-167": "reuma-02", "2018-168": "reuma-01", "2018-169": "reuma-06",
-  "2018-170": "reuma-03", "2018-171": "reuma-05", "2018-172": "reuma-11", "2018-232": "reuma-03",
-  "2019-032": "reuma-10", "2019-192": "reuma-02", "2019-193": "reuma-04", "2019-194": "reuma-03",
-  "2019-195": "reuma-04", "2019-196": "reuma-11",
-  "2020-025": "reuma-11", "2020-100": "reuma-03", "2020-124": "reuma-10", "2020-161": "reuma-11",
-  "2020-167": "reuma-08", "2020-169": "reuma-12", "2020-176": "reuma-07",
-  "2021-008": "reuma-09", "2021-072": "reuma-07", "2021-112": "reuma-12", "2021-113": "reuma-02",
-  "2021-114": "reuma-06", "2021-115": "reuma-05", "2021-117": "reuma-02", "2021-118": "reuma-08",
-  "2021-119": "reuma-08", "2021-120": "reuma-07", "2021-121": "reuma-07", "2021-122": "reuma-10",
+  "2016-027": "reuma-06",
+  "2016-136": "reuma-04",
+  "2016-137": "reuma-01",
+  "2016-138": "reuma-07",
+  "2016-139": "reuma-10",
+  "2016-140": "reuma-06",
+  "2016-141": "reuma-03",
+  "2016-142": "reuma-05",
+  "2016-144": "reuma-11",
+  "2016-213": "reuma-03",
+  "2017-031": "reuma-12",
+  "2017-032": "reuma-06",
+  "2017-192": "reuma-11",
+  "2017-193": "reuma-03",
+  "2017-194": "reuma-05",
+  "2017-197": "reuma-10",
+  "2018-166": "reuma-04",
+  "2018-167": "reuma-02",
+  "2018-168": "reuma-01",
+  "2018-169": "reuma-06",
+  "2018-170": "reuma-03",
+  "2018-171": "reuma-05",
+  "2018-172": "reuma-11",
+  "2018-232": "reuma-03",
+  "2019-032": "reuma-10",
+  "2019-192": "reuma-02",
+  "2019-193": "reuma-04",
+  "2019-194": "reuma-03",
+  "2019-195": "reuma-04",
+  "2019-196": "reuma-11",
+  "2020-025": "reuma-11",
+  "2020-100": "reuma-03",
+  "2020-124": "reuma-10",
+  "2020-161": "reuma-11",
+  "2020-167": "reuma-08",
+  "2020-169": "reuma-12",
+  "2020-176": "reuma-07",
+  "2021-008": "reuma-09",
+  "2021-072": "reuma-07",
+  "2021-112": "reuma-12",
+  "2021-113": "reuma-02",
+  "2021-114": "reuma-06",
+  "2021-115": "reuma-05",
+  "2021-117": "reuma-02",
+  "2021-118": "reuma-08",
+  "2021-119": "reuma-08",
+  "2021-120": "reuma-07",
+  "2021-121": "reuma-07",
+  "2021-122": "reuma-10",
   "2021-183": "reuma-11",
-  "2022-009": "reuma-10", "2022-021": "reuma-09", "2022-181": "reuma-11", "2022-182": "reuma-08",
-  "2022-183": "reuma-07", "2022-184": "reuma-10",
-  "2023-115": "reuma-03", "2023-116": "reuma-04", "2023-117": "reuma-06", "2023-171": "reuma-07",
-  "2023-172": "reuma-08", "2023-173": "reuma-12", "2023-175": "reuma-08", "2023-176": "reuma-08",
-  "2023-177": "reuma-09", "2023-205": "reuma-03",
-  "2024-025": "reuma-09", "2024-108": "reuma-08", "2024-109": "reuma-03", "2024-110": "reuma-02",
-  "2024-173": "reuma-08", "2024-174": "reuma-06", "2024-179": "reuma-10", "2024-204": "reuma-11",
-  "2025-022": "reuma-08", "2025-094": "reuma-03", "2025-095": "reuma-05", "2025-096": "reuma-12",
-  "2025-165": "reuma-07", "2025-174": "reuma-10", "2025-175": "reuma-09", "2025-176": "reuma-11",
+  "2022-009": "reuma-10",
+  "2022-021": "reuma-09",
+  "2022-181": "reuma-11",
+  "2022-182": "reuma-08",
+  "2022-183": "reuma-07",
+  "2022-184": "reuma-10",
+  "2023-115": "reuma-03",
+  "2023-116": "reuma-04",
+  "2023-117": "reuma-06",
+  "2023-171": "reuma-07",
+  "2023-172": "reuma-08",
+  "2023-173": "reuma-12",
+  "2023-175": "reuma-08",
+  "2023-176": "reuma-08",
+  "2023-177": "reuma-09",
+  "2023-205": "reuma-03",
+  "2024-025": "reuma-09",
+  "2024-108": "reuma-08",
+  "2024-109": "reuma-03",
+  "2024-110": "reuma-02",
+  "2024-173": "reuma-08",
+  "2024-174": "reuma-06",
+  "2024-179": "reuma-10",
+  "2024-204": "reuma-11",
+  "2025-022": "reuma-08",
+  "2025-094": "reuma-03",
+  "2025-095": "reuma-05",
+  "2025-096": "reuma-12",
+  "2025-165": "reuma-07",
+  "2025-174": "reuma-10",
+  "2025-175": "reuma-09",
+  "2025-176": "reuma-11",
   "2025-205": "reuma-09",
-  "2026-135": "reuma-11", "2026-136": "reuma-10", "2026-179": "reuma-03", "2026-180": "reuma-12",
-  "2026-181": "reuma-05", "2026-182": "reuma-07", "2026-183": "reuma-03", "2026-184": "reuma-11"
+  "2026-135": "reuma-11",
+  "2026-136": "reuma-10",
+  "2026-179": "reuma-03",
+  "2026-180": "reuma-12",
+  "2026-181": "reuma-05",
+  "2026-182": "reuma-07",
+  "2026-183": "reuma-03",
+  "2026-184": "reuma-11"
  }
 }
