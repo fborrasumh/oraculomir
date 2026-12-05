@@ -1,6 +1,6 @@
 # Hepatopatía metabólica, alcohólica y por depósito
 
-**Digestivo y Cirugía general** · 8 preguntas oficiales en 7 de 18 exámenes · previsión 2027: 0.3 preguntas · tendencia: baja
+**Digestivo y Cirugía general** · 8 preguntas oficiales en 7 de 18 exámenes · previsión 2027: 0.3 preguntas · tendencia: estable
 
 ![Preguntas por año, 2009 a 2026](digestivo-19.svg)
 

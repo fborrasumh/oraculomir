@@ -4,6 +4,34 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 
 [Abrir el mapa interactivo](https://fborrasumh.github.io/oraculomir/temario/)
 
+## Cardiología · 17.3 preguntas previstas en 2027
+
+- [Fisiología cardiaca y ECG normal](cardio/cardio-01.md) · 7 preguntas · 0.4 previstas
+- [Semiología cardiovascular](cardio/cardio-02.md) · 7 preguntas · 0.2 previstas
+- [Factores de riesgo y prevención cardiovascular](cardio/cardio-03.md) · 7 preguntas · 0.4 previstas
+- [Dislipemias](cardio/cardio-04.md) · 13 preguntas · 1.1 previstas
+- [Hipertensión arterial](cardio/cardio-05.md) · 15 preguntas · 0.4 previstas
+- [Cardiopatía isquémica crónica y revascularización](cardio/cardio-06.md) · 11 preguntas · 0.4 previstas
+- [Síndrome coronario agudo sin elevación del ST](cardio/cardio-07.md) · 7 preguntas · 0.3 previstas
+- [Infarto con elevación del ST](cardio/cardio-08.md) · 11 preguntas · 0.5 previstas
+- [Complicaciones del infarto y prevención secundaria](cardio/cardio-09.md) · 14 preguntas · 0.6 previstas
+- [Insuficiencia cardiaca: fisiopatología, diagnóstico e IC aguda](cardio/cardio-10.md) · 17 preguntas · 0.7 previstas
+- [Tratamiento de la insuficiencia cardiaca crónica](cardio/cardio-11.md) · 21 preguntas · 1.1 previstas
+- [Shock cardiogénico y asistencia circulatoria](cardio/cardio-12.md) · 6 preguntas · 0.4 previstas
+- [Miocardiopatías y tumores cardiacos](cardio/cardio-13.md) · 18 preguntas · 1.1 previstas
+- [Valvulopatía aórtica](cardio/cardio-14.md) · 19 preguntas · 1.4 previstas
+- [Valvulopatía mitral y tricuspídea](cardio/cardio-15.md) · 8 preguntas · 0.3 previstas
+- [Prótesis valvulares y anticoagulación](cardio/cardio-16.md) · 6 preguntas · 0.4 previstas
+- [Endocarditis infecciosa](cardio/cardio-17.md) · 9 preguntas · 0.8 previstas
+- [Enfermedades del pericardio](cardio/cardio-18.md) · 19 preguntas · 1.0 previstas
+- [Bradiarritmias y marcapasos](cardio/cardio-19.md) · 11 preguntas · 0.7 previstas
+- [Taquicardias supraventriculares y fibrilación auricular](cardio/cardio-20.md) · 15 preguntas · 0.8 previstas
+- [Arritmias ventriculares, muerte súbita y síncope](cardio/cardio-21.md) · 12 preguntas · 0.8 previstas
+- [Cardiopatías congénitas](cardio/cardio-22.md) · 13 preguntas · 0.6 previstas
+- [Enfermedades de la aorta](cardio/cardio-23.md) · 13 preguntas · 0.9 previstas
+- [Enfermedad arterial periférica](cardio/cardio-24.md) · 15 preguntas · 0.9 previstas
+- [Enfermedad venosa e hipertensión pulmonar](cardio/cardio-25.md) · 11 preguntas · 0.7 previstas
+
 ## Digestivo y Cirugía general · 16.2 preguntas previstas en 2027
 
 - [Trastornos motores y esofagitis no péptica](digestivo/digestivo-01.md) · 13 preguntas · 0.8 previstas

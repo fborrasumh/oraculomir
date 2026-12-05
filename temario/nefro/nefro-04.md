@@ -1,6 +1,6 @@
 # Potasio
 
-**Nefrología** · 8 preguntas oficiales en 7 de 18 exámenes · previsión 2027: 0.4 preguntas · tendencia: baja
+**Nefrología** · 8 preguntas oficiales en 7 de 18 exámenes · previsión 2027: 0.4 preguntas · tendencia: estable
 
 ![Preguntas por año, 2009 a 2026](nefro-04.svg)
 

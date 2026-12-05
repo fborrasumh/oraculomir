@@ -1,6 +1,6 @@
 # Gasometría e insuficiencia respiratoria
 
-**Neumología** · 13 preguntas oficiales en 12 de 18 exámenes · previsión 2027: 0.5 preguntas · tendencia: baja
+**Neumología** · 13 preguntas oficiales en 12 de 18 exámenes · previsión 2027: 0.5 preguntas · tendencia: estable
 
 ![Preguntas por año, 2009 a 2026](neumo-04.svg)
 

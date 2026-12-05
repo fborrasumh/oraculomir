@@ -1,6 +1,6 @@
 # Diarrea crónica y trastornos funcionales
 
-**Digestivo y Cirugía general** · 8 preguntas oficiales en 6 de 18 exámenes · previsión 2027: 0.5 preguntas · tendencia: baja
+**Digestivo y Cirugía general** · 8 preguntas oficiales en 6 de 18 exámenes · previsión 2027: 0.5 preguntas · tendencia: estable
 
 ![Preguntas por año, 2009 a 2026](digestivo-08.svg)
 

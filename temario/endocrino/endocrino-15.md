@@ -1,6 +1,6 @@
 # Nutrición y obesidad
 
-**Endocrinología y Nutrición** · 11 preguntas oficiales en 6 de 18 exámenes · previsión 2027: 0.7 preguntas · tendencia: estable
+**Endocrinología y Nutrición** · 11 preguntas oficiales en 6 de 18 exámenes · previsión 2027: 0.7 preguntas · tendencia: sube
 
 ![Preguntas por año, 2009 a 2026](endocrino-15.svg)
 

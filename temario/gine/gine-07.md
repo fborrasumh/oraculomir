@@ -1,6 +1,6 @@
 # Patología cervical y cáncer de cérvix
 
-**Ginecología y Obstetricia** · 13 preguntas oficiales en 11 de 18 exámenes · previsión 2027: 0.5 preguntas · tendencia: baja
+**Ginecología y Obstetricia** · 13 preguntas oficiales en 11 de 18 exámenes · previsión 2027: 0.5 preguntas · tendencia: estable
 
 ![Preguntas por año, 2009 a 2026](gine-07.svg)
 

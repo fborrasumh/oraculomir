@@ -1,6 +1,6 @@
 # Demencias
 
-**Neurología y Neurocirugía** · 19 preguntas oficiales en 14 de 18 exámenes · previsión 2027: 0.8 preguntas · tendencia: baja
+**Neurología y Neurocirugía** · 19 preguntas oficiales en 14 de 18 exámenes · previsión 2027: 0.8 preguntas · tendencia: estable
 
 ![Preguntas por año, 2009 a 2026](neuro-11.svg)
 

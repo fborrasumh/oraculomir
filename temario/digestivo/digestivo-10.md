@@ -1,6 +1,6 @@
 # Pólipos, cribado y cáncer colorrectal hereditario
 
-**Digestivo y Cirugía general** · 13 preguntas oficiales en 9 de 18 exámenes · previsión 2027: 0.5 preguntas · tendencia: baja
+**Digestivo y Cirugía general** · 13 preguntas oficiales en 9 de 18 exámenes · previsión 2027: 0.5 preguntas · tendencia: estable
 
 ![Preguntas por año, 2009 a 2026](digestivo-10.svg)
 

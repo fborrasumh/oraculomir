@@ -1,6 +1,6 @@
 # Insuficiencia medular y neutropenias
 
-**Hematología** · 8 preguntas oficiales en 6 de 18 exámenes · previsión 2027: 0.3 preguntas · tendencia: baja
+**Hematología** · 8 preguntas oficiales en 6 de 18 exámenes · previsión 2027: 0.3 preguntas · tendencia: estable
 
 ![Preguntas por año, 2009 a 2026](hemato-05.svg)
 

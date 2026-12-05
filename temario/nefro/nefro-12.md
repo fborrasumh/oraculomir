@@ -1,6 +1,6 @@
 # Enfermedad renal crónica
 
-**Nefrología** · 26 preguntas oficiales en 16 de 18 exámenes · previsión 2027: 1.4 preguntas · tendencia: estable
+**Nefrología** · 26 preguntas oficiales en 16 de 18 exámenes · previsión 2027: 1.4 preguntas · tendencia: sube
 
 ![Preguntas por año, 2009 a 2026](nefro-12.svg)
 

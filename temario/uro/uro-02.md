@@ -1,6 +1,6 @@
 # Litiasis urinaria
 
-**Urología** · 8 preguntas oficiales en 7 de 18 exámenes · previsión 2027: 0.4 preguntas · tendencia: baja
+**Urología** · 8 preguntas oficiales en 7 de 18 exámenes · previsión 2027: 0.4 preguntas · tendencia: estable
 
 ![Preguntas por año, 2009 a 2026](uro-02.svg)
 

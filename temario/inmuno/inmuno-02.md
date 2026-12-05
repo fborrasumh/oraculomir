@@ -1,6 +1,6 @@
 # Inmunidad adaptativa: linfocitos, HLA e inmunoglobulinas
 
-**Inmunología y Alergología** · 19 preguntas oficiales en 14 de 18 exámenes · previsión 2027: 0.7 preguntas · tendencia: baja
+**Inmunología y Alergología** · 19 preguntas oficiales en 14 de 18 exámenes · previsión 2027: 0.7 preguntas · tendencia: estable
 
 ![Preguntas por año, 2009 a 2026](inmuno-02.svg)
 

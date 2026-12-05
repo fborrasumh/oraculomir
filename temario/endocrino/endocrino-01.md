@@ -1,6 +1,6 @@
 # Hipófisis: prolactina, apoplejía y tumores
 
-**Endocrinología y Nutrición** · 13 preguntas oficiales en 12 de 18 exámenes · previsión 2027: 0.6 preguntas · tendencia: baja
+**Endocrinología y Nutrición** · 13 preguntas oficiales en 12 de 18 exámenes · previsión 2027: 0.6 preguntas · tendencia: estable
 
 ![Preguntas por año, 2009 a 2026](endocrino-01.svg)
 

@@ -1,6 +1,6 @@
 # Embriología e histología
 
-**Anatomía, Fisiología y Bioquímica** · 4 preguntas oficiales en 3 de 18 exámenes · previsión 2027: 0.1 preguntas · tendencia: baja
+**Anatomía, Fisiología y Bioquímica** · 4 preguntas oficiales en 3 de 18 exámenes · previsión 2027: 0.1 preguntas · tendencia: estable
 
 ![Preguntas por año, 2009 a 2026](basicas-01.svg)
 

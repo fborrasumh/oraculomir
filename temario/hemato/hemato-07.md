@@ -1,6 +1,6 @@
 # Neoplasias mieloproliferativas crónicas
 
-**Hematología** · 13 preguntas oficiales en 11 de 18 exámenes · previsión 2027: 0.5 preguntas · tendencia: baja
+**Hematología** · 13 preguntas oficiales en 11 de 18 exámenes · previsión 2027: 0.5 preguntas · tendencia: estable
 
 ![Preguntas por año, 2009 a 2026](hemato-07.svg)
 

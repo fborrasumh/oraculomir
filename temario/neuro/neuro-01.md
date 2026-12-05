@@ -1,6 +1,6 @@
 # Semiología y neuroanatomía
 
-**Neurología y Neurocirugía** · 17 preguntas oficiales en 11 de 18 exámenes · previsión 2027: 0.8 preguntas · tendencia: estable
+**Neurología y Neurocirugía** · 17 preguntas oficiales en 11 de 18 exámenes · previsión 2027: 0.8 preguntas · tendencia: sube
 
 ![Preguntas por año, 2009 a 2026](neuro-01.svg)
 

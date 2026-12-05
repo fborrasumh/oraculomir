@@ -1,6 +1,6 @@
 # Glomerulonefritis rápidamente progresiva
 
-**Nefrología** · 7 preguntas oficiales en 6 de 18 exámenes · previsión 2027: 0.4 preguntas · tendencia: estable
+**Nefrología** · 7 preguntas oficiales en 6 de 18 exámenes · previsión 2027: 0.4 preguntas · tendencia: sube
 
 ![Preguntas por año, 2009 a 2026](nefro-08.svg)
 

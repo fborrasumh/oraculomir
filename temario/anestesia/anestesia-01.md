@@ -1,6 +1,6 @@
 # Anestesia y perioperatorio
 
-**Anestesiología, Urgencias y Cuidados intensivos** · 17 preguntas oficiales en 13 de 18 exámenes · previsión 2027: 1.0 preguntas · tendencia: estable
+**Anestesiología, Urgencias y Cuidados intensivos** · 17 preguntas oficiales en 13 de 18 exámenes · previsión 2027: 1.0 preguntas · tendencia: sube
 
 ![Preguntas por año, 2009 a 2026](anestesia-01.svg)
 

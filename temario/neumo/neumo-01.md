@@ -1,6 +1,6 @@
 # Fisiología respiratoria
 
-**Neumología** · 7 preguntas oficiales en 7 de 18 exámenes · previsión 2027: 0.5 preguntas · tendencia: estable
+**Neumología** · 7 preguntas oficiales en 7 de 18 exámenes · previsión 2027: 0.5 preguntas · tendencia: sube
 
 ![Preguntas por año, 2009 a 2026](neumo-01.svg)
 

@@ -1,6 +1,6 @@
 # Artritis infecciosa y monoartritis aguda
 
-**Reumatología** · 8 preguntas oficiales en 7 de 18 exámenes · previsión 2027: 0.3 preguntas · tendencia: baja
+**Reumatología** · 8 preguntas oficiales en 7 de 18 exámenes · previsión 2027: 0.3 preguntas · tendencia: estable
 
 ![Preguntas por año, 2009 a 2026](reuma-04.svg)
 

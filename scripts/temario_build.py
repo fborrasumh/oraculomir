@@ -53,6 +53,8 @@ def main():
     P = {q['id']: q for q in d['preguntas']}
     nombres = {a['id']: a['nombre'] for a in d['asignaturas']}
     pred = prediccion()
+    global TOT
+    TOT = {y: sum(1 for q in d['preguntas'] if q['anio'] == y and not q.get('anulada')) for y in ANIOS}
     mapa = {'firma': FIRMA, 'anios': ANIOS, 'asignaturas': []}
     indice = ['# Temario MIR construido con los exámenes oficiales', '',
               f'_{FIRMA}._ Cada hecho cita las preguntas oficiales de las que sale.', '',
@@ -77,9 +79,11 @@ def main():
             qs = [P[q] for q, tid in asg.items() if tid == t['id'] and q in P and not P[q].get('anulada')]
             cuenta = {}
             for q in qs: cuenta[q['anio']] = cuenta.get(q['anio'], 0) + 1
-            rec = sum(v for y, v in cuenta.items() if y >= 2022) / 5
-            ant = sum(v for y, v in cuenta.items() if y < 2022) / 13
-            tend = 'sube' if rec >= ant * 1.5 and rec - ant >= 0.3 else 'baja' if rec <= ant * 0.5 and ant - rec >= 0.3 else 'estable'
+            # tendencia: cuota del examen en 2022-2026 frente a 2009-2021 (los exámenes antiguos eran más largos)
+            rec = sum(v for y, v in cuenta.items() if y >= 2022) / sum(TOT[y] for y in ANIOS if y >= 2022)
+            ant = sum(v for y, v in cuenta.items() if y < 2022) / sum(TOT[y] for y in ANIOS if y < 2022)
+            dif = (rec - ant) * 200   # diferencia en preguntas por examen de 200
+            tend = 'sube' if rec >= ant * 1.5 and dif >= 0.3 else 'baja' if rec <= ant * 0.5 and dif <= -0.3 else 'estable'
             prev = pa['n'] * peso[t['id']] / tot
             hechos = [{'texto': h['texto'], 'nota': h.get('nota', ''),
                        'preguntas': sorted(h['preguntas']), 'veces': len(h['preguntas'])} for h in t['hechos']]
