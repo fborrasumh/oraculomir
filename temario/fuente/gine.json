@@ -1,0 +1,1297 @@
+{
+ "asig": "gine",
+ "temas": [
+  {
+   "id": "gine-01",
+   "nombre": "Endocrinología ginecológica y menopausia",
+   "resumen": "Amenorreas, SOP, insuficiencia ovárica prematura y terapia hormonal de la menopausia. El MIR pregunta sobre todo el perfil hormonal de cada amenorrea.",
+   "hechos": [
+    {
+     "texto": "FSH muy alta con estradiol bajo en menores de 40 años indica insuficiencia ovárica prematura.",
+     "preguntas": [
+      "2023-076",
+      "2026-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insuficiencia ovárica prematura se estudia con cariotipo y se trata con terapia hormonal sustitutiva.",
+     "preguntas": [
+      "2023-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La menopausia precoz indica THM al menos hasta los 50 años, aunque no haya síntomas.",
+     "preguntas": [
+      "2026-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "FSH y LH muy bajas orientan a causa central: anticonceptivos, trastorno alimentario o craneofaringioma. No a fallo ovárico.",
+     "preguntas": [
+      "2018-098",
+      "2024-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amenorrea de la deportista con FSH y LH bajas es hipotalámica funcional. Se pide RM para descartar otras causas.",
+     "preguntas": [
+      "2024-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El SOP aumenta el riesgo de diabetes y de cáncer de endometrio, no el de cáncer de ovario.",
+     "preguntas": [
+      "2013-150",
+      "2023-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Oligomenorrea, acné e hirsutismo en una joven se orientan con FSH y LH plasmáticas.",
+     "preguntas": [
+      "2011-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Amenorrea primaria con caracteres sexuales normales, sin útero ni vagina y agenesia renal: síndrome de Rokitansky.",
+     "preguntas": [
+      "2014-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Amenorrea primaria con mamas desarrolladas, escaso vello y gonadotropinas altas: insensibilidad androgénica completa.",
+     "preguntas": [
+      "2014-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estudio WHI mostró más enfermedad vascular con estrógeno y gestágeno orales.",
+     "preguntas": [
+      "2012-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los estrógenos vaginales a dosis baja tratan los síntomas urogenitales y no necesitan gestágeno.",
+     "preguntas": [
+      "2021-068",
+      "2019-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sofocos con FSH alta en mujer con DIU de levonorgestrel: estrógenos transdérmicos en pauta continua.",
+     "preguntas": [
+      "2022-070"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "flowchart TD\n  A[\"Amenorrea\"] --> B[\"FSH y LH altas, estradiol bajo\"]\n  A --> C[\"FSH y LH bajas\"]\n  B --> D[\"Insuficiencia ovárica prematura\"]\n  C --> E[\"Amenorrea hipotalámica funcional\"]\n  C --> F[\"Anticonceptivos, tumor hipofisario\"]"
+  },
+  {
+   "id": "gine-02",
+   "nombre": "Anticoncepción",
+   "resumen": "Elección del método según la situación clínica. El MIR pregunta la lactancia y las contraindicaciones de los estrógenos.",
+   "hechos": [
+    {
+     "texto": "Durante la lactancia se usan métodos de solo gestágeno, como el DIU de levonorgestrel.",
+     "preguntas": [
+      "2021-066",
+      "2022-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la migraña con aura se evitan los estrógenos. El DIU de levonorgestrel es adecuado.",
+     "preguntas": [
+      "2025-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Antes de prescribir anticonceptivos orales no se criban de rutina trombofilia ni dislipemia.",
+     "preguntas": [
+      "2025-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anticonceptivos de segunda generación tienen menos riesgo de tromboembolia que los de tercera y cuarta.",
+     "preguntas": [
+      "2025-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Anticoncepción de urgencia: levonorgestrel, acetato de ulipristal o DIU de cobre.",
+     "preguntas": [
+      "2025-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una joven con acné se prefiere un combinado con un gestágeno como el norgestimato.",
+     "preguntas": [
+      "2019-164"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "gine-03",
+   "nombre": "Esterilidad y reproducción asistida",
+   "resumen": "Reserva ovárica, indicaciones de inseminación y FIV y sus complicaciones. El MIR pregunta qué técnica elegir.",
+   "hechos": [
+    {
+     "texto": "La AMH, el recuento de folículos antrales y la FSH basal valoran la reserva ovárica. La progesterona no.",
+     "preguntas": [
+      "2021-069",
+      "2026-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La AMH sirve en cualquier momento del ciclo.",
+     "preguntas": [
+      "2026-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El SOP no es indicación directa de FIV. Tras fallo del clomifeno se usa FSH con inseminación artificial.",
+     "preguntas": [
+      "2013-151",
+      "2020-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Indicaciones de FIV: obstrucción tubárica bilateral, endometriosis grave, factor masculino moderado y fallo de inseminaciones.",
+     "preguntas": [
+      "2013-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mujer de 39 años con reserva baja pero AMH normal: FIV con ovocitos propios.",
+     "preguntas": [
+      "2019-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Esterilidad con trompas permeables y varón normal: inseminación artificial.",
+     "preguntas": [
+      "2022-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Complicaciones de la FIV: embarazo múltiple, hiperestimulación ovárica, infección y estrés. No la hiperprolactinemia.",
+     "preguntas": [
+      "2009-173"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "gine-04",
+   "nombre": "Infecciones genitales",
+   "resumen": "Vulvovaginitis y enfermedad inflamatoria pélvica. El MIR pregunta el diagnóstico y el tratamiento de la EPI.",
+   "hechos": [
+    {
+     "texto": "La EPI es casi siempre ascendente y la causan sobre todo gonococo y Chlamydia. Su secuela es la esterilidad.",
+     "preguntas": [
+      "2009-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diagnóstico de EPI es clínico. No requiere cultivo por laparoscopia ni histerosalpingografía.",
+     "preguntas": [
+      "2009-172",
+      "2018-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La EPI se trata en cuanto se sospecha. El absceso es criterio de ingreso.",
+     "preguntas": [
+      "2018-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tratamiento ambulatorio de la EPI leve o moderada: ceftriaxona y doxiciclina.",
+     "preguntas": [
+      "2013-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El olor a pescado con potasa es de la vaginosis bacteriana, no de la candidiasis.",
+     "preguntas": [
+      "2015-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vaginosis bacteriana es polimicrobiana y solo se trata si da síntomas.",
+     "preguntas": [
+      "2023-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La candidiasis vulvovaginal es la infección vulvovaginal más prevalente. Es recidivante con 4 o más episodios al año.",
+     "preguntas": [
+      "2023-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La candidiasis vaginal se trata con clotrimazol vaginal 500 mg en dosis única.",
+     "preguntas": [
+      "2024-167"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "gine-05",
+   "nombre": "Endometriosis",
+   "resumen": "Clínica, diagnóstico y manejo de la endometriosis. El MIR pregunta la tríada de dolor y el diagnóstico de certeza.",
+   "hechos": [
+    {
+     "texto": "La endometriosis da dismenorrea, dispareunia, disquecia, dolor pélvico crónico y esterilidad. No da hipermenorrea.",
+     "preguntas": [
+      "2011-165",
+      "2024-069",
+      "2016-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La laparoscopia da el diagnóstico de certeza.",
+     "preguntas": [
+      "2016-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La endometriosis intestinal da dolor cíclico con la menstruación.",
+     "preguntas": [
+      "2025-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Endometrioma grande y doloroso de 7 cm: quistectomía laparoscópica.",
+     "preguntas": [
+      "2011-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Endometrioma asintomático de 4 cm: exploración y ecografía para descartar endometriosis profunda.",
+     "preguntas": [
+      "2020-061"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "gine-06",
+   "nombre": "Patología uterina benigna y suelo pélvico",
+   "resumen": "Miomas, pólipos, sangrado menstrual abundante, dismenorrea primaria, incontinencia y fístulas. El MIR pregunta cuándo tratar un mioma.",
+   "hechos": [
+    {
+     "texto": "El mioma intramural o subseroso asintomático que no deforma la cavidad no se trata. Se vigila.",
+     "preguntas": [
+      "2012-149",
+      "2017-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lesión intracavitaria o el mioma submucoso tipo 1 se estudian y tratan por histeroscopia.",
+     "preguntas": [
+      "2017-163",
+      "2024-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La histeroscopia trata pólipos, miomas submucosos y algunas malformaciones. No el embarazo tubárico.",
+     "preguntas": [
+      "2012-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sangrado menstrual abundante refractario con endometrio normal: DIU de levonorgestrel.",
+     "preguntas": [
+      "2018-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el embarazo el mioma puede necrosarse y causar malposición o parto pretérmino. No progresa a leiomiosarcoma.",
+     "preguntas": [
+      "2024-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dismenorrea primaria: AINE y, si no mejora, anticonceptivos hormonales.",
+     "preguntas": [
+      "2021-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Incontinencia de urgencia: aumenta la frecuencia miccional. Se trata con anticolinérgicos. El estudio urodinámico es la prueba más fiable.",
+     "preguntas": [
+      "2018-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La incontinencia de urgencia empieza con diario miccional y reeducación vesical.",
+     "preguntas": [
+      "2023-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La causa más frecuente de fístula vesicovaginal es la cirugía ginecológica.",
+     "preguntas": [
+      "2017-165"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "gine-07",
+   "nombre": "Patología cervical y cáncer de cérvix",
+   "resumen": "VPH, cribado, lesiones intraepiteliales y cáncer de cérvix. El MIR pregunta qué hacer ante una citología HSIL.",
+   "hechos": [
+    {
+     "texto": "La causa principal del cáncer de cérvix es la infección por VPH oncogénico.",
+     "preguntas": [
+      "2012-147",
+      "2014-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Citología HSIL: colposcopia con biopsia para confirmar.",
+     "preguntas": [
+      "2016-160",
+      "2017-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La HSIL confirmada por biopsia se trata con conización.",
+     "preguntas": [
+      "2009-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El genotipo 16 es el más oncogénico.",
+     "preguntas": [
+      "2015-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la CIN de alto grado por VPH 16-18 el genoma viral está integrado y el riesgo de carcinoma es alto.",
+     "preguntas": [
+      "2009-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La infección por VPH es transitoria en la mayoría de las mujeres.",
+     "preguntas": [
+      "2016-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "LSIL-CIN 1 en mujer joven: no tratar y revisar en 6-12 meses.",
+     "preguntas": [
+      "2019-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carcinoma invasor de 2 mm se trata con conización.",
+     "preguntas": [
+      "2018-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tabaco es un factor de riesgo importante del cáncer de cérvix.",
+     "preguntas": [
+      "2023-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una mujer de 26 años sin citologías previas debe empezar el cribado con citología.",
+     "preguntas": [
+      "2022-077"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "flowchart TD\n  A[\"Citología HSIL\"] --> B[\"Colposcopia y biopsia\"]\n  B --> C[\"HSIL\"]\n  B --> D[\"LSIL - CIN 1\"]\n  C --> E[\"Conización\"]\n  D --> F[\"Revisión en 6-12 meses\"]"
+  },
+  {
+   "id": "gine-08",
+   "nombre": "Sangrado posmenopáusico y cáncer de endometrio",
+   "resumen": "Estudio del sangrado posmenopáusico, hiperplasia y cáncer de endometrio. El MIR pregunta la secuencia ecografía y biopsia.",
+   "hechos": [
+    {
+     "texto": "Sangrado posmenopáusico: ecografía transvaginal y biopsia endometrial.",
+     "preguntas": [
+      "2018-096",
+      "2019-166",
+      "2013-148",
+      "2016-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un endometrio de 7 mm en posmenopáusica con sangrado está engrosado y se biopsia con cánula de Cornier.",
+     "preguntas": [
+      "2022-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La histeroscopia con biopsia es la prueba más sensible en sangrado con endometrio engrosado.",
+     "preguntas": [
+      "2012-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiperplasia compleja atípica en posmenopáusica se trata con histerectomía y doble anexectomía.",
+     "preguntas": [
+      "2009-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El síndrome de Lynch aumenta sobre todo el riesgo de cáncer de endometrio.",
+     "preguntas": [
+      "2009-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tipos de peor pronóstico son el seroso papilar y el de células claras.",
+     "preguntas": [
+      "2011-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El perfil molecular condiciona el tratamiento adyuvante.",
+     "preguntas": [
+      "2025-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No hay cribado del cáncer de endometrio en posmenopáusicas asintomáticas.",
+     "preguntas": [
+      "2011-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El implante de etonorgestrel protege frente al cáncer de endometrio.",
+     "preguntas": [
+      "2021-064"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "flowchart TD\n  A[\"Sangrado posmenopáusico\"] --> B[\"Ecografía transvaginal\"]\n  B --> C[\"Endometrio engrosado\"]\n  C --> D[\"Biopsia endometrial\"]\n  D --> E[\"Hiperplasia atípica\"]\n  E --> F[\"Histerectomía y doble anexectomía\"]"
+  },
+  {
+   "id": "gine-09",
+   "nombre": "Cáncer de ovario y de vulva",
+   "resumen": "Tumores de ovario, su diseminación y tratamiento, y carcinoma de vulva. El MIR pregunta la cirugía citorreductora.",
+   "hechos": [
+    {
+     "texto": "El pilar del tratamiento es la cirugía citorreductora, seguida de carboplatino y taxol.",
+     "preguntas": [
+      "2016-167",
+      "2014-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diseminación más frecuente es peritoneal. La ascitis sugiere tumor ovárico diseminado.",
+     "preguntas": [
+      "2025-062",
+      "2019-027",
+      "2014-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Masa quística ovárica con nódulos peritoneales: laparotomía exploradora aunque el CA-125 sea normal.",
+     "preguntas": [
+      "2009-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anticonceptivos orales combinados reducen el riesgo de cáncer de ovario.",
+     "preguntas": [
+      "2015-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carcinoma seroso de alto grado nace en las fimbrias de la trompa.",
+     "preguntas": [
+      "2024-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carcinoide no es un tumor epitelial-estromal.",
+     "preguntas": [
+      "2012-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Prurito vulvar crónico y tumoración en anciana: carcinoma escamoso de vulva.",
+     "preguntas": [
+      "2012-152"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "gine-10",
+   "nombre": "Patología mamaria",
+   "resumen": "Imagen mamaria, BI-RADS, cáncer de mama y su estadificación. El MIR pregunta qué prueba pedir y qué hacer según BI-RADS.",
+   "hechos": [
+    {
+     "texto": "BI-RADS 3 es probablemente benigno, menos de 2 % de cáncer. Se sigue cada 6-12 meses o se biopsia.",
+     "preguntas": [
+      "2022-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "BI-RADS 4A requiere biopsia con aguja gruesa. La malignidad es de 10 % o menos.",
+     "preguntas": [
+      "2026-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Microcalcificaciones segmentarias sospechosas: biopsia estereotáxica.",
+     "preguntas": [
+      "2013-029",
+      "2013-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En mujer joven con nódulo mamario la primera prueba es la ecografía.",
+     "preguntas": [
+      "2020-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con implantes mamarios se usa la RM para descartar cáncer.",
+     "preguntas": [
+      "2012-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Telorragia unilateral uniorificial sin nódulo: papiloma intraductal.",
+     "preguntas": [
+      "2012-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ganglio centinela es el primero que recibe el drenaje linfático del tumor.",
+     "preguntas": [
+      "2009-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Carcinoma de 0,6 cm sin ganglios ni metástasis: pT1b N0 M0.",
+     "preguntas": [
+      "2009-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mastopatía fibroquística no aumenta el riesgo de cáncer de mama. El alcohol, la obesidad y la menopausia tardía sí.",
+     "preguntas": [
+      "2021-070"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "gine-11",
+   "nombre": "Embarazo normal, diagnóstico prenatal e infecciones",
+   "resumen": "Datación, cribado de aneuploidías, isoinmunización e infecciones en la gestación. El MIR pregunta la translucencia nucal y la datación por LCC.",
+   "hechos": [
+    {
+     "texto": "La LCC del primer trimestre data la gestación. Si no coincide con la FUR, se corrige la fecha.",
+     "preguntas": [
+      "2018-009",
+      "2025-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La translucencia nucal es el marcador ecográfico más importante del cribado de aneuploidías del primer trimestre.",
+     "preguntas": [
+      "2020-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cribado combinado une datos analíticos y ecográficos.",
+     "preguntas": [
+      "2022-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Riesgo combinado de trisomía 21 de 1/30: prueba invasiva.",
+     "preguntas": [
+      "2023-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El quiste de plexo coroideo no es marcador del primer trimestre.",
+     "preguntas": [
+      "2012-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El latido embrionario se ve por ecografía vaginal a los 21-28 días de la concepción.",
+     "preguntas": [
+      "2015-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las Rh negativas no inmunizadas reciben gammaglobulina anti-D hacia la semana 28 si el padre es Rh positivo o desconocido.",
+     "preguntas": [
+      "2011-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Profilaxis frente a SGB en el parto si el cultivo es positivo. No en cesárea programada sin parto y con bolsa íntegra.",
+     "preguntas": [
+      "2012-154",
+      "2020-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el VIH la cesárea programada reduce la transmisión vertical.",
+     "preguntas": [
+      "2014-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vacuna de la varicela está contraindicada en el embarazo. La gestante expuesta no inmune recibe inmunoglobulina.",
+     "preguntas": [
+      "2015-164"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "gine-12",
+   "nombre": "Primer trimestre: aborto, ectópico y enfermedad trofoblástica",
+   "resumen": "Aborto, aborto de repetición, ectópico y mola. El MIR pregunta el seguimiento de la mola con beta-HCG.",
+   "hechos": [
+    {
+     "texto": "Tras una mola se mide la beta-HCG cada semana hasta su normalidad y luego cada mes hasta un año.",
+     "preguntas": [
+      "2011-231",
+      "2017-233",
+      "2016-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No se aconseja embarazo hasta un año de beta-HCG negativa tras la mola.",
+     "preguntas": [
+      "2016-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Imagen en copos de nieve con beta-HCG muy alta: legrado por mola.",
+     "preguntas": [
+      "2020-009",
+      "2019-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mola completa tiene origen paterno. La parcial es triploide, no diploide.",
+     "preguntas": [
+      "2013-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La proliferación de trofoblasto intermedio indica tumor del lecho placentario.",
+     "preguntas": [
+      "2021-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Embrión sin latido con LCC menor que la amenorrea: aborto diferido y legrado.",
+     "preguntas": [
+      "2009-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dolor y sangrado con test positivo: primero ecografía vaginal.",
+     "preguntas": [
+      "2015-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Test positivo, dolor y hemoperitoneo: gestación ectópica.",
+     "preguntas": [
+      "2025-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Aborto de repetición: cariotipo de la pareja, histeroscopia o ecografía, trombofilias y antifosfolípidos. No reserva ovárica ni histerosalpingografía.",
+     "preguntas": [
+      "2017-167",
+      "2018-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La incompetencia cervical se trata con cerclaje programado desde la semana 14.",
+     "preguntas": [
+      "2014-184"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "gine-13",
+   "nombre": "Hemorragias del tercer trimestre, parto y puerperio",
+   "resumen": "DPPNI, placenta previa, rotura uterina, parto instrumental, hemorragia posparto y mastitis. El MIR pregunta el diagnóstico diferencial de la hemorragia.",
+   "hechos": [
+    {
+     "texto": "Dolor brusco, sangrado oscuro, hipertonía y RCTG patológico: DPPNI.",
+     "preguntas": [
+      "2013-152",
+      "2015-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sangrado rojo indoloro con cesárea previa y RCTG normal: placenta previa.",
+     "preguntas": [
+      "2019-231",
+      "2024-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante sangrado del tercer trimestre sin dolor, el siguiente paso es la ecografía transvaginal.",
+     "preguntas": [
+      "2017-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La placenta previa oclusiva total se finaliza por cesárea.",
+     "preguntas": [
+      "2024-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cesárea previa, sangrado, bradicardia, cese de la dinámica y presentación que sube: rotura uterina. Cesárea.",
+     "preguntas": [
+      "2009-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bradicardia fetal en expulsivo con cabeza pasado el III plano de Hodge: parto instrumental.",
+     "preguntas": [
+      "2009-170",
+      "2023-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "pH fetal de 7,22 es prepatológico. Se repite en 15-20 minutos.",
+     "preguntas": [
+      "2014-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La presentación de mentoposterior indica siempre cesárea.",
+     "preguntas": [
+      "2016-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diámetro biparietal no decide la vía del parto en nalgas.",
+     "preguntas": [
+      "2022-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La retroflexión no es un movimiento del mecanismo del parto.",
+     "preguntas": [
+      "2018-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hemorragia posparto: masaje, sonda vesical, volemia, uterotónicos y revisión del canal.",
+     "preguntas": [
+      "2018-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mastitis puerperal se trata con antibiótico oral y vaciado de la mama.",
+     "preguntas": [
+      "2024-070",
+      "2019-028"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "flowchart TD\n  A[\"Sangrado tercer trimestre\"] --> B[\"Indoloro, RCTG normal\"]\n  A --> C[\"Dolor e hipertonía\"]\n  A --> D[\"Cese de dinámica, presentación alta\"]\n  B --> E[\"Placenta previa\"]\n  C --> F[\"DPPNI\"]\n  D --> G[\"Rotura uterina\"]"
+  },
+  {
+   "id": "gine-14",
+   "nombre": "Hipertensión, diabetes y otra patología médica del embarazo",
+   "resumen": "Estados hipertensivos, HELLP, diabetes gestacional, colestasis y trombosis. El MIR pregunta el tratamiento de la preeclampsia grave.",
+   "hechos": [
+    {
+     "texto": "Preeclampsia grave o HELLP: sulfato de magnesio y finalización de la gestación.",
+     "preguntas": [
+      "2011-162",
+      "2022-074",
+      "2019-168",
+      "2025-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El HELLP es hemólisis microangiopática, disfunción hepática y trombopenia en gestante hipertensa.",
+     "preguntas": [
+      "2016-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La preeclampsia es HTA y proteinuria en la segunda mitad del embarazo.",
+     "preguntas": [
+      "2026-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "HTA antes de la semana 20 sin proteinuria: hipertensión crónica.",
+     "preguntas": [
+      "2016-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Gestante con TA 140/90: se pide análisis de orina.",
+     "preguntas": [
+      "2011-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El IP de las arterias uterinas es el marcador ecográfico del cribado de preeclampsia y aumenta su detección.",
+     "preguntas": [
+      "2022-069",
+      "2026-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diabetes gestacional se criba entre las semanas 24 y 28.",
+     "preguntas": [
+      "2021-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "O'Sullivan positivo se confirma con sobrecarga de 100 g. La estrategia en un paso usa 75 g.",
+     "preguntas": [
+      "2023-072",
+      "2025-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Antifosfolípidos confirmados con mala historia obstétrica: aspirina y HBPM profiláctica.",
+     "preguntas": [
+      "2023-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Antecedente de embolia de pulmón: HBPM en el embarazo y 6 semanas posparto.",
+     "preguntas": [
+      "2018-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Prurito con colestasis en el tercer trimestre: colestasis intrahepática. Se trata con ácido ursodesoxicólico.",
+     "preguntas": [
+      "2018-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cocaína causa DPPNI, HTA, CIR y teratogenia, pero no parto postérmino.",
+     "preguntas": [
+      "2009-171"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  },
+  {
+   "id": "gine-15",
+   "nombre": "Prematuridad, RPM, CIR y gestación múltiple",
+   "resumen": "Amenaza de parto pretérmino, rotura prematura de membranas, CIR y gemelares. El MIR pregunta el manejo de la RPM pretérmino.",
+   "hechos": [
+    {
+     "texto": "RPM pretérmino sin infección: antibióticos, corticoides y conducta expectante. Sin tocólisis.",
+     "preguntas": [
+      "2015-162",
+      "2026-054",
+      "2025-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la RPM se controlan temperatura, hemograma, PCR y RCTG. La longitud cervical no.",
+     "preguntas": [
+      "2020-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La neuroprotección con magnesio no se inicia en una RPM de 28 semanas sin parto.",
+     "preguntas": [
+      "2025-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tocólisis está indicada si hay contracciones y cérvix acortado, por ejemplo 20 mm.",
+     "preguntas": [
+      "2026-057",
+      "2013-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Amenaza de parto pretérmino con cérvix acortado: corticoides y tocolíticos.",
+     "preguntas": [
+      "2013-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Biometría menor que la amenorrea con riesgo placentario: Doppler fetoplacentario.",
+     "preguntas": [
+      "2013-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CIR con IP umbilical mayor de p95: inducción a partir de la semana 37.",
+     "preguntas": [
+      "2023-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Flujo diastólico revertido en arteria umbilical es CIR tipo 3. Se finaliza a las 30 semanas.",
+     "preguntas": [
+      "2024-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Feto pequeño con RCTG normal: controles ecográficos ambulatorios.",
+     "preguntas": [
+      "2021-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Monocorial con polihidramnios y vejiga grande en un feto y oligohidramnios sin vejiga en el otro: transfusión feto-fetal.",
+     "preguntas": [
+      "2025-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Gestación de 42 semanas con RCTG no reactivo: finalizar la gestación.",
+     "preguntas": [
+      "2017-166"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": ""
+  }
+ ],
+ "asignacion": {
+  "2009-168": "gine-12",
+  "2009-169": "gine-13",
+  "2009-170": "gine-13",
+  "2009-171": "gine-14",
+  "2009-172": "gine-04",
+  "2009-173": "gine-03",
+  "2009-174": "gine-08",
+  "2009-175": "gine-08",
+  "2009-176": "gine-07",
+  "2009-177": "gine-09",
+  "2009-178": "gine-10",
+  "2009-179": "gine-10",
+  "2009-235": "gine-07",
+  "2010-154": "gine-14",
+  "2010-156": "gine-11",
+  "2010-157": "gine-11",
+  "2010-158": "gine-15",
+  "2010-159": "gine-03",
+  "2010-160": "gine-02",
+  "2010-161": "gine-01",
+  "2010-162": "gine-05",
+  "2010-163": "gine-09",
+  "2010-164": "gine-07",
+  "2011-161": "gine-11",
+  "2011-162": "gine-14",
+  "2011-163": "gine-05",
+  "2011-164": "gine-14",
+  "2011-165": "gine-05",
+  "2011-166": "gine-01",
+  "2011-169": "gine-08",
+  "2011-171": "gine-08",
+  "2011-231": "gine-12",
+  "2012-144": "gine-08",
+  "2012-145": "gine-01",
+  "2012-146": "gine-10",
+  "2012-147": "gine-07",
+  "2012-148": "gine-10",
+  "2012-149": "gine-06",
+  "2012-150": "gine-06",
+  "2012-151": "gine-09",
+  "2012-152": "gine-09",
+  "2012-153": "gine-11",
+  "2012-154": "gine-11",
+  "2013-029": "gine-10",
+  "2013-030": "gine-10",
+  "2013-148": "gine-08",
+  "2013-150": "gine-01",
+  "2013-151": "gine-03",
+  "2013-152": "gine-13",
+  "2013-153": "gine-15",
+  "2013-154": "gine-04",
+  "2013-155": "gine-15",
+  "2013-156": "gine-12",
+  "2014-027": "gine-09",
+  "2014-028": "gine-09",
+  "2014-038": "gine-07",
+  "2014-181": "gine-13",
+  "2014-184": "gine-12",
+  "2014-185": "gine-11",
+  "2014-188": "gine-01",
+  "2014-233": "gine-01",
+  "2015-158": "gine-09",
+  "2015-159": "gine-07",
+  "2015-160": "gine-04",
+  "2015-161": "gine-13",
+  "2015-162": "gine-15",
+  "2015-163": "gine-12",
+  "2015-164": "gine-11",
+  "2015-165": "gine-11",
+  "2016-158": "gine-12",
+  "2016-159": "gine-08",
+  "2016-160": "gine-07",
+  "2016-161": "gine-05",
+  "2016-162": "gine-07",
+  "2016-163": "gine-14",
+  "2016-164": "gine-13",
+  "2016-166": "gine-14",
+  "2016-167": "gine-09",
+  "2017-162": "gine-06",
+  "2017-163": "gine-06",
+  "2017-165": "gine-06",
+  "2017-166": "gine-15",
+  "2017-167": "gine-12",
+  "2017-168": "gine-13",
+  "2017-170": "gine-07",
+  "2017-233": "gine-12",
+  "2018-009": "gine-11",
+  "2018-083": "gine-14",
+  "2018-096": "gine-08",
+  "2018-097": "gine-04",
+  "2018-098": "gine-01",
+  "2018-099": "gine-06",
+  "2018-100": "gine-07",
+  "2018-103": "gine-13",
+  "2018-104": "gine-12",
+  "2018-105": "gine-13",
+  "2018-107": "gine-14",
+  "2018-233": "gine-06",
+  "2019-027": "gine-09",
+  "2019-028": "gine-13",
+  "2019-163": "gine-07",
+  "2019-164": "gine-02",
+  "2019-165": "gine-01",
+  "2019-166": "gine-08",
+  "2019-167": "gine-03",
+  "2019-168": "gine-14",
+  "2019-170": "gine-12",
+  "2019-231": "gine-13",
+  "2020-009": "gine-12",
+  "2020-061": "gine-05",
+  "2020-062": "gine-11",
+  "2020-063": "gine-15",
+  "2020-065": "gine-10",
+  "2020-066": "gine-11",
+  "2020-067": "gine-03",
+  "2021-024": "gine-15",
+  "2021-064": "gine-08",
+  "2021-065": "gine-06",
+  "2021-066": "gine-02",
+  "2021-067": "gine-12",
+  "2021-068": "gine-01",
+  "2021-069": "gine-03",
+  "2021-070": "gine-10",
+  "2021-071": "gine-14",
+  "2022-010": "gine-03",
+  "2022-069": "gine-14",
+  "2022-070": "gine-01",
+  "2022-071": "gine-11",
+  "2022-072": "gine-13",
+  "2022-073": "gine-08",
+  "2022-074": "gine-14",
+  "2022-075": "gine-02",
+  "2022-076": "gine-10",
+  "2022-077": "gine-07",
+  "2023-009": "gine-07",
+  "2023-068": "gine-04",
+  "2023-069": "gine-01",
+  "2023-070": "gine-13",
+  "2023-071": "gine-11",
+  "2023-072": "gine-14",
+  "2023-073": "gine-14",
+  "2023-074": "gine-06",
+  "2023-075": "gine-15",
+  "2023-076": "gine-01",
+  "2024-065": "gine-01",
+  "2024-066": "gine-06",
+  "2024-067": "gine-06",
+  "2024-069": "gine-05",
+  "2024-070": "gine-13",
+  "2024-071": "gine-13",
+  "2024-072": "gine-15",
+  "2024-167": "gine-04",
+  "2024-197": "gine-09",
+  "2025-005": "gine-12",
+  "2025-024": "gine-05",
+  "2025-058": "gine-11",
+  "2025-059": "gine-02",
+  "2025-060": "gine-15",
+  "2025-061": "gine-14",
+  "2025-062": "gine-09",
+  "2025-063": "gine-08",
+  "2025-155": "gine-14",
+  "2025-187": "gine-02",
+  "2025-204": "gine-15",
+  "2026-051": "gine-01",
+  "2026-052": "gine-10",
+  "2026-053": "gine-03",
+  "2026-054": "gine-15",
+  "2026-055": "gine-14",
+  "2026-056": "gine-01",
+  "2026-057": "gine-15",
+  "2026-193": "gine-14"
+ }
+}

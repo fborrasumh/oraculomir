@@ -97,6 +97,24 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Síndrome de distrés respiratorio agudo](neumo/neumo-17.md) · 6 preguntas · 0.4 previstas
 - [Trastornos respiratorios del sueño y neuromusculares](neumo/neumo-18.md) · 8 preguntas · 0.6 previstas
 
+## Ginecología y Obstetricia · 9.3 preguntas previstas en 2027
+
+- [Endocrinología ginecológica y menopausia](gine/gine-01.md) · 15 preguntas · 1.0 previstas
+- [Anticoncepción](gine/gine-02.md) · 6 preguntas · 0.5 previstas
+- [Esterilidad y reproducción asistida](gine/gine-03.md) · 8 preguntas · 0.5 previstas
+- [Infecciones genitales](gine/gine-04.md) · 6 preguntas · 0.3 previstas
+- [Endometriosis](gine/gine-05.md) · 7 preguntas · 0.4 previstas
+- [Patología uterina benigna y suelo pélvico](gine/gine-06.md) · 11 preguntas · 0.6 previstas
+- [Patología cervical y cáncer de cérvix](gine/gine-07.md) · 13 preguntas · 0.5 previstas
+- [Sangrado posmenopáusico y cáncer de endometrio](gine/gine-08.md) · 12 preguntas · 0.5 previstas
+- [Cáncer de ovario y de vulva](gine/gine-09.md) · 11 preguntas · 0.4 previstas
+- [Patología mamaria](gine/gine-10.md) · 10 preguntas · 0.5 previstas
+- [Embarazo normal, diagnóstico prenatal e infecciones](gine/gine-11.md) · 14 preguntas · 0.6 previstas
+- [Primer trimestre: aborto, ectópico y enfermedad trofoblástica](gine/gine-12.md) · 13 preguntas · 0.5 previstas
+- [Hemorragias del tercer trimestre, parto y puerperio](gine/gine-13.md) · 15 preguntas · 0.7 previstas
+- [Hipertensión, diabetes y otra patología médica del embarazo](gine/gine-14.md) · 18 preguntas · 1.3 previstas
+- [Prematuridad, RPM, CIR y gestación múltiple](gine/gine-15.md) · 13 preguntas · 1.1 previstas
+
 ## Endocrinología y Nutrición · 8.7 preguntas previstas en 2027
 
 - [Hipófisis: prolactina, apoplejía y tumores](endocrino/endocrino-01.md) · 13 preguntas · 0.6 previstas
