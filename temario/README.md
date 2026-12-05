@@ -222,6 +222,17 @@ _Elaborado por Claude Opus 5.5 medio._ Cada hecho cita las preguntas oficiales d
 - [Adicciones](psiq/psiq-10.md) · 8 preguntas · 0.5 previstas
 - [Delirium y demencia](psiq/psiq-11.md) · 7 preguntas · 0.3 previstas
 
+## Anestesiología, Urgencias y Cuidados intensivos · 6.3 preguntas previstas en 2027
+
+- [Anestesia y perioperatorio](anestesia/anestesia-01.md) · 17 preguntas · 1.0 previstas
+- [Reanimación cardiopulmonar](anestesia/anestesia-02.md) · 9 preguntas · 0.4 previstas
+- [Shock y sepsis](anestesia/anestesia-03.md) · 16 preguntas · 1.0 previstas
+- [Politraumatizado y trauma torácico](anestesia/anestesia-04.md) · 19 preguntas · 1.3 previstas
+- [Quemaduras y golpe de calor](anestesia/anestesia-05.md) · 10 preguntas · 0.3 previstas
+- [Intoxicaciones](anestesia/anestesia-06.md) · 19 preguntas · 1.0 previstas
+- [Cuidados intensivos](anestesia/anestesia-07.md) · 13 preguntas · 1.1 previstas
+- [Urgencias generales y procedimientos](anestesia/anestesia-08.md) · 7 preguntas · 0.2 previstas
+
 ## Hematología · 6.2 preguntas previstas en 2027
 
 - [Anemia ferropénica y metabolismo del hierro](hemato/hemato-01.md) · 10 preguntas · 0.6 previstas
