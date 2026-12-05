@@ -18,5 +18,50 @@ Escoliosis idiopática, Scheuermann, inestabilidad cervical y fracturas vertebra
 - En el síndrome de Down con nucalgia hay que descartar inestabilidad atloaxoidea antes de intubar. <sub>(1×: 2015·118)</sub>
 - Dolor dorsal mecánico en un adolescente de 13 años sugiere enfermedad de Scheuermann. <sub>(1×: 2016·147)</sub>
 
+## Desarrollo
+
+### Escoliosis idiopática: diagnóstico
+
+- Es una curva lateral con rotación vertebral. Predomina en niñas adolescentes.
+- El test de Adams muestra la giba costal al flexionar el tronco.
+- Si es positivo, se pide un escoliograma en bipedestación y se mide el ángulo de Cobb.
+- El signo de Risser estima la madurez esquelética y el riesgo de progresión.
+
+### Escoliosis idiopática: tratamiento
+
+- Curvas menores de 25 grados: observación y revisión.
+- Curvas de 25 a 40 grados en paciente inmaduro: corsé ortopédico.
+- Curvas mayores de 45-50 grados: artrodesis vertebral.
+- En el paciente maduro con curva leve basta con ejercicios y revisión, porque apenas progresa.
+
+### Scheuermann y columna cervical
+
+- El Scheuermann es una cifosis dorsal rígida del adolescente. Da dolor dorsal mecánico.
+- La radiografía muestra acuñamiento de varias vértebras consecutivas.
+- El síndrome de Down asocia inestabilidad atloaxoidea. Se descarta antes de intubar si hay nucalgia.
+- La fractura del ahorcado afecta al istmo del axis por hiperextensión. Suele consolidar con tratamiento conservador.
+
+### Fracturas toracolumbares
+
+- La fractura osteoporótica más frecuente es la vertebral.
+- La fractura estallido rompe el muro posterior y puede introducir fragmentos en el canal.
+- Por eso no se trata con vertebroplastia: el cemento podría fugar al canal.
+- Una estallido de L2 puede dar déficit parcial del cuádriceps y parálisis bilateral por debajo de L4.
+
+## Tarjetas de repaso
+
+<details><summary>¿Tratamiento de una escoliosis de 30 grados en paciente inmaduro?</summary>Corsé ortopédico.</details>
+
+<details><summary>¿Qué se pide tras un test de Adams positivo?</summary>Escoliograma en bipedestación para medir el Cobb.</details>
+
+<details><summary>¿Fractura osteoporótica más frecuente?</summary>La vertebral.</details>
+
+<details><summary>¿Está indicada la vertebroplastia en la fractura estallido?</summary>No. El muro posterior roto permite la fuga de cemento.</details>
+
+<details><summary>¿Qué descartar en un niño con síndrome de Down y nucalgia antes de intubar?</summary>Inestabilidad atloaxoidea.</details>
+
+<details><summary>¿Adolescente de 13 años con dolor dorsal mecánico y cifosis?</summary>Enfermedad de Scheuermann.</details>
+
+
 ---
 _Elaborado por Claude Opus 5.5 medio. Hechos extraídos de las respuestas oficiales del MIR; cita = año·número de pregunta. Las novedades citan su guía._
