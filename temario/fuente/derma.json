@@ -6,142 +6,1260 @@
    "nombre": "Psoriasis y liquen plano",
    "resumen": "Clínica, histología y tratamiento de la psoriasis, y clínica del liquen plano. El MIR pregunta sobre todo qué biológico elegir en la psoriasis moderada-grave.",
    "hechos": [
-    {"texto": "En la psoriasis moderada-grave que no responde a tratamientos sistémicos clásicos se indica un biológico: ustekinumab o adalimumab.", "preguntas": ["2018-026", "2021-010"], "nota": ""},
-    {"texto": "Si el paciente tiene esclerosis múltiple, se elige un biológico anti-IL-23 y no un anti-TNF.", "preguntas": ["2025-199"], "nota": ""},
-    {"texto": "Histología de la psoriasis: acantosis con crestas elongadas, hipogranulosis, hiper y paraqueratosis, vasos dilatados y agregados de neutrófilos en la epidermis.", "preguntas": ["2024-199"], "nota": ""},
-    {"texto": "Eritrodermia con piqueteado ungueal y mancha de aceite indica psoriasis.", "preguntas": ["2016-214"], "nota": ""},
-    {"texto": "El liquen plano da pápulas poligonales violáceas y pruriginosas en muñecas, zona pretibial y lumbar, con retículo blanquecino en mucosa yugal.", "preguntas": ["2012-170"], "nota": ""},
-    {"texto": "El liquen plano es la causa más frecuente de alopecia cicatricial entre las opciones preguntadas.", "preguntas": ["2009-145"], "nota": ""},
-    {"texto": "Lesiones descamativas palmoplantares sugieren psoriasis, liquen plano o sífilis. La gonorrea es improbable.", "preguntas": ["2023-016"], "nota": ""}
+    {
+     "texto": "En la psoriasis moderada-grave que no responde a tratamientos sistémicos clásicos se indica un biológico: ustekinumab o adalimumab.",
+     "preguntas": [
+      "2018-026",
+      "2021-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el paciente tiene esclerosis múltiple, se elige un biológico anti-IL-23 y no un anti-TNF.",
+     "preguntas": [
+      "2025-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Histología de la psoriasis: acantosis con crestas elongadas, hipogranulosis, hiper y paraqueratosis, vasos dilatados y agregados de neutrófilos en la epidermis.",
+     "preguntas": [
+      "2024-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Eritrodermia con piqueteado ungueal y mancha de aceite indica psoriasis.",
+     "preguntas": [
+      "2016-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El liquen plano da pápulas poligonales violáceas y pruriginosas en muñecas, zona pretibial y lumbar, con retículo blanquecino en mucosa yugal.",
+     "preguntas": [
+      "2012-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El liquen plano es la causa más frecuente de alopecia cicatricial entre las opciones preguntadas.",
+     "preguntas": [
+      "2009-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lesiones descamativas palmoplantares sugieren psoriasis, liquen plano o sífilis. La gonorrea es improbable.",
+     "preguntas": [
+      "2023-016"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Psoriasis: mecanismo",
+     "puntos": [
+      "La psoriasis es una enfermedad inflamatoria crónica con base genética. El HLA-Cw6 es el marcador más ligado.",
+      "El eje IL-23/Th17 dirige la inflamación. Por eso funcionan los fármacos anti-IL-17 y anti-IL-23.",
+      "Los queratinocitos proliferan muy rápido y no maduran bien. Así aparece la paraqueratosis.",
+      "Empeoran la psoriasis las infecciones estreptocócicas, el litio, los betabloqueantes, los antipalúdicos y la retirada de corticoides sistémicos."
+     ]
+    },
+    {
+     "titulo": "Clínica e histología",
+     "puntos": [
+      "La forma vulgar da placas eritematosas con escama blanca nacarada en codos, rodillas, región lumbar y cuero cabelludo.",
+      "Son típicos el fenómeno de Koebner y el signo de Auspitz.",
+      "La psoriasis en gotas aparece en jóvenes tras una faringoamigdalitis estreptocócica.",
+      "Las uñas muestran piqueteado, mancha de aceite y onicolisis. Una eritrodermia con estas uñas orienta a psoriasis.",
+      "La histología muestra acantosis con crestas elongadas, hipogranulosis, hiper y paraqueratosis, vasos dilatados y microabscesos de neutrófilos."
+     ]
+    },
+    {
+     "titulo": "Tratamiento escalonado",
+     "puntos": [
+      "La psoriasis leve se trata con corticoides tópicos y análogos de la vitamina D, como el calcipotriol.",
+      "La moderada-grave recibe fototerapia o sistémicos clásicos: metotrexato, ciclosporina, acitretino o apremilast.",
+      "Si fallan o están contraindicados, se indica un biológico: anti-TNF, ustekinumab, anti-IL-17 o anti-IL-23.",
+      "Los corticoides sistémicos no se usan. Su retirada puede desencadenar psoriasis pustulosa o eritrodérmica."
+     ]
+    },
+    {
+     "titulo": "Elegir el biológico según comorbilidad",
+     "puntos": [
+      "Los anti-TNF están contraindicados en la esclerosis múltiple y otras enfermedades desmielinizantes.",
+      "Tampoco convienen en la insuficiencia cardiaca avanzada.",
+      "En la esclerosis múltiple se elige un anti-IL-23 o ustekinumab.",
+      "En la enfermedad inflamatoria intestinal se evitan los anti-IL-17, porque pueden empeorarla.",
+      "Antes de cualquier biológico se descartan tuberculosis latente y hepatitis B y C."
+     ]
+    },
+    {
+     "titulo": "Liquen plano",
+     "puntos": [
+      "El liquen plano da pápulas poligonales, planas, violáceas y muy pruriginosas.",
+      "Afecta muñecas, zona pretibial y región lumbar. Presenta estrías de Wickham y fenómeno de Koebner.",
+      "En la mucosa yugal forma un retículo blanquecino. La forma oral erosiva aumenta el riesgo de carcinoma escamoso.",
+      "La histología muestra hipergranulosis, acantosis en dientes de sierra e infiltrado linfocitario en banda.",
+      "Se asocia al VHC. Su variante folicular, el liquen plano pilaris, causa alopecia cicatricial."
+     ]
+    },
+    {
+     "titulo": "Trampas del MIR",
+     "puntos": [
+      "La psoriasis tiene hipogranulosis. El liquen plano tiene hipergranulosis.",
+      "Las lesiones descamativas palmoplantares sugieren psoriasis, liquen plano o sífilis secundaria. La gonorrea no las produce."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía S3 alemana adaptada de EuroGuiDerm prefiere anti-TNF, ustekinumab, risankizumab o guselkumab si hay enfermedad inflamatoria intestinal. Desaconseja los anti-IL-17.",
+     "fuente": "JDDG 2026 · Guía S3 de psoriasis vulgar, parte 2 (adaptada de EuroGuiDerm)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/12875186/",
+     "anio": 2026
+    },
+    {
+     "texto": "En la tuberculosis latente, la misma guía sugiere inhibidores de IL-17, IL-23 o IL-12/23. Desaconseja los anti-TNF si hay alternativas.",
+     "fuente": "JDDG 2026 · Guía S3 de psoriasis vulgar, parte 2 (adaptada de EuroGuiDerm)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/12875186/",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué biológico se elige en la psoriasis con esclerosis múltiple?",
+     "r": "Un anti-IL-23 (o ustekinumab). Los anti-TNF están contraindicados."
+    },
+    {
+     "p": "¿Qué capa granulosa tiene la psoriasis en la histología?",
+     "r": "Hipogranulosis, con paraqueratosis y microabscesos de neutrófilos."
+    },
+    {
+     "p": "¿Qué hallazgo ungueal orienta a psoriasis ante una eritrodermia?",
+     "r": "Piqueteado ungueal y mancha de aceite."
+    },
+    {
+     "p": "¿Dónde aparece típicamente el liquen plano cutáneo?",
+     "r": "Muñecas, zona pretibial y región lumbar, con retículo blanco en mucosa yugal."
+    },
+    {
+     "p": "¿Qué biológicos se evitan en la psoriasis con enfermedad inflamatoria intestinal?",
+     "r": "Los anti-IL-17, porque pueden empeorarla."
+    },
+    {
+     "p": "¿Por qué no se usan corticoides sistémicos en la psoriasis?",
+     "r": "Su retirada puede desencadenar psoriasis pustulosa o eritrodérmica."
+    }
+   ]
   },
   {
    "id": "derma-02",
    "nombre": "Eccemas, urticaria y toxicodermias",
    "resumen": "Dermatitis atópica, urticaria, fototoxia, eritema multiforme, SSJ/NET y DRESS. El MIR pregunta sobre todo cómo distinguir SSJ, NET y DRESS.",
    "hechos": [
-    {"texto": "La NET cursa con lesiones en diana, afectación mucosa y despegamiento epidérmico mayor del 30 %. Las causan fármacos como carbamazepina o sulfamidas.", "preguntas": ["2020-049", "2024-041"], "nota": ""},
-    {"texto": "El DRESS cursa con exantema, edema facial, fiebre, adenopatías, eosinofilia y transaminasas altas semanas después de un fármaco.", "preguntas": ["2020-006", "2019-074"], "nota": ""},
-    {"texto": "Fármacos causales de DRESS preguntados: lamotrigina y minociclina.", "preguntas": ["2020-006", "2019-074"], "nota": ""},
-    {"texto": "La dermatitis atópica da eccemas pruriginosos en flexuras con xerosis y brotes. El diagnóstico es clínico, sin pruebas.", "preguntas": ["2024-040", "2017-030"], "nota": ""},
-    {"texto": "En la dermatitis atópica grave refractaria a ciclosporina y metotrexato se indica dupilumab.", "preguntas": ["2024-198"], "nota": ""},
-    {"texto": "El SSJ, forma major, afecta las mucosas. La NET es la forma más grave y se relaciona con fármacos.", "preguntas": ["2017-067", "2016-030"], "nota": ""},
-    {"texto": "El eritema multiforme minor se asocia al herpes simple y aparece después del brote, no a la vez.", "preguntas": ["2009-147", "2017-067"], "nota": ""},
-    {"texto": "La urticaria da habones pruriginosos que desaparecen en menos de 24 horas, sin afectación de mucosas.", "preguntas": ["2011-131"], "nota": ""},
-    {"texto": "La fitofotodermatitis por lima es una reacción fototóxica, no una hipersensibilidad tipo IV. Puede dejar hiperpigmentación persistente.", "preguntas": ["2026-009"], "nota": ""}
+    {
+     "texto": "La NET cursa con lesiones en diana, afectación mucosa y despegamiento epidérmico mayor del 30 %. Las causan fármacos como carbamazepina o sulfamidas.",
+     "preguntas": [
+      "2020-049",
+      "2024-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DRESS cursa con exantema, edema facial, fiebre, adenopatías, eosinofilia y transaminasas altas semanas después de un fármaco.",
+     "preguntas": [
+      "2020-006",
+      "2019-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fármacos causales de DRESS preguntados: lamotrigina y minociclina.",
+     "preguntas": [
+      "2020-006",
+      "2019-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dermatitis atópica da eccemas pruriginosos en flexuras con xerosis y brotes. El diagnóstico es clínico, sin pruebas.",
+     "preguntas": [
+      "2024-040",
+      "2017-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la dermatitis atópica grave refractaria a ciclosporina y metotrexato se indica dupilumab.",
+     "preguntas": [
+      "2024-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El SSJ, forma major, afecta las mucosas. La NET es la forma más grave y se relaciona con fármacos.",
+     "preguntas": [
+      "2017-067",
+      "2016-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El eritema multiforme minor se asocia al herpes simple y aparece después del brote, no a la vez.",
+     "preguntas": [
+      "2009-147",
+      "2017-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La urticaria da habones pruriginosos que desaparecen en menos de 24 horas, sin afectación de mucosas.",
+     "preguntas": [
+      "2011-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fitofotodermatitis por lima es una reacción fototóxica, no una hipersensibilidad tipo IV. Puede dejar hiperpigmentación persistente.",
+     "preguntas": [
+      "2026-009"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Toxicodermia grave\"] --> B[\"Despegamiento epidérmico y mucosas\"]\n  A --> C[\"Edema facial, adenopatías, eosinofilia, hepatitis\"]\n  B --> D[\"Mayor del 30 %: NET\"]\n  B --> E[\"Menor extensión: SSJ\"]\n  C --> F[\"DRESS\"]"
+   "diagrama": "flowchart TD\n  A[\"Toxicodermia grave\"] --> B[\"Despegamiento epidérmico y mucosas\"]\n  A --> C[\"Edema facial, adenopatías, eosinofilia, hepatitis\"]\n  B --> D[\"Mayor del 30 %: NET\"]\n  B --> E[\"Menor extensión: SSJ\"]\n  C --> F[\"DRESS\"]",
+   "desarrollo": [
+    {
+     "titulo": "Dermatitis atópica",
+     "puntos": [
+      "La dermatitis atópica combina un defecto de barrera, como el déficit de filagrina, con inflamación Th2.",
+      "Da eccemas pruriginosos en brotes y xerosis. En el lactante afecta cara y superficies extensoras; después, flexuras.",
+      "El diagnóstico es clínico. No hace falta ninguna prueba.",
+      "La colonización por S. aureus y el eccema herpético son sus complicaciones infecciosas típicas.",
+      "El tratamiento base son emolientes, corticoides tópicos e inhibidores tópicos de la calcineurina.",
+      "En la forma grave se usan ciclosporina o metotrexato. Si fallan, dupilumab (anti-IL-4Rα), anti-IL-13 o inhibidores JAK."
+     ]
+    },
+    {
+     "titulo": "Urticaria",
+     "puntos": [
+      "La urticaria da habones pruriginosos que desaparecen en menos de 24 horas sin dejar lesión residual.",
+      "No afecta las mucosas. El angioedema afecta la dermis profunda y puede acompañarla.",
+      "Es aguda si dura menos de 6 semanas y crónica si dura más.",
+      "Un habón que dura más de 24 horas y deja púrpura sugiere vasculitis urticarial. Se confirma con biopsia.",
+      "El tratamiento son antihistamínicos H1 de segunda generación. Después se añade omalizumab."
+     ]
+    },
+    {
+     "titulo": "Eritema multiforme",
+     "puntos": [
+      "Da lesiones en diana típicas, con tres zonas, de distribución acral.",
+      "La causa más frecuente es el virus del herpes simple. Aparece días después del brote herpético, no a la vez.",
+      "La forma minor apenas afecta mucosas. La forma major sí las afecta."
+     ]
+    },
+    {
+     "titulo": "SSJ y NET",
+     "puntos": [
+      "Son toxicodermias graves con necrosis epidérmica, afectación mucosa y signo de Nikolsky positivo.",
+      "El despegamiento es menor del 10 % en el SSJ y mayor del 30 % en la NET. Entre ambos está la forma de solapamiento.",
+      "Las causan alopurinol, anticonvulsivantes aromáticos como carbamazepina o lamotrigina, sulfamidas y oxicams.",
+      "Se retira el fármaco y se trata al paciente en una unidad de quemados."
+     ]
+    },
+    {
+     "titulo": "DRESS",
+     "puntos": [
+      "El DRESS aparece de 2 a 8 semanas después de iniciar el fármaco.",
+      "Cursa con exantema, edema facial, fiebre, adenopatías, eosinofilia y hepatitis.",
+      "Lo causan anticonvulsivantes, lamotrigina, alopurinol, sulfamidas y minociclina.",
+      "Se retira el fármaco y se dan corticoides sistémicos."
+     ]
+    },
+    {
+     "titulo": "Fototoxia frente a fotoalergia",
+     "puntos": [
+      "La fototoxia es una reacción no inmunitaria. Parece una quemadura solar limitada a la zona expuesta.",
+      "La fitofotodermatitis por lima es fototóxica: furocumarinas más luz UVA. Puede dejar hiperpigmentación persistente.",
+      "La fotoalergia es una hipersensibilidad tipo IV. Da eccema y puede extenderse fuera de la zona expuesta."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La actualización internacional de la guía de urticaria mantiene antihistamínicos H1 de segunda generación hasta cuatro veces la dosis, y luego omalizumab. Dupilumab y remibrutinib son opciones añadidas.",
+     "fuente": "HCPLive 2026 · Resumen de la actualización de la guía internacional de urticaria",
+     "url": "https://www.hcplive.com/view/updated-urticaria-guidelines-clarify-diagnosis-biomarkers-treatment-pathways",
+     "anio": 2026
+    },
+    {
+     "texto": "La guía EuroGuiDerm de dermatitis atópica añade lebrikizumab. Reserva los inhibidores JAK orales en pacientes de riesgo para cuando no hay alternativa adecuada.",
+     "fuente": "JEADV 2025 · European Guideline (EuroGuiDerm) on atopic eczema: living update",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12376260",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Qué porcentaje de despegamiento epidérmico define la NET?",
+     "r": "Más del 30 % de la superficie corporal."
+    },
+    {
+     "p": "¿Qué toxicodermia cursa con eosinofilia, edema facial y hepatitis semanas después de un fármaco?",
+     "r": "El DRESS."
+    },
+    {
+     "p": "¿Qué se indica en la dermatitis atópica grave refractaria a ciclosporina y metotrexato?",
+     "r": "Dupilumab."
+    },
+    {
+     "p": "¿Con qué infección se asocia el eritema multiforme minor?",
+     "r": "Con el herpes simple. Aparece después del brote."
+    },
+    {
+     "p": "¿Qué tipo de reacción es la fitofotodermatitis por lima?",
+     "r": "Fototóxica, no una hipersensibilidad tipo IV."
+    },
+    {
+     "p": "¿Qué se añade en la urticaria crónica que no responde a antihistamínicos a dosis altas?",
+     "r": "Omalizumab."
+    }
+   ]
   },
   {
    "id": "derma-03",
    "nombre": "Enfermedades ampollosas, porfirias y conectivopatías",
    "resumen": "Penfigoide, pénfigo, dermatitis herpetiforme, porfirias cutáneas y lupus o dermatomiositis cutáneos. El MIR pregunta sobre todo la porfiria cutánea tarda.",
    "hechos": [
-    {"texto": "La porfiria cutánea tarda da ampollas en dorso de manos tras el sol, fragilidad cutánea e hipertricosis malar. Se asocia a alcohol y VHC.", "preguntas": ["2011-132", "2012-171"], "nota": ""},
-    {"texto": "La fototerapia UVB de banda estrecha no está indicada en la porfiria cutánea tarda.", "preguntas": ["2009-146"], "nota": ""},
-    {"texto": "El penfigoide ampolloso se confirma con biopsia para histología e inmunofluorescencia directa.", "preguntas": ["2014-215", "2017-010"], "nota": ""},
-    {"texto": "El penfigoide se trata con prednisona oral, 0,5 a 1 mg/kg/día.", "preguntas": ["2017-010", "2026-019"], "nota": ""},
-    {"texto": "El penfigoide puede empezar con prurito y lesiones urticariformes, con eosinófilos subepidérmicos en la biopsia.", "preguntas": ["2026-019"], "nota": ""},
-    {"texto": "El pénfigo vulgar tiene depósitos intercelulares de IgG y C3 y anticuerpos antidesmogleína 1 y 3, no depósitos en la membrana basal.", "preguntas": ["2020-005"], "nota": ""},
-    {"texto": "La dermatitis herpetiforme se asocia a la enfermedad celíaca.", "preguntas": ["2015-145"], "nota": ""},
-    {"texto": "Porfiria con fotosensibilidad, fragilidad cutánea y crisis de dolor abdominal sugiere porfiria variegata.", "preguntas": ["2026-020"], "nota": ""},
-    {"texto": "La dermatomiositis del adulto mayor obliga a buscar una neoplasia.", "preguntas": ["2015-146"], "nota": ""},
-    {"texto": "Placas anulares fotodistribuidas que curan sin cicatriz en una mujer con síndrome seco sugieren lupus eritematoso cutáneo subagudo.", "preguntas": ["2017-069"], "nota": ""}
+    {
+     "texto": "La porfiria cutánea tarda da ampollas en dorso de manos tras el sol, fragilidad cutánea e hipertricosis malar. Se asocia a alcohol y VHC.",
+     "preguntas": [
+      "2011-132",
+      "2012-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fototerapia UVB de banda estrecha no está indicada en la porfiria cutánea tarda.",
+     "preguntas": [
+      "2009-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El penfigoide ampolloso se confirma con biopsia para histología e inmunofluorescencia directa.",
+     "preguntas": [
+      "2014-215",
+      "2017-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El penfigoide se trata con prednisona oral, 0,5 a 1 mg/kg/día.",
+     "preguntas": [
+      "2017-010",
+      "2026-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El penfigoide puede empezar con prurito y lesiones urticariformes, con eosinófilos subepidérmicos en la biopsia.",
+     "preguntas": [
+      "2026-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pénfigo vulgar tiene depósitos intercelulares de IgG y C3 y anticuerpos antidesmogleína 1 y 3, no depósitos en la membrana basal.",
+     "preguntas": [
+      "2020-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dermatitis herpetiforme se asocia a la enfermedad celíaca.",
+     "preguntas": [
+      "2015-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Porfiria con fotosensibilidad, fragilidad cutánea y crisis de dolor abdominal sugiere porfiria variegata.",
+     "preguntas": [
+      "2026-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dermatomiositis del adulto mayor obliga a buscar una neoplasia.",
+     "preguntas": [
+      "2015-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Placas anulares fotodistribuidas que curan sin cicatriz en una mujer con síndrome seco sugieren lupus eritematoso cutáneo subagudo.",
+     "preguntas": [
+      "2017-069"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pénfigo vulgar",
+     "puntos": [
+      "Los autoanticuerpos IgG atacan la desmogleína 3 y a menudo la 1. Se pierde la unión entre queratinocitos.",
+      "La acantólisis da una ampolla intraepidérmica suprabasal, flácida, con Nikolsky positivo.",
+      "Suele empezar con erosiones en la mucosa oral.",
+      "La inmunofluorescencia directa muestra IgG y C3 intercelulares, en panal. No hay depósito en la membrana basal.",
+      "Se trata con corticoides sistémicos y rituximab."
+     ]
+    },
+    {
+     "titulo": "Penfigoide ampolloso",
+     "puntos": [
+      "Afecta a ancianos. Los anticuerpos atacan BP180 y BP230 de la membrana basal.",
+      "Da ampollas tensas subepidérmicas con Nikolsky negativo y rara afectación mucosa.",
+      "Puede empezar con prurito y placas urticariformes. La biopsia muestra eosinófilos subepidérmicos.",
+      "Se confirma con biopsia para histología e inmunofluorescencia directa: depósito lineal de IgG y C3 en la membrana basal.",
+      "Se asocia a enfermedad neurológica y a gliptinas.",
+      "Se trata con corticoides tópicos potentes o prednisona oral a 0,5-1 mg/kg/día."
+     ]
+    },
+    {
+     "titulo": "Dermatitis herpetiforme",
+     "puntos": [
+      "Da vesículas muy pruriginosas agrupadas en codos, rodillas y nalgas.",
+      "Se asocia a la enfermedad celíaca, a menudo sin síntomas digestivos.",
+      "La inmunofluorescencia muestra IgA granular en las papilas dérmicas.",
+      "Se trata con dieta sin gluten y dapsona."
+     ]
+    },
+    {
+     "titulo": "Porfirias cutáneas",
+     "puntos": [
+      "La porfiria cutánea tarda es la más frecuente. Se debe a un déficit de uroporfirinógeno descarboxilasa.",
+      "Da ampollas en el dorso de las manos tras el sol, fragilidad cutánea, milium e hipertricosis malar.",
+      "Se asocia a alcohol, VHC, estrógenos, sobrecarga de hierro y VIH. La orina tiene uroporfirinas elevadas.",
+      "Se trata con flebotomías o hidroxicloroquina a dosis bajas y fotoprotección. La fototerapia UVB de banda estrecha no está indicada.",
+      "La porfiria variegata une lesiones cutáneas de tipo tarda con crisis agudas de dolor abdominal."
+     ]
+    },
+    {
+     "titulo": "Conectivopatías cutáneas",
+     "puntos": [
+      "El lupus cutáneo subagudo da placas anulares o psoriasiformes fotodistribuidas que curan sin cicatriz.",
+      "Se asocia a anticuerpos anti-Ro y síndrome seco. Algunos fármacos lo inducen.",
+      "El lupus discoide sí deja cicatriz y alopecia cicatricial.",
+      "La dermatomiositis da eritema en heliotropo y pápulas de Gottron.",
+      "En el adulto mayor obliga a buscar una neoplasia. El anticuerpo anti-TIF1γ se liga al cáncer."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía EADV de penfigoide propone corticoides tópicos superpotentes como base. Si se usa prednisona, empieza con 0,5 mg/kg/día y desaconseja iniciar con 1 mg/kg/día.",
+     "fuente": "JEADV 2022 · Updated S2K guidelines for the management of bullous pemphigoid (EADV)",
+     "url": "https://flore.unifi.it/bitstream/2158/1306841/1/Linee%20guida%20PB%20JEADV%202022.pdf",
+     "anio": 2022
+    },
+    {
+     "texto": "La FDA aprobó en 2025 dupilumab para el penfigoide ampolloso moderado-grave del adulto, tras el ensayo LIBERTY-BP ADEPT.",
+     "fuente": "AJMC 2025 · FDA expands dupilumab approval for bullous pemphigoid",
+     "url": "https://www.ajmc.com/view/fda-expands-dupilumab-approval-as-first-new-biologic-for-bullous-pemphigoid",
+     "anio": 2025
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿A qué tóxicos o infecciones se asocia la porfiria cutánea tarda?",
+     "r": "Al alcohol y al VHC, además de estrógenos y sobrecarga de hierro."
+    },
+    {
+     "p": "¿Qué patrón de inmunofluorescencia tiene el pénfigo vulgar?",
+     "r": "IgG y C3 intercelulares, con anticuerpos antidesmogleína 1 y 3."
+    },
+    {
+     "p": "¿Cómo se confirma el penfigoide ampolloso?",
+     "r": "Con biopsia para histología e inmunofluorescencia directa."
+    },
+    {
+     "p": "¿A qué enfermedad digestiva se asocia la dermatitis herpetiforme?",
+     "r": "A la enfermedad celíaca."
+    },
+    {
+     "p": "¿Qué porfiria une fotosensibilidad, fragilidad cutánea y crisis abdominales?",
+     "r": "La porfiria variegata."
+    },
+    {
+     "p": "¿Qué biológico aprobó la FDA en 2025 para el penfigoide ampolloso?",
+     "r": "Dupilumab."
+    }
+   ]
   },
   {
    "id": "derma-04",
    "nombre": "Infecciones cutáneas e ITS",
    "resumen": "Infecciones bacterianas, víricas, micóticas y parasitarias de la piel. El MIR pregunta sobre todo sarna, impétigo y herpes.",
    "hechos": [
-    {"texto": "El impétigo contagioso da vesículas, erosiones y costras amarillentas periorificiales en niños, con contagio en guardería.", "preguntas": ["2016-157", "2025-196"], "nota": ""},
-    {"texto": "La sarna se trata con permetrina 5 %. El prurito puede persistir semanas: no mide la respuesta a las 48 horas.", "preguntas": ["2024-169"], "nota": ""},
-    {"texto": "En la sarna del adulto las lesiones no se generalizan a la cara.", "preguntas": ["2023-188"], "nota": ""},
-    {"texto": "En el herpes zóster las lesiones en distintas fases son habituales. La afectación del CAE, del ala nasal o multimetamérica indica gravedad.", "preguntas": ["2022-174"], "nota": ""},
-    {"texto": "Un paciente inmunodeprimido con quimioterapia puede presentar herpes zóster.", "preguntas": ["2019-012"], "nota": ""},
-    {"texto": "En el herpes labial, la profilaxis antiviral no se indica solo por más de tres episodios al año.", "preguntas": ["2025-160"], "nota": "La pregunta pedía la opción incorrecta y el hecho refleja su clave oficial."},
-    {"texto": "La candidiasis da pústulas pruriginosas y erosiones en el glande. La dermatitis del pañal candidiásica se trata con antifúngico tópico.", "preguntas": ["2014-216", "2026-021"], "nota": ""},
-    {"texto": "El querion de la tiña del cuero cabelludo se trata con griseofulvina oral.", "preguntas": ["2011-153"], "nota": ""},
-    {"texto": "La onicomicosis resistente puede tratarse con itraconazol oral 200 mg al día durante 12 semanas.", "preguntas": ["2024-205"], "nota": ""},
-    {"texto": "La leishmaniasis cutánea se trata con antimoniato de meglumina intralesional.", "preguntas": ["2022-177"], "nota": ""},
-    {"texto": "Las pápulas perianales aterciopeladas son condilomas acuminados, una ITS.", "preguntas": ["2024-004", "2019-011"], "nota": ""}
+    {
+     "texto": "El impétigo contagioso da vesículas, erosiones y costras amarillentas periorificiales en niños, con contagio en guardería.",
+     "preguntas": [
+      "2016-157",
+      "2025-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sarna se trata con permetrina 5 %. El prurito puede persistir semanas: no mide la respuesta a las 48 horas.",
+     "preguntas": [
+      "2024-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la sarna del adulto las lesiones no se generalizan a la cara.",
+     "preguntas": [
+      "2023-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el herpes zóster las lesiones en distintas fases son habituales. La afectación del CAE, del ala nasal o multimetamérica indica gravedad.",
+     "preguntas": [
+      "2022-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un paciente inmunodeprimido con quimioterapia puede presentar herpes zóster.",
+     "preguntas": [
+      "2019-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el herpes labial, la profilaxis antiviral no se indica solo por más de tres episodios al año.",
+     "preguntas": [
+      "2025-160"
+     ],
+     "nota": "La pregunta pedía la opción incorrecta y el hecho refleja su clave oficial."
+    },
+    {
+     "texto": "La candidiasis da pústulas pruriginosas y erosiones en el glande. La dermatitis del pañal candidiásica se trata con antifúngico tópico.",
+     "preguntas": [
+      "2014-216",
+      "2026-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El querion de la tiña del cuero cabelludo se trata con griseofulvina oral.",
+     "preguntas": [
+      "2011-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La onicomicosis resistente puede tratarse con itraconazol oral 200 mg al día durante 12 semanas.",
+     "preguntas": [
+      "2024-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La leishmaniasis cutánea se trata con antimoniato de meglumina intralesional.",
+     "preguntas": [
+      "2022-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las pápulas perianales aterciopeladas son condilomas acuminados, una ITS.",
+     "preguntas": [
+      "2024-004",
+      "2019-011"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Impétigo",
+     "puntos": [
+      "Lo causan S. aureus y S. pyogenes. Es muy contagioso en niños de guardería.",
+      "Da vesículas que se rompen y dejan erosiones con costras amarillentas, melicéricas, periorificiales.",
+      "El impétigo ampolloso se debe a toxinas exfoliativas de S. aureus.",
+      "Se trata con mupirocina o ácido fusídico tópico. Si es extenso, con antibiótico oral."
+     ]
+    },
+    {
+     "titulo": "Sarna",
+     "puntos": [
+      "La causa Sarcoptes scabiei. Da prurito nocturno y afecta a convivientes.",
+      "Las lesiones típicas son surcos en espacios interdigitales, muñecas, axilas, areolas y genitales.",
+      "En el adulto respeta la cara y el cuero cabelludo. En el lactante sí puede afectarlos.",
+      "Se trata con permetrina al 5 % y se repite a la semana. Se tratan a la vez todos los contactos.",
+      "El prurito puede persistir semanas tras un tratamiento eficaz. No sirve para valorar la respuesta a las 48 horas.",
+      "La sarna costrosa aparece en inmunodeprimidos y necesita ivermectina oral más tratamiento tópico."
+     ]
+    },
+    {
+     "titulo": "Herpes simple y zóster",
+     "puntos": [
+      "El zóster es una reactivación del VVZ latente en un ganglio sensitivo. Es más frecuente en inmunodeprimidos.",
+      "Da vesículas en un dermatoma, sin cruzar la línea media. Coexisten lesiones en distintas fases.",
+      "Son signos de gravedad la afectación multimetamérica, del CAE (Ramsay Hunt) o de la punta y el ala nasal (Hutchinson).",
+      "Se trata con valaciclovir o famciclovir en las primeras 72 horas.",
+      "En el herpes labial recurrente, la profilaxis antiviral no se indica solo por tener más de tres brotes al año."
+     ]
+    },
+    {
+     "titulo": "Micosis",
+     "puntos": [
+      "La candidiasis da eritema con pústulas satélite y erosiones, por ejemplo en glande o pliegues.",
+      "La dermatitis del pañal candidiásica afecta los pliegues. Se trata con antifúngico tópico.",
+      "La tiña del cuero cabelludo siempre necesita tratamiento oral. El querion se trata con griseofulvina oral.",
+      "La onicomicosis se confirma antes de tratar. Se usa terbinafina oral o itraconazol 200 mg al día 12 semanas."
+     ]
+    },
+    {
+     "titulo": "Leishmaniasis y verrugas anogenitales",
+     "puntos": [
+      "En España la leishmaniasis cutánea se debe a L. infantum y la transmite el flebotomo.",
+      "Da una pápula o nódulo que se ulcera en zona expuesta. Se trata con antimoniato de meglumina intralesional.",
+      "Las pápulas perianales aterciopeladas o verrucosas son condilomas acuminados, una ITS por VPH 6 y 11.",
+      "No hay que confundirlos con los condilomas planos de la sífilis secundaria."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "El Ministerio de Sanidad recomienda la vacuna recombinante frente al zóster a los 65 años, en dos dosis. También en grupos de riesgo desde los 18 años.",
+     "fuente": "Ministerio de Sanidad 2025 · Vacunación frente a herpes zóster (profesionales)",
+     "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/vacunas/profesionales/zoster.htm",
+     "anio": 2025
+    },
+    {
+     "texto": "El borrador final de la guía IUSTI 2026 de sarna mantiene permetrina al 5 % repetida. En la sarna costrosa combina ivermectina oral con tratamiento tópico.",
+     "fuente": "IUSTI 2026 · Scabies Guideline (borrador final)",
+     "url": "https://iusti.org/wp-content/uploads/2026/06/2026-Scabies-Guideline-FINAL-DRAFT.docx",
+     "anio": 2026
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el tratamiento de elección de la sarna?",
+     "r": "Permetrina al 5 %, repetida a la semana, con todos los contactos a la vez."
+    },
+    {
+     "p": "¿Indica fracaso de la permetrina un prurito que persiste a las 48 horas?",
+     "r": "No. El prurito puede durar semanas tras un tratamiento eficaz."
+    },
+    {
+     "p": "¿Cómo se trata el querion de la tiña del cuero cabelludo?",
+     "r": "Con griseofulvina oral."
+    },
+    {
+     "p": "¿Qué localizaciones del zóster indican gravedad?",
+     "r": "Afectación multimetamérica, del CAE o del ala nasal."
+    },
+    {
+     "p": "¿Cómo se trata la leishmaniasis cutánea localizada?",
+     "r": "Con antimoniato de meglumina intralesional."
+    },
+    {
+     "p": "¿A qué edad recomienda Sanidad la vacuna frente al zóster en población general?",
+     "r": "A los 65 años, con dos dosis de vacuna recombinante."
+    }
+   ]
   },
   {
    "id": "derma-05",
    "nombre": "Tumores cutáneos no melanoma y lesiones premalignas",
    "resumen": "Queratosis actínica, leucoplasia, carcinoma basocelular y escamoso, queratoacantoma y micosis fungoide. El MIR pregunta sobre todo el diagnóstico clínico del basocelular y la biopsia ante sospecha.",
    "hechos": [
-    {"texto": "El carcinoma basocelular es una pápula brillante que sangra y crece despacio en zonas fotoexpuestas.", "preguntas": ["2021-009", "2015-031"], "nota": ""},
-    {"texto": "El basocelular operado con márgenes adecuados se cura casi siempre. Puede recidivar localmente y casi nunca metastatiza.", "preguntas": ["2015-032"], "nota": ""},
-    {"texto": "La sospecha de carcinoma escamoso sobre lesión crónica obliga a biopsia, en labio o en úlcera crónica mamelonada.", "preguntas": ["2026-017", "2018-181"], "nota": ""},
-    {"texto": "La micosis fungoide progresa de placas eritematosas a placas infiltradas y tumores.", "preguntas": ["2009-143", "2022-006"], "nota": ""},
-    {"texto": "La micosis fungoide es un linfoma T con linfocitos atípicos epidermotropos y microabscesos de Pautrier.", "preguntas": ["2022-006"], "nota": ""},
-    {"texto": "La leucoplasia es una placa blanca que no se desprende al raspado. Se confirma con examen histológico.", "preguntas": ["2013-019", "2013-020"], "nota": ""},
-    {"texto": "El carcinoma escamoso invasivo crece rápido, sangra y duele.", "preguntas": ["2022-005"], "nota": ""},
-    {"texto": "El vemurafenib puede inducir queratoacantomas.", "preguntas": ["2018-027"], "nota": ""},
-    {"texto": "Placas eritematosas rasposas en cuero cabelludo calvo fotoexpuesto son queratosis actínicas.", "preguntas": ["2024-003"], "nota": ""}
+    {
+     "texto": "El carcinoma basocelular es una pápula brillante que sangra y crece despacio en zonas fotoexpuestas.",
+     "preguntas": [
+      "2021-009",
+      "2015-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El basocelular operado con márgenes adecuados se cura casi siempre. Puede recidivar localmente y casi nunca metastatiza.",
+     "preguntas": [
+      "2015-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sospecha de carcinoma escamoso sobre lesión crónica obliga a biopsia, en labio o en úlcera crónica mamelonada.",
+     "preguntas": [
+      "2026-017",
+      "2018-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La micosis fungoide progresa de placas eritematosas a placas infiltradas y tumores.",
+     "preguntas": [
+      "2009-143",
+      "2022-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La micosis fungoide es un linfoma T con linfocitos atípicos epidermotropos y microabscesos de Pautrier.",
+     "preguntas": [
+      "2022-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La leucoplasia es una placa blanca que no se desprende al raspado. Se confirma con examen histológico.",
+     "preguntas": [
+      "2013-019",
+      "2013-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carcinoma escamoso invasivo crece rápido, sangra y duele.",
+     "preguntas": [
+      "2022-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El vemurafenib puede inducir queratoacantomas.",
+     "preguntas": [
+      "2018-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Placas eritematosas rasposas en cuero cabelludo calvo fotoexpuesto son queratosis actínicas.",
+     "preguntas": [
+      "2024-003"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Lesiones premalignas",
+     "puntos": [
+      "La queratosis actínica es una placa eritematosa y rasposa en piel fotoexpuesta, como un cuero cabelludo calvo.",
+      "Puede progresar a carcinoma escamoso. Se trata con crioterapia, 5-fluorouracilo, imiquimod o terapia fotodinámica.",
+      "La leucoplasia es una placa blanca oral que no se desprende al raspado.",
+      "Se relaciona con el tabaco. Se confirma con examen histológico."
+     ]
+    },
+    {
+     "titulo": "Carcinoma basocelular",
+     "puntos": [
+      "Es el cáncer cutáneo más frecuente. Se relaciona con exposición solar intensa e intermitente.",
+      "Da una pápula perlada y brillante con telangiectasias, que sangra y crece despacio.",
+      "No aparece en mucosas. El síndrome de Gorlin se debe a mutaciones de PTCH1.",
+      "La cirugía con márgenes adecuados lo cura casi siempre. Puede recidivar localmente, pero casi nunca metastatiza.",
+      "La cirugía de Mohs se reserva para tumores de alto riesgo o en zonas críticas."
+     ]
+    },
+    {
+     "titulo": "Carcinoma escamoso",
+     "puntos": [
+      "Se relaciona con exposición solar acumulada e inmunosupresión. Es el más frecuente en trasplantados.",
+      "Surge sobre queratosis actínicas, labio inferior, cicatrices o úlceras crónicas.",
+      "La forma invasiva crece rápido, sangra y duele. Puede dar metástasis ganglionares.",
+      "Una lesión crónica que cambia o una úlcera mamelonada obliga a biopsia.",
+      "La enfermedad de Bowen es el carcinoma escamoso in situ."
+     ]
+    },
+    {
+     "titulo": "Queratoacantoma",
+     "puntos": [
+      "Crece en pocas semanas como un nódulo crateriforme con tapón de queratina.",
+      "Puede involucionar, pero se extirpa porque es difícil distinguirlo del escamoso.",
+      "Los inhibidores de BRAF, como vemurafenib, pueden inducir queratoacantomas y carcinomas escamosos."
+     ]
+    },
+    {
+     "titulo": "Micosis fungoide",
+     "puntos": [
+      "Es el linfoma cutáneo primario más frecuente. Es un linfoma T CD4+.",
+      "Progresa de placas eritematosas a placas infiltradas y, al final, a tumores.",
+      "La histología muestra linfocitos atípicos epidermotropos y microabscesos de Pautrier.",
+      "El síndrome de Sézary une eritrodermia, adenopatías y células de Sézary en sangre."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía europea de basocelular 2023 mantiene la cirugía completa como primera línea. En la enfermedad avanzada indica vismodegib o sonidegib y, si fallan, cemiplimab.",
+     "fuente": "EJC 2023 · European consensus-based interdisciplinary guideline for basal cell carcinoma, update 2023",
+     "url": "https://arts.units.it/retrieve/5adcfeef-e5b8-4d91-9be3-78db92d53285/1-s2.0-S0959804923003568-main.pdf",
+     "anio": 2023
+    },
+    {
+     "texto": "La guía europea de carcinoma escamoso 2023 indica anti-PD-1 en primera línea si la enfermedad avanzada no admite cirugía ni radioterapia curativas.",
+     "fuente": "EJC 2023 · European guideline for invasive cutaneous squamous cell carcinoma, part 2: treatment",
+     "url": "https://busqueda.bvsalud.org/portal/resource/es/mdl-37708630",
+     "anio": 2023
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo es clínicamente el carcinoma basocelular?",
+     "r": "Pápula perlada brillante, con telangiectasias, que sangra y crece despacio."
+    },
+    {
+     "p": "¿Metastatiza el basocelular?",
+     "r": "Casi nunca. Puede recidivar localmente."
+    },
+    {
+     "p": "¿Qué hacer ante una úlcera crónica mamelonada en la pierna?",
+     "r": "Biopsia, por sospecha de carcinoma escamoso."
+    },
+    {
+     "p": "¿Qué hallazgo histológico define la micosis fungoide?",
+     "r": "Linfocitos T atípicos epidermotropos con microabscesos de Pautrier."
+    },
+    {
+     "p": "¿Qué fármaco oncológico puede inducir queratoacantomas?",
+     "r": "El vemurafenib (inhibidor de BRAF)."
+    },
+    {
+     "p": "¿Qué fármaco sistémico es de primera línea en el escamoso cutáneo avanzado no operable?",
+     "r": "Un anti-PD-1, como cemiplimab."
+    }
+   ]
   },
   {
    "id": "derma-06",
    "nombre": "Melanoma",
    "resumen": "Diagnóstico, pronóstico y manejo quirúrgico del melanoma. El MIR pregunta sobre todo el índice de Breslow.",
    "hechos": [
-    {"texto": "El índice de Breslow es el principal factor pronóstico del melanoma.", "preguntas": ["2013-018"], "nota": ""},
-    {"texto": "El Breslow decide los márgenes de ampliación quirúrgica.", "preguntas": ["2018-197"], "nota": ""},
-    {"texto": "Melanoma de Breslow 1,3 mm: ampliar márgenes a 1 cm y hacer biopsia selectiva de ganglio centinela.", "preguntas": ["2017-068"], "nota": ""},
-    {"texto": "Melanoma de Breslow 0,6 mm sin ulceración: ampliar márgenes a 1 cm, sin ganglio centinela.", "preguntas": ["2024-200"], "nota": ""},
-    {"texto": "Ante una lesión sospechosa de melanoma se hace biopsia escisional completa con márgenes de 2 mm.", "preguntas": ["2025-197"], "nota": ""},
-    {"texto": "La lesión pigmentada sospechosa de melanoma se extirpa de forma inmediata.", "preguntas": ["2013-017"], "nota": ""}
+    {
+     "texto": "El índice de Breslow es el principal factor pronóstico del melanoma.",
+     "preguntas": [
+      "2013-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Breslow decide los márgenes de ampliación quirúrgica.",
+     "preguntas": [
+      "2018-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Melanoma de Breslow 1,3 mm: ampliar márgenes a 1 cm y hacer biopsia selectiva de ganglio centinela.",
+     "preguntas": [
+      "2017-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Melanoma de Breslow 0,6 mm sin ulceración: ampliar márgenes a 1 cm, sin ganglio centinela.",
+     "preguntas": [
+      "2024-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ante una lesión sospechosa de melanoma se hace biopsia escisional completa con márgenes de 2 mm.",
+     "preguntas": [
+      "2025-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lesión pigmentada sospechosa de melanoma se extirpa de forma inmediata.",
+     "preguntas": [
+      "2013-017"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": "flowchart TD\n  A[\"Lesión sospechosa\"] --> B[\"Biopsia escisional, margen 2 mm\"]\n  B --> C[\"Breslow\"]\n  C --> D[\"Hasta 0,8 mm sin ulceración: margen 1 cm\"]\n  C --> E[\"1 a 2 mm: margen 1 cm y ganglio centinela\"]"
+   "diagrama": "flowchart TD\n  A[\"Lesión sospechosa\"] --> B[\"Biopsia escisional, margen 2 mm\"]\n  B --> C[\"Breslow\"]\n  C --> D[\"Hasta 0,8 mm sin ulceración: margen 1 cm\"]\n  C --> E[\"1 a 2 mm: margen 1 cm y ganglio centinela\"]",
+   "desarrollo": [
+    {
+     "titulo": "Factores de riesgo y tipos",
+     "puntos": [
+      "Son factores de riesgo muchos nevus, nevus atípicos, fototipo claro, quemaduras en la infancia y antecedentes familiares.",
+      "El melanoma de extensión superficial es el más frecuente.",
+      "El nodular crece en vertical y tiene peor pronóstico.",
+      "El lentigo maligno melanoma aparece en la cara de ancianos.",
+      "El lentiginoso acral es el más frecuente en personas de piel oscura."
+     ]
+    },
+    {
+     "titulo": "Diagnóstico",
+     "puntos": [
+      "La regla ABCDE y la dermatoscopia ayudan a detectar la lesión sospechosa.",
+      "La lesión pigmentada sospechosa se extirpa sin demora.",
+      "Se hace biopsia escisional completa con márgenes de unos 2 mm. Así se puede medir el Breslow.",
+      "No se amplían márgenes antes de tener el diagnóstico histológico."
+     ]
+    },
+    {
+     "titulo": "Pronóstico",
+     "puntos": [
+      "El índice de Breslow es el principal factor pronóstico del melanoma localizado.",
+      "Mide en milímetros desde la capa granulosa hasta el punto más profundo del tumor.",
+      "La ulceración y el índice mitótico también empeoran el pronóstico.",
+      "El estado del ganglio centinela es clave para estadificar."
+     ]
+    },
+    {
+     "titulo": "Ampliación de márgenes",
+     "puntos": [
+      "El Breslow decide el margen de ampliación quirúrgica.",
+      "Melanoma in situ: 0,5 cm.",
+      "Breslow de hasta 2 mm: 1 cm.",
+      "Breslow mayor de 2 mm: 2 cm."
+     ]
+    },
+    {
+     "titulo": "Ganglio centinela y tratamiento adyuvante",
+     "puntos": [
+      "La biopsia de ganglio centinela se indica con Breslow mayor de 1 mm.",
+      "Entre 0,8 y 1 mm, o si hay ulceración, se valora con el paciente.",
+      "Un melanoma de 0,6 mm sin ulceración no necesita ganglio centinela.",
+      "Un ganglio centinela positivo ya no obliga a linfadenectomía completa.",
+      "El tratamiento sistémico usa anti-PD-1 o, si hay mutación BRAF V600, inhibidores de BRAF y MEK."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "La guía ESMO recomienda ganglio centinela en todo melanoma T2a o mayor sin ganglios clínicos. En pT1b lo deja a decisión compartida.",
+     "fuente": "ESMO 2024 · Cutaneous melanoma: ESMO Clinical Practice Guideline",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618628",
+     "anio": 2024
+    },
+    {
+     "texto": "En el estadio III resecable con ganglios detectables, ESMO recomienda inmunoterapia neoadyuvante antes de la cirugía. Esa indicación aún no tenía aprobación de EMA ni FDA.",
+     "fuente": "ESMO 2024 · Cutaneous melanoma: ESMO Clinical Practice Guideline",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618628",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el principal factor pronóstico del melanoma localizado?",
+     "r": "El índice de Breslow."
+    },
+    {
+     "p": "¿Qué margen de ampliación necesita un melanoma de Breslow 1,3 mm?",
+     "r": "1 cm, más biopsia de ganglio centinela."
+    },
+    {
+     "p": "¿Necesita ganglio centinela un melanoma de 0,6 mm sin ulceración?",
+     "r": "No. Se amplían márgenes a 1 cm."
+    },
+    {
+     "p": "¿Cómo se biopsia una lesión sospechosa de melanoma?",
+     "r": "Con biopsia escisional completa y márgenes de unos 2 mm."
+    },
+    {
+     "p": "¿Qué margen necesita un melanoma de más de 2 mm de Breslow?",
+     "r": "2 cm."
+    },
+    {
+     "p": "¿Obliga un ganglio centinela positivo a linfadenectomía completa?",
+     "r": "No. La guía ESMO no la recomienda."
+    }
+   ]
   },
   {
    "id": "derma-07",
    "nombre": "Anejos, piel en enfermedades sistémicas y miscelánea",
    "resumen": "Pioderma gangrenoso, dermatosis paraneoplásicas, vasculitis, alopecias, acné, lesiones pediátricas y otros. El MIR pregunta sobre todo el pioderma gangrenoso.",
    "hechos": [
-    {"texto": "El pioderma gangrenoso es una úlcera dolorosa de bordes necróticos. Se confirma con biopsia y se trata con prednisona oral.", "preguntas": ["2014-003", "2026-018"], "nota": ""},
-    {"texto": "El pioderma gangrenoso se asocia a colitis ulcerosa y a síndromes mielodisplásicos.", "preguntas": ["2014-004", "2014-003"], "nota": ""},
-    {"texto": "Lesiones papulovesiculosas en piernas sugieren vasculitis. Se piden crioglobulinas.", "preguntas": ["2011-021", "2011-022"], "nota": ""},
-    {"texto": "El VHC se asocia a crioglobulinemia, porfiria cutánea tarda y liquen plano, no a psoriasis pustulosa.", "preguntas": ["2016-212"], "nota": ""},
-    {"texto": "Con isotretinoína los varones no necesitan anticoncepción. Las mujeres sí, con test de embarazo previo.", "preguntas": ["2009-144"], "nota": ""},
-    {"texto": "La alopecia frontal fibrosante tiene histología similar al liquen plano pilaris.", "preguntas": ["2023-017"], "nota": ""},
-    {"texto": "Los hemangiomas infantiles superficiales múltiples no obligan a estudio de imagen visceral.", "preguntas": ["2025-198"], "nota": ""},
-    {"texto": "El mastocitoma infantil se observa porque suele involucionar.", "preguntas": ["2018-020"], "nota": ""},
-    {"texto": "La queratodermia plantar con síndrome constitucional sugiere un proceso paraneoplásico.", "preguntas": ["2015-027"], "nota": ""},
-    {"texto": "Lesiones violáceas pruriginosas en dedos de los pies en invierno son eritema pernio.", "preguntas": ["2023-206"], "nota": ""},
-    {"texto": "El linfedema tras linfadenectomía, con signo de Stemmer, se trata con presoterapia a medida y drenaje linfático.", "preguntas": ["2026-016"], "nota": ""},
-    {"texto": "Pápulas arciformes con necrobiosis del colágeno indican granuloma anular. Los injertos de piel parcial incluyen parte de la dermis.", "preguntas": ["2019-073", "2023-061"], "nota": ""}
+    {
+     "texto": "El pioderma gangrenoso es una úlcera dolorosa de bordes necróticos. Se confirma con biopsia y se trata con prednisona oral.",
+     "preguntas": [
+      "2014-003",
+      "2026-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pioderma gangrenoso se asocia a colitis ulcerosa y a síndromes mielodisplásicos.",
+     "preguntas": [
+      "2014-004",
+      "2014-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lesiones papulovesiculosas en piernas sugieren vasculitis. Se piden crioglobulinas.",
+     "preguntas": [
+      "2011-021",
+      "2011-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El VHC se asocia a crioglobulinemia, porfiria cutánea tarda y liquen plano, no a psoriasis pustulosa.",
+     "preguntas": [
+      "2016-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con isotretinoína los varones no necesitan anticoncepción. Las mujeres sí, con test de embarazo previo.",
+     "preguntas": [
+      "2009-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alopecia frontal fibrosante tiene histología similar al liquen plano pilaris.",
+     "preguntas": [
+      "2023-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los hemangiomas infantiles superficiales múltiples no obligan a estudio de imagen visceral.",
+     "preguntas": [
+      "2025-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mastocitoma infantil se observa porque suele involucionar.",
+     "preguntas": [
+      "2018-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La queratodermia plantar con síndrome constitucional sugiere un proceso paraneoplásico.",
+     "preguntas": [
+      "2015-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Lesiones violáceas pruriginosas en dedos de los pies en invierno son eritema pernio.",
+     "preguntas": [
+      "2023-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El linfedema tras linfadenectomía, con signo de Stemmer, se trata con presoterapia a medida y drenaje linfático.",
+     "preguntas": [
+      "2026-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pápulas arciformes con necrobiosis del colágeno indican granuloma anular. Los injertos de piel parcial incluyen parte de la dermis.",
+     "preguntas": [
+      "2019-073",
+      "2023-061"
+     ],
+     "nota": ""
+    }
    ],
-   "diagrama": ""
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pioderma gangrenoso",
+     "puntos": [
+      "Es una dermatosis neutrofílica. Da una úlcera muy dolorosa de borde violáceo y socavado, con base necrótica.",
+      "Presenta patergia: empeora con traumatismos y desbridamientos.",
+      "Se asocia a colitis ulcerosa, enfermedad de Crohn, artritis y síndromes mielodisplásicos.",
+      "La biopsia descarta otras causas de úlcera. Se trata con prednisona oral o ciclosporina."
+     ]
+    },
+    {
+     "titulo": "Piel y enfermedades sistémicas",
+     "puntos": [
+      "Pápulas purpúricas o papulovesiculosas en piernas sugieren vasculitis de pequeño vaso.",
+      "Ante esa vasculitis se piden crioglobulinas, sobre todo si hay VHC.",
+      "El VHC se asocia a crioglobulinemia, porfiria cutánea tarda y liquen plano. No se asocia a psoriasis pustulosa.",
+      "Una queratodermia palmoplantar adquirida con síndrome constitucional sugiere un proceso paraneoplásico.",
+      "El granuloma anular da pápulas arciformes con necrobiosis del colágeno en la histología."
+     ]
+    },
+    {
+     "titulo": "Acné e isotretinoína",
+     "puntos": [
+      "El acné grave o refractario se trata con isotretinoína oral.",
+      "La isotretinoína es muy teratógena. Las mujeres necesitan test de embarazo previo y anticoncepción eficaz.",
+      "Los varones no necesitan anticoncepción.",
+      "No se combina con tetraciclinas, por riesgo de hipertensión intracraneal."
+     ]
+    },
+    {
+     "titulo": "Alopecias",
+     "puntos": [
+      "Las alopecias cicatriciales destruyen el folículo y son irreversibles.",
+      "La alopecia frontal fibrosante tiene una histología similar al liquen plano pilaris.",
+      "La alopecia areata no deja cicatriz y muestra pelos en signo de exclamación."
+     ]
+    },
+    {
+     "titulo": "Lesiones pediátricas",
+     "puntos": [
+      "Los hemangiomas infantiles superficiales múltiples no obligan a buscar hemangiomas viscerales con imagen.",
+      "Los hemangiomas complicados se tratan con propranolol oral.",
+      "El mastocitoma infantil suele involucionar. Por eso se observa.",
+      "El signo de Darier, habón al frotar la lesión, orienta a mastocitosis."
+     ]
+    },
+    {
+     "titulo": "Miscelánea",
+     "puntos": [
+      "El eritema pernio da lesiones violáceas y pruriginosas en dedos de los pies con el frío húmedo.",
+      "El linfedema tras linfadenectomía tiene signo de Stemmer positivo. Se trata con presoterapia a medida y drenaje linfático.",
+      "El injerto de piel parcial incluye la epidermis y parte de la dermis."
+     ]
+    }
+   ],
+   "novedades": [
+    {
+     "texto": "Una revisión de 2023 señala que el pioderma gangrenoso ya no es un diagnóstico de exclusión, gracias a criterios como PARACELSUS. Desaconseja el desbridamiento quirúrgico en fase inflamatoria.",
+     "fuente": "Drugs 2023 · Pyoderma Gangrenosum: Treatment Options (revisión)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/10511384",
+     "anio": 2023
+    },
+    {
+     "texto": "La guía AAD 2024 de acné recomienda isotretinoína en el acné grave o refractario. También pide limitar los antibióticos orales y asociarlos a peróxido de benzoilo.",
+     "fuente": "AAD 2024 · Guidelines of care for the management of acne vulgaris",
+     "url": "https://www.aad.org/news/updated-guidelines-acne-management",
+     "anio": 2024
+    }
+   ],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se trata el pioderma gangrenoso?",
+     "r": "Con prednisona oral, tras confirmar con biopsia y descartar otras úlceras."
+    },
+    {
+     "p": "¿A qué enfermedades se asocia el pioderma gangrenoso?",
+     "r": "A colitis ulcerosa y a síndromes mielodisplásicos, entre otras."
+    },
+    {
+     "p": "¿Necesitan anticoncepción los varones que toman isotretinoína?",
+     "r": "No. Las mujeres sí, con test de embarazo previo."
+    },
+    {
+     "p": "¿Qué se pide ante lesiones papulovesiculosas de vasculitis en piernas?",
+     "r": "Crioglobulinas."
+    },
+    {
+     "p": "¿Qué actitud se toma ante un mastocitoma infantil?",
+     "r": "Observación, porque suele involucionar."
+    },
+    {
+     "p": "¿Por qué no se desbrida el pioderma gangrenoso?",
+     "r": "Por la patergia: el traumatismo empeora la úlcera."
+    }
+   ]
   }
  ],
  "asignacion": {
-  "2009-143": "derma-05", "2009-144": "derma-07", "2009-145": "derma-01", "2009-146": "derma-03", "2009-147": "derma-02",
-  "2010-016": "derma-07", "2010-021": "derma-02", "2010-022": "derma-02", "2010-133": "derma-05", "2010-135": "derma-07", "2010-141": "derma-05",
-  "2011-021": "derma-07", "2011-022": "derma-07", "2011-131": "derma-02", "2011-132": "derma-03", "2011-153": "derma-04",
-  "2012-170": "derma-01", "2012-171": "derma-03",
-  "2013-017": "derma-06", "2013-018": "derma-06", "2013-019": "derma-05", "2013-020": "derma-05",
-  "2014-003": "derma-07", "2014-004": "derma-07", "2014-018": "derma-07", "2014-215": "derma-03", "2014-216": "derma-04",
-  "2015-027": "derma-07", "2015-031": "derma-05", "2015-032": "derma-05", "2015-145": "derma-03", "2015-146": "derma-03",
-  "2016-030": "derma-02", "2016-157": "derma-04", "2016-212": "derma-07", "2016-214": "derma-01",
-  "2017-010": "derma-03", "2017-030": "derma-02", "2017-067": "derma-02", "2017-068": "derma-06", "2017-069": "derma-03",
-  "2018-020": "derma-07", "2018-026": "derma-01", "2018-027": "derma-05", "2018-181": "derma-05", "2018-197": "derma-06",
-  "2019-011": "derma-04", "2019-012": "derma-04", "2019-073": "derma-07", "2019-074": "derma-02",
-  "2020-005": "derma-03", "2020-006": "derma-02", "2020-049": "derma-02",
-  "2021-009": "derma-05", "2021-010": "derma-01",
-  "2022-005": "derma-05", "2022-006": "derma-05", "2022-174": "derma-04", "2022-177": "derma-04",
-  "2023-016": "derma-01", "2023-017": "derma-07", "2023-061": "derma-07", "2023-188": "derma-04", "2023-206": "derma-07",
-  "2024-003": "derma-05", "2024-004": "derma-04", "2024-040": "derma-02", "2024-041": "derma-02", "2024-169": "derma-04",
-  "2024-198": "derma-02", "2024-199": "derma-01", "2024-200": "derma-06", "2024-205": "derma-04",
-  "2025-160": "derma-04", "2025-196": "derma-04", "2025-197": "derma-06", "2025-198": "derma-07", "2025-199": "derma-01",
-  "2026-009": "derma-02", "2026-016": "derma-07", "2026-017": "derma-05", "2026-018": "derma-07", "2026-019": "derma-03",
-  "2026-020": "derma-03", "2026-021": "derma-04"
+  "2009-143": "derma-05",
+  "2009-144": "derma-07",
+  "2009-145": "derma-01",
+  "2009-146": "derma-03",
+  "2009-147": "derma-02",
+  "2010-016": "derma-07",
+  "2010-021": "derma-02",
+  "2010-022": "derma-02",
+  "2010-133": "derma-05",
+  "2010-135": "derma-07",
+  "2010-141": "derma-05",
+  "2011-021": "derma-07",
+  "2011-022": "derma-07",
+  "2011-131": "derma-02",
+  "2011-132": "derma-03",
+  "2011-153": "derma-04",
+  "2012-170": "derma-01",
+  "2012-171": "derma-03",
+  "2013-017": "derma-06",
+  "2013-018": "derma-06",
+  "2013-019": "derma-05",
+  "2013-020": "derma-05",
+  "2014-003": "derma-07",
+  "2014-004": "derma-07",
+  "2014-018": "derma-07",
+  "2014-215": "derma-03",
+  "2014-216": "derma-04",
+  "2015-027": "derma-07",
+  "2015-031": "derma-05",
+  "2015-032": "derma-05",
+  "2015-145": "derma-03",
+  "2015-146": "derma-03",
+  "2016-030": "derma-02",
+  "2016-157": "derma-04",
+  "2016-212": "derma-07",
+  "2016-214": "derma-01",
+  "2017-010": "derma-03",
+  "2017-030": "derma-02",
+  "2017-067": "derma-02",
+  "2017-068": "derma-06",
+  "2017-069": "derma-03",
+  "2018-020": "derma-07",
+  "2018-026": "derma-01",
+  "2018-027": "derma-05",
+  "2018-181": "derma-05",
+  "2018-197": "derma-06",
+  "2019-011": "derma-04",
+  "2019-012": "derma-04",
+  "2019-073": "derma-07",
+  "2019-074": "derma-02",
+  "2020-005": "derma-03",
+  "2020-006": "derma-02",
+  "2020-049": "derma-02",
+  "2021-009": "derma-05",
+  "2021-010": "derma-01",
+  "2022-005": "derma-05",
+  "2022-006": "derma-05",
+  "2022-174": "derma-04",
+  "2022-177": "derma-04",
+  "2023-016": "derma-01",
+  "2023-017": "derma-07",
+  "2023-061": "derma-07",
+  "2023-188": "derma-04",
+  "2023-206": "derma-07",
+  "2024-003": "derma-05",
+  "2024-004": "derma-04",
+  "2024-040": "derma-02",
+  "2024-041": "derma-02",
+  "2024-169": "derma-04",
+  "2024-198": "derma-02",
+  "2024-199": "derma-01",
+  "2024-200": "derma-06",
+  "2024-205": "derma-04",
+  "2025-160": "derma-04",
+  "2025-196": "derma-04",
+  "2025-197": "derma-06",
+  "2025-198": "derma-07",
+  "2025-199": "derma-01",
+  "2026-009": "derma-02",
+  "2026-016": "derma-07",
+  "2026-017": "derma-05",
+  "2026-018": "derma-07",
+  "2026-019": "derma-03",
+  "2026-020": "derma-03",
+  "2026-021": "derma-04"
  }
 }
