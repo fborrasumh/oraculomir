@@ -12,6 +12,7 @@ T = [
  ('hero.lede', cfg['i18n']['en']['lede'], cfg['i18n']['pt']['lede']),
  ('s.empezar', 'See the forecast', 'Ver a previsão'), ('s.ejemplo', "Today's challenge", 'Desafio de hoje'),
  ('s.mapa', 'Syllabus map', 'Mapa do temário'),
+ ('s.flyer', 'OráculoMIR on one page', 'OráculoMIR numa página'),
  ('Practicando el tema «{0}»: {1} preguntas oficiales.', 'Practising the topic «{0}»: {1} official questions.', 'A praticar o tema «{0}»: {1} perguntas oficiais.'),
  ('s.idea', 'Based on ConvocatorIA (Fernando Borrás Rocher), adapted to the MIR exam.', 'Baseada no ConvocatorIA (Fernando Borrás Rocher), adaptada ao exame MIR.'),
  ('s.j1b', 'Forecast by subject', 'Previsão por disciplina'),
