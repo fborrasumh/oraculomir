@@ -385,6 +385,126 @@
    "origen": "Aviso de un usuario en GitHub (issue #1), verificado con Claude Opus 5.5 y confirmado por el autor del aviso, 2026-11-17",
    "revisada": true,
    "aviso": "https://github.com/fborrasumh/oraculomir/issues/1"
+  },
+  "2009-076": {
+   "estado": "discutible",
+   "nota": "Hoy se considera que el consumo elevado de alcohol sí aumenta el riesgo cardiovascular.",
+   "opcion_actual": null,
+   "origen": "Temario MIR (Claude Opus 5.5, medio), 2026-12-06",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2011-063": {
+   "estado": "discutible",
+   "nota": "Las guías actuales amplían la ventana de la trombólisis intravenosa del ictus a 4,5 horas desde el inicio.",
+   "opcion_actual": null,
+   "origen": "Temario MIR (Claude Opus 5.5, medio), 2026-12-06",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2012-018": {
+   "estado": "discutible",
+   "nota": "Desde 2017-2018 existe un tratamiento modificador para la esclerosis múltiple primaria progresiva: ocrelizumab.",
+   "opcion_actual": null,
+   "origen": "Temario MIR (Claude Opus 5.5, medio), 2026-12-06",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2009-087": {
+   "estado": "discutible",
+   "nota": "Respuesta oficial discutible: el sangrado activo en la palma suele atribuirse a la arcada arterial, no a la venosa.",
+   "opcion_actual": null,
+   "origen": "Temario MIR (Claude Opus 5.5, medio), 2026-12-06",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2011-093": {
+   "estado": "discutible",
+   "nota": "Para buscar amiloidosis hoy se prefiere la biopsia de grasa subcutánea abdominal antes que la rectal.",
+   "opcion_actual": null,
+   "origen": "Temario MIR (Claude Opus 5.5, medio), 2026-12-06",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2012-074": {
+   "estado": "discutible",
+   "nota": "Respuesta discutible: los bisfosfonatos tienen evidencia sólida de reducir la fractura de cadera.",
+   "opcion_actual": null,
+   "origen": "Temario MIR (Claude Opus 5.5, medio), 2026-12-06",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2013-065": {
+   "estado": "discutible",
+   "nota": "Respuesta de 2013, anterior a los agonistas del GLP-1 para la obesidad, que hoy son de primera elección farmacológica.",
+   "opcion_actual": null,
+   "origen": "Temario MIR (Claude Opus 5.5, medio), 2026-12-06",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2018-157": {
+   "estado": "discutible",
+   "nota": "Las guías actuales permiten introducir el huevo (también la clara) desde los 4-6 meses, sin retrasarlo.",
+   "opcion_actual": null,
+   "origen": "Temario MIR (Claude Opus 5.5, medio), 2026-12-06",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2012-198": {
+   "estado": "discutible",
+   "nota": "Los criterios de Beers desaconsejan las benzodiacepinas para el insomnio en el anciano.",
+   "opcion_actual": null,
+   "origen": "Temario MIR (Claude Opus 5.5, medio), 2026-12-06",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2015-132": {
+   "estado": "discutible",
+   "nota": "Con la ley actual (Ley 26/2015), ante riesgo vital inmediato del menor el médico puede transfundir amparado en el estado de necesidad, sin esperar al juez.",
+   "opcion_actual": null,
+   "origen": "Temario MIR (Claude Opus 5.5, medio), 2026-12-06",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2009-083": {
+   "estado": "discutible",
+   "nota": "La guía ACR 2020 permite iniciar el hipouricemiante durante el ataque de gota, con profilaxis antiinflamatoria.",
+   "opcion_actual": null,
+   "origen": "Temario MIR (Claude Opus 5.5, medio), 2026-12-06",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2021-115": {
+   "estado": "discutible",
+   "nota": "La guía ACR 2020 permite iniciar el hipouricemiante durante el ataque de gota, con profilaxis antiinflamatoria, así que esta opción ya no es claramente falsa.",
+   "opcion_actual": null,
+   "origen": "Temario MIR (Claude Opus 5.5, medio), 2026-12-06",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2014-034": {
+   "estado": "discutible",
+   "nota": "Respuesta oficial discutible: en supervivencia suelen usarse la mediana y el hazard ratio, no el promedio.",
+   "opcion_actual": null,
+   "origen": "Temario MIR (Claude Opus 5.5, medio), 2026-12-06",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2016-029": {
+   "estado": "discutible",
+   "nota": "Respuesta oficial discutible: el ensayo BRIDGE mostró que no hacer terapia puente no es inferior en tromboembolismo arterial y causa menos sangrados.",
+   "opcion_actual": null,
+   "origen": "Temario MIR (Claude Opus 5.5, medio), 2026-12-06",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2024-154": {
+   "estado": "discutible",
+   "nota": "Con 10-19 % de blastos, la OMS 2022 habla de SMD con aumento de blastos (SMD-IB2) y la clasificación ICC 2022 de SMD/LMA.",
+   "opcion_actual": null,
+   "origen": "Temario MIR (Claude Opus 5.5, medio), 2026-12-06",
+   "revisada": false,
+   "aviso": ""
   }
  }
 }

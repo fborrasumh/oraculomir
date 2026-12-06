@@ -121,6 +121,20 @@ def main():
         mapa['asignaturas'].append(fila)
     mapa['total_temas'] = sum(len(x['temas']) for x in mapa['asignaturas'])
     (T / 'temas.json').write_text(json.dumps(mapa, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    # versión ligera para la app: tema y hecho de cada pregunta, y tarjetas de repaso
+    app = {'firma': FIRMA, 'temas': [], 'hechos': [], 'preg': {}, 'tarjetas': []}
+    for a in mapa['asignaturas']:
+        for t in a['temas']:
+            ti = len(app['temas'])
+            app['temas'].append([t['id'], t['nombre'], a['id'], t['prevision']])
+            for q in t['ids']: app['preg'][q] = [ti, -1]
+            for h in t['hechos']:
+                hi = len(app['hechos'])
+                app['hechos'].append(h['texto'])
+                for q in h['preguntas']:
+                    if app['preg'].get(q, [None, 0])[0] == ti and app['preg'][q][1] < 0: app['preg'][q][1] = hi
+            for k, x in enumerate(t['tarjetas']): app['tarjetas'].append([f"{t['id']}#{k}", ti, x['p'], x['r']])
+    (T / 'app.json').write_text(json.dumps(app, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (T / 'README.md').write_text('\n'.join(indice), encoding='utf-8')
     print(f"{len(mapa['asignaturas'])} asignaturas, {mapa['total_temas']} temas")
 
